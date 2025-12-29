@@ -61,7 +61,7 @@ std::unique_ptr<OpaqueDoc> create_new_doc(const std::unique_ptr<OpaqueCtx> &o_ct
     return std::make_unique<OpaqueDoc>(doc);
 }
 
-std::unique_ptr<SharedData> call_classify(const std::unique_ptr<OpaqueCtx> &o_ctx, const std::unique_ptr<OpaqueDoc> &o_doc, const std::string &obj)
+std::unique_ptr<OpaqueResult> call_classify(const std::unique_ptr<OpaqueCtx> &o_ctx, const std::unique_ptr<OpaqueDoc> &o_doc, const std::string &obj)
 {
     fz_context *ctx = static_cast<fz_context *>(o_ctx->ptr);
     fz_document *doc = static_cast<fz_document *>(o_doc->ptr);
@@ -85,14 +85,16 @@ std::unique_ptr<SharedData> call_classify(const std::unique_ptr<OpaqueCtx> &o_ct
     void *ptr = found_func->ptr;
     if (ptr)
     {
-        typedef void *(*classify_func)(fz_context *, fz_document *);
+        typedef Result *(*classify_func)(fz_context *, fz_document *);
         classify_func fn = reinterpret_cast<classify_func>(ptr);
-        void *res = fn(ctx, doc);
+        Result *res = fn(ctx, doc);
+
         if (!res)
         {
             throw std::runtime_error("classify returned null for " + obj);
         }
-        return std::make_unique<SharedData>(res);
+
+        return std::make_unique<OpaqueResult>(res);
     }
     else
     {
@@ -100,7 +102,7 @@ std::unique_ptr<SharedData> call_classify(const std::unique_ptr<OpaqueCtx> &o_ct
     }
 }
 
-void call_extract(const std::unique_ptr<OpaqueCtx> &o_ctx, const std::unique_ptr<OpaqueDoc> &o_doc, const std::unique_ptr<SharedData> &shared, const std::string &obj)
+std::unique_ptr<OpaqueResult> call_extract(const std::unique_ptr<OpaqueCtx> &o_ctx, const std::unique_ptr<OpaqueDoc> &o_doc, const std::unique_ptr<SharedData> &shared, const std::string &obj)
 {
     fz_context *ctx = static_cast<fz_context *>(o_ctx->ptr);
     fz_document *doc = static_cast<fz_document *>(o_doc->ptr);
@@ -124,12 +126,70 @@ void call_extract(const std::unique_ptr<OpaqueCtx> &o_ctx, const std::unique_ptr
     void *ptr = found_func->ptr;
     if (ptr)
     {
-        typedef void (*classify_func)(fz_context *, fz_document *, void *);
-        classify_func fn = reinterpret_cast<classify_func>(ptr);
-        return fn(ctx, doc, shared->ptr);
+        typedef Result *(*extract_func)(fz_context *, fz_document *, void *);
+        extract_func fn = reinterpret_cast<extract_func>(ptr);
+        Result *res = fn(ctx, doc, shared->ptr);
+        return std::make_unique<OpaqueResult>(res);
     }
     else
     {
         throw std::runtime_error("couldn't find classify func ptr " + obj);
     }
+}
+
+inline fz_context *cast_opaque_ctx(const std::unique_ptr<OpaqueCtx> &o_ctx)
+{
+    return reinterpret_cast<fz_context *>(o_ctx->ptr);
+}
+
+inline fz_document *cast_opaque_doc(const std::unique_ptr<OpaqueDoc> &o_doc)
+{
+    return reinterpret_cast<fz_document *>(o_doc->ptr);
+}
+
+void drop_ctx(const std::unique_ptr<OpaqueCtx> &o_ctx) noexcept
+{
+    fz_drop_context(cast_opaque_ctx(o_ctx));
+}
+
+void drop_doc(const std::unique_ptr<OpaqueCtx> &o_ctx, const std::unique_ptr<OpaqueDoc> &o_doc) noexcept
+{
+    fz_drop_document(cast_opaque_ctx(o_ctx), cast_opaque_doc(o_doc));
+}
+
+void drop_result(const std::unique_ptr<OpaqueResult> &r) noexcept
+{
+    if (!r)
+        return;
+
+    Result *inner = reinterpret_cast<Result *>(r->ptr);
+    if (inner->type == Result::Type::OK && inner->deleter)
+    {
+        inner->deleter(inner->payload);
+    }
+
+    // inner->fail_rsn is implicitly destructed via delete
+    delete inner;
+}
+
+std::unique_ptr<SharedData> extract_shared_payload(const std::unique_ptr<OpaqueResult> &r)
+{
+    Result *inner = reinterpret_cast<Result *>(r->ptr);
+    if (inner->type != Result::OK)
+    {
+        throw std::runtime_error("Attempted to access payload on a FAIL result.");
+    }
+
+    return std::make_unique<SharedData>(inner->payload);
+}
+
+const std::string &extract_error_result(const std::unique_ptr<OpaqueResult> &r)
+{
+    Result *inner = reinterpret_cast<Result *>(r->ptr);
+    if (inner->type != Result::FAIL)
+    {
+        throw std::runtime_error("Attempted to access failure reason on a OK result.");
+    }
+
+    return inner->fail_rsn;
 }
