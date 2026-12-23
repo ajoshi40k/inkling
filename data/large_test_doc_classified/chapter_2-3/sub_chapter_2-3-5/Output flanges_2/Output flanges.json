@@ -1,0 +1,178 @@
+{
+    "annotation_name": "Output flanges",
+    "diagram_path": "chapter_2-3/sub_chapter_2-3-5/Output flanges_2/diagram.png",
+    "table_data": [
+        {
+            "count": 1,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 1,
+            "name": "SHAFT, SHOULDERED",
+            "nato_stock_num": "2520-99-792-0905",
+            "part_num": "FRC545Q"
+        },
+        {
+            "count": 1,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 2,
+            "name": "GEAR, WORM",
+            "nato_stock_num": "3020-99-792-0906",
+            "part_num": "FRC3162"
+        },
+        {
+            "count": 1,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 3,
+            "name": "SPACER, SLEEVE",
+            "nato_stock_num": "5365-99-792-5591",
+            "part_num": "FRC5446"
+        },
+        {
+            "annotation": "U1030",
+            "count": 1,
+            "included": true,
+            "key": 4,
+            "name": "BEARING",
+            "nato_stock_num": "NP",
+            "part_num": "STC1130"
+        },
+        {
+            "count": 1,
+            "dmc_army": "6MT1",
+            "included": true,
+            "key": 5,
+            "name": "RING, RETAINING",
+            "nato_stock_num": "5365-99-910-8333",
+            "part_num": "216962"
+        },
+        {
+            "count": 1,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 6,
+            "name": "PARTS KIT, FLANGE, COMPANION, UNIVERSAL JOINT",
+            "nato_stock_num": "2520-99-075-8908",
+            "part_num": "STC3433"
+        },
+        {
+            "count": 1,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 7,
+            "name": "SEAL, PLAIN ENCASED",
+            "nato_stock_num": "5330-99-096-4312",
+            "part_num": "FTC4939"
+        },
+        {
+            "count": 1,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 8,
+            "name": "DEFLECTOR, DIRT AND LIQUID",
+            "nato_stock_num": "2520-99-225-6102",
+            "part_num": "FTC4941"
+        },
+        {
+            "count": 1,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 9,
+            "name": "FLANGE, COMPANION, UNIVERSAL JOINT",
+            "nato_stock_num": "2520-99-517-3132",
+            "part_num": "FTC4942"
+        },
+        {
+            "count": 1,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 10,
+            "name": "FELT, MECHANICAL, PREFORMED",
+            "nato_stock_num": "5330-99-792-0902",
+            "part_num": "FRC2464"
+        },
+        {
+            "count": 1,
+            "dmc_army": "G1",
+            "included": true,
+            "key": 11,
+            "name": "NUT, SELF-LOCKING, HEXAGON",
+            "nato_stock_num": "5310-99-122-5504",
+            "part_num": "NY120046"
+        },
+        {
+            "count": 1,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 12,
+            "name": "WASHER, RECESSED",
+            "nato_stock_num": "5310-99-138-4883",
+            "part_num": "PYF500010"
+        },
+        {
+            "count": 1,
+            "dmc_army": "6MT1",
+            "included": true,
+            "key": 13,
+            "name": "RING, RETAINING",
+            "nato_stock_num": "5365-99-910-8251",
+            "part_num": "571682"
+        },
+        {
+            "count": 1,
+            "dmc_army": "G1",
+            "included": true,
+            "key": 14,
+            "name": "BOLT, MACHINE",
+            "nato_stock_num": "5306-99-941-6598",
+            "part_num": "FRC3602"
+        },
+        {
+            "count": 1,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 15,
+            "name": "GEAR SHAFT, HELICAL",
+            "nato_stock_num": "3040-99-792-0909",
+            "part_num": "FRC3310"
+        },
+        {
+            "count": 1,
+            "dmc_army": "6MT1",
+            "included": true,
+            "key": 16,
+            "name": "RING, SEALING, TOROIDAL",
+            "nato_stock_num": "5331-99-810-5080",
+            "part_num": "571665"
+        },
+        {
+            "count": 1,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 17,
+            "name": "BUSH, SPEEDOMETER DRIVE",
+            "nato_stock_num": "2520-99-792-5592",
+            "part_num": "FRC3286"
+        },
+        {
+            "count": 1,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 18,
+            "name": "SEAL, PLAIN",
+            "nato_stock_num": "5330-99-100-7923",
+            "part_num": "AAU2304"
+        },
+        {
+            "count": 1,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 19,
+            "name": "RETAINER, PACKING .",
+            "nato_stock_num": "5330-99-823-8016",
+            "part_num": "533765"
+        }
+    ],
+    "table_path": "chapter_2-3/sub_chapter_2-3-5/Output flanges_2/table.png"
+}

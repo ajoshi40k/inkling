@@ -1,0 +1,26 @@
+{
+    "annotation_name": "Rear body harness",
+    "diagram_path": "chapter_2-11/sub_chapter_2-11-14/Rear body harness_2/diagram.png",
+    "table_data": [
+        {
+            "count": 2,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 1,
+            "name": "0 0 REAR BODY HARNESS",
+            "nato_stock_num": "6150-99-362-7217",
+            "part_num": "RRC8730"
+        },
+        {
+            "annotation": "25o5mm",
+            "count": 2,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 2,
+            "name": "0 0 GROMMET, RUBBER",
+            "nato_stock_num": "5325-99-895-1817",
+            "part_num": "233243"
+        }
+    ],
+    "table_path": "chapter_2-11/sub_chapter_2-11-14/Rear body harness_2/table.png"
+}

@@ -1,0 +1,107 @@
+{
+    "annotation_name": "Intercooler hoses",
+    "diagram_path": "chapter_2-10/sub_chapter_2-10-2/Intercooler hoses_2/diagram.png",
+    "table_data": [
+        {
+            "annotation": "Non EGR only- for vehicles with EGR see PAGE 7",
+            "count": 1,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 1,
+            "name": "HOSE, PREFORMED",
+            "nato_stock_num": "4720-99-215-5223",
+            "part_num": "ESR2309"
+        },
+        {
+            "count": 1,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 2,
+            "name": "PIPE",
+            "nato_stock_num": "2990:99-807-7140",
+            "part_num": "PNP101251"
+        },
+        {
+            "count": 1,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 3,
+            "name": "HOSE, NONMETALLIC",
+            "nato_stock_num": "4720-99-846-0361",
+            "part_num": "PNH102092"
+        },
+        {
+            "count": 1,
+            "dmc_army": "7XD,",
+            "included": true,
+            "key": 4,
+            "name": "HOSE, NONMETALLIC",
+            "nato_stock_num": "4720-99-427-7812",
+            "part_num": "PNH102082"
+        },
+        {
+            "count": 1,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 5,
+            "name": "CLAMP, LOOP",
+            "nato_stock_num": "5340-99-051-9415",
+            "part_num": "ESR2120"
+        },
+        {
+            "count": 1,
+            "dmc_army": "7Xb",
+            "included": true,
+            "key": 6,
+            "name": "MOUNTING RUBBER",
+            "nato_stock_num": "5340-99-739-0647",
+            "part_num": "WCS500020"
+        },
+        {
+            "count": 5,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 7,
+            "name": "CLAMP, HOSE",
+            "nato_stock_num": "4730-99-517-2160",
+            "part_num": "PYC102340"
+        },
+        {
+            "count": 1,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 8,
+            "name": "CLAMP, HOSE",
+            "nato_stock_num": "4730-99-350-5693",
+            "part_num": "PYC102350"
+        },
+        {
+            "count": 1,
+            "dmc_army": "G1",
+            "included": true,
+            "key": 9,
+            "name": "NUT, SELF-LOCKING, HEXAGON",
+            "nato_stock_num": "5310-99-122-5496",
+            "part_num": "NY108041L"
+        },
+        {
+            "count": 1,
+            "dmc_army": "G1",
+            "included": true,
+            "key": 10,
+            "name": "SCREW, CAP, HEXAGON HEAD",
+            "nato_stock_num": "5305-99-122-5365",
+            "part_num": "SH108161L"
+        },
+        {
+            "count": 1,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 11,
+            "name": "_  WASHER, FLAT",
+            "nato_stock_num": "5310-99-856-4224",
+            "part_num": "WA108056"
+        }
+    ],
+    "table_path": "chapter_2-10/sub_chapter_2-10-2/Intercooler hoses_2/table.png"
+}

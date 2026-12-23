@@ -1,0 +1,42 @@
+{
+    "chapter_data_blocks": [
+        {
+            "block_name": "chapter_data_blocktable_only_0",
+            "relative_path": "./chapter_data_block_table_only_0"
+        }
+    ],
+    "chapter_number": "2-7",
+    "sub_chapters": [
+        {
+            "json_path": "./sub_chapter_2-7-1/sub_chapter_2-7-1.json",
+            "relative_path": "./sub_chapter_2-7-1",
+            "sub_chapter_number": "2-7-1"
+        },
+        {
+            "json_path": "./sub_chapter_2-7-2/sub_chapter_2-7-2.json",
+            "relative_path": "./sub_chapter_2-7-2",
+            "sub_chapter_number": "2-7-2"
+        },
+        {
+            "json_path": "./sub_chapter_2-7-3/sub_chapter_2-7-3.json",
+            "relative_path": "./sub_chapter_2-7-3",
+            "sub_chapter_number": "2-7-3"
+        },
+        {
+            "json_path": "./sub_chapter_2-7-4/sub_chapter_2-7-4.json",
+            "relative_path": "./sub_chapter_2-7-4",
+            "sub_chapter_number": "2-7-4"
+        },
+        {
+            "json_path": "./sub_chapter_2-7-5/sub_chapter_2-7-5.json",
+            "relative_path": "./sub_chapter_2-7-5",
+            "sub_chapter_number": "2-7-5"
+        },
+        {
+            "json_path": "./sub_chapter_2-7-6/sub_chapter_2-7-6.json",
+            "relative_path": "./sub_chapter_2-7-6",
+            "sub_chapter_number": "2-7-6"
+        }
+    ],
+    "title": "2-7"
+}

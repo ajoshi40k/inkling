@@ -1,0 +1,190 @@
+{
+    "annotation_name": "Refrigerant pipes and hoses",
+    "diagram_path": "chapter_2-10/sub_chapter_2-10-13/Refrigerant pipes and hoses_4/diagram.png",
+    "table_data": [
+        {
+            "annotation": "condenser",
+            "count": 1,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 1,
+            "name": "HOSE ASSEMBLY, METALLIC",
+            "nato_stock_num": "4720-99-891-0091",
+            "part_num": "JUF102840"
+        },
+        {
+            "annotation": "engine bay",
+            "count": 1,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 2,
+            "name": "HOSE ASSEMBLY, METALLIC",
+            "nato_stock_num": "4720-99-260-8215",
+            "part_num": "JUF102850"
+        },
+        {
+            "annotation": "underbody",
+            "count": 1,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 3,
+            "name": "HOSE ASSEMBLY, METALLIC",
+            "nato_stock_num": "4720-99-641-7827",
+            "part_num": "JUF102860"
+        },
+        {
+            "annotation": "to receiver drier",
+            "count": 1,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 4,
+            "name": "HOSE ASSEMBLY, METALLIC",
+            "nato_stock_num": "4720-99-800-2352",
+            "part_num": "JUF102870"
+        },
+        {
+            "annotation": "from receiver drier, U1030",
+            "count": 1,
+            "included": true,
+            "key": 5,
+            "name": "HOSE ASSEMBLY, METALLIC",
+            "nato_stock_num": "NP",
+            "part_num": "JUE110210"
+        },
+        {
+            "annotation": "locker",
+            "count": 11,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 6,
+            "name": "HOSE ASSEMBLY, METALLIC",
+            "nato_stock_num": "4720-99-864-6278",
+            "part_num": "JUF102880"
+        },
+        {
+            "annotation": "evap hsg",
+            "count": 1,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 7,
+            "name": "HOSE ASSEMBLY, METALLIC",
+            "nato_stock_num": "4720-99-235-4029",
+            "part_num": "JUF102890"
+        },
+        {
+            "annotation": "evap hsg",
+            "count": 1,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 8,
+            "name": "HOSE ASSEMBLY, METALLIC",
+            "nato_stock_num": "4720-99-396-8935",
+            "part_num": "JUF102830"
+        },
+        {
+            "annotation": "locker",
+            "count": 1,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 9,
+            "name": "HOSE ASSEMBLY, METALLIC",
+            "nato_stock_num": "4720-99-264-0076",
+            "part_num": "JUF102820"
+        },
+        {
+            "annotation": "vertical",
+            "count": 1,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 10,
+            "name": "HOSE ASSEMBLY, METALLIC",
+            "nato_stock_num": "4720-99-590-1412",
+            "part_num": "JUF102810"
+        },
+        {
+            "annotation": "under floor",
+            "count": 1,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 11,
+            "name": "HOSE ASSEMBLY, METALLIC",
+            "nato_stock_num": "4720-99-690-6668",
+            "part_num": "JUF102800"
+        },
+        {
+            "annotation": "engine bay",
+            "count": 1,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 12,
+            "name": "HOSE ASSEMBLY, METALLIC",
+            "nato_stock_num": "4720-99-318-7086",
+            "part_num": "JUF102790"
+        },
+        {
+            "annotation": "compressor discharge",
+            "count": 1,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 13,
+            "name": "HOSE ASSEMBLY, METALLIC",
+            "nato_stock_num": "4720-99-825-1861",
+            "part_num": "JUF102780"
+        },
+        {
+            "annotation": "U1030",
+            "count": 1,
+            "included": true,
+            "key": 14,
+            "name": "CLIP, P, SINGLE",
+            "nato_stock_num": "NP",
+            "part_num": "AYC100140"
+        },
+        {
+            "annotation": "U1030",
+            "count": 6,
+            "included": true,
+            "key": 15,
+            "name": "CLIP, P, DOUBLE",
+            "nato_stock_num": "NP",
+            "part_num": "AYC100150"
+        },
+        {
+            "annotation": "U1030",
+            "count": 1,
+            "included": true,
+            "key": 16,
+            "name": "BRACKET, MOUNTING, PIPES",
+            "nato_stock_num": "NP",
+            "part_num": "ABU710140"
+        },
+        {
+            "annotation": "underbody, U1030",
+            "count": 1,
+            "included": true,
+            "key": 17,
+            "name": "GUARD, PIPES",
+            "nato_stock_num": "NP",
+            "part_num": "JUK100050"
+        },
+        {
+            "annotation": "locker, U1030",
+            "count": 1,
+            "included": true,
+            "key": 18,
+            "name": "GUARD, PIPES",
+            "nato_stock_num": "NP",
+            "part_num": "JUK100060"
+        },
+        {
+            "annotation": "rifle butt, U1030",
+            "count": 1,
+            "included": true,
+            "key": 19,
+            "name": "GUARD, PIPES,",
+            "nato_stock_num": "NP",
+            "part_num": "JUK100070"
+        }
+    ],
+    "table_path": "chapter_2-10/sub_chapter_2-10-13/Refrigerant pipes and hoses_4/table.png"
+}

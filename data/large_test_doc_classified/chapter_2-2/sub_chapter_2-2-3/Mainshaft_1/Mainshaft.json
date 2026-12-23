@@ -1,0 +1,111 @@
+{
+    "annotation_name": "Mainshaft",
+    "diagram_path": "chapter_2-2/sub_chapter_2-2-3/Mainshaft_1/diagram.png",
+    "table_data": [
+        {
+            "annotation": "Suffix J - upo gearbox 0513062, U1030",
+            "count": 1,
+            "included": true,
+            "key": 1,
+            "name": "COVER, FRONT, GEARBOX",
+            "nato_stock_num": "NP",
+            "part_num": "FTC5371"
+        },
+        {
+            "annotation": "Suffix J - up to gearbox 0513062",
+            "count": 1,
+            "dmc_army": "6MT1",
+            "included": true,
+            "key": 2,
+            "name": "SEAL, PLAIN",
+            "nato_stock_num": "5330-99-829-9860",
+            "part_num": "FTC5303"
+        },
+        {
+            "annotation": "Suffix J - fom gearbox 0513063, U1030",
+            "count": 1,
+            "included": false,
+            "key": 3,
+            "name": "COVER, FRONT, GEARBOX",
+            "nato_stock_num": "NP",
+            "part_num": "FTC5371"
+        },
+        {
+            "annotation": "Suffix J,K & L -from gearbox 0513063",
+            "count": 1,
+            "dmc_army": "7XD",
+            "included": false,
+            "key": 4,
+            "name": "SEAL, PLAIN",
+            "nato_stock_num": "5330-99-745-6172",
+            "part_num": "FTC5303"
+        },
+        {
+            "annotation": "Suffix K & L, U1030",
+            "count": 1,
+            "included": false,
+            "key": 5,
+            "name": "COVER, FRONT, GEARBOX",
+            "nato_stock_num": "NP",
+            "part_num": "TVQ100130"
+        },
+        {
+            "annotation": "Suffix J, K & L -from gearbox 0513063",
+            "count": 1,
+            "dmc_army": "7XD",
+            "included": false,
+            "key": 6,
+            "name": "SEAL, PLAIN",
+            "nato_stock_num": "5330-99-745-6172",
+            "part_num": "FTC5303"
+        },
+        {
+            "annotation": "Suffix J",
+            "count": 6,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 7,
+            "name": "SCREW, CAP, HEXAGON HEAD",
+            "nato_stock_num": "5305-99-230-0092",
+            "part_num": "FS108251ML"
+        },
+        {
+            "annotation": "Suffix J",
+            "count": 1,
+            "dmc_army": "6MT7",
+            "included": true,
+            "key": 8,
+            "name": "BEARING, TAPERED, ROLLER",
+            "nato_stock_num": "3110-99-792-0685",
+            "part_num": "RTC6751"
+        },
+        {
+            "annotation": "Suffix J, U1030",
+            "count": 1,
+            "included": true,
+            "key": 9,
+            "name": "SHAFT PINION",
+            "nato_stock_num": "NP",
+            "part_num": "FTC5046"
+        },
+        {
+            "annotation": "U1030",
+            "count": 1,
+            "included": true,
+            "key": 10,
+            "name": "BEARING",
+            "nato_stock_num": "NP",
+            "part_num": "UKC8L"
+        },
+        {
+            "annotation": "Includes FTC5288 thrust vasher and FTC4930 thrust vasher U1030",
+            "count": 1,
+            "included": true,
+            "key": 12,
+            "name": "MAINSHAFT",
+            "nato_stock_num": "NP",
+            "part_num": "TUD101720"
+        }
+    ],
+    "table_path": "chapter_2-2/sub_chapter_2-2-3/Mainshaft_1/table.png"
+}

@@ -1,0 +1,79 @@
+{
+    "annotation_name": "Rear end door",
+    "diagram_path": "chapter_2-12/sub_chapter_2-12-16/Rear end door_1/diagram.png",
+    "table_data": [
+        {
+            "count": 1,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 1,
+            "name": "DOOR, VEHICULAR",
+            "nato_stock_num": "2510-99-916-9904",
+            "part_num": "ALR6852"
+        },
+        {
+            "count": 1,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 2,
+            "name": "WINDOW, VEHICULAR",
+            "nato_stock_num": "2510-99-027-0982",
+            "part_num": "MWC4712"
+        },
+        {
+            "count": 1,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 3,
+            "name": ",R6TAINER, FIXED WINDOW",
+            "nato_stock_num": "2510-99-850-1850",
+            "part_num": "333034"
+        },
+        {
+            "count": 2,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 4,
+            "name": "RETAINER, FIXED WINDOW",
+            "nato_stock_num": "2510-99-850-1828",
+            "part_num": "333033"
+        },
+        {
+            "count": 1,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 5,
+            "name": "RETAINER, FIXED WINDOW",
+            "nato_stock_num": "2510-99-850-1849",
+            "part_num": "333032"
+        },
+        {
+            "count": 2,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 6,
+            "name": "\"RETAINER CORNER PIECE REAR DOOR FIXED LIGHT",
+            "nato_stock_num": "2510-99-850-1851",
+            "part_num": "333035"
+        },
+        {
+            "count": 30,
+            "dmc_army": "G1",
+            "included": true,
+            "key": 7,
+            "name": "SCREW, TAPPING, THREAD FORMING",
+            "nato_stock_num": "5305-99-788-7255",
+            "part_num": "AB606031L"
+        },
+        {
+            "count": 1,
+            "dmc_army": "7XD",
+            "included": false,
+            "key": 0,
+            "name": "GLAZING STRIP",
+            "nato_stock_num": "9320-99-440-7619",
+            "part_num": "78159"
+        }
+    ],
+    "table_path": "chapter_2-12/sub_chapter_2-12-16/Rear end door_1/table.png"
+}

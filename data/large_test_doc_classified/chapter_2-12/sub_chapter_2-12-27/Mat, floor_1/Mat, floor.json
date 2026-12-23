@@ -1,0 +1,17 @@
+{
+    "annotation_name": "Mat, floor",
+    "diagram_path": "chapter_2-12/sub_chapter_2-12-27/Mat, floor_1/diagram.png",
+    "table_data": [
+        {
+            "annotation": "Supplied as 20m x 30m length - cut to shape as required",
+            "count": 1,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 1,
+            "name": "MAT, FLOOR",
+            "nato_stock_num": "2540-99-702-2606",
+            "part_num": "STC2669"
+        }
+    ],
+    "table_path": "chapter_2-12/sub_chapter_2-12-27/Mat, floor_1/table.png"
+}

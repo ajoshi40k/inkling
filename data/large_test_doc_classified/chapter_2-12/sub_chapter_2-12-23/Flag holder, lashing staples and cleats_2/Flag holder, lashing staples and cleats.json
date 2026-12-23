@@ -1,0 +1,214 @@
+{
+    "annotation_name": "Flag holder, lashing staples and cleats",
+    "diagram_path": "chapter_2-12/sub_chapter_2-12-23/Flag holder, lashing staples and cleats_2/diagram.png",
+    "table_data": [
+        {
+            "annotation": "110",
+            "count": 2,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 1,
+            "name": "BRACKET, FLAGSTAFF",
+            "nato_stock_num": "8345-99-535-6808",
+            "part_num": "RRC7932"
+        },
+        {
+            "count": 3,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 2,
+            "name": "RIVET, BLIND",
+            "nato_stock_num": "5320-99-490-7832",
+            "part_num": "BTR8535"
+        },
+        {
+            "count": 44,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 3,
+            "name": "STRAP, WEBBING",
+            "nato_stock_num": "5340-99-809-4594",
+            "part_num": "IPM100010"
+        },
+        {
+            "count": 4,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 4,
+            "name": "STRAP, WEBBING",
+            "nato_stock_num": "5340-9~-832-3426",
+            "part_num": "RRC8763"
+        },
+        {
+            "count": 4,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 5,
+            "name": "STAPLE, HOOD STRAP",
+            "nato_stock_num": "2540-99-730-8462",
+            "part_num": "RRC3966"
+        },
+        {
+            "count": 8,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 6,
+            "name": "RIVET, SOLID",
+            "nato_stock_num": "5320-99-600-3983",
+            "part_num": "RR612063"
+        },
+        {
+            "count": 18,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 7,
+            "name": "PLATE, RETAINING",
+            "nato_stock_num": "5340-99-457-5175",
+            "part_num": "MWC8648"
+        },
+        {
+            "count": 362,
+            "dmc_army": "G1",
+            "included": true,
+            "key": 8,
+            "name": "RIVET, BLIND",
+            "nato_stock_num": "5320-99-970-3518",
+            "part_num": "78248"
+        },
+        {
+            "count": 2,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 9,
+            "name": "HOOK, ROPE",
+            "nato_stock_num": "2510-99-820-7552",
+            "part_num": "345699"
+        },
+        {
+            "count": 4,
+            "dmc_army": "G1",
+            "included": true,
+            "key": 10,
+            "name": "RIVET, BLIND",
+            "nato_stock_num": "5320-99-120-9002",
+            "part_num": "RU612373L"
+        },
+        {
+            "count": 2,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 11,
+            "name": "STAPLE, HOOD STRAP",
+            "nato_stock_num": "2540-99-730-8462",
+            "part_num": "RRC3966"
+        },
+        {
+            "count": 4,
+            "dmc_army": "G1",
+            "included": true,
+            "key": 12,
+            "name": "RIVET, BLIND",
+            "nato_stock_num": "5320-99-970-3518",
+            "part_num": "78248"
+        },
+        {
+            "count": 10,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 13,
+            "name": "STAPLE, STRAP",
+            "nato_stock_num": "5340-99-737-2991",
+            "part_num": "LR010412"
+        },
+        {
+            "annotation": ")Cleat to",
+            "count": 20,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 14,
+            "name": "PLATE, ANGLE",
+            "nato_stock_num": "2510-99-075-7975",
+            "part_num": "RRC3674"
+        },
+        {
+            "annotation": ")bulkhead/ )wheel arch/",
+            "count": 2,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 15,
+            "name": "PLATE, REINFORCING",
+            "nato_stock_num": "2540-99-125-4612",
+            "part_num": "RRC8142"
+        },
+        {
+            "annotation": ")wheel arch/",
+            "count": 20,
+            "dmc_army": "G1",
+            "included": true,
+            "key": 16,
+            "name": "WASHER, FLAT",
+            "nato_stock_num": "5310-99-139-0070",
+            "part_num": "WC106041L"
+        },
+        {
+            "annotation": ")floor",
+            "count": 20,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 17,
+            "name": "NUT, SELF-LOCKING, HEXAGON",
+            "nato_stock_num": "5310-99-499-8033",
+            "part_num": "FY106046"
+        },
+        {
+            "count": 4,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 18,
+            "name": "CLEAT, ROPE",
+            "nato_stock_num": "5340-99-360-4611",
+            "part_num": "RRC8002"
+        },
+        {
+            "annotation": ")Fixing cam",
+            "count": 8,
+            "dmc_army": "G1",
+            "included": true,
+            "key": 19,
+            "name": "SCREW, MACHINE",
+            "nato_stock_num": "5305-99-135-0433",
+            "part_num": "SE105301"
+        },
+        {
+            "annotation": ")cleat",
+            "count": 8,
+            "dmc_army": "G1",
+            "included": true,
+            "key": 20,
+            "name": "WASHER, FLAT",
+            "nato_stock_num": "5310-99-122-3032",
+            "part_num": "WA105001"
+        },
+        {
+            "annotation": ")",
+            "count": 8,
+            "dmc_army": "G1",
+            "included": true,
+            "key": 21,
+            "name": "NUT, SELF-LOCKING, HEXAGON",
+            "nato_stock_num": "5310-99-122-5494",
+            "part_num": "NY105041L"
+        },
+        {
+            "annotation": "For blanking cam cleat holes on hard top vehicles",
+            "count": 8,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 22,
+            "name": "BUTTON, PLUG",
+            "nato_stock_num": "5340-99-303-0467",
+            "part_num": "MXC8709"
+        }
+    ],
+    "table_path": "chapter_2-12/sub_chapter_2-12-23/Flag holder, lashing staples and cleats_2/table.png"
+}

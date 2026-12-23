@@ -1,0 +1,61 @@
+{
+    "annotation_name": "Tools",
+    "diagram_path": "chapter_2-15/sub_chapter_2-15-4/Tools_1/diagram.png",
+    "table_data": [
+        {
+            "count": 1,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 1,
+            "name": "JACK & HANDLE, HYDRAULIC",
+            "nato_stock_num": "5120-12-327-6610",
+            "part_num": "2089955"
+        },
+        {
+            "count": 1,
+            "included": true,
+            "key": 2,
+            "name": "HANDLE",
+            "nato_stock_num": "NSS",
+            "part_num": "NLA"
+        },
+        {
+            "count": 2,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 3,
+            "name": "CHOCK, WHEEL-TRACK",
+            "nato_stock_num": "2540-99-702-1691",
+            "part_num": "ANR3052"
+        },
+        {
+            "count": 1,
+            "dmc_army": "6MT2",
+            "included": true,
+            "key": 4,
+            "name": "WRENCH, WHEEL NUT",
+            "nato_stock_num": "5120-99-817-1229",
+            "part_num": "NTC7829"
+        },
+        {
+            "annotation": "U1030",
+            "count": 1,
+            "included": true,
+            "key": 5,
+            "name": "TOOL KIT COMPLETE",
+            "nato_stock_num": "NP",
+            "part_num": "KBQ100000"
+        },
+        {
+            "annotation": "For flywheel housing",
+            "count": 2,
+            "dmc_army": "7XD",
+            "included": false,
+            "key": 6,
+            "name": "PLUG, SCREWED",
+            "nato_stock_num": "5365-99-732-7008",
+            "part_num": "UYP500090"
+        }
+    ],
+    "table_path": "chapter_2-15/sub_chapter_2-15-4/Tools_1/table.png"
+}

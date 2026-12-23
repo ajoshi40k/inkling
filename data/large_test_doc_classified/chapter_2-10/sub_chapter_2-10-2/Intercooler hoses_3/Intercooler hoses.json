@@ -1,0 +1,44 @@
+{
+    "annotation_name": "Intercooler hoses",
+    "diagram_path": "chapter_2-10/sub_chapter_2-10-2/Intercooler hoses_3/diagram.png",
+    "table_data": [
+        {
+            "annotation": "EGR",
+            "count": 1,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 1,
+            "name": "TUBE ASSEMBLY, DELIVERY/MIXER",
+            "nato_stock_num": "4710-99-234-4558",
+            "part_num": "ERR5732"
+        },
+        {
+            "count": 1,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 2,
+            "name": "HOSE, PREFORMED",
+            "nato_stock_num": "4720-99-810-5757",
+            "part_num": "ERR3580"
+        },
+        {
+            "count": 1,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 3,
+            "name": "HOSE, NONMETALLIC",
+            "nato_stock_num": "4720-99-810-5758",
+            "part_num": "ERR3581"
+        },
+        {
+            "count": 4,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 4,
+            "name": "CLAMP, HOSE",
+            "nato_stock_num": "4730-99-517-2160",
+            "part_num": "PYC102340"
+        }
+    ],
+    "table_path": "chapter_2-10/sub_chapter_2-10-2/Intercooler hoses_3/table.png"
+}

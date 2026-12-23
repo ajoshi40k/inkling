@@ -1,0 +1,90 @@
+{
+    "annotation_name": "diagram_1",
+    "diagram_path": "chapter_2-10/sub_chapter_2-10-8/diagram_1_1/diagram.png",
+    "table_data": [
+        {
+            "annotation": "LH",
+            "count": 1,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 1,
+            "name": "DIFFUSER, AIR, VEHICULAR HEATING AND VENTILATING",
+            "nato_stock_num": "2540-99-257-8184",
+            "part_num": "BTR1599"
+        },
+        {
+            "count": 4,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 2,
+            "name": "SCREW, TAPPING, THREAD FORMING",
+            "nato_stock_num": "5305-99-908-6267",
+            "part_num": "DA610051"
+        },
+        {
+            "count": 4,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 3,
+            "name": "NUT U SPRING",
+            "nato_stock_num": "5310-99-309-1018",
+            "part_num": "AL608031"
+        },
+        {
+            "count": 2,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 4,
+            "name": "HOSE, AIR DUCT",
+            "nato_stock_num": "2540-99-721-4421",
+            "part_num": "MTC6382"
+        },
+        {
+            "count": 2,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 5,
+            "name": "GROMMET, RUBBER",
+            "nato_stock_num": "5325-99-721-4422",
+            "part_num": "MRC7281"
+        },
+        {
+            "count": 1,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 6,
+            "name": "FLAP ASSEMBLY",
+            "nato_stock_num": "2590-99-133-4791",
+            "part_num": "JDL000030"
+        },
+        {
+            "count": 2,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 7,
+            "name": "SPRING, FLAP, HEATER DUCT",
+            "nato_stock_num": "5360-99-824-3471",
+            "part_num": "346976"
+        },
+        {
+            "annotation": "RH footwell",
+            "count": 1,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 8,
+            "name": "DUCT, HEATER",
+            "nato_stock_num": "2590-99-737-4278",
+            "part_num": "JKB000080"
+        },
+        {
+            "count": 4,
+            "dmc_army": "G1",
+            "included": true,
+            "key": 9,
+            "name": "SCREW, TAPPING, THREAD FORMING",
+            "nato_stock_num": "5305-99-788-7848",
+            "part_num": "AB608051L"
+        }
+    ],
+    "table_path": "chapter_2-10/sub_chapter_2-10-8/diagram_1_1/table.png"
+}

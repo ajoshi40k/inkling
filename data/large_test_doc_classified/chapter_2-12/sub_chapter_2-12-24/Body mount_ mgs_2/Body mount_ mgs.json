@@ -1,0 +1,214 @@
+{
+    "annotation_name": "Body mount_ mgs",
+    "diagram_path": "chapter_2-12/sub_chapter_2-12-24/Body mount_ mgs_2/diagram.png",
+    "table_data": [
+        {
+            "count": 2,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 1,
+            "name": "BRACKET, MOUNTING",
+            "nato_stock_num": "5340-99-056-3802",
+            "part_num": "STC2521"
+        },
+        {
+            "count": 24,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 2,
+            "name": "RIVET, BLIND",
+            "nato_stock_num": "5320-99-796-0641",
+            "part_num": "STC2453"
+        },
+        {
+            "annotation": "B post closure~ RH-",
+            "count": 1,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 3,
+            "name": "PANEL, BODY, VEHICULAR",
+            "nato_stock_num": "2510-99-215-8627",
+            "part_num": "STC3932"
+        },
+        {
+            "annotation": "B post closure- RH",
+            "count": 1,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 4,
+            "name": "PANEL, BODY, VEHICULAR",
+            "nato_stock_num": "2510-99-517-3978",
+            "part_num": "STC3934"
+        },
+        {
+            "count": 10,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 5,
+            "name": "RIVET, BLIND",
+            "nato_stock_num": "5320-99-700-3229",
+            "part_num": "STC2452"
+        },
+        {
+            "count": 2,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 6,
+            "name": "PANEL, BODY, VEHICULAR",
+            "nato_stock_num": "2510-99-771-4251",
+            "part_num": "STC3645"
+        },
+        {
+            "count": 62,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 7,
+            "name": "RIVET, BLIND",
+            "nato_stock_num": "5320-99-700-3229",
+            "part_num": "STC2452"
+        },
+        {
+            "annotation": ")Bulkhead to",
+            "count": 2,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 8,
+            "name": "BRACKET, MOUNTING",
+            "nato_stock_num": "5340-99-215-7410",
+            "part_num": "STC2525"
+        },
+        {
+            "annotation": ")cab.",
+            "count": 6,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 9,
+            "name": ", SOL T, MACHINE",
+            "nato_stock_num": "5306-99-355-4029",
+            "part_num": "BH108091L"
+        },
+        {
+            "annotation": ")",
+            "count": 14,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 10,
+            "name": "WASHER, FLAT",
+            "nato_stock_num": "5310-99-725-6129",
+            "part_num": "STC2724"
+        },
+        {
+            "annotation": ")",
+            "count": 8,
+            "dmc_army": "G1",
+            "included": true,
+            "key": 11,
+            "name": "NUT, SELF-LOCKING, HEXAGON",
+            "nato_stock_num": "5310-99-122-5496",
+            "part_num": "NY108041L"
+        },
+        {
+            "count": 29,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 12,
+            "name": "SCREW, CAP, HEXAGON HEAD",
+            "nato_stock_num": "5305-99-492-8528",
+            "part_num": "STC2410"
+        },
+        {
+            "count": 29,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 13,
+            "name": "WASHER, FLAT",
+            "nato_stock_num": "5310-99-167-4752",
+            "part_num": "STC2421"
+        },
+        {
+            "count": 17,
+            "dmc_army": "G1",
+            "included": true,
+            "key": 14,
+            "name": "WASHER, LOCK",
+            "nato_stock_num": "5310-12-156-4956",
+            "part_num": "STC2424"
+        },
+        {
+            "count": 12,
+            "dmc_army": "G1",
+            "included": true,
+            "key": 15,
+            "name": "NUT, SELF-LOCKING, HEXAGON",
+            "nato_stock_num": "5310-99-138-8423",
+            "part_num": "NY106041L"
+        },
+        {
+            "annotation": "To screen",
+            "count": 2,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 16,
+            "name": "BOLT, MACHINE",
+            "nato_stock_num": "5306-99-355-4029",
+            "part_num": "BH108091L"
+        },
+        {
+            "annotation": "To screen",
+            "count": 2,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 17,
+            "name": "WASHER, FLAT",
+            "nato_stock_num": "5310-99-861-8007",
+            "part_num": "STC2422"
+        },
+        {
+            "annotation": "To screen",
+            "count": 2,
+            "dmc_army": "G1",
+            "included": true,
+            "key": 18,
+            "name": "WASHER, LOCK",
+            "nato_stock_num": "5310-99-101-0187",
+            "part_num": "STC2425"
+        },
+        {
+            "annotation": "To screen",
+            "count": 2,
+            "dmc_army": "G1",
+            "included": true,
+            "key": 19,
+            "name": "NUT, SELF-LOCKING, HEXAGON",
+            "nato_stock_num": "5310-99-122-5496",
+            "part_num": "NY108041L"
+        },
+        {
+            "annotation": "To side frame",
+            "count": 16,
+            "dmc_army": "G1",
+            "included": true,
+            "key": 20,
+            "name": "SCREW, CAP, HEXAGON HEAD",
+            "nato_stock_num": "5306-99-400-7301",
+            "part_num": "FS108256"
+        },
+        {
+            "annotation": "To side frame To side frame",
+            "count": 1616,
+            "dmc_army": "7XDG1",
+            "included": true,
+            "key": 2122,
+            "name": "WASHER, FLAT  NUT, SELF-LOCKING, HEXAGON",
+            "nato_stock_num": "5310-99-861-80075310-99-122-5496",
+            "part_num": "STC2422NY108041L"
+        },
+        {
+            "count": 1,
+            "included": false,
+            "key": 0,
+            "name": "HEXAGON"
+        }
+    ],
+    "table_path": "chapter_2-12/sub_chapter_2-12-24/Body mount_ mgs_2/table.png"
+}

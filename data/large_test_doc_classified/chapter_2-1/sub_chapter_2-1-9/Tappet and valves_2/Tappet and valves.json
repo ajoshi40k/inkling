@@ -1,0 +1,135 @@
+{
+    "annotation_name": "Tappet and valves",
+    "diagram_path": "chapter_2-1/sub_chapter_2-1-9/Tappet and valves_2/diagram.png",
+    "table_data": [
+        {
+            "count": 8,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 1,
+            "name": "TAPPET, ENGINE POPPET VALVE",
+            "nato_stock_num": "2815-99-702-1280",
+            "part_num": "RTC6564"
+        },
+        {
+            "count": 8,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 2,
+            "name": "GUIDE, ENGINE POPPET VALVE TAPPET",
+            "nato_stock_num": "2805-99-804-6596",
+            "part_num": "502473"
+        },
+        {
+            "count": 8,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 3,
+            "name": "SCREW, SET",
+            "nato_stock_num": "5305-99-788-1265",
+            "part_num": "ETC4246"
+        },
+        {
+            "count": 8,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 4,
+            "name": "ROLLER, FOLLOWER",
+            "nato_stock_num": "3120~99-056-3575",
+            "part_num": "ERR561"
+        },
+        {
+            "count": 8,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 5,
+            "name": "TAPPET, ENGINE POPPET VALVE",
+            "nato_stock_num": "2990-99-352-6858",
+            "part_num": "ERR607"
+        },
+        {
+            "annotation": "Inlet",
+            "count": 4,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 6,
+            "name": "VALVE, POPPET, ENGINE",
+            "nato_stock_num": "2815-99-417-6168",
+            "part_num": "ERR3777"
+        },
+        {
+            "annotation": "Exhaust",
+            "count": 4,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 7,
+            "name": "VALVE, POPPET, ENGINE",
+            "nato_stock_num": "2815-99-396-1086",
+            "part_num": "ERR1156"
+        },
+        {
+            "count": 8,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 8,
+            "name": "SPRING, HELICAL, COMPRESSION",
+            "nato_stock_num": "5360-99-301-0001",
+            "part_num": "ERR4640"
+        },
+        {
+            "count": 8,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 9,
+            "name": "SEAT, HELICAL COMPRESSION SPRING",
+            "nato_stock_num": "5340-99-779-9484",
+            "part_num": "ETC4068"
+        },
+        {
+            "count": 16,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 10,
+            "name": "COLLET, SPLIT",
+            "nato_stock_num": "2805-99-779-9485",
+            "part_num": "ETC4069"
+        },
+        {
+            "count": 8,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 11,
+            "name": "PUSH ROD, ENGINE POPPET VALVE",
+            "nato_stock_num": "2815-99-806-8897",
+            "part_num": "546799"
+        },
+        {
+            "count": 8,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 12,
+            "name": "SEAT",
+            "nato_stock_num": "5340-99-257-9909",
+            "part_num": "ETC8193"
+        },
+        {
+            "count": 8,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 13,
+            "name": "SEAL, PLAIN ENCASED",
+            "nato_stock_num": "5330-99-727-8334",
+            "part_num": "ETC8663"
+        },
+        {
+            "count": 8,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 14,
+            "name": "CAP, VALVE STEM",
+            "nato_stock_num": "2815-99-994-5799",
+            "part_num": "LJC100270"
+        }
+    ],
+    "table_path": "chapter_2-1/sub_chapter_2-1-9/Tappet and valves_2/table.png"
+}

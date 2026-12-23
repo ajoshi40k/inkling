@@ -1,0 +1,62 @@
+{
+    "annotation_name": "Roof access steps - ambulance",
+    "diagram_path": "chapter_2-12/sub_chapter_2-12-42/Roof access steps - ambulance_1/diagram.png",
+    "table_data": [
+        {
+            "count": 1,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 1,
+            "name": "STEP, LADDER",
+            "nato_stock_num": "5440-99-748-1711",
+            "part_num": "STC3562"
+        },
+        {
+            "count": 1,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 2,
+            "name": "RIVET, BLIND",
+            "nato_stock_num": "5320-99-396-1266",
+            "part_num": "STC3573"
+        },
+        {
+            "count": 1,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 3,
+            "name": "STEP, FOLDING",
+            "nato_stock_num": "2540-99-663-6108",
+            "part_num": "STC3651"
+        },
+        {
+            "count": 4,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 4,
+            "name": "SCREW, CAP, HEXAGON HEAD",
+            "nato_stock_num": "5305-99-492-8528",
+            "part_num": "STC2410"
+        },
+        {
+            "count": 4,
+            "dmc_army": "G1",
+            "included": true,
+            "key": 5,
+            "name": "WASHER, LOCK",
+            "nato_stock_num": "5310-12-156-4956",
+            "part_num": "STC2424"
+        },
+        {
+            "annotation": "50ml",
+            "count": 1,
+            "dmc_army": "H1",
+            "included": false,
+            "key": 6,
+            "name": "LOCKING SEALANT",
+            "nato_stock_num": "8030-99-762-3278",
+            "part_num": "STC2505"
+        }
+    ],
+    "table_path": "chapter_2-12/sub_chapter_2-12-42/Roof access steps - ambulance_1/table.png"
+}

@@ -1,0 +1,152 @@
+{
+    "annotation_name": "Mud flaps",
+    "diagram_path": "chapter_2-12/sub_chapter_2-12-40/Mud flaps_3/diagram.png",
+    "table_data": [
+        {
+            "annotation": "Rear, 110-Winterised",
+            "count": 2,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 1,
+            "name": "MUDFLAP",
+            "nato_stock_num": "2540-99-721-4396",
+            "part_num": "BTR277"
+        },
+        {
+            "annotation": "NLA Replaced by item 14 or 15",
+            "count": 1,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 2,
+            "name": "BRACKET, MUDFLAP",
+            "nato_stock_num": "2540-99-713-3023",
+            "part_num": "MTC8358"
+        },
+        {
+            "annotation": ")Use screws )to replace",
+            "count": 6,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 3,
+            "name": "SCREW, CAP, HEXAGON HEAD",
+            "nato_stock_num": "5305-99-737-6170",
+            "part_num": "FS106206"
+        },
+        {
+            "annotation": ")factory fitted",
+            "count": 6,
+            "dmc_army": "7ML",
+            "included": true,
+            "key": 4,
+            "name": "WASHER, FLAT",
+            "nato_stock_num": "5310-99-020-7283",
+            "part_num": "WJ106001L"
+        },
+        {
+            "annotation": ")rivet fixings",
+            "count": 6,
+            "dmc_army": "G1",
+            "included": true,
+            "key": 5,
+            "name": "WASHER, FLAT",
+            "nato_stock_num": "5310-99-139-0070",
+            "part_num": "WC106041L"
+        },
+        {
+            "annotation": ")",
+            "count": 6,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 6,
+            "name": "NUT, SELF-LOCKING, HEXAGON",
+            "nato_stock_num": "5310-99-499-8033",
+            "part_num": "FY106046"
+        },
+        {
+            "count": 6,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 7,
+            "name": "SCREW, CAP, HEXAGON HEAD",
+            "nato_stock_num": "5305-99-737-6170",
+            "part_num": "FS106206"
+        },
+        {
+            "count": 2,
+            "dmc_army": "G1",
+            "included": true,
+            "key": 8,
+            "name": "WASHER, LOCK",
+            "nato_stock_num": "5310-99-208-6458",
+            "part_num": "WL106002"
+        },
+        {
+            "count": 10,
+            "dmc_army": "G1",
+            "included": true,
+            "key": 9,
+            "name": "WASHER, FLAT",
+            "nato_stock_num": "5310-99-139-0070",
+            "part_num": "WC106041L"
+        },
+        {
+            "count": 4,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 10,
+            "name": "NUT, SELF-LOCKING, HEXAGON",
+            "nato_stock_num": "5310-99-499-8033",
+            "part_num": "FY106046"
+        },
+        {
+            "count": 2,
+            "dmc_army": "G1",
+            "included": true,
+            "key": 11,
+            "name": "NUT, PLAIN, BLIND RIVET",
+            "nato_stock_num": "5310-99-138-4838",
+            "part_num": "NN106022L"
+        },
+        {
+            "annotation": "High capacity models",
+            "count": 2,
+            "dmc_army": "7XD",
+            "included": false,
+            "key": 12,
+            "name": "MUDFLAP AND BRACKET",
+            "nato_stock_num": "2540-99-581-6517",
+            "part_num": "LR025785"
+        },
+        {
+            "annotation": "Standard and Station Wagon",
+            "count": 2,
+            "dmc_army": "7XD",
+            "included": false,
+            "key": 13,
+            "name": "MUDFLAP AND BRACKET",
+            "nato_stock_num": "2540-99-581-6517",
+            "part_num": "CAT500270PMA"
+        },
+        {
+            "annotation": "High c\"pacity models",
+            "count": 2,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 114,
+            "name": "MUDFLAP AND BRACKET",
+            "nato_stock_num": "2540-99-713-3023",
+            "part_num": "LR025441"
+        },
+        {
+            "annotation": "Standard and Station Wagon",
+            "count": 2,
+            "dmc_army": "7XD",
+            "included": false,
+            "key": 15,
+            "name": "MUDFLAP AND BRACKET",
+            "nato_stock_num": "2540-99-713-3023",
+            "part_num": "LR032965"
+        }
+    ],
+    "table_path": "chapter_2-12/sub_chapter_2-12-40/Mud flaps_3/table.png"
+}

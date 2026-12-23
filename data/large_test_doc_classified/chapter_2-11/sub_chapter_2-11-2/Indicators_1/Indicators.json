@@ -1,0 +1,180 @@
+{
+    "annotation_name": "Indicators",
+    "diagram_path": "chapter_2-11/sub_chapter_2-11-2/Indicators_1/diagram.png",
+    "table_data": [
+        {
+            "annotation": "Not fitted to XD 130 Ambulance Standard vehicles-from VA103529",
+            "count": 2,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 1,
+            "name": "LIGHT, MARKER, CLEARANCE",
+            "nato_stock_num": "6220-99-384-0481",
+            "part_num": "AMR6518"
+        },
+        {
+            "count": 2,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 2,
+            "name": "LAMPHOLDER, VEHICULAR",
+            "nato_stock_num": "6250-99-225-6181",
+            "part_num": "XBP100180"
+        },
+        {
+            "count": 2,
+            "dmc_army": "X5",
+            "included": true,
+            "key": 3,
+            "name": "LAMP, FILAMENT",
+            "nato_stock_num": "6240-99-721-4769",
+            "part_num": "STC3065"
+        },
+        {
+            "annotation": "NSS- U1030",
+            "count": 8,
+            "included": true,
+            "key": 4,
+            "name": "SCREW",
+            "nato_stock_num": "NP"
+        },
+        {
+            "annotation": "Not fitted to XD 130 Ambulance Waterproof vehicles",
+            "count": 2,
+            "dmc_army": "7XDW",
+            "included": false,
+            "key": 5,
+            "name": "LIGHT, MARKER, CLEARANCE",
+            "nato_stock_num": "6220-99-573-6463",
+            "part_num": "XBD100860"
+        },
+        {
+            "count": 2,
+            "dmc_army": "7XD",
+            "included": false,
+            "key": 6,
+            "name": "LAMPHOLDER, VEHICULAR",
+            "nato_stock_num": "6250-99-225-6181",
+            "part_num": "XBP100180"
+        },
+        {
+            "count": 2,
+            "dmc_army": "X5",
+            "included": false,
+            "key": 7,
+            "name": "LAMP, FILAMENT",
+            "nato_stock_num": "6240-99-721-4769",
+            "part_num": "STC3065"
+        },
+        {
+            "annotation": "NSS- U1030",
+            "count": 8,
+            "included": false,
+            "key": 8,
+            "name": "SCREW",
+            "nato_stock_num": "NP"
+        },
+        {
+            "annotation": "Standard vehicles-from VA103529",
+            "count": 2,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 9,
+            "name": "DIRECTIONAL LIGHT, VEHICULAR",
+            "nato_stock_num": "6220-99-902-3442",
+            "part_num": "AMR6517"
+        },
+        {
+            "count": 2,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 10,
+            "name": "LAMPHOLDER, VEHICULAR",
+            "nato_stock_num": "6250-99-225-6181",
+            "part_num": "XBP100180"
+        },
+        {
+            "count": 2,
+            "dmc_army": "X5",
+            "included": true,
+            "key": 11,
+            "name": "LAMP, FILAMENT",
+            "nato_stock_num": "6240-99-721-4768",
+            "part_num": "STC3066"
+        },
+        {
+            "annotation": "NSS- U1030",
+            "count": 8,
+            "included": true,
+            "key": 12,
+            "name": "SCREW",
+            "nato_stock_num": "NP"
+        },
+        {
+            "annotation": "Waterproof vehicles",
+            "count": 2,
+            "dmc_army": "7XDW",
+            "included": false,
+            "key": 13,
+            "name": "DIRECTIONAL LIGHT, VEHICULAR",
+            "nato_stock_num": "6220-99-573-6462",
+            "part_num": "XBD100790"
+        },
+        {
+            "count": 2,
+            "dmc_army": "7XD",
+            "included": false,
+            "key": 14,
+            "name": "LAMPHOLDER, VEHICULAR",
+            "nato_stock_num": "6250-99-225-6181",
+            "part_num": "XBP100180"
+        },
+        {
+            "count": 2,
+            "dmc_army": "X5",
+            "included": false,
+            "key": 15,
+            "name": "LAMP, FILAMENT",
+            "nato_stock_num": "6240-99-721-4768",
+            "part_num": "STC3066"
+        },
+        {
+            "annotation": "NSS- U1030",
+            "count": 8,
+            "included": false,
+            "key": 16,
+            "name": "SCREW",
+            "nato_stock_num": "NP"
+        },
+        {
+            "count": 8,
+            "dmc_army": "G1",
+            "included": true,
+            "key": 17,
+            "name": "SHIELD, EXPANSION",
+            "nato_stock_num": "5310-99-137-6356",
+            "part_num": "RTC3745"
+        },
+        {
+            "annotation": "100g_ tube Waterproof",
+            "count": 1,
+            "dmc_army": "7XDW",
+            "included": false,
+            "key": 18,
+            "name": "GREASE, SILICONE",
+            "nato_stock_num": "9150-99-355-4031",
+            "part_num": "STC4358"
+        },
+        {
+            "annotation": "Refer to General Instruction 19",
+            "count": 1,
+            "dmc_army": "7XD",
+            "included": false,
+            "key": 19,
+            "name": "REAR LAMP REPAIR KIT",
+            "nato_stock_num": "6150-99-613-2856",
+            "part_num": "C1911"
+        }
+    ],
+    "table_path": "chapter_2-11/sub_chapter_2-11-2/Indicators_1/table.png"
+}

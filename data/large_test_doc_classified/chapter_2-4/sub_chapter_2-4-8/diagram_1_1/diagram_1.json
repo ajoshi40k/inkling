@@ -1,0 +1,197 @@
+{
+    "annotation_name": "diagram_1",
+    "diagram_path": "chapter_2-4/sub_chapter_2-4-8/diagram_1_1/diagram.png",
+    "table_data": [
+        {
+            "count": 2,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 1,
+            "name": "ROD, ALIGNING, VEHICULAR AXLE",
+            "nato_stock_num": "2530-99-160-4175",
+            "part_num": "NTC7331"
+        },
+        {
+            "count": 4,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 2,
+            "name": "MOUNT, RESILIENT",
+            "nato_stock_num": "5340-99-994-0045",
+            "part_num": "NTC6781"
+        },
+        {
+            "count": 4,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 3,
+            "name": "SCREW, CAP, HEXAGON HEAD",
+            "nato_stock_num": "5305-99-442-4840",
+            "part_num": "BH116207"
+        },
+        {
+            "count": 4,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 4,
+            "name": "NUT, SELF-LOCKING, HEXAGON",
+            "nato_stock_num": "5310-99-702-1829",
+            "part_num": "NV116047"
+        },
+        {
+            "count": 4,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 5,
+            "name": "BUSHING, RUBBER",
+            "nato_stock_num": "5365-99-052-0785",
+            "part_num": "ANR6971"
+        },
+        {
+            "count": 2,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 6,
+            "name": "WASHER, DISHED",
+            "nato_stock_num": "5310-99-720-8116",
+            "part_num": "RYF500270"
+        },
+        {
+            "count": 2,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 7,
+            "name": "WASHER, DISHED",
+            "nato_stock_num": "5310-99-500-6054",
+            "part_num": "RYF500260"
+        },
+        {
+            "count": 2,
+            "dmc_army": "G1",
+            "included": true,
+            "key": 8,
+            "name": "NUT, SELF-LOCKING, HEXAGON",
+            "nato_stock_num": "5310-99-122-5504",
+            "part_num": "NY120046"
+        },
+        {
+            "count": 2,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 9,
+            "name": "BUMPER, VEHICULAR",
+            "nato_stock_num": "2540-99-052-0087",
+            "part_num": "ANR4188"
+        },
+        {
+            "count": 4,
+            "dmc_army": "G1",
+            "included": true,
+            "key": 10,
+            "name": "SCREW, CAP, HEXAGON HEAD",
+            "nato_stock_num": "5305-99-122-5366",
+            "part_num": "FS108207L"
+        },
+        {
+            "count": 4,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 11,
+            "name": "WASHER, FLAT",
+            "nato_stock_num": "5310-99-856-4224",
+            "part_num": "WA108056"
+        },
+        {
+            "count": 4,
+            "dmc_army": "G1",
+            "included": true,
+            "key": 12,
+            "name": "NUT, SELF-LOCKING, HEXAGON",
+            "nato_stock_num": "5310-99-122-5496",
+            "part_num": "NY108041L"
+        },
+        {
+            "count": 1,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 13,
+            "name": "PANHARD ROD",
+            "nato_stock_num": "2510-99-896-0602",
+            "part_num": "RBI500020"
+        },
+        {
+            "count": 2,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 14,
+            "name": "BUSH",
+            "nato_stock_num": "5365-99-198-9245",
+            "part_num": "ANR3410"
+        },
+        {
+            "count": 2,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 15,
+            "name": "BOLT, MACHINE",
+            "nato_stock_num": "5306-99-840-3129",
+            "part_num": "BH114167"
+        },
+        {
+            "count": 2,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 16,
+            "name": "NUT, SELF-LOCKING, HEXAGON",
+            "nato_stock_num": "5310-99-608-3418",
+            "part_num": "NV114047"
+        },
+        {
+            "annotation": "RH Stg",
+            "count": 1,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 17,
+            "name": "ARM, MOUNTING",
+            "nato_stock_num": "2530-99-462-4549",
+            "part_num": "RBJ102940"
+        },
+        {
+            "count": 1,
+            "dmc_army": "G1",
+            "included": true,
+            "key": 18,
+            "name": "BOLT, MACHINE",
+            "nato_stock_num": "5306-99-941-8136",
+            "part_num": "253952"
+        },
+        {
+            "count": 1,
+            "dmc_army": "G1",
+            "included": true,
+            "key": 19,
+            "name": "BOLT, MACHINE",
+            "nato_stock_num": "5306-99-941-1674",
+            "part_num": "BH608461"
+        },
+        {
+            "count": 2,
+            "dmc_army": "G1",
+            "included": true,
+            "key": 20,
+            "name": "WASHER, FLAT",
+            "nato_stock_num": "5310-99-799-9702",
+            "part_num": "WC112081L"
+        },
+        {
+            "count": 2,
+            "dmc_army": "G1",
+            "included": true,
+            "key": 21,
+            "name": "NUT, SELF-LOCKING, HEXAGON",
+            "nato_stock_num": "5310-99-943-4300",
+            "part_num": "NY608042"
+        }
+    ],
+    "table_path": "chapter_2-4/sub_chapter_2-4-8/diagram_1_1/table.png"
+}

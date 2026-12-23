@@ -1,0 +1,44 @@
+{
+    "annotation_name": "diagram_7",
+    "diagram_path": "chapter_2-10/sub_chapter_2-10-13/diagram_7_7/diagram.png",
+    "table_data": [
+        {
+            "annotation": "Includes new thermostat, adjustable vents and mesh filter U1030",
+            "count": 1,
+            "included": true,
+            "key": 1,
+            "name": "DUCT ASSEMBLY, REAR VENTILATION",
+            "nato_stock_num": "NP",
+            "part_num": "AHE710010"
+        },
+        {
+            "annotation": "U1030",
+            "count": 1,
+            "included": true,
+            "key": 2,
+            "name": "FILTER MESH",
+            "nato_stock_num": "NP",
+            "part_num": "JMT100000"
+        },
+        {
+            "count": 8,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 3,
+            "name": "VENTILATOR, AIR CIRCULATING",
+            "nato_stock_num": "2540-99-083-3914",
+            "part_num": "STC3445"
+        },
+        {
+            "annotation": "White 310ml",
+            "count": 1,
+            "dmc_army": "7GVW",
+            "included": true,
+            "key": 14,
+            "name": "ADHESIVE I",
+            "nato_stock_num": "8040-99-256-4172",
+            "part_num": "STC2428"
+        }
+    ],
+    "table_path": "chapter_2-10/sub_chapter_2-10-13/diagram_7_7/table.png"
+}

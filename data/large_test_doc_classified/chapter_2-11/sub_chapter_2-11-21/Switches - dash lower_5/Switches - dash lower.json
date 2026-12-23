@@ -1,0 +1,44 @@
+{
+    "annotation_name": "Switches - dash lower",
+    "diagram_path": "chapter_2-11/sub_chapter_2-11-21/Switches - dash lower_5/diagram.png",
+    "table_data": [
+        {
+            "count": 1,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 1,
+            "name": "SWITCH, TOGGLE",
+            "nato_stock_num": "5930-99-870-5297",
+            "part_num": "YUF101630"
+        },
+        {
+            "count": 1,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 2,
+            "name": "SWITCH, TOGGLE",
+            "nato_stock_num": "5930-99-364-2448",
+            "part_num": "YUF101640"
+        },
+        {
+            "annotation": "Supplied with 12V bulb-REPLACE WITH 24V BULB Up to WA158577",
+            "count": 1,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 3,
+            "name": "SWITCH, PUSH",
+            "nato_stock_num": "5930-99-573-6527",
+            "part_num": "YUF101830"
+        },
+        {
+            "count": 1,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 4,
+            "name": "LAMP, INCANDESCENT",
+            "nato_stock_num": "6240-99-670-3586",
+            "part_num": "PRC4326"
+        }
+    ],
+    "table_path": "chapter_2-11/sub_chapter_2-11-21/Switches - dash lower_5/table.png"
+}

@@ -1,0 +1,155 @@
+{
+    "annotation_name": "Rear access step",
+    "diagram_path": "chapter_2-12/sub_chapter_2-12-37/Rear access step_1/diagram.png",
+    "table_data": [
+        {
+            "count": 1,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 1,
+            "name": "LADDER, VEHICLE BOARDING",
+            "nato_stock_num": "2540-99-930-7651",
+            "part_num": "STC3553"
+        },
+        {
+            "annotation": "Upper",
+            "count": 1,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 2,
+            "name": "TREAD, METALLIC, NONSKID",
+            "nato_stock_num": "2510-99-820-3311",
+            "part_num": "STC3554"
+        },
+        {
+            "annotation": "Lower",
+            "count": 1,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 3,
+            "name": "TREAD, METALLIC, NONSKID",
+            "nato_stock_num": "2510-99-004-1401",
+            "part_num": "STC3555"
+        },
+        {
+            "count": 2,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 4,
+            "name": "BEARING, SLEEVE",
+            "nato_stock_num": "3120-99-215-7480",
+            "part_num": "STC3591"
+        },
+        {
+            "count": 4,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 5,
+            "name": "SHAF~SHOULDERED",
+            "nato_stock_num": "3040-99-016-1263",
+            "part_num": "STC3556"
+        },
+        {
+            "count": 8,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 6,
+            "name": "BEARING, SLEEVE",
+            "nato_stock_num": "3120-99-500-6086",
+            "part_num": "STC3560"
+        },
+        {
+            "count": 4,
+            "dmc_army": "G1",
+            "included": true,
+            "key": 7,
+            "name": "NUT, SELF-LOCKING, HEXAGON",
+            "nato_stock_num": "5310-99-122-5497",
+            "part_num": "NY110047L"
+        },
+        {
+            "count": 1,
+            "dmc_army": "6MT13",
+            "included": true,
+            "key": 8,
+            "name": "FASTENER, FRICTION",
+            "nato_stock_num": "5340-99-624-8072",
+            "part_num": "STC2471"
+        },
+        {
+            "annotation": "Floor",
+            "count": 2,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 9,
+            "name": "BUMPER, RUBBER",
+            "nato_stock_num": "5340-99-250-0823",
+            "part_num": "STC3558"
+        },
+        {
+            "annotation": "Door",
+            "count": 2,
+            "dmc_army": "6MT13",
+            "included": true,
+            "key": 10,
+            "name": "BUMPER, RUBBER",
+            "nato_stock_num": "5340-99-799~1609",
+            "part_num": "STC3559"
+        },
+        {
+            "count": 1,
+            "dmc_army": "6MT13",
+            "included": true,
+            "key": 11,
+            "name": "BOLT, WINDOW, SPRING",
+            "nato_stock_num": "5340-99-770-9187",
+            "part_num": "STC3528"
+        },
+        {
+            "count": 2,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 12,
+            "name": "BRACKET, MOUNTING",
+            "nato_stock_num": "5340-99-215-8630",
+            "part_num": "IQB100000"
+        },
+        {
+            "count": 2,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 13,
+            "name": "BRACKET, MOUNTING",
+            "nato_stock_num": "5340-99-301-9654",
+            "part_num": "IQC100000"
+        },
+        {
+            "count": 2,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 14,
+            "name": "SPACER, PLATE",
+            "nato_stock_num": "5365-99-215-8631",
+            "part_num": "IYS100010"
+        },
+        {
+            "count": 1,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 15,
+            "name": "SPACER, PLATE",
+            "nato_stock_num": "5365-99-702-4087",
+            "part_num": "IYS100020"
+        },
+        {
+            "count": 1,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 16,
+            "name": "PLATE, INSTRUCTION",
+            "nato_stock_num": "9905-99-623-6963",
+            "part_num": "STC4248"
+        }
+    ],
+    "table_path": "chapter_2-12/sub_chapter_2-12-37/Rear access step_1/table.png"
+}

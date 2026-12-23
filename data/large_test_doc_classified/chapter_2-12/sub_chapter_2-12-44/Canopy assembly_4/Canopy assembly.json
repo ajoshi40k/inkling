@@ -1,0 +1,86 @@
+{
+    "annotation_name": "Canopy assembly",
+    "diagram_path": "chapter_2-12/sub_chapter_2-12-44/Canopy assembly_4/diagram.png",
+    "table_data": [
+        {
+            "annotation": "Comprising items 2-7",
+            "count": 1,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 1,
+            "name": "CANOPY ASSY c",
+            "nato_stock_num": "2540-99-438-4045",
+            "part_num": "5300-151"
+        },
+        {
+            "count": 1,
+            "included": true,
+            "key": 2,
+            "name": "ANOPY c",
+            "nato_stock_num": "NP"
+        },
+        {
+            "count": 1,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 3,
+            "name": "CANOPY, DOOR, RH, UPPER",
+            "nato_stock_num": "2540-99-957-5712",
+            "part_num": "5300-255"
+        },
+        {
+            "count": 1,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 4,
+            "name": "CANOPY, DOOR, LH, UPPER",
+            "nato_stock_num": "2540-99-553-7684",
+            "part_num": "5300-257"
+        },
+        {
+            "count": 1,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 5,
+            "name": "CANOPY, DOOR, RH, LOWER",
+            "nato_stock_num": "2540-99-574-4650",
+            "part_num": "5300-256"
+        },
+        {
+            "count": 1,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 6,
+            "name": "CANOPY, DOOR, LH, LOWER",
+            "nato_stock_num": "2540-99-253-2122",
+            "part_num": "5300-258"
+        },
+        {
+            "count": 9,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 7,
+            "name": "CORD ASSEMBLY, ELASTIC",
+            "nato_stock_num": "4020-99-951-8403",
+            "part_num": "STC4005"
+        },
+        {
+            "count": 1,
+            "dmc_army": "7WMK",
+            "included": true,
+            "key": 8,
+            "name": "DASH COVER, SHOWER PROOF",
+            "nato_stock_num": "2540-99-423-5075",
+            "part_num": "F8855"
+        },
+        {
+            "count": 1,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 9,
+            "name": "LABEL, WARNING",
+            "nato_stock_num": "2540-99-396-8975"
+        }
+    ],
+    "table_path": "chapter_2-12/sub_chapter_2-12-44/Canopy assembly_4/table.png"
+}

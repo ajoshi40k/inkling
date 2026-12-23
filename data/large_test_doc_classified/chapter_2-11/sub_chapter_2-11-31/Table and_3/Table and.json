@@ -1,0 +1,71 @@
+{
+    "annotation_name": "Table and",
+    "diagram_path": "chapter_2-11/sub_chapter_2-11-31/Table and_3/diagram.png",
+    "table_data": [
+        {
+            "count": 1,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 22,
+            "name": "GROMMET, RUBBER",
+            "nato_stock_num": "5325-99-828-1011",
+            "part_num": "269257"
+        },
+        {
+            "count": 6,
+            "dmc_army": "G1",
+            "included": true,
+            "key": 23,
+            "name": "SCREW, MACHINE",
+            "nato_stock_num": "5305-99-135-0429",
+            "part_num": "SP105121"
+        },
+        {
+            "count": 66,
+            "dmc_army": "G1G1",
+            "included": true,
+            "key": 2425,
+            "name": "WASHER, FLAT  NUT, PLAIN, BLIND RIVET",
+            "nato_stock_num": "5310-99-139-03095310-99-629-3331",
+            "part_num": "WC105001LNN105021L"
+        },
+        {
+            "count": 1,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 26,
+            "name": "DOOR ASSEMBLY, BATTERY BOX",
+            "nato_stock_num": "6160-99-499-9115",
+            "part_num": "RRC2615"
+        },
+        {
+            "count": 2,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 27,
+            "name": "SCREW, LOCKING",
+            "nato_stock_num": "5340-99-737-3397",
+            "part_num": "RRC2742"
+        },
+        {
+            "count": 2,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 28,
+            "name": "BRACKET, ANGLE",
+            "nato_stock_num": "5340-99-306-2426",
+            "part_num": "RRC3690"
+        },
+        {
+            "annotation": "U1030 GS vehicles -blanking screws for radio table fixing holes",
+            "count": 1,
+            "dmc_army": "7XD7XDG17ML7XDW7XDG17XDG17XD7XD7XD",
+            "included": false,
+            "key": 0,
+            "name": "STIFFENER  SCREW, CAP, HEXAGON HEAD  WASHER, LOCK  WASHER, FLAT  TRAY, BATTERY  BATTERY RADIO  LEAD, ELECTRICAL  BOLT, MACHINE  BOLT, MACHINE  WASHER, LOCK  WASHER, FLAT  NUT, PLAIN, PLATE  SCREW, MACHINE ",
+            "nato_stock_num": "2510-99-968-05905305-99-737-61705310-99-208-64585310-99-020-72836160-99-573-6489NP2590-99-737-34005306-99-122-52625306-99-770-89585310-99-137-92315310-99-856-42245310-99-338-42155305-99-300-0789",
+            "part_num": "RRC3691FS106206WL106002WJ106001LYJC100970MRC8499FB108181LFB108251WL108002WA108056RRC2128SE108201L"
+        }
+    ],
+    "table_path": "chapter_2-11/sub_chapter_2-11-31/Table and_3/table.png"
+}

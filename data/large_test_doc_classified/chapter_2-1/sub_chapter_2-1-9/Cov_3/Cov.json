@@ -1,0 +1,52 @@
+{
+    "annotation_name": "Cov",
+    "diagram_path": "chapter_2-1/sub_chapter_2-1-9/Cov_3/diagram.png",
+    "table_data": [
+        {
+            "count": 1,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 1,
+            "name": "COVER, ENGINE FOPPET VALVE ROCKER ARM",
+            "nato_stock_num": "2815-99-215-6469",
+            "part_num": "8510243"
+        },
+        {
+            "count": 1,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 2,
+            "name": "GASKET",
+            "nato_stock_num": "5330-99-314-5872",
+            "part_num": "ERR2409"
+        },
+        {
+            "count": 1,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 3,
+            "name": "CAP, FILLER OPENING",
+            "nato_stock_num": "5340-99-083-3460",
+            "part_num": "ERR5041"
+        },
+        {
+            "count": 3,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 4,
+            "name": "NUT, SLEEVE",
+            "nato_stock_num": "5310-99-341-1181",
+            "part_num": "ERR4834"
+        },
+        {
+            "count": 3,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 5,
+            "name": "WASHER, SEAL",
+            "nato_stock_num": "5310-99-126-2894",
+            "part_num": "ERR3424"
+        }
+    ],
+    "table_path": "chapter_2-1/sub_chapter_2-1-9/Cov_3/table.png"
+}

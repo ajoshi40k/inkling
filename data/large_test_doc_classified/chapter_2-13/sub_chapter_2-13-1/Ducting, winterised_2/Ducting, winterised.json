@@ -1,0 +1,162 @@
+{
+    "annotation_name": "Ducting, winterised",
+    "diagram_path": "chapter_2-13/sub_chapter_2-13-1/Ducting, winterised_2/diagram.png",
+    "table_data": [
+        {
+            "count": 2,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 1,
+            "name": "ADAPTOR, DUCT",
+            "nato_stock_num": "2540-99-425-4803",
+            "part_num": "RRC7316"
+        },
+        {
+            "annotation": "LH",
+            "count": 1,
+            "dmc_army": "7XDW",
+            "included": true,
+            "key": 2,
+            "name": "HOSE, AIR DUCT",
+            "nato_stock_num": "4720-99-172-8100",
+            "part_num": "RRC7318"
+        },
+        {
+            "annotation": "RH",
+            "count": 1,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 3,
+            "name": "HOSE, AIR DUCT",
+            "nato_stock_num": "4720-99-862-8830",
+            "part_num": "RRC7319"
+        },
+        {
+            "count": 1,
+            "dmc_army": "7XDW",
+            "included": true,
+            "key": 4,
+            "name": "INSULATION, THERMAL, VEHICULAR",
+            "nato_stock_num": "2540-99-140-2364",
+            "part_num": "RRC7320"
+        },
+        {
+            "count": 1,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 5,
+            "name": "END TRIM INSTRUMENT PANEL",
+            "nato_stock_num": "5340-99-973-6956",
+            "part_num": "RRC7323"
+        },
+        {
+            "count": 1,
+            "dmc_army": "7XDW",
+            "included": true,
+            "key": 6,
+            "name": "HANDLE",
+            "nato_stock_num": "2540-99-641-7795",
+            "part_num": "RRC7327"
+        },
+        {
+            "count": 8,
+            "dmc_army": "G1",
+            "included": true,
+            "key": 7,
+            "name": "SCREW, TAPPING, THREAD FORMING",
+            "nato_stock_num": "5305-99-788-7255",
+            "part_num": "AB606031L"
+        },
+        {
+            "count": 21,
+            "dmc_army": "G1",
+            "included": true,
+            "key": 8,
+            "name": "SCREW, TAPPING, THREAD FORMING",
+            "nato_stock_num": "5305-99-950-4416",
+            "part_num": "AB606041L"
+        },
+        {
+            "count": 3,
+            "dmc_army": "G1",
+            "included": true,
+            "key": 9,
+            "name": "SHIELD, EXPANSION",
+            "nato_stock_num": "5310-99-137-6356",
+            "part_num": "RTC3745"
+        },
+        {
+            "count": 1,
+            "dmc_army": "G1",
+            "included": true,
+            "key": 10,
+            "name": "SCREW, TAPPING, THREAD FORMING",
+            "nato_stock_num": "5305-99-788-7264",
+            "part_num": "AB610124L"
+        },
+        {
+            "count": 1,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 11,
+            "name": "WASHER, FLAT",
+            "nato_stock_num": "5310-99-788-7397",
+            "part_num": "AFU1248"
+        },
+        {
+            "count": 1,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 12,
+            "name": "SCREW, MACHINE",
+            "nato_stock_num": "5305-99-350-5964",
+            "part_num": "SE105121L"
+        },
+        {
+            "count": 1,
+            "dmc_army": "G1",
+            "included": true,
+            "key": 13,
+            "name": "WASHER, LOCK",
+            "nato_stock_num": "5310-99-636-2987",
+            "part_num": "WF105001L"
+        },
+        {
+            "count": 1,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 14,
+            "name": "SCREW, TAPPING, THREAD FORMING",
+            "nato_stock_num": "5305-99-788-7268",
+            "part_num": "AC606104"
+        },
+        {
+            "count": 1,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 15,
+            "name": "NUT, SHEET SPRING",
+            "nato_stock_num": "5310-99-788-7559",
+            "part_num": "AK606031"
+        },
+        {
+            "count": 1,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 16,
+            "name": "BADGE",
+            "nato_stock_num": "2540-99-788-8240",
+            "part_num": "MTC5851"
+        },
+        {
+            "count": 2,
+            "dmc_army": "Z1",
+            "included": true,
+            "key": 17,
+            "name": "STRAP, LINE SUPPORTING",
+            "nato_stock_num": "5340-99-112-6909",
+            "part_num": "UKC6684L"
+        }
+    ],
+    "table_path": "chapter_2-13/sub_chapter_2-13-1/Ducting, winterised_2/table.png"
+}

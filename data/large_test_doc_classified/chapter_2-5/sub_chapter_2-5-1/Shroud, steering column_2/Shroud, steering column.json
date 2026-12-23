@@ -1,0 +1,161 @@
+{
+    "annotation_name": "Shroud, steering column",
+    "diagram_path": "chapter_2-5/sub_chapter_2-5-1/Shroud, steering column_2/diagram.png",
+    "table_data": [
+        {
+            "count": 1,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 1,
+            "name": "SHROUD, STEERING COLUMN",
+            "nato_stock_num": "2530-99-721-3513",
+            "part_num": "QRB500160PMA"
+        },
+        {
+            "count": 1,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 2,
+            "name": "SHROUD, STEERING COLUMN",
+            "nato_stock_num": "2530-99-721-3514",
+            "part_num": "MTC3801"
+        },
+        {
+            "annotation": "To (V)5A620340",
+            "count": 2,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 3,
+            "name": "SCREW, MACHINE, M5 x 40 PAN HEAD",
+            "nato_stock_num": "5305-99-135-0435",
+            "part_num": "SE105401"
+        },
+        {
+            "count": 2,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 4,
+            "name": "SCREW M8 x 25 SELF_ TAPPING",
+            "nato_stock_num": "5305-99-809-0434",
+            "part_num": "DA608084L"
+        },
+        {
+            "count": 1,
+            "dmc_army": "G1",
+            "included": true,
+            "key": 5,
+            "name": "SCREW, MACHINE",
+            "nato_stock_num": "5305-99-083-0779",
+            "part_num": "SE105161L"
+        },
+        {
+            "count": 1,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 6,
+            "name": "BRACKET, MOUNTING",
+            "nato_stock_num": "5340-99-902-2291",
+            "part_num": "NRC7836"
+        },
+        {
+            "count": 1,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 7,
+            "name": "BRACKET, ELECTRICAL SWITCH",
+            "nato_stock_num": "5930-99-701-6712",
+            "part_num": "NRC7835"
+        },
+        {
+            "count": 2,
+            "dmc_army": "G1",
+            "included": true,
+            "key": 8,
+            "name": "SCREW, CAP, HEXAGON HEAD",
+            "nato_stock_num": "5305-99-122-8664",
+            "part_num": "SH105121L"
+        },
+        {
+            "count": 2,
+            "dmc_army": "G1",
+            "included": true,
+            "key": 9,
+            "name": "WASHER, FLAT",
+            "nato_stock_num": "5310-99-122-3032",
+            "part_num": "WA105001L"
+        },
+        {
+            "count": 2,
+            "dmc_army": "G1",
+            "included": true,
+            "key": 10,
+            "name": "NUT, PLAIN, HEXAGON",
+            "nato_stock_num": "5310-99-122-5294",
+            "part_num": "NH105041L"
+        },
+        {
+            "count": 1,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 11,
+            "name": "GROMMET BLANK, NONMETALLIC",
+            "nato_stock_num": "5325-99-844-9501",
+            "part_num": "331083"
+        },
+        {
+            "count": 1,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 12,
+            "name": "SWITCH, LOCK, IGNITION",
+            "nato_stock_num": "2920-99-884-6351",
+            "part_num": "QRF500110"
+        },
+        {
+            "count": 2,
+            "dmc_army": "7ML",
+            "included": true,
+            "key": 13,
+            "name": "BOLT, SHEAR",
+            "nato_stock_num": "5306-99-136-6545",
+            "part_num": "QRH100030"
+        },
+        {
+            "count": 1,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 14,
+            "name": "CLAMP",
+            "nato_stock_num": "2590-99-907-6388",
+            "part_num": "QRG500010"
+        },
+        {
+            "count": 2,
+            "dmc_army": "G1",
+            "included": true,
+            "key": 15,
+            "name": "WASHER, FLAT",
+            "nato_stock_num": "5310-99-122-3034",
+            "part_num": "WB108051L"
+        },
+        {
+            "count": 1,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 16,
+            "name": "SWITCH, LOCK, IGNITION",
+            "nato_stock_num": "2920-99-438-2779",
+            "part_num": "LR035359"
+        },
+        {
+            "annotation": "U1030",
+            "count": 1,
+            "included": true,
+            "key": 17,
+            "name": "IGNITION KEY BLANK",
+            "nato_stock_num": "NP",
+            "part_num": "AAU8276"
+        }
+    ],
+    "table_path": "chapter_2-5/sub_chapter_2-5-1/Shroud, steering column_2/table.png"
+}

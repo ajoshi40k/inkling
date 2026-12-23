@@ -1,0 +1,53 @@
+{
+    "annotation_name": "lamp,",
+    "diagram_path": "chapter_2-11/sub_chapter_2-11-4/lamp,_2/diagram.png",
+    "table_data": [
+        {
+            "annotation": "Blue",
+            "count": 1,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 1,
+            "name": "LIGHT, WARNING",
+            "nato_stock_num": "6220-99-732-0786",
+            "part_num": "STC3446"
+        },
+        {
+            "annotation": "Blue",
+            "count": 1,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 2,
+            "name": "LENS, LIGHT",
+            "nato_stock_num": "6220-99-225-6323",
+            "part_num": "STC3447"
+        },
+        {
+            "annotation": "U1030",
+            "count": 1,
+            "included": true,
+            "key": 3,
+            "name": "LAMP, FILAMENT",
+            "nato_stock_num": "NP",
+            "part_num": "STC4450"
+        },
+        {
+            "count": 1,
+            "dmc_army": "7XDW",
+            "included": true,
+            "key": 4,
+            "name": "BRACKET, MOUNTING",
+            "nato_stock_num": "5340-99-573-6451",
+            "part_num": "STC4242"
+        },
+        {
+            "count": 2,
+            "dmc_army": "7XD",
+            "included": false,
+            "key": 5,
+            "name": "COVER, BLUE BEACON",
+            "nato_stock_num": "6240-99-968-4815"
+        }
+    ],
+    "table_path": "chapter_2-11/sub_chapter_2-11-4/lamp,_2/table.png"
+}

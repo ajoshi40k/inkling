@@ -1,0 +1,143 @@
+{
+    "annotation_name": "Strainer assembly, diesel fuel oil",
+    "diagram_path": "chapter_2-8/sub_chapter_2-8-5/Strainer assembly, diesel fuel oil_1/diagram.png",
+    "table_data": [
+        {
+            "annotation": "90",
+            "count": 1,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 1,
+            "name": "STRAINER ASSEMBLY, DIESEL FUEL OIL",
+            "nato_stock_num": "4330-99-940-3705",
+            "part_num": "NRC9708"
+        },
+        {
+            "count": 1,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 2,
+            "name": "STUD EXTENSION, SHOULDERED",
+            "nato_stock_num": "5306-99-786-0946",
+            "part_num": "37H8119L"
+        },
+        {
+            "count": 1,
+            "dmc_army": "6MT1",
+            "included": true,
+            "key": 3,
+            "name": "GASKET",
+            "nato_stock_num": "5330-99-802-2684",
+            "part_num": "522940"
+        },
+        {
+            "count": 1,
+            "dmc_army": "6MT1",
+            "included": true,
+            "key": 4,
+            "name": "RING, SEALING, TOROIDAL",
+            "nato_stock_num": "5330-99-943-0008",
+            "part_num": "37H770L"
+        },
+        {
+            "count": 1,
+            "dmc_army": "6MT12",
+            "included": true,
+            "key": 5,
+            "name": "THUMBSCREW",
+            "nato_stock_num": "5305-99-824-7535",
+            "part_num": "37H7920"
+        },
+        {
+            "count": 1,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 6,
+            "name": "GASKET",
+            "nato_stock_num": "5330-99-829-4960",
+            "part_num": "605011"
+        },
+        {
+            "count": 1,
+            "dmc_army": "6MT12",
+            "included": true,
+            "key": 7,
+            "name": "PLUG, SCREWED",
+            "nato_stock_num": "5365-99-801-4379",
+            "part_num": "517689"
+        },
+        {
+            "count": 1,
+            "dmc_army": "6MT1",
+            "included": true,
+            "key": 8,
+            "name": "SPACER, RING",
+            "nato_stock_num": "5365-99-801-4380",
+            "part_num": "517706"
+        },
+        {
+            "count": 1,
+            "dmc_army": "6MT12",
+            "included": true,
+            "key": 9,
+            "name": "GASKET",
+            "nato_stock_num": "5330-99-829-2705",
+            "part_num": "AAU9903"
+        },
+        {
+            "count": 1,
+            "dmc_army": "6MT12",
+            "included": true,
+            "key": 10,
+            "name": "GASKET",
+            "nato_stock_num": "2910-99-742-5356",
+            "part_num": "AAU9902"
+        },
+        {
+            "count": 2,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 11,
+            "name": "SCREW, CAP, HEXAGON HEAD",
+            "nato_stock_num": "5305-99-255-9131",
+            "part_num": "1372612"
+        },
+        {
+            "count": 2,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 12,
+            "name": "WASHER, FLAT",
+            "nato_stock_num": "5310-99-856-4224",
+            "part_num": "WA108056"
+        },
+        {
+            "count": 2,
+            "dmc_army": "G1",
+            "included": true,
+            "key": 13,
+            "name": "WASHER, LOCK",
+            "nato_stock_num": "5310-99-137-9231",
+            "part_num": "WL108002"
+        },
+        {
+            "count": 4,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 14,
+            "name": "NUT, PLAIN, EXTENDED WASHER, HEXAGON",
+            "nato_stock_num": "5310-99-499-8033",
+            "part_num": "FN108046"
+        },
+        {
+            "count": 1,
+            "dmc_army": "G1",
+            "included": true,
+            "key": 15,
+            "name": "NUT, PLAIN, BLIND RIVET",
+            "nato_stock_num": "5310-99-786-8369",
+            "part_num": "NN108021"
+        }
+    ],
+    "table_path": "chapter_2-8/sub_chapter_2-8-5/Strainer assembly, diesel fuel oil_1/table.png"
+}

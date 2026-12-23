@@ -1,0 +1,104 @@
+{
+    "annotation_name": "Timing gear",
+    "diagram_path": "chapter_2-1/sub_chapter_2-1-5/Timing gear_2/diagram.png",
+    "table_data": [
+        {
+            "count": 1,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 1,
+            "name": "BELT, POSITIVE DRIVE",
+            "nato_stock_num": "3030-99-661-9156",
+            "part_num": "ERR1092"
+        },
+        {
+            "count": 1,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 2,
+            "name": "TENSIONER PULLEY ASSEMBLY",
+            "nato_stock_num": "3950-99-573-7713",
+            "part_num": "LHP100860"
+        },
+        {
+            "annotation": "Up to engine 15L01863A + 25L01942A",
+            "count": 1,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 3,
+            "name": "RETAINING WASHER, TENSIONER",
+            "nato_stock_num": "5310-99-132-7691",
+            "part_num": "ERR900"
+        },
+        {
+            "annotation": "Up to engine 15L01863A + 25L01942A",
+            "count": 1,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 4,
+            "name": "BOLT, MACHINE",
+            "nato_stock_num": "5306-99-380-6921",
+            "part_num": "FB110131L"
+        },
+        {
+            "annotation": "From engine 15L01864A + 25L01943A",
+            "count": 1,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 5,
+            "name": "SCREW, CAP, SOCKET HEAD",
+            "nato_stock_num": "5305-99-612-1703",
+            "part_num": "SS110201E"
+        },
+        {
+            "annotation": "From engine 15L01864A + 25L01943A",
+            "count": 1,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 6,
+            "name": "NUT, PLAIN, EXTENDED WASHER, HEXAGON",
+            "nato_stock_num": "5310-99-761-1086",
+            "part_num": "FN110046"
+        },
+        {
+            "annotation": "From engine 15L01864A + 25L01943A Up to engine \"15L03179B + 25L06881B",
+            "count": 1,
+            "dmc_army": "7FW",
+            "included": true,
+            "key": 7,
+            "name": "NUT, SELF-LOCKING, EXTENDED WASHER, HEXAGON",
+            "nato_stock_num": "5310-99-464-6842",
+            "part_num": "FY110046"
+        },
+        {
+            "annotation": "Up to engine 15L01863A + 25L01942A",
+            "count": 1,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 8,
+            "name": "PULLEY, FLAT",
+            "nato_stock_num": "3020-99-605-8205",
+            "part_num": "ETC8560"
+        },
+        {
+            "count": 1,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 9,
+            "name": "WASHER, FLAT",
+            "nato_stock_num": "5310-99-464-7070",
+            "part_num": "ERR1973"
+        },
+        {
+            "annotation": "Up to engine 15L03179B + 25L06881B",
+            "count": 1,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 10,
+            "name": "STUD, PLAIN",
+            "nato_stock_num": "5307-99-594-5595",
+            "part_num": "TE110051L"
+        }
+    ],
+    "table_path": "chapter_2-1/sub_chapter_2-1-5/Timing gear_2/table.png"
+}

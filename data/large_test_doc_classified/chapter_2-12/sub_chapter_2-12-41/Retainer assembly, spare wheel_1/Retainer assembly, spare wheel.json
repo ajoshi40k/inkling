@@ -1,0 +1,120 @@
+{
+    "annotation_name": "Retainer assembly, spare wheel",
+    "diagram_path": "chapter_2-12/sub_chapter_2-12-41/Retainer assembly, spare wheel_1/diagram.png",
+    "table_data": [
+        {
+            "annotation": "Bonnet",
+            "count": 1,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 1,
+            "name": "RETAINER ASSEMBLY, SPARE WHEEL",
+            "nato_stock_num": "2540-99-776-9671",
+            "part_num": "AQU110020"
+        },
+        {
+            "annotation": ")Fixing",
+            "count": 2,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 2,
+            "name": "SCREW, MACHINE",
+            "nato_stock_num": "5305-99-796-6140",
+            "part_num": "MRC4473"
+        },
+        {
+            "annotation": ")retainer",
+            "count": 2,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 3,
+            "name": "WASHER, FLAT",
+            "nato_stock_num": "5310-99-955-8470",
+            "part_num": "WD112081L"
+        },
+        {
+            "count": 1,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 4,
+            "name": "CLAMP PLATE ASSEMBLY",
+            "nato_stock_num": "2540-99-776-9670",
+            "part_num": "AQU110010"
+        },
+        {
+            "annotation": ")Fixing plate )clamp",
+            "count": 3,
+            "dmc_army": "G1",
+            "included": true,
+            "key": 5,
+            "name": "SCREW, CAP, HEXAGON HEAD",
+            "nato_stock_num": "5305-99-122-5356",
+            "part_num": "SH105161L"
+        },
+        {
+            "annotation": ")",
+            "count": 6,
+            "dmc_army": "G1",
+            "included": true,
+            "key": 6,
+            "name": "WASHER, FLAT",
+            "nato_stock_num": "5310-99-122-3032",
+            "part_num": "WA105001"
+        },
+        {
+            "annotation": ")",
+            "count": 3,
+            "dmc_army": "G1",
+            "included": true,
+            "key": 7,
+            "name": "WASHER, LOCK",
+            "nato_stock_num": "5310-99-977-1102",
+            "part_num": "WL105001"
+        },
+        {
+            "count": 3,
+            "dmc_army": "G1",
+            "included": true,
+            "key": 8,
+            "name": "NUT, PLAIN, HEXAGON",
+            "nato_stock_num": "5310-99-122-5294",
+            "part_num": "NH105041L"
+        },
+        {
+            "count": 4,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 9,
+            "name": "BUFFER ASSEMBLY",
+            "nato_stock_num": "2510-99-796-6141",
+            "part_num": "MRC4619"
+        },
+        {
+            "annotation": ")Fixing buffer",
+            "count": 4,
+            "dmc_army": "G1",
+            "included": true,
+            "key": 10,
+            "name": "WASHER, FLAT",
+            "nato_stock_num": "5310-99-122-3034",
+            "part_num": "WB108051L"
+        },
+        {
+            "annotation": ")",
+            "count": 4,
+            "dmc_army": "G1",
+            "included": true,
+            "key": 11,
+            "name": "NUT, SELF-LOCKING, HEXAGON",
+            "nato_stock_num": "5310-99-122-5496",
+            "part_num": "NY108041L"
+        },
+        {
+            "count": 1,
+            "included": false,
+            "key": 0,
+            "name": ""
+        }
+    ],
+    "table_path": "chapter_2-12/sub_chapter_2-12-41/Retainer assembly, spare wheel_1/table.png"
+}

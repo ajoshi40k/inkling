@@ -1,0 +1,26 @@
+{
+    "annotation_name": "Run engine warning unit and",
+    "diagram_path": "chapter_2-11/sub_chapter_2-11-27/Run engine warning unit and_1/diagram.png",
+    "table_data": [
+        {
+            "count": 1,
+            "dmc_army": "Z37",
+            "included": true,
+            "key": 1,
+            "name": "RELAY, THERMAL",
+            "nato_stock_num": "5945-99-382-6914",
+            "part_num": "AMR3306"
+        },
+        {
+            "annotation": "Low battery voltage",
+            "count": 1,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 2,
+            "name": "BUZZER",
+            "nato_stock_num": "6350-99-126-4170",
+            "part_num": "PRC4890"
+        }
+    ],
+    "table_path": "chapter_2-11/sub_chapter_2-11-27/Run engine warning unit and_1/table.png"
+}

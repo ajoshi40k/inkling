@@ -1,0 +1,52 @@
+{
+    "annotation_name": "Emergency escape hammer",
+    "diagram_path": "chapter_2-15/sub_chapter_2-15-5/Emergency escape hammer_1/diagram.png",
+    "table_data": [
+        {
+            "count": 2,
+            "dmc_army": "G1",
+            "included": true,
+            "key": 1,
+            "name": "BOLT, 4MM X 25MM",
+            "nato_stock_num": "5305-99-135-0600"
+        },
+        {
+            "count": 2,
+            "dmc_army": "G1",
+            "included": true,
+            "key": 2,
+            "name": "FLAT WASHER, 4MM",
+            "nato_stock_num": "5120-99-301-7134"
+        },
+        {
+            "count": 2,
+            "dmc_army": "G17XD",
+            "included": true,
+            "key": 3,
+            "name": "LOCK NUT EMERGENCY ESCAPE HAMMER, COMPRISING",
+            "nato_stock_num": "5310-99-122-56434240-99-725-3396"
+        },
+        {
+            "count": 1,
+            "included": true,
+            "key": 4,
+            "name": "HAMMER HOLDER",
+            "nato_stock_num": "NP"
+        },
+        {
+            "count": 1,
+            "included": true,
+            "key": 5,
+            "name": "VELCRO STRAP",
+            "nato_stock_num": "NP"
+        },
+        {
+            "count": 1,
+            "included": true,
+            "key": 6,
+            "name": "HAMMER",
+            "nato_stock_num": "NP"
+        }
+    ],
+    "table_path": "chapter_2-15/sub_chapter_2-15-5/Emergency escape hammer_1/table.png"
+}

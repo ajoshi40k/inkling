@@ -1,0 +1,80 @@
+{
+    "annotation_name": "Switches - steering column",
+    "diagram_path": "chapter_2-11/sub_chapter_2-11-21/Switches - steering column_2/diagram.png",
+    "table_data": [
+        {
+            "annotation": "Waterproof",
+            "count": 1,
+            "dmc_army": "7XDW",
+            "included": true,
+            "key": 1,
+            "name": "SWITCH BOX",
+            "nato_stock_num": "5930-99-573-6315",
+            "part_num": "IPC100020"
+        },
+        {
+            "count": 1,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 2,
+            "name": "CONTROL, MULTIFUNCTION, AUTOMOTIVE",
+            "nato_stock_num": "2590-99-908-9306",
+            "part_num": "XPB101290"
+        },
+        {
+            "count": 11,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 3,
+            "name": "CONTROL, MULTIFUNCTION, AUTOMOTIVE",
+            "nato_stock_num": "2590-99-316-3814",
+            "part_num": "AMR6106"
+        },
+        {
+            "count": 1,
+            "dmc_army": "7XDW",
+            "included": true,
+            "key": 4,
+            "name": "SWITCH BOX",
+            "nato_stock_num": "5930-99-573-6476",
+            "part_num": "XPH100160"
+        },
+        {
+            "count": 1,
+            "dmc_army": "7XDW",
+            "included": true,
+            "key": 5,
+            "name": "COVER, ELECTRICAL SWITCH",
+            "nato_stock_num": "5930-99-573-6477",
+            "part_num": "XPI100000"
+        },
+        {
+            "count": 4,
+            "dmc_army": "7XDW",
+            "included": true,
+            "key": 6,
+            "name": "SCREW, MACHINE",
+            "nato_stock_num": "5305-99-573-6249",
+            "part_num": "BYP100210"
+        },
+        {
+            "count": 1,
+            "dmc_army": "7XDW",
+            "included": true,
+            "key": 7,
+            "name": "PARTS KIT, CONTROL MULTIFUNCTION AUTOMOTIVE",
+            "nato_stock_num": "2590-99-573-6564",
+            "part_num": "STC4296"
+        },
+        {
+            "count": 1,
+            "dmc_army": "7XDW",
+            "included": true,
+            "key": 8,
+            "name": "WIRING HARNESS",
+            "nato_stock_num": "6150-99-573-6509",
+            "part_num": "YMQ103500"
+        }
+    ],
+    "table_path": "chapter_2-11/sub_chapter_2-11-21/Switches - steering column_2/table.png"
+}

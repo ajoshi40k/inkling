@@ -1,0 +1,203 @@
+{
+    "annotation_name": "Air intakes",
+    "diagram_path": "chapter_2-8/sub_chapter_2-8-7/Air intakes_2/diagram.png",
+    "table_data": [
+        {
+            "annotation": "WaterprQof -raised",
+            "count": 1,
+            "dmc_army": "7XDW",
+            "included": true,
+            "key": 1,
+            "name": " FILTER BODY, INTAKE AIR CLEANER",
+            "nato_stock_num": "2940-99-573-6414",
+            "part_num": "PHB102520"
+        },
+        {
+            "count": 1,
+            "dmc_army": "7XDW",
+            "included": true,
+            "key": 2,
+            "name": "CAP ASSEMBLY, AIR CLEANER",
+            "nato_stock_num": "2940-99-573-6415",
+            "part_num": "PHB102610"
+        },
+        {
+            "annotation": "90-110mm",
+            "count": 1,
+            "dmc_army": "7XDW",
+            "included": true,
+            "key": 3,
+            "name": "CLAMP, HOSE",
+            "nato_stock_num": "4730-99-909-7979",
+            "part_num": "CN101108L"
+        },
+        {
+            "count": 1,
+            "dmc_army": "7XDW",
+            "included": true,
+            "key": 4,
+            "name": "VALVE, DUMP",
+            "nato_stock_num": "2940-99-573-6416",
+            "part_num": "PHB102620"
+        },
+        {
+            "annotation": "70-90mm",
+            "count": 2,
+            "dmc_army": "7XDW",
+            "included": true,
+            "key": 5,
+            "name": "CLAMP, HOSE",
+            "nato_stock_num": "4730-99-464-7026",
+            "part_num": "CN100909"
+        },
+        {
+            "annotation": "90-110mm",
+            "count": 1,
+            "dmc_army": "7XDW",
+            "included": true,
+            "key": 6,
+            "name": "CLAMP, HOSE",
+            "nato_stock_num": "4730-99-909-7979",
+            "part_num": "CN101108L"
+        },
+        {
+            "count": 1,
+            "dmc_army": "7XDW",
+            "included": true,
+            "key": 7,
+            "name": "PIPE ASSEMBLY, AIR INTAKE",
+            "nato_stock_num": "2940-99-573-6423",
+            "part_num": "PH0100000"
+        },
+        {
+            "count": 1,
+            "dmc_army": "7XDW",
+            "included": true,
+            "key": 8,
+            "name": "PLATE",
+            "nato_stock_num": "5340-99-573-6422",
+            "part_num": "PHL100090"
+        },
+        {
+            "count": 1,
+            "dmc_army": "7XDW",
+            "included": true,
+            "key": 9,
+            "name": "HOSE, AIR DUCT",
+            "nato_stock_num": "4720-99-573-6419",
+            "part_num": "PHH100310"
+        },
+        {
+            "count": 1,
+            "dmc_army": "7XDW",
+            "included": true,
+            "key": 10,
+            "name": "HC>SE, AIR DUCT",
+            "nato_stock_num": "4720-99-573-6420",
+            "part_num": "PHH100320"
+        },
+        {
+            "annotation": "60-80mm",
+            "count": 2,
+            "dmc_army": "7XDW",
+            "included": true,
+            "key": 11,
+            "name": "CLAMP, HOSE",
+            "nato_stock_num": "4730-99-292-8332",
+            "part_num": "CN100709"
+        },
+        {
+            "annotation": "16-25mm",
+            "count": 2,
+            "dmc_army": "6MT1",
+            "included": true,
+            "key": 12,
+            "name": "CLAMP, HOSE",
+            "nato_stock_num": "4730-99-533-2960",
+            "part_num": "CN100258L"
+        },
+        {
+            "count": 4,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 13,
+            "name": "SCREW, CAP, HEXAGON HEAD",
+            "nato_stock_num": "5305-99-737-6170",
+            "part_num": "FS106206"
+        },
+        {
+            "annotation": "Standard - as factory fitted",
+            "count": 2,
+            "dmc_army": "7XDW",
+            "included": true,
+            "key": 14,
+            "name": "INSERT, SCREW THREAD",
+            "nato_stock_num": "5325-99-254-3084",
+            "part_num": "STC4310"
+        },
+        {
+            "count": 1,
+            "dmc_army": "7XDW",
+            "included": true,
+            "key": 16,
+            "name": "COVER",
+            "nato_stock_num": "2940-99-573-6426",
+            "part_num": "PJR100040"
+        },
+        {
+            "count": 1,
+            "dmc_army": "7XDW",
+            "included": true,
+            "key": 17,
+            "name": "GASKET",
+            "nato_stock_num": "5330-99-573-6429",
+            "part_num": "PKX100050"
+        },
+        {
+            "count": 7,
+            "dmc_army": "7XDW",
+            "included": true,
+            "key": 18,
+            "name": "SCREW, TAPPING, THREAD FORMING",
+            "nato_stock_num": "5305-99-305-7022",
+            "part_num": "LR020269"
+        },
+        {
+            "count": 7,
+            "dmc_army": "G1",
+            "included": true,
+            "key": 19,
+            "name": "SHIELD, EXPANSION",
+            "nato_stock_num": "5310-99-137-6356",
+            "part_num": "RTC3745"
+        },
+        {
+            "count": 1,
+            "dmc_army": "G1",
+            "included": true,
+            "key": 20,
+            "name": "SCREW, MACHINE",
+            "nato_stock_num": "5305-99-083-0779",
+            "part_num": "SE105161L"
+        },
+        {
+            "count": 1,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 21,
+            "name": "NUT, PLAIN, BLIND RIVET",
+            "nato_stock_num": "5310-99-702-1808",
+            "part_num": "ASR1185"
+        },
+        {
+            "count": 2,
+            "dmc_army": "7XDW",
+            "included": true,
+            "key": 22,
+            "name": "MARKER, IDENTIFICATION",
+            "nato_stock_num": "7690-99-871-5824",
+            "part_num": "STC4366"
+        }
+    ],
+    "table_path": "chapter_2-8/sub_chapter_2-8-7/Air intakes_2/table.png"
+}

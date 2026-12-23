@@ -1,0 +1,170 @@
+{
+    "annotation_name": "Gears",
+    "diagram_path": "chapter_2-2/sub_chapter_2-2-3/Gears_3/diagram.png",
+    "table_data": [
+        {
+            "annotation": "Suffix J & K, U1030",
+            "count": 1,
+            "included": true,
+            "key": 1,
+            "name": "KIT 3RD & :4TH GEAR",
+            "nato_stock_num": "NP",
+            "part_num": "STC4348"
+        },
+        {
+            "annotation": "U1030",
+            "count": 1,
+            "included": true,
+            "key": 2,
+            "name": "SYNCHRO ASSEMBLY",
+            "nato_stock_num": "NP",
+            "part_num": "FTC5101"
+        },
+        {
+            "annotation": "U1030",
+            "count": 2,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 3,
+            "name": "SPRING, SYNCHROMESH",
+            "nato_stock_num": "3020-99-563-6111",
+            "part_num": "FTC4992"
+        },
+        {
+            "annotation": "U1030",
+            "count": 3,
+            "included": true,
+            "key": 4,
+            "name": "PLATE SHIFTING SYNCHRO",
+            "nato_stock_num": "NP",
+            "part_num": "FTC4171"
+        },
+        {
+            "annotation": "U1030",
+            "count": 1,
+            "included": true,
+            "key": 5,
+            "name": "RING BAULK GEARBOX",
+            "nato_stock_num": "NP",
+            "part_num": "FTC3584"
+        },
+        {
+            "annotation": "U1030",
+            "count": 1,
+            "included": true,
+            "key": 6,
+            "name": "RING SYNCHRO MIDDLE",
+            "nato_stock_num": "5330-99-700-8203",
+            "part_num": "FTC2396"
+        },
+        {
+            "annotation": "U1030",
+            "count": 1,
+            "included": true,
+            "key": 7,
+            "name": "RING SYNCHRO INNER",
+            "nato_stock_num": "NP",
+            "part_num": "FTC5019"
+        },
+        {
+            "annotation": "Suffix J & K, U1030",
+            "count": 1,
+            "included": true,
+            "key": 8,
+            "name": "GEAR 3RD SPEED",
+            "nato_stock_num": "NP",
+            "part_num": "TUB101630"
+        },
+        {
+            "annotation": "Suffix L, U1030",
+            "count": 1,
+            "included": false,
+            "key": 9,
+            "name": "KIT 3RD & 4TH GEAR",
+            "nato_stock_num": "NP",
+            "part_num": "STC4348"
+        },
+        {
+            "annotation": "U1030",
+            "count": 1,
+            "included": false,
+            "key": 10,
+            "name": "SYNCHRO ASSEMBLY",
+            "nato_stock_num": "NP",
+            "part_num": "FTC5101"
+        },
+        {
+            "count": 2,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 111,
+            "name": "SPRING, SYNCHROMESH",
+            "nato_stock_num": "3020-99-563-6111",
+            "part_num": "FTC49~2"
+        },
+        {
+            "annotation": "U1030",
+            "count": 3,
+            "included": false,
+            "key": 12,
+            "name": "PLATE SHIFTING SYNCHRO",
+            "nato_stock_num": "NP",
+            "part_num": "FTC4171"
+        },
+        {
+            "annotation": "U1030",
+            "count": 1,
+            "included": false,
+            "key": 13,
+            "name": "RING BAULK GEARBOX",
+            "nato_stock_num": "NP",
+            "part_num": "FTC3584"
+        },
+        {
+            "annotation": "U1030",
+            "count": 1,
+            "included": true,
+            "key": 114,
+            "name": "RING SYNCHRO MIDDLE",
+            "nato_stock_num": "5330-99-700-8203",
+            "part_num": "FTC2396"
+        },
+        {
+            "annotation": "U1030",
+            "count": 1,
+            "included": false,
+            "key": 15,
+            "name": "RING SYNCHRO INNER",
+            "nato_stock_num": "NP",
+            "part_num": "FTC5019"
+        },
+        {
+            "annotation": "Suffix L, U1030",
+            "count": 1,
+            "included": true,
+            "key": 116,
+            "name": "GEAR 3RD SPEED",
+            "nato_stock_num": "NP",
+            "part_num": "TUB101630"
+        },
+        {
+            "annotation": "Suffix J, U1030",
+            "count": 1,
+            "included": true,
+            "key": 17,
+            "name": "BEARING",
+            "nato_stock_num": "NP",
+            "part_num": "TUK100340"
+        },
+        {
+            "annotation": "U1030",
+            "count": 1,
+            "included": true,
+            "key": 18,
+            "name": "RING BAULK GEARBOX",
+            "nato_stock_num": "NP",
+            "part_num": "FTC5018"
+        }
+    ],
+    "table_path": "chapter_2-2/sub_chapter_2-2-3/Gears_3/table.png"
+}

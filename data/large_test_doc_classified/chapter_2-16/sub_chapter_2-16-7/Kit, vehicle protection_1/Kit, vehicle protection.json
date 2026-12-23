@@ -1,0 +1,169 @@
+{
+    "annotation_name": "Kit, vehicle protection",
+    "diagram_path": "chapter_2-16/sub_chapter_2-16-7/Kit, vehicle protection_1/diagram.png",
+    "table_data": [
+        {
+            "count": 1,
+            "included": true,
+            "key": 1,
+            "name": "FRONT SCREEN FRAME ASSEMBLY",
+            "nato_stock_num": "NP"
+        },
+        {
+            "count": 1,
+            "included": true,
+            "key": 12,
+            "name": "FRONT DOOR FRAME ASSEMBLY, RH",
+            "nato_stock_num": "NP"
+        },
+        {
+            "count": 1,
+            "included": true,
+            "key": 3,
+            "name": "FRONT DOOR FRAME ASSEMBLY, LH",
+            "nato_stock_num": "NP"
+        },
+        {
+            "count": 1,
+            "included": false,
+            "key": 4,
+            "name": "FRONT SCREEN SUPPORT STRUT, RH",
+            "nato_stock_num": "NP"
+        },
+        {
+            "count": 1,
+            "included": true,
+            "key": 5,
+            "name": "FRONT SCREEN SUPPORTSTRUT, LH",
+            "nato_stock_num": "NP"
+        },
+        {
+            "count": 2,
+            "included": true,
+            "key": 6,
+            "name": "BOLT, HEX HD M8 x 80",
+            "nato_stock_num": "NP"
+        },
+        {
+            "count": 2,
+            "included": true,
+            "key": 7,
+            "name": "SCREW, HEX HD M8 X 40",
+            "nato_stock_num": "NP"
+        },
+        {
+            "count": 4,
+            "included": true,
+            "key": 8,
+            "name": "NUT, NYLOC M8",
+            "nato_stock_num": "NP"
+        },
+        {
+            "count": 8,
+            "included": true,
+            "key": 9,
+            "name": "WASHER, FLAT M8",
+            "nato_stock_num": "NP"
+        },
+        {
+            "count": 2,
+            "included": true,
+            "key": 10,
+            "name": "SHAFT LOCKING PIN",
+            "nato_stock_num": "NP"
+        },
+        {
+            "count": 2,
+            "included": true,
+            "key": 11,
+            "name": "RUBBER BUFFER",
+            "nato_stock_num": "NP"
+        },
+        {
+            "count": 4,
+            "included": true,
+            "key": 13,
+            "name": "WASHER, SPRING M6",
+            "nato_stock_num": "NP"
+        },
+        {
+            "count": 8,
+            "included": true,
+            "key": 14,
+            "name": "WASHER, FLAT M6",
+            "nato_stock_num": "NP"
+        },
+        {
+            "count": 2,
+            "included": true,
+            "key": 15,
+            "name": "SPECIAL RETAINING NUT",
+            "nato_stock_num": "NP"
+        },
+        {
+            "count": 2,
+            "included": true,
+            "key": 16,
+            "name": "RUBBER PAD",
+            "nato_stock_num": "NP"
+        },
+        {
+            "count": 4,
+            "included": true,
+            "key": 17,
+            "name": "RIVNUT M6",
+            "nato_stock_num": "NP"
+        },
+        {
+            "count": 4,
+            "included": true,
+            "key": 18,
+            "name": "SCREW, HEX HD M6 X 35",
+            "nato_stock_num": "NP"
+        },
+        {
+            "count": 1,
+            "dmc_army": "7XD",
+            "included": false,
+            "key": 19,
+            "name": "FRONT SCREEN AND FRONT DOOR PROTECTION KIT",
+            "nato_stock_num": "2510-99-212-5216"
+        },
+        {
+            "count": 1,
+            "included": true,
+            "key": 120,
+            "name": "REAR SCREEN FRAME ASSEMBLY",
+            "nato_stock_num": "NP"
+        },
+        {
+            "count": 4,
+            "included": true,
+            "key": 121,
+            "name": "BOLT HEX HD M8 X 75",
+            "nato_stock_num": "NP"
+        },
+        {
+            "count": 4,
+            "included": true,
+            "key": 122,
+            "name": "WASHER, FLAT M8",
+            "nato_stock_num": "NP"
+        },
+        {
+            "count": 4,
+            "included": false,
+            "key": 23,
+            "name": "WASHER, SPRING M6",
+            "nato_stock_num": "NP"
+        },
+        {
+            "count": 4,
+            "included": true,
+            "key": 124,
+            "name": "RIVNUT M6",
+            "nato_stock_num": "NP"
+        }
+    ],
+    "table_path": "chapter_2-16/sub_chapter_2-16-7/Kit, vehicle protection_1/table.png"
+}

@@ -1,0 +1,117 @@
+{
+    "annotation_name": "Guard, mechanical drive",
+    "diagram_path": "chapter_2-12/sub_chapter_2-12-4/Guard, mechanical drive_1/diagram.png",
+    "table_data": [
+        {
+            "count": 1,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 1,
+            "name": "GUARD, MECHANICAL DRIVE",
+            "nato_stock_num": "3020-99-350-5799",
+            "part_num": "ANR3515"
+        },
+        {
+            "count": 4,
+            "dmc_army": "G1",
+            "included": true,
+            "key": 2,
+            "name": "BOLT, MACHINE",
+            "nato_stock_num": "5306-99-122-4910",
+            "part_num": "FS110256"
+        },
+        {
+            "count": 4,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 3,
+            "name": "WASHER, FLAT",
+            "nato_stock_num": "5310-99-464-0160",
+            "part_num": "WC110066"
+        },
+        {
+            "annotation": "RH",
+            "count": 1,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 4,
+            "name": "GUARD, MECHANICAL DRIVE",
+            "nato_stock_num": "3020-99-008-1077",
+            "part_num": "ANR3516"
+        },
+        {
+            "count": 2,
+            "dmc_army": "G1",
+            "included": true,
+            "key": 5,
+            "name": "BOLT, MACHINE",
+            "nato_stock_num": "5306-99-122-4918",
+            "part_num": "BH110286"
+        },
+        {
+            "count": 3,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 6,
+            "name": "SPACER, SLEEVE",
+            "nato_stock_num": "5365-99-075-7965",
+            "part_num": "ANR2890"
+        },
+        {
+            "count": 2,
+            "dmc_army": "G1",
+            "included": true,
+            "key": 7,
+            "name": "NUT, SELF-LOCKING, HEXAGON",
+            "nato_stock_num": "5310-99-122-5497",
+            "part_num": "NY110047L"
+        },
+        {
+            "annotation": "LH",
+            "count": 1,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 8,
+            "name": "GUARD, MECHANICAL DRIVE",
+            "nato_stock_num": "3020-99-500-5052",
+            "part_num": "ANR3517"
+        },
+        {
+            "count": 2,
+            "dmc_army": "G1",
+            "included": true,
+            "key": 9,
+            "name": "BOLT, MACHINE",
+            "nato_stock_num": "5306-99-941-8136",
+            "part_num": "253952"
+        },
+        {
+            "count": 1,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 10,
+            "name": "SPACER, SLEEVE",
+            "nato_stock_num": "5365-99-254-7489",
+            "part_num": "NRC5627"
+        },
+        {
+            "count": 2,
+            "dmc_army": "G1",
+            "included": true,
+            "key": 11,
+            "name": "NUT, SELF-LOCKING, HEXAGON",
+            "nato_stock_num": "5310-99-943-4300",
+            "part_num": "NY608042"
+        },
+        {
+            "count": 4,
+            "dmc_army": "G1",
+            "included": true,
+            "key": 12,
+            "name": "WASHER, FLAT -",
+            "nato_stock_num": "5310-99-122-6477",
+            "part_num": "WA112081L"
+        }
+    ],
+    "table_path": "chapter_2-12/sub_chapter_2-12-4/Guard, mechanical drive_1/table.png"
+}

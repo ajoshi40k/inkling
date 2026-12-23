@@ -1,0 +1,116 @@
+{
+    "annotation_name": "Radio battery isolation switch and import_export system",
+    "diagram_path": "chapter_2-11/sub_chapter_2-11-31/Radio battery isolation switch and import_export system_13/diagram.png",
+    "table_data": [
+        {
+            "annotation": ")Winter water )only",
+            "count": 2,
+            "dmc_army": "7XDW",
+            "included": true,
+            "key": 47,
+            "name": "CLAMP, ISOLATION SWITCH TO HOOD STAY",
+            "nato_stock_num": "4730-99-395-8483",
+            "part_num": "34166-106"
+        },
+        {
+            "annotation": ")",
+            "count": 2,
+            "included": true,
+            "key": 48,
+            "name": "SCREW, HEXAGON HEAD, M5X40",
+            "nato_stock_num": "NP"
+        },
+        {
+            "annotation": ")",
+            "count": 2,
+            "included": true,
+            "key": 49,
+            "name": "WASHER, PLAIN, M5",
+            "nato_stock_num": "NP"
+        },
+        {
+            "annotation": ")",
+            "count": 2,
+            "included": true,
+            "key": 50,
+            "name": "NUT, NYLOC, M5",
+            "nato_stock_num": "NP"
+        },
+        {
+            "annotation": ")",
+            "count": 4,
+            "included": false,
+            "key": 51,
+            "name": "SCREW, CHEESEHEAD, M4X20",
+            "nato_stock_num": "NP"
+        },
+        {
+            "annotation": ")",
+            "count": 4,
+            "included": false,
+            "key": 52,
+            "name": "WASHER, PLAIN, M4",
+            "nato_stock_num": "NP"
+        },
+        {
+            "annotation": ")",
+            "count": 4,
+            "included": false,
+            "key": 53,
+            "name": "NUT, NYLOC, M4",
+            "nato_stock_num": "NP"
+        },
+        {
+            "annotation": ")",
+            "count": 2,
+            "dmc_army": "7XDW",
+            "included": false,
+            "key": 54,
+            "name": "BRACKET, SUPPORT, RELAY BOX TO BULKHEAD",
+            "nato_stock_num": "5340-99-418-0916",
+            "part_num": "IPU100160"
+        },
+        {
+            "annotation": ")",
+            "count": 3,
+            "included": false,
+            "key": 55,
+            "name": "SCREW, HEXAGON HEAD, M6 X 16",
+            "nato_stock_num": "NP"
+        },
+        {
+            "annotation": ")",
+            "count": 4,
+            "included": false,
+            "key": 56,
+            "name": "NUTSERT, M6",
+            "nato_stock_num": "NP"
+        },
+        {
+            "annotation": ")",
+            "count": 5,
+            "included": false,
+            "key": 57,
+            "name": "WASHER, SPRING M6",
+            "nato_stock_num": "NP"
+        },
+        {
+            "annotation": ")",
+            "count": 2,
+            "included": false,
+            "key": 58,
+            "name": "NUT M6",
+            "nato_stock_num": "NP"
+        },
+        {
+            "annotation": "R)",
+            "count": 1,
+            "included": false,
+            "key": 59,
+            "name": "CABLE TIE, RELEASABLE",
+            "nato_stock_num": "NP",
+            "part_num": "34166-097"
+        }
+    ],
+    "table_path": "chapter_2-11/sub_chapter_2-11-31/Radio battery isolation switch and import_export system_13/table.png"
+}

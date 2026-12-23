@@ -1,0 +1,17 @@
+{
+    "annotation_name": "Wiring harness, branched",
+    "diagram_path": "chapter_2-11/sub_chapter_2-11-15/Wiring harness, branched_1/diagram.png",
+    "table_data": [
+        {
+            "annotation": "Fuel system-90",
+            "count": 1,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 1,
+            "name": "FUEL SYSTEM HARNESS",
+            "nato_stock_num": "6150-99-988-4168",
+            "part_num": "AMR3041"
+        }
+    ],
+    "table_path": "chapter_2-11/sub_chapter_2-11-15/Wiring harness, branched_1/table.png"
+}

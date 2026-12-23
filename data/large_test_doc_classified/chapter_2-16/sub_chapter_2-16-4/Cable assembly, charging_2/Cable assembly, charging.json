@@ -1,0 +1,83 @@
+{
+    "annotation_name": "Cable assembly, charging",
+    "diagram_path": "chapter_2-16/sub_chapter_2-16-4/Cable assembly, charging_2/diagram.png",
+    "table_data": [
+        {
+            "count": 2,
+            "dmc_army": "6MT4",
+            "included": true,
+            "key": 26,
+            "name": "\" 0 RELAY, ELECTROMAGNETIC",
+            "nato_stock_num": "5945-99-794-1527",
+            "part_num": "PRC9671"
+        },
+        {
+            "count": 1,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 27,
+            "name": "0 0 BRACKET, DOUBLE ANGLE",
+            "nato_stock_num": "5340-99-401-2293",
+            "part_num": "PRC4795"
+        },
+        {
+            "count": 1,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 28,
+            "name": "0 0 WIRING HARNESS, BRANCHED",
+            "nato_stock_num": "6150-99-471-4918",
+            "part_num": "STC4430"
+        },
+        {
+            "annotation": "Black",
+            "count": 50,
+            "dmc_army": "6MT1",
+            "included": true,
+            "key": 29,
+            "name": "0 0 STRAP, LINE SUPPORTING",
+            "nato_stock_num": "5340-99-195-5122",
+            "part_num": "568680"
+        },
+        {
+            "count": 5,
+            "dmc_army": "7XDW-",
+            "included": true,
+            "key": 30,
+            "name": "0 0 STRAP, LINE SUPPORTING",
+            "nato_stock_num": "5340-99-573-6114",
+            "part_num": "YQR10016L"
+        },
+        {
+            "annotation": ")Fixings - roof )mounted",
+            "count": 2,
+            "dmc_army": "7XD",
+            "included": false,
+            "key": 31,
+            "name": "0 PLATE, MOUNTING",
+            "nato_stock_num": "5340-99-754-0015",
+            "part_num": "STC4435"
+        },
+        {
+            "annotation": ")beacons-)soft top",
+            "count": 2,
+            "dmc_army": "7XD",
+            "included": false,
+            "key": 32,
+            "name": "0 CLAMP AND WASHER ASSEMBLY",
+            "nato_stock_num": "2540-99-445-6602",
+            "part_num": "STC4436"
+        },
+        {
+            "annotation": "Trim Tech",
+            "count": 1,
+            "dmc_army": "7XD",
+            "included": false,
+            "key": 33,
+            "name": "0 BEACON COVER",
+            "nato_stock_num": "6240-99-968-4815-",
+            "part_num": "F9209"
+        }
+    ],
+    "table_path": "chapter_2-16/sub_chapter_2-16-4/Cable assembly, charging_2/table.png"
+}

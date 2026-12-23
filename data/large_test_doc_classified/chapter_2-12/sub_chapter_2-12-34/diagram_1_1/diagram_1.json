@@ -1,0 +1,199 @@
+{
+    "annotation_name": "diagram_1",
+    "diagram_path": "chapter_2-12/sub_chapter_2-12-34/diagram_1_1/diagram.png",
+    "table_data": [
+        {
+            "count": 4,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 1,
+            "name": "BRACKET, MOUNTING",
+            "nato_stock_num": "5340-99-562-4417",
+            "part_num": "STC3545"
+        },
+        {
+            "annotation": "RH",
+            "count": 2,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 2,
+            "name": "PIPELINE SYSTEM",
+            "nato_stock_num": "6515-99-348-9918",
+            "part_num": "STC3664"
+        },
+        {
+            "count": 2,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 3,
+            "name": "DUMMY TERMINAL",
+            "nato_stock_num": "5340-99-215-7478",
+            "part_num": "STC4453"
+        },
+        {
+            "count": 4,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 4,
+            "name": "STRAP, WEBBING",
+            "nato_stock_num": "5340-99-663-6097",
+            "part_num": "STC2544"
+        },
+        {
+            "count": 2,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 5,
+            "name": "BUMPER, RUBBER",
+            "nato_stock_num": "5340-99-859-1905",
+            "part_num": "STC2719"
+        },
+        {
+            "count": 1,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 6,
+            "name": "BUMPER STRIP, RUBBER",
+            "nato_stock_num": "5340-99-771-4928",
+            "part_num": "STC2486"
+        },
+        {
+            "count": 12,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 7,
+            "name": "SCREW, MACHINE",
+            "nato_stock_num": "5305-99-739-6025",
+            "part_num": "STC2407"
+        },
+        {
+            "count": 16,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 8,
+            "name": "WASHER, LOCK",
+            "nato_stock_num": "5310-99-810-6058",
+            "part_num": "STC2693"
+        },
+        {
+            "count": 8,
+            "dmc_army": "G1",
+            "included": true,
+            "key": 9,
+            "name": "SCREW, TAPPING, THREAD FORMING",
+            "nato_stock_num": "5305-99-977-3257",
+            "part_num": "AB608061L"
+        },
+        {
+            "count": 4,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 10,
+            "name": "RIVET, BLIND",
+            "nato_stock_num": "5320-99-444-0042",
+            "part_num": "STC2720"
+        },
+        {
+            "count": 4,
+            "dmc_army": "G1",
+            "included": true,
+            "key": 11,
+            "name": "WASHER, FLAT",
+            "nato_stock_num": "5310-99-122-3030",
+            "part_num": "WA103001"
+        },
+        {
+            "count": 8,
+            "dmc_army": "G1",
+            "included": true,
+            "key": 12,
+            "name": "WASHER, FLAT",
+            "nato_stock_num": "5310-99-122-3031",
+            "part_num": "WA104002"
+        },
+        {
+            "count": 8,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 13,
+            "name": "WASHER, LOCK",
+            "nato_stock_num": "5310-99-830-1429",
+            "part_num": "STC2423"
+        },
+        {
+            "count": 19,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 14,
+            "name": "CLAMP, LOOP",
+            "nato_stock_num": "5340-99-434-2482",
+            "part_num": "STC3572"
+        },
+        {
+            "count": 19,
+            "dmc_army": "G1",
+            "included": true,
+            "key": 15,
+            "name": "SCREW, TAPPING, THREAD FORMING",
+            "nato_stock_num": "5305-99-579-7986",
+            "part_num": "AB606051L"
+        },
+        {
+            "count": 2,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 16,
+            "name": "STRAP, WEBBING",
+            "nato_stock_num": "5340-99-212-1592",
+            "part_num": "IPM100020"
+        },
+        {
+            "count": 2,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 17,
+            "name": "PLATE, MOUNTING",
+            "nato_stock_num": "5340-99-705-6005",
+            "part_num": "IYH100020"
+        },
+        {
+            "count": 2,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 18,
+            "name": "MARKER, IDENTIFICATION",
+            "nato_stock_num": "7690-99-517-3529",
+            "part_num": "STC3536"
+        },
+        {
+            "count": 1,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 19,
+            "name": "MARKER, IDENTIFICATION",
+            "nato_stock_num": "7690-99-014-4771",
+            "part_num": "STC3537"
+        },
+        {
+            "annotation": "11itre",
+            "count": 1,
+            "dmc_army": "7XD",
+            "included": false,
+            "key": 20,
+            "name": "ADHESIVE",
+            "nato_stock_num": "8040-99-998-2139",
+            "part_num": "STC2426"
+        },
+        {
+            "annotation": "320m I",
+            "count": 1,
+            "dmc_army": "33H",
+            "included": false,
+            "key": 21,
+            "name": "ADHESIVE",
+            "nato_stock_num": "8040-99-731-5568",
+            "part_num": "STC2439"
+        }
+    ],
+    "table_path": "chapter_2-12/sub_chapter_2-12-34/diagram_1_1/table.png"
+}

@@ -1,0 +1,147 @@
+{
+    "annotation_name": "Jerry can holder -",
+    "diagram_path": "chapter_2-12/sub_chapter_2-12-29/Jerry can holder -_5/diagram.png",
+    "table_data": [
+        {
+            "count": 1,
+            "included": true,
+            "key": 1,
+            "name": "ASSY FRAME, JERRY CAN STOWAGE - RH",
+            "nato_stock_num": "NP",
+            "part_num": "5300-357"
+        },
+        {
+            "count": 1,
+            "included": true,
+            "key": 2,
+            "name": "ASSY, BASE",
+            "nato_stock_num": "NP",
+            "part_num": "5300-359"
+        },
+        {
+            "count": 2,
+            "included": false,
+            "key": 3,
+            "name": "SPACER",
+            "nato_stock_num": "NP",
+            "part_num": "5300-366"
+        },
+        {
+            "count": 2,
+            "included": true,
+            "key": 4,
+            "name": "STAY",
+            "nato_stock_num": "NP",
+            "part_num": "5300-363"
+        },
+        {
+            "annotation": "Anixter",
+            "count": 8,
+            "included": true,
+            "key": 5,
+            "name": "SLIDE BEARING",
+            "nato_stock_num": "NP",
+            "part_num": "150983"
+        },
+        {
+            "annotation": "Anixter",
+            "count": 4,
+            "included": true,
+            "key": 6,
+            "name": "FIBRE WASHER",
+            "nato_stock_num": "NP",
+            "part_num": "380300"
+        },
+        {
+            "count": 5,
+            "included": true,
+            "key": 7,
+            "name": "SOC BUTTON HD SCREW, M8 X 25, ZP",
+            "nato_stock_num": "NP"
+        },
+        {
+            "count": 2,
+            "included": true,
+            "key": 8,
+            "name": "SOC BUTTON HD SCREW, M8 X30, ZP",
+            "nato_stock_num": "NP"
+        },
+        {
+            "count": 26,
+            "included": true,
+            "key": 9,
+            "name": "FORM A, FLAT WASHER, M8",
+            "nato_stock_num": "NP"
+        },
+        {
+            "count": 13,
+            "included": true,
+            "key": 10,
+            "name": "NYLOC NU\"f, M8",
+            "nato_stock_num": "NP"
+        },
+        {
+            "annotation": "Plastic parts",
+            "count": 2,
+            "included": true,
+            "key": 11,
+            "name": "BLACK NUT CAP, M8",
+            "nato_stock_num": "NP",
+            "part_num": "12838"
+        },
+        {
+            "count": 1,
+            "included": true,
+            "key": 12,
+            "name": "STRAP",
+            "nato_stock_num": "NP",
+            "part_num": "5300-441"
+        },
+        {
+            "count": 1,
+            "included": true,
+            "key": 13,
+            "name": "EDGE STRIP",
+            "nato_stock_num": "NP",
+            "part_num": "5300-444"
+        },
+        {
+            "annotation": "Caterpillar",
+            "count": 2,
+            "included": true,
+            "key": 14,
+            "name": "STAPLE",
+            "nato_stock_num": "NP",
+            "part_num": "RRC3966"
+        },
+        {
+            "count": 2,
+            "included": true,
+            "key": 15,
+            "name": "POP RIVET, ALUMINIUM, 5 X 16",
+            "nato_stock_num": "NP"
+        },
+        {
+            "count": 5,
+            "included": true,
+            "key": 16,
+            "name": "HEX HEAD SCREW, MB X 25ZP",
+            "nato_stock_num": "NP"
+        },
+        {
+            "count": 1,
+            "included": true,
+            "key": 17,
+            "name": "HEX HEAD SCREW, MB X 30ZP",
+            "nato_stock_num": "NP"
+        },
+        {
+            "count": 1,
+            "included": true,
+            "key": 18,
+            "name": "SOC BUTTON HD SCREW, MB X 20, ZP",
+            "nato_stock_num": "NP"
+        }
+    ],
+    "table_path": "chapter_2-12/sub_chapter_2-12-29/Jerry can holder -_5/table.png"
+}

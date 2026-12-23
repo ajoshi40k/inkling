@@ -1,0 +1,41 @@
+{
+    "annotation_name": "Gearcase",
+    "diagram_path": "chapter_2-2/sub_chapter_2-2-2/Gearcase_1/diagram.png",
+    "table_data": [
+        {
+            "annotation": "U1030",
+            "count": 1,
+            "included": true,
+            "key": 14,
+            "name": "SPACER- 1527/1502",
+            "nato_stock_num": "NP",
+            "part_num": "TUZ100040"
+        },
+        {
+            "annotation": "U1030",
+            "count": 1,
+            "included": true,
+            "key": 15,
+            "name": "BEARING TAPER ROLLER",
+            "nato_stock_num": "NP",
+            "part_num": "STC1628"
+        },
+        {
+            "annotation": "300m I",
+            "count": 1,
+            "dmc_army": "?XDW",
+            "included": true,
+            "key": 116,
+            "name": "SEALING COMPOUND",
+            "nato_stock_num": "8030-99-720-4947",
+            "part_num": "STC4404"
+        },
+        {
+            "count": 1,
+            "included": false,
+            "key": 0,
+            "name": ""
+        }
+    ],
+    "table_path": "chapter_2-2/sub_chapter_2-2-2/Gearcase_1/table.png"
+}

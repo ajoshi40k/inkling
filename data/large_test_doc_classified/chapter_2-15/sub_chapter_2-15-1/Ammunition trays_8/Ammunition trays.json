@@ -1,0 +1,161 @@
+{
+    "annotation_name": "Ammunition trays",
+    "diagram_path": "chapter_2-15/sub_chapter_2-15-1/Ammunition trays_8/diagram.png",
+    "table_data": [
+        {
+            "annotation": "Comprising items 2-9",
+            "count": 1,
+            "dmc_army": "7XD",
+            "included": false,
+            "key": 1,
+            "name": "TRAY, REAR, AMMUNITION H83 ASSY",
+            "nato_stock_num": "2540-99-127-4904",
+            "part_num": "5300-176"
+        },
+        {
+            "count": 1,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 2,
+            "name": "TRAY, REAR, AMMUNITION H83",
+            "nato_stock_num": "2540-99-985-9200",
+            "part_num": "5300-054"
+        },
+        {
+            "count": 4,
+            "included": true,
+            "key": 3,
+            "name": "SCREW, HEX HD, M6 x 16MM LG ZP GRD 88 BS 3692",
+            "nato_stock_num": "NP"
+        },
+        {
+            "count": 8,
+            "included": true,
+            "key": 4,
+            "name": "WASHER, PLAIN M6 ZP BS 4320",
+            "nato_stock_num": "NP"
+        },
+        {
+            "count": 4,
+            "included": true,
+            "key": 5,
+            "name": "NUT, NYLOC, M6 ZP BS 4929",
+            "nato_stock_num": "NP"
+        },
+        {
+            "count": 1,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 6,
+            "name": "MAT, RUBBER",
+            "nato_stock_num": "2540-99-676-4352",
+            "part_num": "5300-077"
+        },
+        {
+            "count": 1,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 7,
+            "name": "CLAMP",
+            "nato_stock_num": "5340-99-847-0199",
+            "part_num": "5300-062"
+        },
+        {
+            "count": 2,
+            "included": true,
+            "key": 8,
+            "name": "SCREW, PAN HD, M4 x 6MM LG ZP BS 4183",
+            "nato_stock_num": "NP"
+        },
+        {
+            "count": 1,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 9,
+            "name": "STRAP, AMMUNITION, REAR H83",
+            "nato_stock_num": "5340-99-174-5542",
+            "part_num": "5300-057"
+        },
+        {
+            "annotation": "Comprising items 11-18",
+            "count": 1,
+            "dmc_army": "7XD",
+            "included": false,
+            "key": 10,
+            "name": "TRAY, REAR, AMMUNITION, H84 ASSY",
+            "nato_stock_num": "2590-99-292-8375",
+            "part_num": "5300-157"
+        },
+        {
+            "count": 1,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 11,
+            "name": "TRAY, REAR, AMMUNITION H84",
+            "nato_stock_num": "2540-99-764-8079",
+            "part_num": "5300-055"
+        },
+        {
+            "count": 4,
+            "included": true,
+            "key": 12,
+            "name": "SCREW, HEX HD, M8 x 16MM LG ZP GRD 88 BS 3692",
+            "nato_stock_num": "NP"
+        },
+        {
+            "count": 8,
+            "included": true,
+            "key": 13,
+            "name": "WASHER, PLAIN M6 ZP BS 4320",
+            "nato_stock_num": "NP"
+        },
+        {
+            "count": 4,
+            "included": true,
+            "key": 14,
+            "name": "NUT, NYLOC, M6 ZP 4929",
+            "nato_stock_num": "NP"
+        },
+        {
+            "count": 1,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 15,
+            "name": "MAT, RUBBER",
+            "nato_stock_num": "2540-99-839-9303",
+            "part_num": "5300-078"
+        },
+        {
+            "count": 1,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 16,
+            "name": "CLAMP",
+            "nato_stock_num": "5340-99-847-0199",
+            "part_num": "5300-062"
+        },
+        {
+            "count": 2,
+            "included": true,
+            "key": 17,
+            "name": "SCREW, PAN HD, M4 x 6MM LG ZP BS 4183",
+            "nato_stock_num": "NP"
+        },
+        {
+            "count": 1,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 18,
+            "name": "STRAP, AMMUNITION, REAR H84",
+            "nato_stock_num": "5340-99-476-5325",
+            "part_num": "5300-056"
+        },
+        {
+            "count": 1,
+            "included": false,
+            "key": 0,
+            "name": ""
+        }
+    ],
+    "table_path": "chapter_2-15/sub_chapter_2-15-1/Ammunition trays_8/table.png"
+}

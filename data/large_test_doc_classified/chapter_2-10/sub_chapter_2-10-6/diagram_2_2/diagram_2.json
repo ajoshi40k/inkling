@@ -1,0 +1,46 @@
+{
+    "annotation_name": "diagram_2",
+    "diagram_path": "chapter_2-10/sub_chapter_2-10-6/diagram_2_2/diagram.png",
+    "table_data": [
+        {
+            "annotation": "LH Stg 24V Models",
+            "count": 1,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 1,
+            "name": "RADIATOR, VEHICULAR COMPARTMENT HEATER",
+            "nato_stock_num": "2540-99-809-0954",
+            "part_num": "UTP1725"
+        },
+        {
+            "annotation": "RH Stg-Includes screened cable assembly & suppression box",
+            "count": 1,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 2,
+            "name": "MOTOR AND FAN ASSEMBLY",
+            "nato_stock_num": "2540-99-832-3425",
+            "part_num": "UTP2225"
+        },
+        {
+            "annotation": "RH Stg-Standard vehicles only -harness supplied with motor assembly for waterproof vehicles",
+            "count": 11,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 3,
+            "name": "WIRING HARNESS, BRANCHED",
+            "nato_stock_num": "6150-99-490-7831",
+            "part_num": "UTP1906"
+        },
+        {
+            "count": 4,
+            "dmc_army": "G1",
+            "included": true,
+            "key": 4,
+            "name": "RIVET, BLIND",
+            "nato_stock_num": "5320-99-138-2857",
+            "part_num": "RA608123L"
+        }
+    ],
+    "table_path": "chapter_2-10/sub_chapter_2-10-6/diagram_2_2/table.png"
+}

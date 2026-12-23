@@ -1,0 +1,43 @@
+{
+    "annotation_name": "JADTEU lifting and lashing rings",
+    "diagram_path": "chapter_2-16/sub_chapter_2-16-2/JADTEU lifting and lashing rings_1/diagram.png",
+    "table_data": [
+        {
+            "count": -4,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 1,
+            "name": "SHACKLE",
+            "nato_stock_num": "4030-99-780-8675",
+            "part_num": "RRC3237"
+        },
+        {
+            "count": 4,
+            "dmc_army": "G1",
+            "included": false,
+            "key": 2,
+            "name": "BOLT, MACHINE",
+            "nato_stock_num": "5306-99-122-4918",
+            "part_num": "BH110286"
+        },
+        {
+            "count": 24,
+            "dmc_army": "G1",
+            "included": true,
+            "key": 13,
+            "name": "WASHER, FLAT",
+            "nato_stock_num": "5310-99-122-6476",
+            "part_num": "WA110061L"
+        },
+        {
+            "count": 4,
+            "dmc_army": "G1",
+            "included": false,
+            "key": 4,
+            "name": "NUT, SELF-LOCKING, HEXAGON",
+            "nato_stock_num": "5310-99-122-5497",
+            "part_num": "NY110047L"
+        }
+    ],
+    "table_path": "chapter_2-16/sub_chapter_2-16-2/JADTEU lifting and lashing rings_1/table.png"
+}

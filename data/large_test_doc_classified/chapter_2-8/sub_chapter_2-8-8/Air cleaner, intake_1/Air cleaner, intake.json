@@ -1,0 +1,129 @@
+{
+    "annotation_name": "Air cleaner, intake",
+    "diagram_path": "chapter_2-8/sub_chapter_2-8-8/Air cleaner, intake_1/diagram.png",
+    "table_data": [
+        {
+            "count": 1,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 1,
+            "name": "AIR CLEANER, INTAKE",
+            "nato_stock_num": "2940-99-850-3965",
+            "part_num": "ESR2102"
+        },
+        {
+            "count": 1,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 2,
+            "name": "FILTER ELEMENT, INTAKE AIR CLEANER",
+            "nato_stock_num": "2940-99-894-8658",
+            "part_num": "ESR2747"
+        },
+        {
+            "count": 2,
+            "dmc_army": "6MT12",
+            "included": true,
+            "key": 3,
+            "name": "WING NUT ASSEMBLY",
+            "nato_stock_num": "2815-99-836-6653",
+            "part_num": "NRC9239"
+        },
+        {
+            "count": 1,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 4,
+            "name": "VALVE, DUMP, CLEANER",
+            "nato_stock_num": "2940-99-729-2975",
+            "part_num": "NRC8955"
+        },
+        {
+            "count": 1,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 5,
+            "name": "HOSE, INTAKE, RIGHT HAND",
+            "nato_stock_num": "4720-99-873-2310",
+            "part_num": "ESR2430"
+        },
+        {
+            "count": 1,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 6,
+            "name": "HOSE ASSEMBLY, AIR DUCT",
+            "nato_stock_num": "4720-99-877-7939",
+            "part_num": "ESR2431"
+        },
+        {
+            "annotation": "Non EGR-engine prefix 15L",
+            "count": 1,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 7,
+            "name": "HOSE ASSEMBLY",
+            "nato_stock_num": "4730-99-348-9821",
+            "part_num": "ESR2731"
+        },
+        {
+            "annotation": "16-25mm 50-70mm",
+            "count": 1,
+            "dmc_army": "6MT1",
+            "included": true,
+            "key": 8,
+            "name": "CLAMP, HOSE",
+            "nato_stock_num": "4730-99-533-2960",
+            "part_num": "CN100258L"
+        },
+        {
+            "annotation": "50-70mm",
+            "count": 3,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 9,
+            "name": "CLAMP, HOSE",
+            "nato_stock_num": "4730-99-350-5693",
+            "part_num": "PYC102350"
+        },
+        {
+            "annotation": "60-80mm",
+            "count": 1,
+            "dmc_army": "7XDW",
+            "included": true,
+            "key": 10,
+            "name": "CLAMP, HOSE",
+            "nato_stock_num": "4730-99-292-8332",
+            "part_num": "CN100709"
+        },
+        {
+            "annotation": "70-90mm",
+            "count": 2,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 11,
+            "name": "CLAMP, HOSE",
+            "nato_stock_num": "4730-99-464-7026",
+            "part_num": "CN100909"
+        },
+        {
+            "count": 2,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 12,
+            "name": "STRAP, LINE SUPPORTING",
+            "nato_stock_num": "5340-99-599-0136",
+            "part_num": "ESR3301"
+        },
+        {
+            "count": 1,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 13,
+            "name": "BRACKET, MOUNTING",
+            "nato_stock_num": "5340-99-981-9226",
+            "part_num": "ESR3483"
+        }
+    ],
+    "table_path": "chapter_2-8/sub_chapter_2-8-8/Air cleaner, intake_1/table.png"
+}

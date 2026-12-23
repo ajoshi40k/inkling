@@ -1,0 +1,52 @@
+{
+    "annotation_name": "Axle case, front",
+    "diagram_path": "chapter_2-4/sub_chapter_2-4-3/Axle case, front_2/diagram.png",
+    "table_data": [
+        {
+            "annotation": "U1030",
+            "count": 1,
+            "included": true,
+            "key": 1,
+            "name": "AXLE CASE FRONT",
+            "nato_stock_num": "NP",
+            "part_num": "FTC4658"
+        },
+        {
+            "count": 10,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 2,
+            "name": "STUD, AXLE CASE",
+            "nato_stock_num": "2530-99-810-2125",
+            "part_num": "561196"
+        },
+        {
+            "count": 2,
+            "dmc_army": "6MT10",
+            "included": true,
+            "key": 3,
+            "name": "PLUG, PIPE",
+            "nato_stock_num": "4730-99-823-7480",
+            "part_num": "608246"
+        },
+        {
+            "count": 4,
+            "dmc_army": "7FW",
+            "included": true,
+            "key": 4,
+            "name": "SCREW, MACHINE",
+            "nato_stock_num": "5305-99-842-0480",
+            "part_num": "FS110251L"
+        },
+        {
+            "count": 2,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 5,
+            "name": "BRACKET, AXLE GUARD",
+            "nato_stock_num": "3020-99-887-3956",
+            "part_num": "ANR5483"
+        }
+    ],
+    "table_path": "chapter_2-4/sub_chapter_2-4-3/Axle case, front_2/table.png"
+}

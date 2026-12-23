@@ -1,0 +1,108 @@
+{
+    "annotation_name": "Sill panels",
+    "diagram_path": "chapter_2-12/sub_chapter_2-12-10/Sill panels_1/diagram.png",
+    "table_data": [
+        {
+            "count": 8,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 21,
+            "name": "PLAIN WASHER",
+            "nato_stock_num": "5310-99-754-3600",
+            "part_num": "MRC5525"
+        },
+        {
+            "count": 4,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 22,
+            "name": "NUT, SELF-LOCKING, HEXAGON",
+            "nato_stock_num": "5310-99-499-8033",
+            "part_num": "FY106046"
+        },
+        {
+            "count": 2,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 23,
+            "name": "BRACKET, SILL",
+            "nato_stock_num": "2510-99-825-1042",
+            "part_num": "347436"
+        },
+        {
+            "count": 4,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 24,
+            "name": "BOLT, MACHINE",
+            "nato_stock_num": "5306-99-702-1830",
+            "part_num": "FS108207L"
+        },
+        {
+            "count": 8,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 25,
+            "name": "WASHER, FLAT",
+            "nato_stock_num": "5310-99-856-44~4",
+            "part_num": "WA108056"
+        },
+        {
+            "count": 4,
+            "dmc_army": "G1",
+            "included": true,
+            "key": 26,
+            "name": "NUT, SELF-LOCKING, HEXAGON",
+            "nato_stock_num": "5310-99-122-5496",
+            "part_num": "NY108041L"
+        },
+        {
+            "annotation": "Front",
+            "count": 2,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 27,
+            "name": "STAY",
+            "nato_stock_num": "2510-99-788-8106",
+            "part_num": "ASU710130"
+        },
+        {
+            "count": 4,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 28,
+            "name": "SCREW, MACHINE",
+            "nato_stock_num": "5305-99-796-7536",
+            "part_num": "RYG500650"
+        },
+        {
+            "count": 8,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 29,
+            "name": "PLAIN WASHER",
+            "nato_stock_num": "5310-99-754-3600",
+            "part_num": "MRC5525"
+        },
+        {
+            "count": 4,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 30,
+            "name": "NUT, SELF-LOCKING, HEXAGON",
+            "nato_stock_num": "5310-99-499-8033",
+            "part_num": "FY106046"
+        },
+        {
+            "annotation": "Sill panel, 10mm x 10mm",
+            "count": 2,
+            "dmc_army": "7XD",
+            "included": false,
+            "key": 31,
+            "name": "SEAL, NONMETALLIC STRIP",
+            "nato_stock_num": "5330-99-707-2537",
+            "part_num": "ALR6368"
+        }
+    ],
+    "table_path": "chapter_2-12/sub_chapter_2-12-10/Sill panels_1/table.png"
+}

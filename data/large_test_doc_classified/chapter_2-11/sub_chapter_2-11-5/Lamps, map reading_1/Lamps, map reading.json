@@ -1,0 +1,62 @@
+{
+    "annotation_name": "Lamps, map reading",
+    "diagram_path": "chapter_2-11/sub_chapter_2-11-5/Lamps, map reading_1/diagram.png",
+    "table_data": [
+        {
+            "annotation": "Non waterproof",
+            "count": 1,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 1,
+            "name": "LIGHT, PANEL",
+            "nato_stock_num": "6210-99-131-1544",
+            "part_num": "AMR4910"
+        },
+        {
+            "count": 1,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 2,
+            "name": "COVER, VEHICULAR LIGHT",
+            "nato_stock_num": "6220-99-262-0209",
+            "part_num": "STC4418"
+        },
+        {
+            "count": 1,
+            "dmc_army": "X5",
+            "included": true,
+            "key": 3,
+            "name": "LAMP, FILAMENT",
+            "nato_stock_num": "6240-99-995-2120",
+            "part_num": "AMR1772"
+        },
+        {
+            "count": 4,
+            "dmc_army": "G1",
+            "included": true,
+            "key": 4,
+            "name": "SCREW, MACHINE",
+            "nato_stock_num": "5305-99-135-0424",
+            "part_num": "SE104161L"
+        },
+        {
+            "count": 4,
+            "dmc_army": "G1",
+            "included": true,
+            "key": 5,
+            "name": "WASHER, FLAT",
+            "nato_stock_num": "5310-99-122-3031",
+            "part_num": "WA104002"
+        },
+        {
+            "count": 4,
+            "dmc_army": "G1",
+            "included": true,
+            "key": 6,
+            "name": "NUT, PLAIN, HEXAGON",
+            "nato_stock_num": "5310-99-122-6456",
+            "part_num": "NH104041L"
+        }
+    ],
+    "table_path": "chapter_2-11/sub_chapter_2-11-5/Lamps, map reading_1/table.png"
+}

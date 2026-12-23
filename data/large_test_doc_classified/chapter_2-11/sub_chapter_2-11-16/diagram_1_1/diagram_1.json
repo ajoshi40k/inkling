@@ -1,0 +1,92 @@
+{
+    "annotation_name": "diagram_1",
+    "diagram_path": "chapter_2-11/sub_chapter_2-11-16/diagram_1_1/diagram.png",
+    "table_data": [
+        {
+            "annotation": "GS Non EGR -engine prefix 15L",
+            "count": 1,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 1,
+            "name": "WIRING HARNESS, BRANCHED",
+            "nato_stock_num": "6150-99-968-1982",
+            "part_num": "RRC8645"
+        },
+        {
+            "count": 1,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 2,
+            "name": "CLIP, SPRING TENSION",
+            "nato_stock_num": "5340-99-000-7162",
+            "part_num": "YYC10030L"
+        },
+        {
+            "count": 3,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 3,
+            "name": "CLIP, SPRING TENSION",
+            "nato_stock_num": "5340-99-788-7393",
+            "part_num": "AFU1090L"
+        },
+        {
+            "annotation": "25 x 100mm",
+            "count": 1,
+            "dmc_army": "46MT1",
+            "included": true,
+            "key": 4,
+            "name": "STRAP, LINE SUPPORTING",
+            "nato_stock_num": "5975-99-724-3170",
+            "part_num": "C43640"
+        },
+        {
+            "count": 1,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 5,
+            "name": "NUT, PLAIN, EXTENDED WASHER, HEXAGON",
+            "nato_stock_num": "5310-99-499-8033",
+            "part_num": "FN108046"
+        },
+        {
+            "count": 1,
+            "dmc_army": "G1",
+            "included": true,
+            "key": 6,
+            "name": "WASHER, LOCK",
+            "nato_stock_num": "5310-99-137-9231",
+            "part_num": "WL108002"
+        },
+        {
+            "count": 1,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 7,
+            "name": "CLIP, SPRING TENSION",
+            "nato_stock_num": "5340-99-771-4465",
+            "part_num": "NTC3863"
+        },
+        {
+            "annotation": "Vehicles with EGR",
+            "count": 1,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 8,
+            "name": "CLIP, SPRING TENSION",
+            "nato_stock_num": "5340-99-771-4466",
+            "part_num": "AMR5481"
+        },
+        {
+            "annotation": "Vehicles with EGR",
+            "count": 2,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 9,
+            "name": "CLAMP, LOOP",
+            "nato_stock_num": "5340-99-663-6052",
+            "part_num": "DBP8169L"
+        }
+    ],
+    "table_path": "chapter_2-11/sub_chapter_2-11-16/diagram_1_1/table.png"
+}

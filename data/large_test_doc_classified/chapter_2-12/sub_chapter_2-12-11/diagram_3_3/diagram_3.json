@@ -1,0 +1,146 @@
+{
+    "annotation_name": "diagram_3",
+    "diagram_path": "chapter_2-12/sub_chapter_2-12-11/diagram_3_3/diagram.png",
+    "table_data": [
+        {
+            "annotation": "Comprises LR016707",
+            "count": 1,
+            "dmc_army": "7XDW",
+            "included": true,
+            "key": 1,
+            "name": "PANEL, BODY, VEHICULAR",
+            "nato_stock_num": "2590-99-272-2710",
+            "part_num": "ABG710040"
+        },
+        {
+            "count": 4,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 2,
+            "name": "SCREW, CAP, HEXAGON HEAD",
+            "nato_stock_num": "5306-99-400-7301",
+            "part_num": "FS108256"
+        },
+        {
+            "count": 4,
+            "dmc_army": "G1",
+            "included": true,
+            "key": 3,
+            "name": "WASHER, LOCK",
+            "nato_stock_num": "5310-99-137-9231",
+            "part_num": "WL108002"
+        },
+        {
+            "count": 4,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 4,
+            "name": "WASHER, FLAT",
+            "nato_stock_num": "5310-99-856-4224",
+            "part_num": "WA108056"
+        },
+        {
+            "annotation": "RH",
+            "count": 1,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 5,
+            "name": "FRAME SECTION, STRUCTURAL, VEHICULAR",
+            "nato_stock_num": "2510-99-934-6690",
+            "part_num": "ALR9386"
+        },
+        {
+            "annotation": "LH",
+            "count": 1,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 6,
+            "name": "FRAME SECTION, STRUCTURAL, VEHICULAR",
+            "nato_stock_num": "2510-99-809-0402",
+            "part_num": "ALR9387"
+        },
+        {
+            "annotation": "Catch extension for desertised ambulance is not serviced, modify standard part as required",
+            "count": 1,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 7,
+            "name": "FASTENER, CYLINDER, SPRING LOADED",
+            "nato_stock_num": "5340-99-234-4399",
+            "part_num": "RRC8381"
+        },
+        {
+            "count": 1,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 8,
+            "name": " STRIKE, CATCH",
+            "nato_stock_num": "5340-99-517-3062",
+            "part_num": "FPT500010"
+        },
+        {
+            "count": 2,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 9,
+            "name": "BOLT, MACHINE",
+            "nato_stock_num": "5306-99-805-8733",
+            "part_num": "FB1_Q6075L"
+        },
+        {
+            "count": 2,
+            "dmc_army": "G1",
+            "included": true,
+            "key": 10,
+            "name": "WASHER, FLAT",
+            "nato_stock_num": "5310-99-948-0345",
+            "part_num": "WJ600041L"
+        },
+        {
+            "count": 2,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 11,
+            "name": "WASHER, FLAT",
+            "nato_stock_num": "5310-99-215-9928",
+            "part_num": "WA106042"
+        },
+        {
+            "count": 2,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 12,
+            "name": "NUT, SELF-LOCKING, HEXAGON",
+            "nato_stock_num": "5310-99-499-8033",
+            "part_num": "FY106046"
+        },
+        {
+            "count": 4,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 13,
+            "name": "SCREW, TAPPING, THREAD FORMING",
+            "nato_stock_num": "5305-99-977-2586",
+            "part_num": "AB606056"
+        },
+        {
+            "count": 4,
+            "dmc_army": "G1",
+            "included": true,
+            "key": 14,
+            "name": "WASHER, FLAT",
+            "nato_stock_num": "5310-99-624-2854",
+            "part_num": "WC105007"
+        },
+        {
+            "count": 4,
+            "dmc_army": "G1",
+            "included": true,
+            "key": 15,
+            "name": "SHIELD, EXPANSION",
+            "nato_stock_num": "5310-99-137-6356",
+            "part_num": "RTC3745"
+        }
+    ],
+    "table_path": "chapter_2-12/sub_chapter_2-12-11/diagram_3_3/table.png"
+}

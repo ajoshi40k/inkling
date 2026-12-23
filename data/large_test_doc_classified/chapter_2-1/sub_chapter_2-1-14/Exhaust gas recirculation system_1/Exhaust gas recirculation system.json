@@ -1,0 +1,143 @@
+{
+    "annotation_name": "Exhaust gas recirculation system",
+    "diagram_path": "chapter_2-1/sub_chapter_2-1-14/Exhaust gas recirculation system_1/diagram.png",
+    "table_data": [
+        {
+            "annotation": "Engine prefix 25L",
+            "count": 1,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 1,
+            "name": "VALVE, SOLENOID",
+            "nato_stock_num": "4810-12-344-2802",
+            "part_num": "WAV100330"
+        },
+        {
+            "count": 1,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 2,
+            "name": "GASKET",
+            "nato_stock_num": "5330-99-957-4779",
+            "part_num": "WAL500010L"
+        },
+        {
+            "count": 2,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 3,
+            "name": "SCREW, CAP, SOCKET HEAD",
+            "nato_stock_num": "5305-99-362-7239",
+            "part_num": "SS108251"
+        },
+        {
+            "count": 2,
+            "dmc_army": "G1",
+            "included": true,
+            "key": 4,
+            "name": "WASHER, LOCK",
+            "nato_stock_num": "5310-99-941-6655",
+            "part_num": "WM600051L"
+        },
+        {
+            "count": 1,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 5,
+            "name": "GASKET",
+            "nato_stock_num": "5330-99-113-3927",
+            "part_num": "ERR3319-"
+        },
+        {
+            "count": 2,
+            "dmc_army": "G1",
+            "included": true,
+            "key": 6,
+            "name": "SCREW, CAP, HEXAGON HEAD",
+            "nato_stock_num": "5305-99-122-5366",
+            "part_num": "FS108207L"
+        },
+        {
+            "count": 1,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 7,
+            "name": "VALVE, AIR, EMISSION CONTROL",
+            "nato_stock_num": "2990-99-810-5755",
+            "part_num": "ERR3314"
+        },
+        {
+            "count": 2,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 8,
+            "name": "MOUNT, RESILIENT",
+            "nato_stock_num": "5340-99-372-4325",
+            "part_num": "ERR2337"
+        },
+        {
+            "count": 2,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 9,
+            "name": "NUT, SELF-LOCKING, HEXAGON",
+            "nato_stock_num": "5310-99-499-8033",
+            "part_num": "FY106046"
+        },
+        {
+            "count": 2,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 10,
+            "name": "WASHER, FLAT",
+            "nato_stock_num": "5310-99-215-9928",
+            "part_num": "WA106042"
+        },
+        {
+            "count": 2,
+            "dmc_army": "G1",
+            "included": true,
+            "key": 11,
+            "name": "NUT, PLAIN, BLIND RIVET",
+            "nato_stock_num": "5310-99-138-4838",
+            "part_num": "NN106022L"
+        },
+        {
+            "count": 1,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 12,
+            "name": "TUBING ASSEMBLY, NONMETALLIC",
+            "nato_stock_num": "4720-99-327-4125",
+            "part_num": "ESR3107"
+        },
+        {
+            "count": 1,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 13,
+            "name": "TUBING, NONMETALLIC",
+            "nato_stock_num": "4720-99-549-1979",
+            "part_num": "ESR3308"
+        },
+        {
+            "count": 1,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 14,
+            "name": "TUBING ASSEMBLY, NONMETALLIC",
+            "nato_stock_num": "4720-99-301-8367",
+            "part_num": "ESR3105"
+        },
+        {
+            "count": 1,
+            "dmc_army": "6MT4",
+            "included": true,
+            "key": 15,
+            "name": "CLAMP, LOOP",
+            "nato_stock_num": "5340-99-805-0923",
+            "part_num": "50639"
+        }
+    ],
+    "table_path": "chapter_2-1/sub_chapter_2-1-14/Exhaust gas recirculation system_1/table.png"
+}

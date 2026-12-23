@@ -1,0 +1,120 @@
+{
+    "annotation_name": "Seat bases, covers and fittings",
+    "diagram_path": "chapter_2-12/sub_chapter_2-12-9/Seat bases, covers and fittings_3/diagram.png",
+    "table_data": [
+        {
+            "annotation": "NLA replaced by item 11 or 12",
+            "count": 1,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 1,
+            "name": "COVER, VEHICULAR COMPONENTS",
+            "nato_stock_num": "2590-99-663-4892",
+            "part_num": "ALR5111"
+        },
+        {
+            "annotation": "Battery access",
+            "count": 1,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 2,
+            "name": "COVER, BATTERY",
+            "nato_stock_num": "6160-99-084-4828",
+            "part_num": "ALR5110"
+        },
+        {
+            "annotation": "90",
+            "count": 1,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 3,
+            "name": "COVER, VEHICULAR COMPONENTS",
+            "nato_stock_num": "2590-99-883-8764",
+            "part_num": "ALR5114"
+        },
+        {
+            "count": 4,
+            "dmc_army": "G1",
+            "included": true,
+            "key": 4,
+            "name": "SCREW, TAPPING, THREAD FORMING",
+            "nato_stock_num": "5305-99-788-7262",
+            "part_num": "AB610055L"
+        },
+        {
+            "count": 4,
+            "dmc_army": "G1",
+            "included": true,
+            "key": 5,
+            "name": "WASHER, FLAT",
+            "nato_stock_num": "5310-99-139-0070",
+            "part_num": "WC106041L"
+        },
+        {
+            "count": 4,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 6,
+            "name": "NUT",
+            "nato_stock_num": "5310-99-256-3657",
+            "part_num": "53K3039L"
+        },
+        {
+            "count": 2,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 7,
+            "name": "BRACKET, ANGLE",
+            "nato_stock_num": "5340-99-499-7535",
+            "part_num": "MXC6338"
+        },
+        {
+            "count": 2,
+            "dmc_army": "6MT13",
+            "included": true,
+            "key": 8,
+            "name": "CATCH, CLAMPING",
+            "nato_stock_num": "5340-99-721-4458",
+            "part_num": "MRC8388"
+        },
+        {
+            "count": 2,
+            "dmc_army": "G1",
+            "included": true,
+            "key": 9,
+            "name": "RIVET, BLIND",
+            "nato_stock_num": "5320-99-631-0777",
+            "part_num": "RU608313L"
+        },
+        {
+            "count": 6,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 10,
+            "name": "GROMMET BLANK, NONMETALLIC",
+            "nato_stock_num": "5325-99-815-8506",
+            "part_num": "338017"
+        },
+        {
+            "annotation": "Centre seat fitted",
+            "count": 1,
+            "dmc_army": "7XD",
+            "included": false,
+            "key": 11,
+            "name": "COVER, VEHICULAR COMPONENTS",
+            "nato_stock_num": "2590-99-663-4892",
+            "part_num": "AJH710050"
+        },
+        {
+            "annotation": "Centre cubby box fitted",
+            "count": 1,
+            "dmc_army": "7XD",
+            "included": false,
+            "key": 12,
+            "name": "COVER, VEHICULAR COMPONENTS",
+            "nato_stock_num": "2590-99-663-4892",
+            "part_num": "AJH710060"
+        }
+    ],
+    "table_path": "chapter_2-12/sub_chapter_2-12-9/Seat bases, covers and fittings_3/table.png"
+}

@@ -1,0 +1,175 @@
+{
+    "annotation_name": "diagram_2",
+    "diagram_path": "chapter_2-12/sub_chapter_2-12-6/diagram_2_2/diagram.png",
+    "table_data": [
+        {
+            "annotation": "RH",
+            "count": 1,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 1,
+            "name": "LID ASSEMBLY, VENTILATOR, DASH",
+            "nato_stock_num": "2540-99-326-5988",
+            "part_num": "ASR1154"
+        },
+        {
+            "annotation": "Up to VA138479",
+            "count": 4,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 2,
+            "name": "RIVET, SPLIT",
+            "nato_stock_num": "5320-99-845-0181",
+            "part_num": "334121"
+        },
+        {
+            "annotation": "From WA138480",
+            "count": 4,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 3,
+            "name": "PIN ..",
+            "nato_stock_num": "5315-99-129-8518",
+            "part_num": "Al0710010"
+        },
+        {
+            "annotation": "From WA138480",
+            "count": 4,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 4,
+            "name": "NUT, PLAIN, CAP",
+            "nato_stock_num": "5310-99-239-2037",
+            "part_num": "AYH100810"
+        },
+        {
+            "count": 2,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 5,
+            "name": "SEAL, NONMETALLIC STRIP",
+            "nato_stock_num": "5330-99-063-0249",
+            "part_num": "JAE000030"
+        },
+        {
+            "count": 2,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 6,
+            "name": "CONTROL MECHANISM, VENTILATOR",
+            "nato_stock_num": "2510-99-824-3041",
+            "part_num": "346576"
+        },
+        {
+            "count": 4,
+            "dmc_army": "G1",
+            "included": true,
+            "key": 7,
+            "name": "SCREW, CAP, HEXAGON HEAD",
+            "nato_stock_num": "5305-99-122-8664",
+            "part_num": "SH105121L"
+        },
+        {
+            "count": 4,
+            "dmc_army": "G1",
+            "included": true,
+            "key": 8,
+            "name": "WASHER, FLAT",
+            "nato_stock_num": "5310-99-139-0309",
+            "part_num": "WC105001L"
+        },
+        {
+            "count": 4,
+            "dmc_army": "G1",
+            "included": true,
+            "key": 9,
+            "name": "WASHER, LOCK",
+            "nato_stock_num": "5310-99-977-1102",
+            "part_num": "WL105001L"
+        },
+        {
+            "count": 4,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 10,
+            "name": "NUT, PLAIN, BLIND RIVET",
+            "nato_stock_num": "5310-99-702-1808",
+            "part_num": "ASR1185"
+        },
+        {
+            "count": 4,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 11,
+            "name": "SCREW, TAPPING, THREAD FORMING",
+            "nato_stock_num": "5305-99-908-6267",
+            "part_num": "VYP500060"
+        },
+        {
+            "count": 4,
+            "dmc_army": "G1",
+            "included": true,
+            "key": 12,
+            "name": "SHIELD, EXPANSION",
+            "nato_stock_num": "5310-99-137-6356",
+            "part_num": "RTC3745"
+        },
+        {
+            "annotation": "RH Stg",
+            "count": 1,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 13,
+            "name": "PANEL, BODY, VEHICULAR",
+            "nato_stock_num": "2510-99-732-4041",
+            "part_num": "RRC6999"
+        },
+        {
+            "count": 6,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 14,
+            "name": "SCREW",
+            "nato_stock_num": "5305-99-809-0434",
+            "part_num": "AB608031L"
+        },
+        {
+            "count": 6,
+            "dmc_army": "G1",
+            "included": true,
+            "key": 15,
+            "name": "WASHER, FLAT",
+            "nato_stock_num": "5310-99-122-3032",
+            "part_num": "WA105001L"
+        },
+        {
+            "annotation": "Up to TA995877",
+            "count": 5,
+            "dmc_army": "G1",
+            "included": true,
+            "key": 16,
+            "name": "SCREW, TAPPING, THREAD FORMING",
+            "nato_stock_num": "5305-99-788-7848",
+            "part_num": "AB608051L"
+        },
+        {
+            "count": 5,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 17,
+            "name": "WASHER, FLAT",
+            "nato_stock_num": "5310-99-728-6152",
+            "part_num": "AFU1257"
+        },
+        {
+            "count": 5,
+            "dmc_army": "G1",
+            "included": true,
+            "key": 18,
+            "name": "SHIELD, EXPANSION",
+            "nato_stock_num": "5310-99-137-6356-",
+            "part_num": "RTC3745"
+        }
+    ],
+    "table_path": "chapter_2-12/sub_chapter_2-12-6/diagram_2_2/table.png"
+}

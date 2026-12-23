@@ -1,0 +1,25 @@
+{
+    "annotation_name": "Air conditioning - Desertised ambulance",
+    "diagram_path": "chapter_2-10/sub_chapter_2-10-13/Air conditioning - Desertised ambulance_1/diagram.png",
+    "table_data": [
+        {
+            "annotation": "Supplied with mounting brackets but without fans U1030",
+            "count": 1,
+            "included": true,
+            "key": 1,
+            "name": "CONDENSER ASSEMBLY",
+            "nato_stock_num": "NP",
+            "part_num": "JRB101040"
+        },
+        {
+            "annotation": "U1030",
+            "count": 1,
+            "included": true,
+            "key": 2,
+            "name": "FAN ASSEMBLY, AIR CONDITIONING CONDENSER",
+            "nato_stock_num": "NP",
+            "part_num": "JRP100070"
+        }
+    ],
+    "table_path": "chapter_2-10/sub_chapter_2-10-13/Air conditioning - Desertised ambulance_1/table.png"
+}

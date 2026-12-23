@@ -1,0 +1,125 @@
+{
+    "annotation_name": "Air intake a d",
+    "diagram_path": "chapter_2-10/sub_chapter_2-10-12/Air intake a d_3/diagram.png",
+    "table_data": [
+        {
+            "count": 1,
+            "dmc_army": "7XDW",
+            "included": true,
+            "key": 1,
+            "name": "PIPE, INTAKE",
+            "nato_stock_num": "2990-99-573-6369",
+            "part_num": "STC7437"
+        },
+        {
+            "count": 1,
+            "dmc_army": "7XDW",
+            "included": true,
+            "key": 2,
+            "name": "CAP END",
+            "nato_stock_num": "2540-99-113-3872",
+            "part_num": "STC4337"
+        },
+        {
+            "count": 1,
+            "dmc_army": "7XDW",
+            "included": true,
+            "key": 3,
+            "name": "CLAMP, LOOP",
+            "nato_stock_num": "5340-99-573-6386",
+            "part_num": "IYC100030"
+        },
+        {
+            "count": 1,
+            "dmc_army": "7XDW",
+            "included": true,
+            "key": 4,
+            "name": "CLAMP, LOOP",
+            "nato_stock_num": "5340-99-623-6955",
+            "part_num": "IYC100090"
+        },
+        {
+            "count": 1,
+            "dmc_army": "7XDW",
+            "included": true,
+            "key": 5,
+            "name": "SLEEVE",
+            "nato_stock_num": "2990-99-573-6381",
+            "part_num": "IRQ100000"
+        },
+        {
+            "count": 1,
+            "dmc_army": "7XDW",
+            "included": true,
+            "key": 6,
+            "name": "PIPE, EXHAUST",
+            "nato_stock_num": "2990-99-573-6368",
+            "part_num": "IRG100050"
+        },
+        {
+            "count": 2,
+            "dmc_army": "7XDW",
+            "included": true,
+            "key": 7,
+            "name": "CLAMP, LOOP",
+            "nato_stock_num": "5340-99-573-6386",
+            "part_num": "IYC100030"
+        },
+        {
+            "annotation": "1m length",
+            "count": 1,
+            "dmc_army": "7XDW",
+            "included": true,
+            "key": 8,
+            "name": "HOSE, METALLIC",
+            "nato_stock_num": "4720-99-573-6550",
+            "part_num": "STC7435"
+        },
+        {
+            "count": 1,
+            "dmc_army": "7XDW",
+            "included": true,
+            "key": 9,
+            "name": "MUFFLER, EXHAUST",
+            "nato_stock_num": "2990-99-573-6551",
+            "part_num": "STC7434"
+        },
+        {
+            "count": 1,
+            "dmc_army": "G1",
+            "included": true,
+            "key": 10,
+            "name": "BOLT, MACHINE",
+            "nato_stock_num": "5306-99-122-2783",
+            "part_num": "BH110201L"
+        },
+        {
+            "count": 2,
+            "dmc_army": "G1",
+            "included": true,
+            "key": 11,
+            "name": "WASHER, FLAT",
+            "nato_stock_num": "5310-99-122-6476",
+            "part_num": "WA110001L"
+        },
+        {
+            "count": 1,
+            "dmc_army": "7XDW",
+            "included": true,
+            "key": 12,
+            "name": "NUT, SELF-LOCKING, EXTENDED WASHER, HEXAGON",
+            "nato_stock_num": "5310-99-125-4621",
+            "part_num": "FY110046"
+        },
+        {
+            "count": 2,
+            "dmc_army": "7XDW",
+            "included": true,
+            "key": 13,
+            "name": "CLAMP, LOOP",
+            "nato_stock_num": "5340-99-573-6552",
+            "part_num": "STC7436"
+        }
+    ],
+    "table_path": "chapter_2-10/sub_chapter_2-10-12/Air intake a d_3/table.png"
+}

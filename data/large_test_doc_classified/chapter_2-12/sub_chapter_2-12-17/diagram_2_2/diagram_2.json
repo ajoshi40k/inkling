@@ -1,0 +1,62 @@
+{
+    "annotation_name": "diagram_2",
+    "diagram_path": "chapter_2-12/sub_chapter_2-12-17/diagram_2_2/diagram.png",
+    "table_data": [
+        {
+            "annotation": "RH",
+            "count": 1,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 1,
+            "name": "BRACKET, ANGLE",
+            "nato_stock_num": "5340-99-028-4949",
+            "part_num": "ASR1452"
+        },
+        {
+            "count": 2,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 2,
+            "name": "BRACKET, ANGLE",
+            "nato_stock_num": "5340-99-938-2323",
+            "part_num": "ASR1451"
+        },
+        {
+            "count": 2,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 3,
+            "name": "STUD PLATE",
+            "nato_stock_num": "5307-99-052-0293",
+            "part_num": "MUC1049"
+        },
+        {
+            "count": 12,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 4,
+            "name": "WASHER, FLAT",
+            "nato_stock_num": "5310-99-215-9928",
+            "part_num": "WA106042"
+        },
+        {
+            "count": 8,
+            "dmc_army": "G1",
+            "included": true,
+            "key": 5,
+            "name": "SCREW, CAP, HEXAGON HEAD",
+            "nato_stock_num": "5305-99-122-5360",
+            "part_num": "FS106167L"
+        },
+        {
+            "count": 4,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 6,
+            "name": "NUT, SELF-LOCKING, HEXAGON",
+            "nato_stock_num": "5310-99-499-8033",
+            "part_num": "FY106046"
+        }
+    ],
+    "table_path": "chapter_2-12/sub_chapter_2-12-17/diagram_2_2/table.png"
+}

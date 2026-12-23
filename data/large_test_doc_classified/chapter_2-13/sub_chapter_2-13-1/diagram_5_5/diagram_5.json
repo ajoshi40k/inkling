@@ -1,0 +1,192 @@
+{
+    "annotation_name": "diagram_5",
+    "diagram_path": "chapter_2-13/sub_chapter_2-13-1/diagram_5_5/diagram.png",
+    "table_data": [
+        {
+            "annotation": "RH Stg",
+            "count": 1,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 1,
+            "name": "PADDED ASSEMBLY, HEATER DUCT",
+            "nato_stock_num": "2540-99-788-8161",
+            "part_num": "AWR5007"
+        },
+        {
+            "annotation": "RH Stg",
+            "count": 1,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 2,
+            "name": "COVER ASSEMBLY, WIPER MOTOR",
+            "nato_stock_num": "2540-99-788-8169",
+            "part_num": "MTC3523"
+        },
+        {
+            "count": 10,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 3,
+            "name": "SCREW",
+            "nato_stock_num": "5305-99-008-0837",
+            "part_num": "AB608054L"
+        },
+        {
+            "count": 10,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 4,
+            "name": "WASHER, FLAT",
+            "nato_stock_num": "5310-99-788-7397",
+            "part_num": "AFU1248"
+        },
+        {
+            "count": 10,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 5,
+            "name": "SHIELD, EXPANSION",
+            "nato_stock_num": "5340-99-788-7550",
+            "part_num": "AFU2692"
+        },
+        {
+            "count": 2,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 6,
+            "name": "SCREW, CAP, HEXAGON HEAD",
+            "nato_stock_num": "5305-99-581-6373",
+            "part_num": "SH105201L"
+        },
+        {
+            "count": 2,
+            "dmc_army": "G1",
+            "included": true,
+            "key": 7,
+            "name": "WASHER, LOCK",
+            "nato_stock_num": "5310-99-977-1102",
+            "part_num": "WL105001L"
+        },
+        {
+            "count": 2,
+            "dmc_army": "G1",
+            "included": true,
+            "key": 8,
+            "name": "WASHER, FLAT",
+            "nato_stock_num": "5310-99-139-0309",
+            "part_num": "WC105001L"
+        },
+        {
+            "count": 2,
+            "dmc_army": "G1",
+            "included": true,
+            "key": 9,
+            "name": "NUT, PLAIN, BLIND RIVET",
+            "nato_stock_num": "5310-99-629-3331",
+            "part_num": "NN105021L"
+        },
+        {
+            "annotation": "RH Stg only",
+            "count": 1,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 10,
+            "name": "PANEL, INSTRUMENT MOUNTING, VEHICULAR",
+            "nato_stock_num": "2590-99-788-8155",
+            "part_num": "MTC2640"
+        },
+        {
+            "count": 2,
+            "dmc_army": "G1",
+            "included": true,
+            "key": 11,
+            "name": "SCREW, TAPPING, THREAD FORMING",
+            "nato_stock_num": "5305-99-788-7269",
+            "part_num": "AD606041L"
+        },
+        {
+            "count": 2,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 12,
+            "name": "NUT, SHEET SPRING",
+            "nato_stock_num": "5310-99-788-7558",
+            "part_num": "AK606011L"
+        },
+        {
+            "count": 1,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 13,
+            "name": "COVER, WIPER CABLE DRIVE",
+            "nato_stock_num": "2590-99-346-9949",
+            "part_num": "MTC3705LOY"
+        },
+        {
+            "annotation": "RH Stg",
+            "count": 1,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 14,
+            "name": "TRAY, PARCEL",
+            "nato_stock_num": "2540-99-497-8855",
+            "part_num": "RRC7340"
+        },
+        {
+            "count": 5,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 15,
+            "name": "FASTENER, DRIVE",
+            "nato_stock_num": "5325-99-788-7551",
+            "part_num": "AAU7273L"
+        },
+        {
+            "annotation": "RH Stg",
+            "count": 1,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 16,
+            "name": "FINISHER",
+            "nato_stock_num": "2540-99-087-5030",
+            "part_num": "AWR5988"
+        },
+        {
+            "count": 3,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 17,
+            "name": "SCREW, TAPPING, THREAD FORMING",
+            "nato_stock_num": "5305-99-788-7267",
+            "part_num": "AC606064L"
+        },
+        {
+            "count": 3,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 18,
+            "name": "NUT, SHEET SPRING",
+            "nato_stock_num": "5310-99-788-7559",
+            "part_num": "AK606031"
+        },
+        {
+            "count": 1,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 19,
+            "name": "COVER, ACCESS",
+            "nato_stock_num": "5340-99-867-0028",
+            "part_num": "YQH101080"
+        },
+        {
+            "count": 2,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 20,
+            "name": "SCREW",
+            "nato_stock_num": "5305-99-780-2231",
+            "part_num": "MTC9968"
+        }
+    ],
+    "table_path": "chapter_2-13/sub_chapter_2-13-1/diagram_5_5/table.png"
+}

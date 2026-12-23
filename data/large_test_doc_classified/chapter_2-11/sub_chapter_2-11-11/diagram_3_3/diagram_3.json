@@ -1,0 +1,67 @@
+{
+    "annotation_name": "diagram_3",
+    "diagram_path": "chapter_2-11/sub_chapter_2-11-11/diagram_3_3/diagram.png",
+    "table_data": [
+        {
+            "annotation": "Ambulance, secondary",
+            "count": 1,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 1,
+            "name": "WIRING HARNESS, BRANCHED",
+            "nato_stock_num": "6150-99-500-6035",
+            "part_num": "AMR2919"
+        },
+        {
+            "annotation": "3A.",
+            "count": 1,
+            "dmc_army": "6MT4",
+            "included": true,
+            "key": 2,
+            "name": "FUSE, ENCLOSED LINK",
+            "nato_stock_num": "5920-99-766-9038",
+            "part_num": "RTC4481"
+        },
+        {
+            "annotation": "Heater switch",
+            "count": 1,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 3,
+            "name": "WIRING HARNESS",
+            "nato_stock_num": "6150-99-641-7786",
+            "part_num": "STC4125"
+        },
+        {
+            "annotation": "Heater rheostat",
+            "count": 1,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 4,
+            "name": "WIRING HARNESS",
+            "nato_stock_num": "6150-99-430-0115",
+            "part_num": "STC4126"
+        },
+        {
+            "annotation": "Heater power",
+            "count": 1,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 5,
+            "name": "WIRING HARNESS",
+            "nato_stock_num": "6150-99-868-3426",
+            "part_num": "STC4141"
+        },
+        {
+            "annotation": "Heater fuel pump",
+            "count": 1,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 6,
+            "name": "WIRING HARNESS",
+            "nato_stock_num": "6150-99-498-8537",
+            "part_num": "STC4140"
+        }
+    ],
+    "table_path": "chapter_2-11/sub_chapter_2-11-11/diagram_3_3/table.png"
+}

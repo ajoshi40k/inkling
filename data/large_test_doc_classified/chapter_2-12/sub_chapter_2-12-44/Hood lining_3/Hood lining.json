@@ -1,0 +1,57 @@
+{
+    "annotation_name": "Hood lining",
+    "diagram_path": "chapter_2-12/sub_chapter_2-12-44/Hood lining_3/diagram.png",
+    "table_data": [
+        {
+            "annotation": "Interior - front",
+            "count": 1,
+            "dmc_army": "7XDW",
+            "included": true,
+            "key": 1,
+            "name": "INSULATION, THERMAL, VEHICULAR",
+            "nato_stock_num": "2540-99-573-6298",
+            "part_num": "ETU100460"
+        },
+        {
+            "annotation": "90, Interior-rear",
+            "count": 1,
+            "dmc_army": "7XDW",
+            "included": true,
+            "key": 2,
+            "name": "INSULATION, THERMAL, VEHICULAR",
+            "nato_stock_num": "2540-99-573-6293",
+            "part_num": "ETU100410"
+        },
+        {
+            "annotation": "90, Side- RH",
+            "count": 1,
+            "dmc_army": "7XDW",
+            "included": true,
+            "key": 3,
+            "name": "INSULATION, THERMAL, VEHICULAR",
+            "nato_stock_num": "2540-99-573-6296",
+            "part_num": "ETU100440"
+        },
+        {
+            "annotation": "90, Side- LH",
+            "count": 1,
+            "dmc_army": "7XDW",
+            "included": true,
+            "key": 4,
+            "name": "INSULATION, THERMAL, VEHICULAR",
+            "nato_stock_num": "2540-99-573-6297",
+            "part_num": "ETU100450"
+        },
+        {
+            "annotation": "25m length",
+            "count": 1,
+            "dmc_army": "7XDW",
+            "included": true,
+            "key": 5,
+            "name": "FASTENER TAPE, HOOK AND PILE",
+            "nato_stock_num": "8315-99-815-4006",
+            "part_num": "IZM100000"
+        }
+    ],
+    "table_path": "chapter_2-12/sub_chapter_2-12-44/Hood lining_3/table.png"
+}

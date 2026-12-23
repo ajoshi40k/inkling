@@ -1,0 +1,97 @@
+{
+    "annotation_name": "Seat, rear",
+    "diagram_path": "chapter_2-14/sub_chapter_2-14-2/Seat, rear_3/diagram.png",
+    "table_data": [
+        {
+            "count": 6,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 1,
+            "name": "CUSHION, SEAT, VEHICULAR",
+            "nato_stock_num": "2540-99-593-2739",
+            "part_num": "STC3652"
+        },
+        {
+            "count": 6,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 2,
+            "name": "BACKREST",
+            "nato_stock_num": "2540-99-215-7482",
+            "part_num": "IPF100030"
+        },
+        {
+            "count": 12,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 3,
+            "name": "PLATE, MOUNTING",
+            "nato_stock_num": "5340-99-574-1308",
+            "part_num": "STC3655"
+        },
+        {
+            "count": 12,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 4,
+            "name": "HANDLE, BOW",
+            "nato_stock_num": "5340-99-194-9235",
+            "part_num": "STC3656"
+        },
+        {
+            "count": 12,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 5,
+            "name": "BATTEN,SEATBASE",
+            "nato_stock_num": "2540-99-771-4675",
+            "part_num": "STC3660"
+        },
+        {
+            "count": 1,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 6,
+            "name": "TAPE, PRESSURE SENSITIVE ADHESIVE",
+            "nato_stock_num": "7510-99-894-1263",
+            "part_num": "STC3661"
+        },
+        {
+            "count": 24,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 7,
+            "name": "SCREW, MACHINE",
+            "nato_stock_num": "5305-99-585-8266",
+            "part_num": "STC3659"
+        },
+        {
+            "count": 24,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 8,
+            "name": "SCREW, MACHINE",
+            "nato_stock_num": "5305-99-317-0011",
+            "part_num": "SE105201L"
+        },
+        {
+            "count": 24,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 9,
+            "name": "WASHER, LOCK",
+            "nato_stock_num": "5310-99-810-6058",
+            "part_num": "STC2693"
+        },
+        {
+            "count": 6,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 10,
+            "name": "CUSHION, SEAT BACK, VEHICULAR",
+            "nato_stock_num": "2540-99-605-8348",
+            "part_num": "STC2559"
+        }
+    ],
+    "table_path": "chapter_2-14/sub_chapter_2-14-2/Seat, rear_3/table.png"
+}

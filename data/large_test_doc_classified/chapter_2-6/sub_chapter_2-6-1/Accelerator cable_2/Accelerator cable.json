@@ -1,0 +1,53 @@
+{
+    "annotation_name": "Accelerator cable",
+    "diagram_path": "chapter_2-6/sub_chapter_2-6-1/Accelerator cable_2/diagram.png",
+    "table_data": [
+        {
+            "annotation": "RH Stg",
+            "count": 1,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 1,
+            "name": "ACCELERATOR CABLE",
+            "nato_stock_num": "2910-99-020-7751",
+            "part_num": "NTC9360"
+        },
+        {
+            "count": 1,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 2,
+            "name": "PIN, STRAIGHT, HEADED",
+            "nato_stock_num": "5315-99-824-6606",
+            "part_num": "562481"
+        },
+        {
+            "count": 1,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 3,
+            "name": "PIN, COTTER, SPLIT",
+            "nato_stock_num": "5315-99-722~9333",
+            "part_num": "PS603041L"
+        },
+        {
+            "count": 11,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 4,
+            "name": "PIN, STRAIGHT, HEADED",
+            "nato_stock_num": "5315-99-722-6367",
+            "part_num": "NRC5502"
+        },
+        {
+            "count": 1,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 5,
+            "name": "PIN, COTTER, SPLIT",
+            "nato_stock_num": "5315-99-346-4407",
+            "part_num": "PS102081L"
+        }
+    ],
+    "table_path": "chapter_2-6/sub_chapter_2-6-1/Accelerator cable_2/table.png"
+}

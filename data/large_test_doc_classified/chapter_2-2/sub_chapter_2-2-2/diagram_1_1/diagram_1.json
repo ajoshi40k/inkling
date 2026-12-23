@@ -1,0 +1,124 @@
+{
+    "annotation_name": "diagram_1",
+    "diagram_path": "chapter_2-2/sub_chapter_2-2-2/diagram_1_1/diagram.png",
+    "table_data": [
+        {
+            "annotation": "Suffix J, U1030",
+            "count": 1,
+            "included": true,
+            "key": 1,
+            "name": "GEARCASE",
+            "nato_stock_num": "NP",
+            "part_num": "FTC3848"
+        },
+        {
+            "annotation": "Suffix K & L, Includes TGZ500050 plug and TYBso0070 plug U1030",
+            "count": 1,
+            "included": true,
+            "key": 2,
+            "name": "GEARCASE",
+            "nato_stock_num": "NP",
+            "part_num": "TRE100461-"
+        },
+        {
+            "count": 2,
+            "dmc_army": "G1",
+            "included": true,
+            "key": 3,
+            "name": "SCREW, CAP, HEXAGON HEAD",
+            "nato_stock_num": "5305-99-122-5360",
+            "part_num": "FS106167L"
+        },
+        {
+            "count": 1,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 4,
+            "name": "PLUG, MACHINE THREAD",
+            "nato_stock_num": "5365-99-872-8013",
+            "part_num": "FTC4108"
+        },
+        {
+            "count": 2,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 5,
+            "name": "SPRING, HELICAL, COMPRESSION",
+            "nato_stock_num": "5360-99-503-3219",
+            "part_num": "FTC3382"
+        },
+        {
+            "count": 2,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 6,
+            "name": "BALL, BEARING",
+            "nato_stock_num": "3110-99-316-3788",
+            "part_num": "FTC4596"
+        },
+        {
+            "count": 2,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 7,
+            "name": "PIN, HOLLOW",
+            "nato_stock_num": "5315-99-792-0743",
+            "part_num": "UKC170L"
+        },
+        {
+            "count": 1,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 8,
+            "name": "WASHER, FLAT",
+            "nato_stock_num": "5310-99-301-6658",
+            "part_num": "FTC4112"
+        },
+        {
+            "count": 1,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 9,
+            "name": "PLUG, SCREWED, MAGNETIC",
+            "nato_stock_num": "5365-99-792-0652",
+            "part_num": "FRC6145"
+        },
+        {
+            "count": 1,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 10,
+            "name": "PLUG, PIPE",
+            "nato_stock_num": "4730-99-745-2914",
+            "part_num": "FTC4056"
+        },
+        {
+            "annotation": "U1030",
+            "count": 1,
+            "included": true,
+            "key": 11,
+            "name": "CORE PLUG",
+            "nato_stock_num": "NP",
+            "part_num": "LYQ100090"
+        },
+        {
+            "annotation": "U1030",
+            "count": 1,
+            "included": true,
+            "key": 12,
+            "name": "CORE PLUG",
+            "nato_stock_num": "NP",
+            "part_num": "FTC5119"
+        },
+        {
+            "annotation": "U1030",
+            "count": 1,
+            "included": true,
+            "key": 13,
+            "name": "SPACER-1740/1715",
+            "nato_stock_num": "NP",
+            "part_num": "FTC3739"
+        }
+    ],
+    "table_path": "chapter_2-2/sub_chapter_2-2-2/diagram_1_1/table.png"
+}

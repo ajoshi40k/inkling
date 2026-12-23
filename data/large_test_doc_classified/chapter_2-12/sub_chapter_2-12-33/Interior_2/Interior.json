@@ -1,0 +1,45 @@
+{
+    "annotation_name": "Interior",
+    "diagram_path": "chapter_2-12/sub_chapter_2-12-33/Interior_2/diagram.png",
+    "table_data": [
+        {
+            "annotation": "Water can folding s)lelf -not including water can",
+            "count": 1,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 1,
+            "name": "0 SHELF, FOLDING",
+            "nato_stock_num": "2540-99-084-5001",
+            "part_num": "STC3542"
+        },
+        {
+            "count": 1,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 2,
+            "name": "0 0 STRAP, WEBBING",
+            "nato_stock_num": "5340-99-244-8281",
+            "part_num": "STC3543"
+        },
+        {
+            "count": 2,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 3,
+            "name": "0 0 BUMPER STRIP, RUBBER",
+            "nato_stock_num": "5340-99-126-4216",
+            "part_num": "STC3544"
+        },
+        {
+            "annotation": "11tr",
+            "count": 1,
+            "dmc_army": "7XD",
+            "included": false,
+            "key": 4,
+            "name": "0 ADHESIVE",
+            "nato_stock_num": "8040-99-998-2139",
+            "part_num": "STC2426"
+        }
+    ],
+    "table_path": "chapter_2-12/sub_chapter_2-12-33/Interior_2/table.png"
+}

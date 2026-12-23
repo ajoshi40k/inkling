@@ -1,0 +1,181 @@
+{
+    "annotation_name": "Seat, vehicular",
+    "diagram_path": "chapter_2-14/sub_chapter_2-14-2/Seat, vehicular_2/diagram.png",
+    "table_data": [
+        {
+            "count": 2,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 1,
+            "name": "SEAT, VEHICULAR",
+            "nato_stock_num": "2540-99-821-2360",
+            "part_num": "RRC5513LOY"
+        },
+        {
+            "count": 2,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 2,
+            "name": "CUSHION, SEAT BACK, VEHICULAR",
+            "nato_stock_num": "2540-99-151-2919",
+            "part_num": "RRC5514LOY"
+        },
+        {
+            "count": 2,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 3,
+            "name": "CUSHION, SEAT, VEHICULAR",
+            "nato_stock_num": "2540-99-396-1264",
+            "part_num": "RRC5515LOY"
+        },
+        {
+            "count": 2,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 4,
+            "name": "STRAP, LEATHER",
+            "nato_stock_num": "5340-99-737-5060",
+            "part_num": "MRC1813"
+        },
+        {
+            "count": 2,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 5,
+            "name": "WASHER, FLAT",
+            "nato_stock_num": "5310-99-844-9660",
+            "part_num": "RTC615"
+        },
+        {
+            "count": 2,
+            "dmc_army": "G1",
+            "included": true,
+            "key": 6,
+            "name": "SCREW, MACHINE",
+            "nato_stock_num": "5305-99-135-0432",
+            "part_num": "SE105251L"
+        },
+        {
+            "annotation": "Waterproof",
+            "count": 2,
+            "dmc_army": "7XDW",
+            "included": false,
+            "key": 7,
+            "name": "SEAT, VEHICULAR",
+            "nato_stock_num": "2540-99-573-6308",
+            "part_num": "HLD103510LOY"
+        },
+        {
+            "count": 2,
+            "dmc_army": "7XDW",
+            "included": false,
+            "key": 8,
+            "name": "CUSHION, SEAT BACK, VEHICULAR",
+            "nato_stock_num": "2540-99-573-6310",
+            "part_num": "HLW100000LOY"
+        },
+        {
+            "count": 2,
+            "dmc_army": "7XDW",
+            "included": false,
+            "key": 9,
+            "name": "CUSHION, SEAT, VEHICULAR",
+            "nato_stock_num": "2540-99-876-1474",
+            "part_num": "HLF105450LOY"
+        },
+        {
+            "count": 2,
+            "dmc_army": "7XD",
+            "included": false,
+            "key": 10,
+            "name": "STRAP, LEATHER",
+            "nato_stock_num": "5340-99-737-5060",
+            "part_num": "MRC1813"
+        },
+        {
+            "count": 2,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 111,
+            "name": "WASHER, FLAT",
+            "nato_stock_num": "5310-99-844-9660",
+            "part_num": "RTC615"
+        },
+        {
+            "count": 2,
+            "dmc_army": "G1",
+            "included": false,
+            "key": 12,
+            "name": "SCREW, MACHINE",
+            "nato_stock_num": "5305-99-135-0432",
+            "part_num": "SE105251L"
+        },
+        {
+            "count": 2,
+            "dmc_army": "G1",
+            "included": true,
+            "key": 13,
+            "name": "SCREW, MACHINE",
+            "nato_stock_num": "5305-99-135-0432",
+            "part_num": "SE105251L"
+        },
+        {
+            "count": 2,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 14,
+            "name": "STUD",
+            "nato_stock_num": "2540-99-227-6055",
+            "part_num": "MXC4657"
+        },
+        {
+            "count": 2,
+            "dmc_army": "G1",
+            "included": true,
+            "key": 15,
+            "name": "WASHER, FLAT",
+            "nato_stock_num": "5310-99-139-0309",
+            "part_num": "WC105001L"
+        },
+        {
+            "count": 2,
+            "dmc_army": "G1",
+            "included": true,
+            "key": 16,
+            "name": "NUT, SELF-LOCKING, HEXAGON",
+            "nato_stock_num": "5310-99-122-5494",
+            "part_num": "NY105041L"
+        },
+        {
+            "annotation": "90",
+            "count": 2,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 17,
+            "name": "PANEL, BODY, VEHICULAR",
+            "nato_stock_num": "2540-99-573-7714",
+            "part_num": "RRC8665"
+        },
+        {
+            "annotation": "110",
+            "count": 2,
+            "dmc_army": "7XD",
+            "included": false,
+            "key": 18,
+            "name": "PANEL, BODY, VEHICULAR",
+            "nato_stock_num": "2510-99-812-4775",
+            "part_num": "RRC8664"
+        },
+        {
+            "count": 4,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 19,
+            "name": "SCREW, CAP, HEXAGON HEAD *ON BOWMAN 110 MODELS, USE 1 OFF BENCH SEAT AS ALTERNATIVE TO 2 OFF RADIO OPERA TORS SEAT",
+            "nato_stock_num": "5305-99-096-4551",
+            "part_num": "FS106167L"
+        }
+    ],
+    "table_path": "chapter_2-14/sub_chapter_2-14-2/Seat, vehicular_2/table.png"
+}

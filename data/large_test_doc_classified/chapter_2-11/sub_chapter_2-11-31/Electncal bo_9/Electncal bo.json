@@ -1,0 +1,160 @@
+{
+    "annotation_name": "Electncal bo",
+    "diagram_path": "chapter_2-11/sub_chapter_2-11-31/Electncal bo_9/diagram.png",
+    "table_data": [
+        {
+            "annotation": "45 mm long, dash to front wing top Both sides of vehicle",
+            "count": 2,
+            "dmc_army": "6MT4",
+            "included": true,
+            "key": 11,
+            "name": "LEAD, ELECTRICAL",
+            "nato_stock_num": "2590-99-820-7565"
+        },
+        {
+            "annotation": "250 mm long, wing top to TUAAM box Both sides of vehicle",
+            "count": 2,
+            "dmc_army": "7XDW",
+            "included": true,
+            "key": 12,
+            "name": "LEAD, ELECTRICAL",
+            "nato_stock_num": "6150-99-573-6349",
+            "part_num": "RRC8681"
+        },
+        {
+            "annotation": "U1030",
+            "count": 2,
+            "dmc_army": "G1A",
+            "included": true,
+            "key": 13,
+            "name": "SCREW, M5 x 16 mm",
+            "nato_stock_num": "5305-99-122-5356",
+            "part_num": "SH105161L"
+        },
+        {
+            "count": 2,
+            "dmc_army": "G1",
+            "included": true,
+            "key": 14,
+            "name": "WASHER, FLAT",
+            "nato_stock_num": "5310-99-122-3032",
+            "part_num": "WA105001L"
+        },
+        {
+            "count": 2,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 15,
+            "name": "NUT, PLAIN, BLIND RIVET",
+            "nato_stock_num": "5310-99-702-1808"
+        },
+        {
+            "annotation": "U1030",
+            "count": 2,
+            "included": true,
+            "key": 16,
+            "name": "SCREW, M6 x 20",
+            "nato_stock_num": "NP",
+            "part_num": "SH10621"
+        },
+        {
+            "annotation": "U1030",
+            "count": 2,
+            "dmc_army": "G1",
+            "included": true,
+            "key": 17,
+            "name": "NUT, M6",
+            "nato_stock_num": "5310-99-122-5295",
+            "part_num": "FY106046"
+        },
+        {
+            "count": 2,
+            "dmc_army": "G1",
+            "included": true,
+            "key": 18,
+            "name": "WASHER, FLAT",
+            "nato_stock_num": "5310-99-122-6474"
+        },
+        {
+            "count": 2,
+            "dmc_army": "G1",
+            "included": true,
+            "key": 19,
+            "name": "SCREW,CAP,H~XAGON HEAD",
+            "nato_stock_num": "5305-99-122-5368"
+        },
+        {
+            "annotation": "U1030",
+            "count": 2,
+            "included": true,
+            "key": 20,
+            "name": "WASHER, STAR M8",
+            "nato_stock_num": "NP",
+            "part_num": "WF108001L"
+        },
+        {
+            "count": 4,
+            "dmc_army": "G1",
+            "included": false,
+            "key": 21,
+            "name": "WASHER, FLAT",
+            "nato_stock_num": "5310-99-219-1814"
+        },
+        {
+            "count": 4,
+            "dmc_army": "G1",
+            "included": true,
+            "key": 22,
+            "name": "NUT, PLAIN HEXAGON",
+            "nato_stock_num": "5310-99-122-5296",
+            "part_num": "NH108041L"
+        },
+        {
+            "annotation": "12mm long",
+            "count": 1,
+            "dmc_army": "G1",
+            "included": true,
+            "key": 23,
+            "name": "SCREW,CAP,HEXAGON HEAD",
+            "nato_stock_num": "5305-99-122-5364",
+            "part_num": "SH108121L"
+        },
+        {
+            "count": 1,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 24,
+            "name": "WASHER, FLAT",
+            "nato_stock_num": "5310-99-856-4224",
+            "part_num": "WA108056"
+        },
+        {
+            "count": 1,
+            "dmc_army": "G1",
+            "included": true,
+            "key": 25,
+            "name": "NUT, PLAIN, HEXAGON",
+            "nato_stock_num": "5310-99-122-5296",
+            "part_num": "NH108041L"
+        },
+        {
+            "count": 1,
+            "dmc_army": "7XD",
+            "included": false,
+            "key": 26,
+            "name": "NUT, SELF-LOCKING, HEXAGON",
+            "nato_stock_num": "5310-99-850-3501",
+            "part_num": "NY108051L"
+        },
+        {
+            "count": 1,
+            "dmc_army": "G1",
+            "included": true,
+            "key": 27,
+            "name": "NUT, PLAIN, BLIND RIVET",
+            "nato_stock_num": "5310-99-786-8369",
+            "part_num": "NN108021"
+        }
+    ],
+    "table_path": "chapter_2-11/sub_chapter_2-11-31/Electncal bo_9/table.png"
+}

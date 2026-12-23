@@ -1,0 +1,109 @@
+{
+    "annotation_name": "Roll protection, front - Remus",
+    "diagram_path": "chapter_2-12/sub_chapter_2-12-45/Roll protection, front - Remus_4/diagram.png",
+    "table_data": [
+        {
+            "count": 1,
+            "included": true,
+            "key": 1,
+            "name": "B HOOP",
+            "nato_stock_num": "2510-99-433-4917"
+        },
+        {
+            "count": 1,
+            "included": true,
+            "key": 2,
+            "name": "FRONT LEG, RH (LABELLED FL, RH)",
+            "nato_stock_num": "2510-99-613-4846"
+        },
+        {
+            "count": 1,
+            "included": true,
+            "key": 3,
+            "name": "FRONT LEG, LH (LABELLED FL, LH)",
+            "nato_stock_num": "2510-99-813-1637"
+        },
+        {
+            "count": 1,
+            "included": true,
+            "key": 4,
+            "name": "UNDERBODY BRACKET, RH (with fitting plate)",
+            "nato_stock_num": "2590-99-842-0693"
+        },
+        {
+            "count": 1,
+            "included": true,
+            "key": 5,
+            "name": "UNDERBODY BRACKET, LH (with fitting plate)",
+            "nato_stock_num": "2590-99-350-9009"
+        },
+        {
+            "count": 11,
+            "included": true,
+            "key": 6,
+            "name": "SCREEN RAIL  FIITING KIT-COMPRISING",
+            "nato_stock_num": "2510-99-387-23512510-99-551-8050"
+        },
+        {
+            "count": 20,
+            "included": false,
+            "key": 7,
+            "name": "M10 X 30 HEX HD BOLT"
+        },
+        {
+            "count": 20,
+            "included": false,
+            "key": 0,
+            "name": "M10 NYLOC NUT"
+        },
+        {
+            "count": 40,
+            "included": false,
+            "key": 9,
+            "name": "M10WASHER"
+        },
+        {
+            "count": 2,
+            "included": false,
+            "key": 10,
+            "name": "M8 X 30 HEX HD BOLT"
+        },
+        {
+            "count": 2,
+            "included": false,
+            "key": 11,
+            "name": "M8 NYLOC NUT"
+        },
+        {
+            "count": 2,
+            "included": false,
+            "key": 12,
+            "name": "M8WASHER"
+        },
+        {
+            "count": 4,
+            "included": false,
+            "key": 13,
+            "name": "M6 X 30 HEX HD BOLT"
+        },
+        {
+            "count": 4,
+            "included": true,
+            "key": 1114,
+            "name": "M6 NYLOC NUT"
+        },
+        {
+            "count": 4,
+            "included": false,
+            "key": 15,
+            "name": "M6WASHER"
+        },
+        {
+            "count": 4,
+            "included": false,
+            "key": 16,
+            "name": "SPACERS FOR SUN VISORS"
+        }
+    ],
+    "table_path": "chapter_2-12/sub_chapter_2-12-45/Roll protection, front - Remus_4/table.png"
+}

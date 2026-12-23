@@ -1,0 +1,242 @@
+{
+    "annotation_name": "diagram_2",
+    "diagram_path": "chapter_2-8/sub_chapter_2-8-1/diagram_2_2/diagram.png",
+    "table_data": [
+        {
+            "annotation": "110 and Ambulance",
+            "count": 1,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 1,
+            "name": "TANK, FUEL, ENGINE",
+            "nato_stock_num": "2910-99-938-2327",
+            "part_num": "WFE000190"
+        },
+        {
+            "count": 1,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 2,
+            "name": "PLUG, MACHINE THREAD",
+            "nato_stock_num": "5365-99-828-7803",
+            "part_num": "NRC62"
+        },
+        {
+            "count": 1,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 3,
+            "name": "GASKET",
+            "nato_stock_num": "5330-99-850-0344",
+            "part_num": "243958"
+        },
+        {
+            "count": 11,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 4,
+            "name": "CRADLE, FUEL TANK",
+            "nato_stock_num": "2910-99-581-0565",
+            "part_num": "ESR2204"
+        },
+        {
+            "count": 1,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 5,
+            "name": "TRANSMITIER, LIQUID QUANTITY",
+            "nato_stock_num": "6680-99-075-4873",
+            "part_num": "AMR1495"
+        },
+        {
+            "count": 1,
+            "dmc_army": "6MT1",
+            "included": true,
+            "key": 6,
+            "name": "GASKET",
+            "nato_stock_num": "5330-99-625-1886",
+            "part_num": "ARA1502L"
+        },
+        {
+            "count": 1,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 7,
+            "name": "LOCKING RING",
+            "nato_stock_num": "2910-99-804-6574",
+            "part_num": "ARA1501L"
+        },
+        {
+            "count": 1,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 8,
+            "name": "ELBOW, PIPE",
+            "nato_stock_num": "4730-99-727-6577",
+            "part_num": "NTC2156"
+        },
+        {
+            "count": 1,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 9,
+            "name": "GASKET",
+            "nato_stock_num": "5330-99-832-3173",
+            "part_num": "WGQ000020"
+        },
+        {
+            "count": 5,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 10,
+            "name": "SCREW, MACHINE",
+            "nato_stock_num": "5305-99-350-5964",
+            "part_num": "SE105121L"
+        },
+        {
+            "count": 5,
+            "dmc_army": "G1",
+            "included": true,
+            "key": 11,
+            "name": "WASHER, LOCK",
+            "nato_stock_num": "5310-99-977-1102",
+            "part_num": "WL105001L"
+        },
+        {
+            "count": 1,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 12,
+            "name": "PLUG, MACHINE THREAD",
+            "nato_stock_num": "5365-99-547-8370",
+            "part_num": "NTC1612"
+        },
+        {
+            "count": 1,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 13,
+            "name": "NUT, UNION",
+            "nato_stock_num": "4730-99-793-3134",
+            "part_num": "NRC9770"
+        },
+        {
+            "count": 1,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 14,
+            "name": "SLEEVE, COMPRESSION, TUBE-HOSE FITIING",
+            "nato_stock_num": "4730-99-793-3133",
+            "part_num": "NRC9771"
+        },
+        {
+            "count": 2,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 15,
+            "name": "BOLT, PLATE ASSEMBLY",
+            "nato_stock_num": "5306-99-451-3125",
+            "part_num": "NTC2681"
+        },
+        {
+            "count": 2,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 16,
+            "name": "NUT, PLAIN, SQUARE",
+            "nato_stock_num": "5310-99-722-6820",
+            "part_num": "NTC2837"
+        },
+        {
+            "count": 2,
+            "dmc_army": "G1",
+            "included": true,
+            "key": 17,
+            "name": "NUT, SELF-LOCKING, HEXAGON",
+            "nato_stock_num": "5310-99-122-5496",
+            "part_num": "NY108041L"
+        },
+        {
+            "count": 2,
+            "dmc_army": "G1",
+            "included": true,
+            "key": 18,
+            "name": "WASHER, FLAT",
+            "nato_stock_num": "5310-99-138-7965",
+            "part_num": "WC108051L"
+        },
+        {
+            "count": 2,
+            "dmc_army": "G1",
+            "included": true,
+            "key": 19,
+            "name": "BOLT, MACHINE",
+            "nato_stock_num": "5306-99-122-2774",
+            "part_num": "BH110091L"
+        },
+        {
+            "count": 2,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 20,
+            "name": "NUT, PLAIN, EXTENDED WASHER, HEXAGON",
+            "nato_stock_num": "5310-99-761-1086",
+            "part_num": "FN110046"
+        },
+        {
+            "count": 2,
+            "dmc_army": "G1",
+            "included": true,
+            "key": 21,
+            "name": "WASHER, LOCK",
+            "nato_stock_num": "5310-99-138-9228",
+            "part_num": "WL110001L"
+        },
+        {
+            "count": 2,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 22,
+            "name": "SPACER, SLEEVE",
+            "nato_stock_num": "5365-99-721-3574",
+            "part_num": "NRC4757"
+        },
+        {
+            "count": 1,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 23,
+            "name": "LOCKING PLATE, NUTAND BOLT",
+            "nato_stock_num": "5340-99-721-3573",
+            "part_num": "NRC6097"
+        },
+        {
+            "count": 2,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 24,
+            "name": "WASHER, FLAT",
+            "nato_stock_num": "5310-99-500-6059",
+            "part_num": "WJ110007L"
+        },
+        {
+            "count": 4,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 25,
+            "name": "BUMPER, RUBBER",
+            "nato_stock_num": "5340-99-806-7464",
+            "part_num": "500447"
+        },
+        {
+            "count": 1,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 26,
+            "name": "FLANGE FINISHER",
+            "nato_stock_num": "2540-99-701-7788",
+            "part_num": "EDV500210"
+        }
+    ],
+    "table_path": "chapter_2-8/sub_chapter_2-8-1/diagram_2_2/table.png"
+}

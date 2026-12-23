@@ -1,0 +1,75 @@
+{
+    "annotation_name": "Barrel clamp assembly. 7.62",
+    "diagram_path": "chapter_2-15/sub_chapter_2-15-1/Barrel clamp assembly. 7.62_4/diagram.png",
+    "table_data": [
+        {
+            "count": 1,
+            "included": true,
+            "key": 1,
+            "name": "SUPPORT, 762 BARREL",
+            "nato_stock_num": "NP",
+            "part_num": "5300-325"
+        },
+        {
+            "count": 1,
+            "included": true,
+            "key": 2,
+            "name": "ADAPTOR, BARREL CLIP, 762",
+            "nato_stock_num": "NP",
+            "part_num": "5300-720"
+        },
+        {
+            "count": 2,
+            "included": true,
+            "key": 3,
+            "name": "HEX HEAD BOLT, M8 X 45",
+            "nato_stock_num": "NP"
+        },
+        {
+            "count": 2,
+            "included": true,
+            "key": 4,
+            "name": "HEX HEAD BOLT, M8 X 20",
+            "nato_stock_num": "NP"
+        },
+        {
+            "count": 8,
+            "included": true,
+            "key": 5,
+            "name": "WASHER, PLAIN, M8",
+            "nato_stock_num": "NP"
+        },
+        {
+            "count": 2,
+            "included": true,
+            "key": 6,
+            "name": "NUT, NYLOC M8",
+            "nato_stock_num": "NP"
+        },
+        {
+            "count": 2,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 7,
+            "name": "SPACER, SPARE WHEEL BRACKET",
+            "nato_stock_num": "5365-99-665-3740",
+            "part_num": "5300-144"
+        },
+        {
+            "count": 1,
+            "included": true,
+            "key": 8,
+            "name": "BARREL CLAMP, SINGLE, 762",
+            "nato_stock_num": "NP",
+            "part_num": "5300-746"
+        },
+        {
+            "count": 1,
+            "included": true,
+            "key": 9,
+            "name": "HEX HEAD BOLT, M8 X 16",
+            "nato_stock_num": "NP"
+        }
+    ],
+    "table_path": "chapter_2-15/sub_chapter_2-15-1/Barrel clamp assembly. 7.62_4/table.png"
+}

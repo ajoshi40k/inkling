@@ -1,0 +1,116 @@
+{
+    "annotation_name": "Hubs",
+    "diagram_path": "chapter_2-4/sub_chapter_2-4-3/Hubs_7/diagram.png",
+    "table_data": [
+        {
+            "annotation": "U1030",
+            "count": 2,
+            "included": true,
+            "key": 1,
+            "name": "AXLE STUB",
+            "nato_stock_num": "NP",
+            "part_num": "FTC3154"
+        },
+        {
+            "count": 2,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 2,
+            "name": "SEAL, PLAIN ENCASED",
+            "nato_stock_num": "5330-99-522-0987",
+            "part_num": "FTC4785"
+        },
+        {
+            "count": 4,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 3,
+            "name": "BEARING, ROLLER, TAPERED",
+            "nato_stock_num": "3110-99-212-1591",
+            "part_num": "STC4382"
+        },
+        {
+            "count": 2,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 4,
+            "name": "HUB, WHEEL, VEHICULAR",
+            "nato_stock_num": "2530-99-320-0945",
+            "part_num": "FTC942"
+        },
+        {
+            "count": 10,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 5,
+            "name": "BOLT, RIBBED NECK",
+            "nato_stock_num": "5306-99-792-4045",
+            "part_num": "RUF500010"
+        },
+        {
+            "count": 2,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 6,
+            "name": "WASHER, KEY",
+            "nato_stock_num": "5310-99-836-3546",
+            "part_num": "FTC5241"
+        },
+        {
+            "count": 2,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 7,
+            "name": "NUT, HUB",
+            "nato_stock_num": "5310-99-483-1907",
+            "part_num": "RFD100000"
+        },
+        {
+            "annotation": "White",
+            "count": 2,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 8,
+            "name": "SPACER, RING, 149mm",
+            "nato_stock_num": "5365-99-795-5475",
+            "part_num": "TOF100060"
+        },
+        {
+            "count": 2,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 9,
+            "name": "GASKET, HUB DRIVING SHAFT",
+            "nato_stock_num": "5330-99-825-2742",
+            "part_num": "571752"
+        },
+        {
+            "count": 2,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 10,
+            "name": "MEMBER, DRIVING HUB ASSEMBLY",
+            "nato_stock_num": "2530-99-314-5832",
+            "part_num": "RUC105200"
+        },
+        {
+            "count": 10,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 11,
+            "name": "BOLT, MACHINE",
+            "nato_stock_num": "5306-99-808-7428",
+            "part_num": "BX110095M"
+        },
+        {
+            "count": 1,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 12,
+            "name": "SPACER, RING, 045mm",
+            "nato_stock_num": "5365-99-797-7056",
+            "part_num": "FRC6782"
+        }
+    ],
+    "table_path": "chapter_2-4/sub_chapter_2-4-3/Hubs_7/table.png"
+}

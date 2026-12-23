@@ -1,0 +1,141 @@
+{
+    "annotation_name": "Waterproofing kit, vehicle",
+    "diagram_path": "chapter_2-16/sub_chapter_2-16-5/Waterproofing kit, vehicle_1/diagram.png",
+    "table_data": [
+        {
+            "annotation": "Licence plate -",
+            "count": 2,
+            "dmc_army": "7XDW",
+            "included": true,
+            "key": 21,
+            "name": "COVER, VEHICULAR LIGHT",
+            "nato_stock_num": "6220-99-845-0035",
+            "part_num": "XFK100310"
+        },
+        {
+            "annotation": "Drain",
+            "count": 6,
+            "dmc_army": "7XDW",
+            "included": true,
+            "key": 22,
+            "name": "PLUG, MACHINE THREAD",
+            "nato_stock_num": "5365-99-573-6333",
+            "part_num": "IPS100000"
+        },
+        {
+            "count": 6,
+            "dmc_army": "7XDW",
+            "included": true,
+            "key": 23,
+            "name": "SCREW, MACHINE",
+            "nato_stock_num": "5305-99-657-8317",
+            "part_num": "SE104201L"
+        },
+        {
+            "count": 6,
+            "dmc_army": "G1",
+            "included": true,
+            "key": 24,
+            "name": "WASHER, FLAT",
+            "nato_stock_num": "5310-99-122-3031",
+            "part_num": "WA104002"
+        },
+        {
+            "annotation": "GS/FFR",
+            "count": 3,
+            "dmc_army": "7XDW",
+            "included": true,
+            "key": 25,
+            "name": "PLUG, MACHINE THREAD",
+            "nato_stock_num": "5365-99-655-4665",
+            "part_num": "IPS100040"
+        },
+        {
+            "annotation": "Wading",
+            "count": 1,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 26,
+            "name": "PLUG, SCREWED",
+            "nato_stock_num": "5365-99-732-7008",
+            "part_num": "UYP500090"
+        },
+        {
+            "annotation": "FFR only, grounding",
+            "count": 1,
+            "dmc_army": "7XDW",
+            "included": true,
+            "key": 27,
+            "name": "LEAD, ELECTRICAL",
+            "nato_stock_num": "6150-99-573-6510",
+            "part_num": "YMS100140"
+        },
+        {
+            "count": 2,
+            "dmc_army": "H4",
+            "included": true,
+            "key": 28,
+            "name": "BAG, PLASTICS",
+            "nato_stock_num": "8105-99-135-6190",
+            "part_num": "IPT100080"
+        },
+        {
+            "count": 1,
+            "dmc_army": "H10",
+            "included": true,
+            "key": 29,
+            "name": "SPRAYER, HAND",
+            "nato_stock_num": "7930-99-244-6936",
+            "part_num": "IRE100000"
+        },
+        {
+            "annotation": "PVC, 19mm x 20m",
+            "count": 1,
+            "dmc_army": "6WPG",
+            "included": true,
+            "key": 30,
+            "name": "INSULATION TAPE, ELECTRICAL",
+            "nato_stock_num": "5970-99-664-8764",
+            "part_num": "IYN100000"
+        },
+        {
+            "annotation": "6mm",
+            "count": 1,
+            "dmc_army": "F1",
+            "included": true,
+            "key": 31,
+            "name": "BRUSH, ARTISTS",
+            "nato_stock_num": "8020-99-943-0417",
+            "part_num": "IRX100000"
+        },
+        {
+            "annotation": "25mm",
+            "count": 1,
+            "dmc_army": "F1",
+            "included": true,
+            "key": 32,
+            "name": "BRUSH, VARNISH",
+            "nato_stock_num": "8020-99-125-5009",
+            "part_num": "IRX100010"
+        },
+        {
+            "annotation": "6mm x 10m",
+            "count": 1,
+            "dmc_army": "H21",
+            "included": true,
+            "key": 33,
+            "name": "ROPE, FIBROUS",
+            "nato_stock_num": "4020-99-942-5038",
+            "part_num": "IRY100000"
+        },
+        {
+            "annotation": "GS- NSS, U1030",
+            "count": 1,
+            "included": true,
+            "key": 34,
+            "name": "HANDBOOK, WATERPROOFING",
+            "nato_stock_num": "NP"
+        }
+    ],
+    "table_path": "chapter_2-16/sub_chapter_2-16-5/Waterproofing kit, vehicle_1/table.png"
+}

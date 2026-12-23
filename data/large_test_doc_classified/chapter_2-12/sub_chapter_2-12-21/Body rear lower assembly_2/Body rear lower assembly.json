@@ -1,0 +1,111 @@
+{
+    "annotation_name": "Body rear lower assembly",
+    "diagram_path": "chapter_2-12/sub_chapter_2-12-21/Body rear lower assembly_2/diagram.png",
+    "table_data": [
+        {
+            "annotation": "(NSCM)",
+            "count": 1,
+            "dmc_army": "Army",
+            "included": false,
+            "key": 0,
+            "name": "REAR BODY, CAPPINGS AND MOUNTINGS- Contd",
+            "nato_stock_num": "number",
+            "part_num": "DwgNo"
+        },
+        {
+            "count": 1,
+            "dmc_army": "7XD",
+            "included": false,
+            "key": 21,
+            "name": "FRAME SECTION, STRUCTURAL, VEHICULAR",
+            "nato_stock_num": "2510-99-340-2004",
+            "part_num": "ALR9016"
+        },
+        {
+            "count": 1,
+            "dmc_army": "7XD",
+            "included": false,
+            "key": 22,
+            "name": "CHANNEL, STRUCTURAL",
+            "nato_stock_num": "9540-99-846-6189",
+            "part_num": "ALR9015"
+        },
+        {
+            "count": 2,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 34,
+            "name": "GASKET",
+            "nato_stock_num": "5330-99-060-4165",
+            "part_num": "MWC2129"
+        },
+        {
+            "count": 2,
+            "dmc_army": "7DP",
+            "included": true,
+            "key": 35,
+            "name": "COVER, ACCESS",
+            "nato_stock_num": "5340-99-517-3500",
+            "part_num": "MUC6519"
+        },
+        {
+            "count": 12,
+            "dmc_army": "G1",
+            "included": true,
+            "key": 36,
+            "name": "RIVET, BLIND",
+            "nato_stock_num": "5320-99-970-3518",
+            "part_num": "78248"
+        },
+        {
+            "annotation": "GS vehicles -for redundant FFR battery vent pipe hole",
+            "count": 1,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 37,
+            "name": "GROMMET BLANK, NONMETALLIC",
+            "nato_stock_num": "5325-99-710-9251",
+            "part_num": "EYB10009L"
+        },
+        {
+            "count": 1,
+            "dmc_army": "G1",
+            "included": false,
+            "key": 38,
+            "name": "GROMMET BLANK, NONMETALLIC",
+            "nato_stock_num": "5325-99-815-9851",
+            "part_num": "338023"
+        },
+        {
+            "annotation": "GS vehicles -for redundant FFR terminal box lead hole",
+            "count": 1,
+            "dmc_army": "7XD",
+            "included": false,
+            "key": 39,
+            "name": "GROMMET BLANK, NONMETALLIC",
+            "nato_stock_num": "5340-99-834-1978",
+            "part_num": "BD155888"
+        },
+        {
+            "annotation": "Clip fixing type",
+            "count": 1,
+            "dmc_army": "7XD",
+            "included": false,
+            "key": 40,
+            "name": "GROMMET BLANK, NONMETALLIC",
+            "nato_stock_num": "5325-99-679-7652",
+            "part_num": "368816"
+        },
+        {
+            "annotation": "GS waterproof vehicles-fitted to seat base extension panel",
+            "count": 1,
+            "dmc_army": "7XDW",
+            "included": false,
+            "key": 41,
+            "name": "GROMMET BLANK, NONMETALLIC",
+            "nato_stock_num": "5325-99-204-0580",
+            "part_num": "AFU2627"
+        }
+    ],
+    "table_path": "chapter_2-12/sub_chapter_2-12-21/Body rear lower assembly_2/table.png"
+}

@@ -1,0 +1,16 @@
+{
+    "annotation_name": "Box, stowage",
+    "diagram_path": "chapter_2-16/sub_chapter_2-16-4/Box, stowage_3/diagram.png",
+    "table_data": [
+        {
+            "annotation": "Jump start unit-Helicopter support U1030",
+            "count": 1,
+            "included": true,
+            "key": 1,
+            "name": "CABLE ASSEMBLY, CHARGING",
+            "nato_stock_num": "NP",
+            "part_num": "STC60682"
+        }
+    ],
+    "table_path": "chapter_2-16/sub_chapter_2-16-4/Box, stowage_3/table.png"
+}

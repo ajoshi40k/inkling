@@ -1,0 +1,72 @@
+{
+    "annotation_name": "Inter vehicle starting",
+    "diagram_path": "chapter_2-11/sub_chapter_2-11-9/Inter vehicle starting_1/diagram.png",
+    "table_data": [
+        {
+            "count": 1,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 1,
+            "name": "LEAD ASSY, ELECTRICAL",
+            "nato_stock_num": "6150-99-126-3307",
+            "part_num": "RRC8692"
+        },
+        {
+            "count": 1,
+            "dmc_army": "46MT4",
+            "included": true,
+            "key": 2,
+            "name": "COVER, ELECTRICAL PLUG-SOCKET",
+            "nato_stock_num": "5935-99-802-8442",
+            "part_num": "STC3038"
+        },
+        {
+            "annotation": "For Std (non waterproof) vehicles only",
+            "count": 1,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 3,
+            "name": "LEAD, ELECTRICAL",
+            "nato_stock_num": "6150-99-083-3764",
+            "part_num": "STC3386"
+        },
+        {
+            "annotation": "For Std (non waterproof) vehicles only",
+            "count": 1,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 4,
+            "name": "LEAD, ELECTRICAL",
+            "nato_stock_num": "6150-99-301-7265",
+            "part_num": "STC3387"
+        },
+        {
+            "count": 4,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 5,
+            "name": "SCREW, CAP, HEXAGON HEAD",
+            "nato_stock_num": "5305-99-096-4551",
+            "part_num": "FS106167L"
+        },
+        {
+            "count": 4,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 6,
+            "name": "PLAIN WASHER",
+            "nato_stock_num": "5310-99-754-3600",
+            "part_num": "MRC5525"
+        },
+        {
+            "count": 1,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 7,
+            "name": "LABEL",
+            "nato_stock_num": "2590-99-549-7618",
+            "part_num": "RRC8706"
+        }
+    ],
+    "table_path": "chapter_2-11/sub_chapter_2-11-9/Inter vehicle starting_1/table.png"
+}

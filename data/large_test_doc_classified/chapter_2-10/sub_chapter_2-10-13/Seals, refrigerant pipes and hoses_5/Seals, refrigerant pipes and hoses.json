@@ -1,0 +1,67 @@
+{
+    "annotation_name": "Seals, refrigerant pipes and hoses",
+    "diagram_path": "chapter_2-10/sub_chapter_2-10-13/Seals, refrigerant pipes and hoses_5/diagram.png",
+    "table_data": [
+        {
+            "annotation": "No6",
+            "count": 7,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 1,
+            "name": "0-RING",
+            "nato_stock_num": "5331-99-986-6395",
+            "part_num": "STC3191"
+        },
+        {
+            "annotation": "No 6 pad",
+            "count": 2,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 2,
+            "name": "0-RING",
+            "nato_stock_num": "5331-99-728-4188",
+            "part_num": "JUU100670"
+        },
+        {
+            "annotation": "No8",
+            "count": 1,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 3,
+            "name": "0-RING",
+            "nato_stock_num": "5331-99-471-1437",
+            "part_num": "STC3192"
+        },
+        {
+            "annotation": "No 8 pad",
+            "count": 1,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 4,
+            "name": "0-RING",
+            "nato_stock_num": "5331-99-332-6002",
+            "part_num": "STC4271"
+        },
+        {
+            "annotation": "No10",
+            "count": 4,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 5,
+            "name": "0-RING",
+            "nato_stock_num": "5331-99-839-0021",
+            "part_num": "STC4269"
+        },
+        {
+            "annotation": "No 10 pad",
+            "count": 2,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 6,
+            "name": "0-RING",
+            "nato_stock_num": "5331-99-703-0524",
+            "part_num": "STC4272"
+        }
+    ],
+    "table_path": "chapter_2-10/sub_chapter_2-10-13/Seals, refrigerant pipes and hoses_5/table.png"
+}

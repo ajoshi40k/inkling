@@ -1,0 +1,160 @@
+{
+    "annotation_name": "diagram_1",
+    "diagram_path": "chapter_2-3/sub_chapter_2-3-9/diagram_1_1/diagram.png",
+    "table_data": [
+        {
+            "count": 1,
+            "dmc_army": "7X0",
+            "included": true,
+            "key": 1,
+            "name": "CONNECTING LINK, GEARCHANGE",
+            "nato_stock_num": "2520-99-792-5594",
+            "part_num": "FTC3675"
+        },
+        {
+            "count": 1,
+            "dmc_army": "G1",
+            "included": true,
+            "key": 2,
+            "name": "NUT, SELF-LOCKING, HEXAGON",
+            "nato_stock_num": "5310-99-122-5496",
+            "part_num": "NY108041L"
+        },
+        {
+            "count": 1,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 3,
+            "name": "WASHER, FLAT",
+            "nato_stock_num": "5310-99-219-1814",
+            "part_num": "WA108001L"
+        },
+        {
+            "count": 1,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 4,
+            "name": "FORK END",
+            "nato_stock_num": "2520-99-739-2787",
+            "part_num": "FRC8075"
+        },
+        {
+            "count": 2,
+            "dmc_army": "6MT1",
+            "included": true,
+            "key": 5,
+            "name": "PIN, GROOVED, HEADED",
+            "nato_stock_num": "5315-99-781-9338",
+            "part_num": "FRC8767"
+        },
+        {
+            "count": 6,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 6,
+            "name": "BUSHING, NONMETALLIC",
+            "nato_stock_num": "5340-99-792-0920",
+            "part_num": "FRC4499"
+        },
+        {
+            "count": 2,
+            "dmc_army": "6MT1",
+            "included": true,
+            "key": 7,
+            "name": "CLIP, SPRING TENSION",
+            "nato_stock_num": "5340-99-209-9070",
+            "part_num": "FRC8548"
+        },
+        {
+            "count": 1,
+            "dmc_army": "6MT1",
+            "included": true,
+            "key": 8,
+            "name": "CLIP, SPR~NG TENSION",
+            "nato_stock_num": "5340-99-209-9070",
+            "part_num": "FRC8548"
+        },
+        {
+            "count": 1,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 9,
+            "name": "PIVOT PIN",
+            "nato_stock_num": "5315-99-781-9340",
+            "part_num": "FRC8202"
+        },
+        {
+            "count": 1,
+            "dmc_army": "G1",
+            "included": true,
+            "key": 10,
+            "name": "NUT, PLAIN, HEXAGON",
+            "nato_stock_num": "5310-99-122-5296",
+            "part_num": "NH108041L"
+        },
+        {
+            "count": 1,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 11,
+            "name": "STRAP, RETAINING",
+            "nato_stock_num": "5340-99-302-2282",
+            "part_num": "FRC9310"
+        },
+        {
+            "count": 1,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 12,
+            "name": "CLAMP, LOOP",
+            "nato_stock_num": "5340-99-796-7486",
+            "part_num": "622324"
+        },
+        {
+            "count": 2,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 13,
+            "name": "WASHER, FLAT",
+            "nato_stock_num": "5310-99-215-9928",
+            "part_num": "WA106042"
+        },
+        {
+            "count": 1,
+            "dmc_army": "G1",
+            "included": true,
+            "key": 14,
+            "name": "NUT, SELF-LOCKING, HEXAGON",
+            "nato_stock_num": "5310-99-122-5494",
+            "part_num": "NY105041L"
+        },
+        {
+            "count": 1,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 15,
+            "name": "BOLT, MACf:IINE",
+            "nato_stock_num": "5306-99-724-8073",
+            "part_num": "FB105051L"
+        },
+        {
+            "count": 1,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 16,
+            "name": "LEVER ASSEMBLY, DIFFERENTIAL LOCK",
+            "nato_stock_num": "2520-99-500-8917",
+            "part_num": "FTC4095"
+        },
+        {
+            "count": 1,
+            "dmc_army": "G1",
+            "included": true,
+            "key": 17,
+            "name": "NUT, PLAIN, HEXAGON",
+            "nato_stock_num": "5310-99-139-0313",
+            "part_num": "NT108041L"
+        }
+    ],
+    "table_path": "chapter_2-3/sub_chapter_2-3-9/diagram_1_1/table.png"
+}

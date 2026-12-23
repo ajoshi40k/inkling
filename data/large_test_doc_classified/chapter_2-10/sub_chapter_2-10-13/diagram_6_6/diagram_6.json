@@ -1,0 +1,151 @@
+{
+    "annotation_name": "diagram_6",
+    "diagram_path": "chapter_2-10/sub_chapter_2-10-13/diagram_6_6/diagram.png",
+    "table_data": [
+        {
+            "annotation": "U1030",
+            "count": 1,
+            "included": true,
+            "key": 1,
+            "name": "EVAPORATOR ASSEMBLY",
+            "nato_stock_num": "NP",
+            "part_num": "JQB101780"
+        },
+        {
+            "annotation": "U1030",
+            "count": 1,
+            "included": true,
+            "key": 2,
+            "name": "HOUSING",
+            "nato_stock_num": "NP",
+            "part_num": "JQB101850"
+        },
+        {
+            "annotation": "U1030",
+            "count": 6,
+            "included": true,
+            "key": 3,
+            "name": "RIVET",
+            "nato_stock_num": "NP",
+            "part_num": "RA610236"
+        },
+        {
+            "annotation": "U1030",
+            "count": 1,
+            "included": true,
+            "key": 4,
+            "name": "EVAPORATOR MATRIX",
+            "nato_stock_num": "NP",
+            "part_num": "JQB101740"
+        },
+        {
+            "count": 1,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 5,
+            "name": "HOSE ASSEMBLY, NONMETALLIC",
+            "nato_stock_num": "4720-99-830-1624",
+            "part_num": "JUE110220"
+        },
+        {
+            "count": 1,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 6,
+            "name": "0-RING",
+            "nato_stock_num": "5331-99-986-6395",
+            "part_num": "STC3191"
+        },
+        {
+            "annotation": "U1030",
+            "count": 1,
+            "included": true,
+            "key": 7,
+            "name": "VALVE EXPANSION",
+            "nato_stock_num": "NP",
+            "part_num": "JQD100470"
+        },
+        {
+            "count": 1,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 8,
+            "name": "0-RING",
+            "nato_stock_num": "5331-99-471-1437",
+            "part_num": "STC3192"
+        },
+        {
+            "annotation": "U1030",
+            "count": 1,
+            "included": true,
+            "key": 9,
+            "name": "CLIP TXV BULB TO PIPE",
+            "nato_stock_num": "NP",
+            "part_num": "JUP100290"
+        },
+        {
+            "annotation": "U1030",
+            "count": 1,
+            "included": true,
+            "key": 10,
+            "name": "0-RING PRESSURE CONNECTION",
+            "nato_stock_num": "NP",
+            "part_num": "JUU100720"
+        },
+        {
+            "count": 2,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 11,
+            "name": "VENTILATOR, AIR CIRCULATING",
+            "nato_stock_num": "2540-99-196-4146",
+            "part_num": "IQN100020"
+        },
+        {
+            "annotation": "U1030",
+            "count": 2,
+            "included": true,
+            "key": 12,
+            "name": "ADAPTOR TUBE",
+            "nato_stock_num": "NP",
+            "part_num": "JQI100060"
+        },
+        {
+            "annotation": "U1030",
+            "count": 24,
+            "included": true,
+            "key": 13,
+            "name": "SCREW M5 X 16",
+            "nato_stock_num": "NP",
+            "part_num": "FS105161P"
+        },
+        {
+            "count": 24,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 14,
+            "name": "NUT, PLAIN, BLIND RIVET",
+            "nato_stock_num": "5310-99-702-1808",
+            "part_num": "ASR1185"
+        },
+        {
+            "annotation": "U1030",
+            "count": 1,
+            "included": true,
+            "key": 15,
+            "name": "BLOWER UNIT",
+            "nato_stock_num": "NP",
+            "part_num": "PGG101210"
+        },
+        {
+            "annotation": "U1030",
+            "count": 1,
+            "included": true,
+            "key": 16,
+            "name": "HOSE DRAIN",
+            "nato_stock_num": "NP",
+            "part_num": "JUF102900"
+        }
+    ],
+    "table_path": "chapter_2-10/sub_chapter_2-10-13/diagram_6_6/table.png"
+}

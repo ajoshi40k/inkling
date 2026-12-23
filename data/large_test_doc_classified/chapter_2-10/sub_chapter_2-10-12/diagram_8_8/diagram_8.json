@@ -1,0 +1,52 @@
+{
+    "annotation_name": "diagram_8",
+    "diagram_path": "chapter_2-10/sub_chapter_2-10-12/diagram_8_8/diagram.png",
+    "table_data": [
+        {
+            "count": 6,
+            "dmc_army": "G1",
+            "included": true,
+            "key": 24,
+            "name": "SCREW, MACHINE",
+            "nato_stock_num": "5305-99-083-0779",
+            "part_num": "SE105161L"
+        },
+        {
+            "count": 6,
+            "dmc_army": "G1",
+            "included": true,
+            "key": 25,
+            "name": "WASHER, LOCK",
+            "nato_stock_num": "5310-99-977-1102",
+            "part_num": "WL105001"
+        },
+        {
+            "count": 6,
+            "dmc_army": "G1",
+            "included": true,
+            "key": 26,
+            "name": "WASHER, FLAT",
+            "nato_stock_num": "5310-99-122-3032",
+            "part_num": "WA105001L"
+        },
+        {
+            "count": 6,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 27,
+            "name": "NUT, PLAIN, BLIND RIVET",
+            "nato_stock_num": "5310-99-702-1797",
+            "part_num": "NN105011L"
+        },
+        {
+            "count": 1,
+            "dmc_army": "7XDW",
+            "included": true,
+            "key": 28,
+            "name": "PLATE, INSTRUCTION",
+            "nato_stock_num": "9905-99-961-2058",
+            "part_num": "IPP100120"
+        }
+    ],
+    "table_path": "chapter_2-10/sub_chapter_2-10-12/diagram_8_8/table.png"
+}

@@ -1,0 +1,153 @@
+{
+    "annotation_name": "Oil pan",
+    "diagram_path": "chapter_2-1/sub_chapter_2-1-4/Oil pan_1/diagram.png",
+    "table_data": [
+        {
+            "annotation": "From engine 15L01864A + 25L02205A",
+            "count": 1,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 1,
+            "name": "OIL PAN",
+            "nato_stock_num": "2815-99-573-7707",
+            "part_num": "LSB102610"
+        },
+        {
+            "count": 1,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 2,
+            "name": "PLUG, PIPE",
+            "nato_stock_num": "5365-99-573-7712",
+            "part_num": "LSF100040L"
+        },
+        {
+            "count": 1,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 5,
+            "name": "WASHER, FLAT",
+            "nato_stock_num": "5310-99-061-2203",
+            "part_num": "ALU1403L"
+        },
+        {
+            "count": 1,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 6,
+            "name": "DIPSTICK, OIL",
+            "nato_stock_num": "6680-99-356-7533",
+            "part_num": "ERR3809"
+        },
+        {
+            "count": 1,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 7,
+            "name": "TUBE, DIPSTICK",
+            "nato_stock_num": "2590-99-709-0684",
+            "part_num": "ERR4697"
+        },
+        {
+            "count": 1,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 8,
+            "name": "RING, SEALING, TOROIDAL",
+            "nato_stock_num": "5330-99-808-6985",
+            "part_num": "ERR3683"
+        },
+        {
+            "count": 1,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 9,
+            "name": "SCREW, CAP, HEXAGON HEAD",
+            "nato_stock_num": "5305-99-500-5203",
+            "part_num": "FS108161L"
+        },
+        {
+            "count": 22,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 10,
+            "name": "SCREW, CAP, HExAGON HEAD",
+            "nato_stock_num": "5305-99-500-5203",
+            "part_num": "FS108161L"
+        },
+        {
+            "annotation": "U1030",
+            "count": 1,
+            "included": true,
+            "key": 11,
+            "name": "PIPE OIL DRAIN",
+            "nato_stock_num": "NP",
+            "part_num": "ERR3633"
+        },
+        {
+            "count": 1,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 12,
+            "name": "GASKET",
+            "nato_stock_num": "5330-99-147-2779",
+            "part_num": "ERR1653"
+        },
+        {
+            "count": 2,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 13,
+            "name": "SOL T, MACHINE",
+            "nato_stock_num": "5306-99-702-1830",
+            "part_num": "FS108207L"
+        },
+        {
+            "annotation": "U1030",
+            "count": 1,
+            "included": true,
+            "key": 14,
+            "name": "OIL PICK UP ASSEMBLY",
+            "nato_stock_num": "NP",
+            "part_num": "ERR7002)"
+        },
+        {
+            "count": 1,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 15,
+            "name": "RING, SEALING, TOROIDAL",
+            "nato_stock_num": "5330-99-513-7497",
+            "part_num": "ERR3417"
+        },
+        {
+            "count": 1,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 16,
+            "name": "SCREW, CAP, HEXAGON HEAD",
+            "nato_stock_num": "5305-99-500-5203",
+            "part_num": "FS108161L"
+        },
+        {
+            "count": 2,
+            "dmc_army": "G1",
+            "included": true,
+            "key": 17,
+            "name": "SCREW, CAP, HEXAGON HEAD",
+            "nato_stock_num": "5305-99-122-5360",
+            "part_num": "FS106167L"
+        },
+        {
+            "annotation": "100ml sump to block",
+            "count": 1,
+            "dmc_army": "7XD",
+            "included": false,
+            "key": 18,
+            "name": "GASKET CEMENT",
+            "nato_stock_num": "8040-99-702-6594",
+            "part_num": "STC50550"
+        }
+    ],
+    "table_path": "chapter_2-1/sub_chapter_2-1-4/Oil pan_1/table.png"
+}

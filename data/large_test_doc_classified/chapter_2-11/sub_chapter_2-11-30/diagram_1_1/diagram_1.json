@@ -1,0 +1,214 @@
+{
+    "annotation_name": "diagram_1",
+    "diagram_path": "chapter_2-11/sub_chapter_2-11-30/diagram_1_1/diagram.png",
+    "table_data": [
+        {
+            "count": 1,
+            "dmc_army": "6MT1",
+            "included": true,
+            "key": 1,
+            "name": "SPEEDOMETER",
+            "nato_stock_num": "6680-99-839-5407",
+            "part_num": "PRC7375"
+        },
+        {
+            "annotation": "Fuel level",
+            "count": 1,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 2,
+            "name": "INDICATOR, LIQUID QUANTITY",
+            "nato_stock_num": "6680-99-663-4993",
+            "part_num": "PRC7314"
+        },
+        {
+            "annotation": "Water temp",
+            "count": 1,
+            "dmc_army": "7XD-",
+            "included": true,
+            "key": 3,
+            "name": "INDICATOR, TEMPERATURE, ELECTRICAL RESISTANCE -",
+            "nato_stock_num": "6685-99-126-3396",
+            "part_num": "AMR2632"
+        },
+        {
+            "count": 4,
+            "dmc_army": "X5",
+            "included": true,
+            "key": 4,
+            "name": "LAMP, FILAMENT",
+            "nato_stock_num": "6240-99-777-1836",
+            "part_num": "AMR3340"
+        },
+        {
+            "count": 1,
+            "dmc_army": "7Xb",
+            "included": true,
+            "key": 5,
+            "name": "PLUG, PROTECTIVE, DUST AND MOISTURE SEAL",
+            "nato_stock_num": "5340-99-788-8122",
+            "part_num": "MRC8225"
+        },
+        {
+            "count": 1,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 6,
+            "name": "MODULE, WARNING LIGHT",
+            "nato_stock_num": "6220-99-096-4805",
+            "part_num": "AMR5149"
+        },
+        {
+            "count": 1,
+            "dmc_army": "6MT4",
+            "included": true,
+            "key": 7,
+            "name": "PANEL, PRINTED CIRCUIT",
+            "nato_stock_num": "5999-99-797-3850",
+            "part_num": "AEU2721"
+        },
+        {
+            "count": 1,
+            "dmc_army": "6MT3",
+            "included": true,
+            "key": 8,
+            "name": "LAMPHOLDER",
+            "nato_stock_num": "6250-99-797-3848",
+            "part_num": "RTC3878"
+        },
+        {
+            "count": 1,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 9,
+            "name": "LAMPHOLDER",
+            "nato_stock_num": "6250-99-396-1153",
+            "part_num": "STC3086"
+        },
+        {
+            "count": 1,
+            "dmc_army": "X5",
+            "included": true,
+            "key": 10,
+            "name": "LAMP, FILAMENT",
+            "nato_stock_num": "6240-99-737-7104",
+            "part_num": "PRC2268"
+        },
+        {
+            "count": 2,
+            "dmc_army": "7XDW",
+            "included": true,
+            "key": 11,
+            "name": "SCREW, MACHINE",
+            "nato_stock_num": "5305-99-552-9495",
+            "part_num": "SG104165"
+        },
+        {
+            "count": 2,
+            "dmc_army": "G1",
+            "included": true,
+            "key": 12,
+            "name": "WASHER, LOCK",
+            "nato_stock_num": "5310-99-285-3860",
+            "part_num": "WE104001L"
+        },
+        {
+            "count": 2,
+            "dmc_army": "G1",
+            "included": true,
+            "key": 13,
+            "name": "NUT, PLAIN, HEXAGON",
+            "nato_stock_num": "5310-99-122-6456",
+            "part_num": "NH104041L"
+        },
+        {
+            "annotation": "RH Stg",
+            "count": 1,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 14,
+            "name": "SHAFT ASSEMBLY, FLEXIBLE",
+            "nato_stock_num": "3040-99-083-1195",
+            "part_num": "PRC6022"
+        },
+        {
+            "count": 1,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 15,
+            "name": "STRAP, TIE DOWN",
+            "nato_stock_num": "5975-99-787-7254",
+            "part_num": "AAU3686"
+        },
+        {
+            "annotation": "RH Stg",
+            "count": 2,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 16,
+            "name": "PI~E CLIP, PLASTICS",
+            "nato_stock_num": "2910-99-825-6380",
+            "part_num": "79121"
+        },
+        {
+            "annotation": "LH Stg",
+            "count": 2,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 17,
+            "name": "CLIP, SPRING TENSION",
+            "nato_stock_num": "5340-99-254-7590",
+            "part_num": "PRC3025"
+        },
+        {
+            "annotation": "RH Stg",
+            "count": 1,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 18,
+            "name": "BRACKET, CABLE SUPPORT",
+            "nato_stock_num": "5340-99-254-7588",
+            "part_num": "PRC2979"
+        },
+        {
+            "annotation": "RH Stg",
+            "count": 1,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 19,
+            "name": "BRACKET, ANGLE",
+            "nato_stock_num": "5340-99-254-7589",
+            "part_num": "PRC2980"
+        },
+        {
+            "annotation": "LH Stg",
+            "count": 1,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 20,
+            "name": "CLIP, SPRING TENSION",
+            "nato_stock_num": "5340-99-930-7490",
+            "part_num": "NRC9338"
+        },
+        {
+            "annotation": "LH Stg",
+            "count": 1,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 21,
+            "name": "GROMMET, RUBBER",
+            "nato_stock_num": "5325-99~169-0080",
+            "part_num": "589254"
+        },
+        {
+            "count": 1,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 22,
+            "name": "WARNING LIGHT BLACKOUT COVER ASSEMBLY",
+            "nato_stock_num": "6240-99-920-8247",
+            "part_num": "J11185-004"
+        }
+    ],
+    "table_path": "chapter_2-11/sub_chapter_2-11-30/diagram_1_1/table.png"
+}

@@ -1,0 +1,71 @@
+{
+    "annotation_name": "diagram_2",
+    "diagram_path": "chapter_2-14/sub_chapter_2-14-2/diagram_2_2/diagram.png",
+    "table_data": [
+        {
+            "count": 2,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 121,
+            "name": "WASHER",
+            "nato_stock_num": "5310-99-137-7185",
+            "part_num": "4075L"
+        },
+        {
+            "count": 2,
+            "dmc_army": "7XD",
+            "included": false,
+            "key": 22,
+            "name": "RING, RETAINING",
+            "nato_stock_num": "5325-99-270-5429",
+            "part_num": "AN108021"
+        },
+        {
+            "count": 4,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 23,
+            "name": "WASHER, FLAT",
+            "nato_stock_num": "5310-99-788-7549",
+            "part_num": "AFU2651"
+        },
+        {
+            "count": 4,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 24,
+            "name": "SCREW; CAP, HEXAGON HEAD",
+            "nato_stock_num": "5305-99-858-0971",
+            "part_num": "SH106165"
+        },
+        {
+            "count": 2,
+            "dmc_army": "G1",
+            "included": true,
+            "key": 25,
+            "name": "NUT, SELF-LOCKING, HEXAGON",
+            "nato_stock_num": "5310-99-139-5313",
+            "part_num": "NY106041"
+        },
+        {
+            "annotation": "Two required for each bench seat",
+            "count": 1,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 26,
+            "name": "BRACKET, MOUNTING",
+            "nato_stock_num": "5340-99-299-0077",
+            "part_num": "ALR9134"
+        },
+        {
+            "count": 2,
+            "dmc_army": "G1",
+            "included": true,
+            "key": 27,
+            "name": "RIVET, BLIND",
+            "nato_stock_num": "5320-99-970-3518",
+            "part_num": "78248"
+        }
+    ],
+    "table_path": "chapter_2-14/sub_chapter_2-14-2/diagram_2_2/table.png"
+}

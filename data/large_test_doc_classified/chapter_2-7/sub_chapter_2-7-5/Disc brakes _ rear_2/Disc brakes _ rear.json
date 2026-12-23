@@ -1,0 +1,128 @@
+{
+    "annotation_name": "Disc brakes _ rear",
+    "diagram_path": "chapter_2-7/sub_chapter_2-7-5/Disc brakes _ rear_2/diagram.png",
+    "table_data": [
+        {
+            "annotation": "110 and Ambulance",
+            "count": 2,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 1,
+            "name": "ROTOR, DISC BRAKE",
+            "nato_stock_num": "2530-99-203-7794",
+            "part_num": "LR018026"
+        },
+        {
+            "annotation": "RH",
+            "count": 1,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 2,
+            "name": "DEFLECTOR, DIRT AND LIQUID",
+            "nato_stock_num": "2520-99-030-1505",
+            "part_num": "FTC4424"
+        },
+        {
+            "count": 10,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 3,
+            "name": "BOLT, MACHINE",
+            "nato_stock_num": "5306-99-241-7388",
+            "part_num": "UYG500030"
+        },
+        {
+            "count": 6,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 4,
+            "name": "SCREW, CAP, HEXAGON HEAD",
+            "nato_stock_num": "5305-99-737-6170",
+            "part_num": "FS106206"
+        },
+        {
+            "count": 6,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 5,
+            "name": "WASHER",
+            "nato_stock_num": "5310-99-125-2327",
+            "part_num": "2215L"
+        },
+        {
+            "annotation": "RH",
+            "count": 1,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 6,
+            "name": "CALIPER, DISC BRAKE",
+            "nato_stock_num": "2530-99-562-3447",
+            "part_num": "STC1268"
+        },
+        {
+            "annotation": "Axle set",
+            "count": 1,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 7,
+            "name": "PARTS KIT, DISC BRAKE",
+            "nato_stock_num": "2530-99-147-1297",
+            "part_num": "STC1601"
+        },
+        {
+            "count": 4,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 8,
+            "name": "BOLT, MACHINE",
+            "nato_stock_num": "5306-99-567-0676",
+            "part_num": "SYP500090"
+        },
+        {
+            "count": 2,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 9,
+            "name": "PARTS KIT, CALIPER, DISC BRAKE",
+            "nato_stock_num": "2530-99-131-1568",
+            "part_num": "STC1281"
+        },
+        {
+            "count": 2,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 10,
+            "name": "PARTS KIT, CALIPER, DISC BRAKE",
+            "nato_stock_num": "2530-99-500-4713",
+            "part_num": "STC1270"
+        },
+        {
+            "count": 2,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 11,
+            "name": "BRACKET, VEHICULAR COMPONENTS",
+            "nato_stock_num": "5340-99-215-6483",
+            "part_num": "FTC4465"
+        },
+        {
+            "count": 2,
+            "dmc_army": "7ML",
+            "included": true,
+            "key": 12,
+            "name": "BLEEDER VALVE, HYDRAULIC SYSTEM",
+            "nato_stock_num": "2530-99-830-2733",
+            "part_num": "RTC1526"
+        },
+        {
+            "count": 2,
+            "dmc_army": "6MT9",
+            "included": true,
+            "key": 13,
+            "name": "EXCLUDER, DUST",
+            "nato_stock_num": "2530-99-802-3999",
+            "part_num": "594091"
+        }
+    ],
+    "table_path": "chapter_2-7/sub_chapter_2-7-5/Disc brakes _ rear_2/table.png"
+}

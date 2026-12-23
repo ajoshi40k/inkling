@@ -1,0 +1,100 @@
+{
+    "annotation_name": "diagram_1",
+    "diagram_path": "chapter_2-8/sub_chapter_2-8-3/diagram_1_1/diagram.png",
+    "table_data": [
+        {
+            "annotation": "90- tank to sedimentor",
+            "count": 1,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 1,
+            "name": "TUBING ASSEMBLY, NONMETALLIC",
+            "nato_stock_num": "4720-99-769-3911",
+            "part_num": "NTC4601"
+        },
+        {
+            "annotation": "Sedimentor to pump",
+            "count": 1,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 2,
+            "name": "TUBING ASSEMBLY, NONMETALLIC",
+            "nato_stock_num": "4720-99-075-7848",
+            "part_num": "ESR3129"
+        },
+        {
+            "annotation": "Spill rail to tank",
+            "count": 1,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 3,
+            "name": "TUBING ASSEMBLY, NONMETALLIC",
+            "nato_stock_num": "4720-99-709-4825",
+            "part_num": "ESR3125"
+        },
+        {
+            "count": 1,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 4,
+            "name": "CLIP, SPRING TENSION",
+            "nato_stock_num": "5340-99-788-7393",
+            "part_num": "AFU1090L"
+        },
+        {
+            "count": 1,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 5,
+            "name": "PIPE CLIP",
+            "nato_stock_num": "2590-99-796-5409",
+            "part_num": "AFU1107"
+        },
+        {
+            "count": 1,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 6,
+            "name": "CLIP, SPRING TENSION",
+            "nato_stock_num": "5340-99-808-7620",
+            "part_num": "ESR1373"
+        },
+        {
+            "count": 2,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 7,
+            "name": "CLIP, SPRING TENSION",
+            "nato_stock_num": "5340-99-131-1510",
+            "part_num": "SYC10020L"
+        },
+        {
+            "count": 3,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 8,
+            "name": "NUT, UNION",
+            "nato_stock_num": "4730-99-793-3134",
+            "part_num": "NRC9770"
+        },
+        {
+            "count": 3,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 9,
+            "name": "SLEEVE, COMPRESSION, TUBE-HOSE FITTING",
+            "nato_stock_num": "4730-99-793-3133",
+            "part_num": "NRC9771"
+        },
+        {
+            "count": 1,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 10,
+            "name": "PIPE CLIP, PLASTICS",
+            "nato_stock_num": "2910-99-825-6380",
+            "part_num": "79121"
+        }
+    ],
+    "table_path": "chapter_2-8/sub_chapter_2-8-3/diagram_1_1/table.png"
+}

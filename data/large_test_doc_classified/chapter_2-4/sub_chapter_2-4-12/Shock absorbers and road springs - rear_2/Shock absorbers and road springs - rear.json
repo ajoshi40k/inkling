@@ -1,0 +1,170 @@
+{
+    "annotation_name": "Shock absorbers and road springs - rear",
+    "diagram_path": "chapter_2-4/sub_chapter_2-4-12/Shock absorbers and road springs - rear_2/diagram.png",
+    "table_data": [
+        {
+            "annotation": "110 and Ambulance",
+            "count": 2,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 1,
+            "name": "SHOCK ABSORBER, DIRECT ACTION",
+            "nato_stock_num": "2510-99-316-1549",
+            "part_num": "RPD500990"
+        },
+        {
+            "count": 2,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 2,
+            "name": "BUSHING, NONMETALLIC",
+            "nato_stock_num": "5365-99-728-8681",
+            "part_num": "STC3912"
+        },
+        {
+            "count": 4,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 3,
+            "name": "MOUNT, RESILIENT",
+            "nato_stock_num": "5340-99-998-9178",
+            "part_num": "RNF100090"
+        },
+        {
+            "count": 4,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 4,
+            "name": "WASHER, DAMPER-REBOUND",
+            "nato_stock_num": "5310-99-808-7393",
+            "part_num": "RYF500230"
+        },
+        {
+            "count": 2,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 5,
+            "name": "NUT, SELF-LOCKING, HEXAGON",
+            "nato_stock_num": "5310-99-957-4400",
+            "part_num": "RYH501080"
+        },
+        {
+            "count": 2,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 6,
+            "name": "BRACKET, SHOCK ABSORBER",
+            "nato_stock_num": "2540-99-720-9991",
+            "part_num": "LR041260"
+        },
+        {
+            "count": 6,
+            "dmc_army": "G1",
+            "included": true,
+            "key": 7,
+            "name": "BOLT, MACHINE",
+            "nato_stock_num": "5306-99-124-3617",
+            "part_num": "BH110221L"
+        },
+        {
+            "count": 6,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 8,
+            "name": "WASHER, FLAT",
+            "nato_stock_num": "5310-99-464-0160",
+            "part_num": "WC110066"
+        },
+        {
+            "count": 6,
+            "dmc_army": "G1",
+            "included": true,
+            "key": 9,
+            "name": "NUT, SELF-LOCKING, HEXAGON",
+            "nato_stock_num": "5310-99-122-5497",
+            "part_num": "NY110047L"
+        },
+        {
+            "count": 2,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 10,
+            "name": "RETAINER WASHER",
+            "nato_stock_num": "2540-99-721-3478",
+            "part_num": "RYF500210"
+        },
+        {
+            "count": 2,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 11,
+            "name": "RETAINER WASHER",
+            "nato_stock_num": "2540-99-721-3479",
+            "part_num": "RYF500220"
+        },
+        {
+            "count": 2,
+            "dmc_army": "G1",
+            "included": true,
+            "key": 12,
+            "name": "NUT, SELF-LOCKING, HEXAGON",
+            "nato_stock_num": "5310-99-122-5498",
+            "part_num": "NY112041L"
+        },
+        {
+            "count": 2,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 13,
+            "name": "SPRING, HELICAL, COMPRESSION",
+            "nato_stock_num": "5360-99-902-3205",
+            "part_num": "ANR3540"
+        },
+        {
+            "count": 2,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 14,
+            "name": "SEAT, HELICAL COMPRESSION SPRING",
+            "nato_stock_num": "5340-99-721-3483",
+            "part_num": "NRC4317"
+        },
+        {
+            "count": 2,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 15,
+            "name": "RETAINER, SPRING",
+            "nato_stock_num": "5340-99-721-3484",
+            "part_num": "NRC4318"
+        },
+        {
+            "count": 4,
+            "dmc_army": "G1",
+            "included": true,
+            "key": 16,
+            "name": "BOLT, MACHINE",
+            "nato_stock_num": "5306-99-122-4910",
+            "part_num": "FS110256"
+        },
+        {
+            "count": 8,
+            "dmc_army": "G1",
+            "included": true,
+            "key": 17,
+            "name": "WASHER, FLAT",
+            "nato_stock_num": "5310-99-122-6476",
+            "part_num": "WA110061L"
+        },
+        {
+            "count": 4,
+            "dmc_army": "NK",
+            "included": true,
+            "key": 18,
+            "name": "WASHER, LOCK",
+            "nato_stock_num": "5310-99-513-3457",
+            "part_num": "WM110001L"
+        }
+    ],
+    "table_path": "chapter_2-4/sub_chapter_2-4-12/Shock absorbers and road springs - rear_2/table.png"
+}

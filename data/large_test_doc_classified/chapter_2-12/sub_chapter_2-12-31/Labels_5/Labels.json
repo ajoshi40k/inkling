@@ -1,0 +1,43 @@
+{
+    "annotation_name": "Labels",
+    "diagram_path": "chapter_2-12/sub_chapter_2-12-31/Labels_5/diagram.png",
+    "table_data": [
+        {
+            "count": 2,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 1,
+            "name": "MARKER, IDENTIFICATION",
+            "nato_stock_num": "7690-99-549-7651",
+            "part_num": "STC3517"
+        },
+        {
+            "count": 2,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 2,
+            "name": "MARKER, IDENTIFICATION",
+            "nato_stock_num": "7690-99-245-1163",
+            "part_num": "STC3518"
+        },
+        {
+            "count": 2,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 3,
+            "name": "PLATE, INSTRUCTION",
+            "nato_stock_num": "9905-99-936-7631",
+            "part_num": "IPP100030"
+        },
+        {
+            "count": 2,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 4,
+            "name": "MARKER, IDENTIFICATION",
+            "nato_stock_num": "7690-99-810-5796",
+            "part_num": "STC3519"
+        }
+    ],
+    "table_path": "chapter_2-12/sub_chapter_2-12-31/Labels_5/table.png"
+}

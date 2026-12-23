@@ -1,0 +1,23 @@
+{
+    "annotation_name": "Paint",
+    "diagram_path": "chapter_2-16/sub_chapter_2-16-1/Paint_1/diagram.png",
+    "table_data": [
+        {
+            "annotation": ")NSS -IRR",
+            "count": 1,
+            "included": true,
+            "key": 1,
+            "name": "PAINT",
+            "nato_stock_num": "NP"
+        },
+        {
+            "annotation": ")NATO )GREEN-)LRC289, )U1030",
+            "count": 1,
+            "included": true,
+            "key": 2,
+            "name": "PAINT",
+            "nato_stock_num": "NP"
+        }
+    ],
+    "table_path": "chapter_2-16/sub_chapter_2-16-1/Paint_1/table.png"
+}

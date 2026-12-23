@@ -1,0 +1,124 @@
+{
+    "annotation_name": "diagram_1",
+    "diagram_path": "chapter_2-1/sub_chapter_2-1-12/diagram_1_1/diagram.png",
+    "table_data": [
+        {
+            "annotation": "NSS, U1030",
+            "count": 1,
+            "included": true,
+            "key": 2,
+            "name": "HOUSING",
+            "nato_stock_num": "NP"
+        },
+        {
+            "annotation": "NSS, U1030",
+            "count": 1,
+            "included": true,
+            "key": 3,
+            "name": "PIN",
+            "nato_stock_num": "NP"
+        },
+        {
+            "count": 1,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 4,
+            "name": "THERMOSTAT, FLOW CONTROL",
+            "nato_stock_num": "6685-99-911-1451",
+            "part_num": "ERR3291"
+        },
+        {
+            "count": 1,
+            "dmc_army": "7XD7XD",
+            "included": true,
+            "key": 5,
+            "name": "RING, SEALING, TOROIDAL",
+            "nato_stock_num": "5330-99-022-5021",
+            "part_num": "ERR4685"
+        },
+        {
+            "count": 1,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 6,
+            "name": "PLUG",
+            "nato_stock_num": "4730-99-611-3334",
+            "part_num": "ERR4686"
+        },
+        {
+            "count": 1,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 7,
+            "name": "PIPE, STUB",
+            "nato_stock_num": "4730-99-749-5056",
+            "part_num": "PEP102841"
+        },
+        {
+            "count": 1,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 8,
+            "name": "CONNECTOR",
+            "nato_stock_num": "2930-99-341-8255",
+            "part_num": "ERR3737"
+        },
+        {
+            "count": 2,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 9,
+            "name": "SCREW, CAP, HEXAGON HEAD",
+            "nato_stock_num": "5306-99-400-7301",
+            "part_num": "FS108256"
+        },
+        {
+            "count": 1,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 10,
+            "name": "TRANSMITTER, TEMPERATURE, ELECTRICAL RESISTANCE",
+            "nato_stock_num": "6685-99-376-9208",
+            "part_num": "AMR1425"
+        },
+        {
+            "count": 1,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 11,
+            "name": "GASKET",
+            "nato_stock_num": "5330-99-591-3167",
+            "part_num": "ERR3490"
+        },
+        {
+            "count": 1,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 12,
+            "name": "SCREW, CAP, HEXAGON HEAD",
+            "nato_stock_num": "5306-99-400-7301",
+            "part_num": "FS1082564"
+        },
+        {
+            "annotation": "Yellow Desertised ambulance-air-conditioning system",
+            "count": 1,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 13,
+            "name": "SWITCH, THERMOSTATIC",
+            "nato_stock_num": "5930-99-731-0910",
+            "part_num": "PRC3505"
+        },
+        {
+            "annotation": "Desertised ambulance-air-conditioning",
+            "count": 2,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 14,
+            "name": "WASHER, FLAT",
+            "nato_stock_num": "5310-99-764-4238",
+            "part_num": "AYF100120"
+        }
+    ],
+    "table_path": "chapter_2-1/sub_chapter_2-1-12/diagram_1_1/table.png"
+}

@@ -1,0 +1,140 @@
+{
+    "annotation_name": "SA80 Mount and Front ammunition tray assembly",
+    "diagram_path": "chapter_2-15/sub_chapter_2-15-1/SA80 Mount and Front ammunition tray assembly_6/diagram.png",
+    "table_data": [
+        {
+            "annotation": "Comprising items 2-8",
+            "count": 1,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 1,
+            "name": "TRAY, AMMUNITION, FRONT, ASSY",
+            "nato_stock_num": "2590-99-386-7395",
+            "part_num": "5300-066"
+        },
+        {
+            "count": 1,
+            "dmc_army": "?XD",
+            "included": true,
+            "key": 2,
+            "name": "TRAY, AMMUNITION, FRONT",
+            "nato_stock_num": "2540-99-740-3065",
+            "part_num": "5300-037"
+        },
+        {
+            "count": 1,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 3,
+            "name": "MAT, RUBBER",
+            "nato_stock_num": "2540-99-510-0640",
+            "part_num": "5300-068"
+        },
+        {
+            "count": 1,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 4,
+            "name": "CLAMP",
+            "nato_stock_num": "5340-99-847-0199",
+            "part_num": "5300-062"
+        },
+        {
+            "count": 1,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 5,
+            "name": "STRAP",
+            "nato_stock_num": "5340-99-549-3047",
+            "part_num": "5300-050"
+        },
+        {
+            "count": 2,
+            "included": true,
+            "key": 6,
+            "name": "SCREW, POZIDRIVE,PAN HD M4 x 6MM LG ZP BS 4183",
+            "nato_stock_num": "NP"
+        },
+        {
+            "count": 2,
+            "included": true,
+            "key": 7,
+            "name": "WASHER, SPRING M4 ZP BS4464",
+            "nato_stock_num": "NP"
+        },
+        {
+            "count": 4,
+            "included": true,
+            "key": 8,
+            "name": "SCREW, SOCKET, CAP HD M8 X 25MM LG ZP GRD 129 BS4168",
+            "nato_stock_num": "NP"
+        },
+        {
+            "count": 1,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 9,
+            "name": "PLATE, CLIPMOUNT, SA80",
+            "nato_stock_num": "2540-99-127-4905",
+            "part_num": "5300-011"
+        },
+        {
+            "count": 3,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 10,
+            "name": ".SPACER",
+            "nato_stock_num": "5365-99-832-9988",
+            "part_num": "5300-202"
+        },
+        {
+            "count": 3,
+            "included": true,
+            "key": 11,
+            "name": "SCREW, HEX HD M8 x 30 MM LG ZP GRD88 BS 3692",
+            "nato_stock_num": "NP"
+        },
+        {
+            "count": 6,
+            "included": true,
+            "key": 12,
+            "name": "WASHER, PLAIN M8 ZP BS 4320",
+            "nato_stock_num": "NP"
+        },
+        {
+            "count": 3,
+            "included": true,
+            "key": 13,
+            "name": "NUT, NYLOC M8 ZP BS 4929",
+            "nato_stock_num": "NP"
+        },
+        {
+            "count": 1,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 14,
+            "name": "MOUNT, SA80",
+            "nato_stock_num": "5340-99-488-6566",
+            "part_num": "5300-047"
+        },
+        {
+            "count": 6,
+            "dmc_army": "G1",
+            "included": true,
+            "key": 15,
+            "name": "SCREW, CAP, HEXAGON HEAD",
+            "nato_stock_num": "5305-99-122-5366",
+            "part_num": "FS108207L"
+        },
+        {
+            "count": 6,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 16,
+            "name": "WASHER, FLAT",
+            "nato_stock_num": "5310-99-856-4224",
+            "part_num": "WA108056"
+        }
+    ],
+    "table_path": "chapter_2-15/sub_chapter_2-15-1/SA80 Mount and Front ammunition tray assembly_6/table.png"
+}

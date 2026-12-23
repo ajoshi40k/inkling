@@ -1,0 +1,194 @@
+{
+    "annotation_name": "Battery leads and fixings",
+    "diagram_path": "chapter_2-11/sub_chapter_2-11-31/Battery leads and fixings_4/diagram.png",
+    "table_data": [
+        {
+            "count": 1,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 1,
+            "name": "TERMINAL, STUD",
+            "nato_stock_num": "5940-99-364-0199",
+            "part_num": "STC3851"
+        },
+        {
+            "annotation": "+ve",
+            "count": 1,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 2,
+            "name": "POST, BINDING, ELECTRICAL",
+            "nato_stock_num": "5940-99-743-3550",
+            "part_num": "PRC3460"
+        },
+        {
+            "annotation": "+ve",
+            "count": 2,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 3,
+            "name": "LEAD, ELECTRICAL",
+            "nato_stock_num": "6150-99-709-4834",
+            "part_num": "RRC5344"
+        },
+        {
+            "count": 2,
+            "dmc_army": "6MT4",
+            "included": true,
+            "key": 4,
+            "name": "LEAD, ELECTRICAL",
+            "nato_stock_num": "6140-99-828-0874",
+            "part_num": "552770"
+        },
+        {
+            "annotation": "-ve",
+            "count": 2,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 5,
+            "name": "LEAD, ELECTRICAL",
+            "nato_stock_num": "6150-99-810-5752",
+            "part_num": "RRC5343"
+        },
+        {
+            "count": 1,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 6,
+            "name": "CABLE ASSEMBLY",
+            "nato_stock_num": "2590-99-027-0822",
+            "part_num": "RRC5348"
+        },
+        {
+            "count": 1,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 7,
+            "name": "SCREW, CAP, HEXAGON HEAD",
+            "nato_stock_num": "5305-99-623-6958",
+            "part_num": "SH106401"
+        },
+        {
+            "count": 1,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 8,
+            "name": "NUT, SELF-LOCKING, HEXAGON",
+            "nato_stock_num": "5310-99-499-8033",
+            "part_num": "FY106046"
+        },
+        {
+            "count": 8,
+            "dmc_army": "6MT4",
+            "included": true,
+            "key": 9,
+            "name": "CLAMP, LOOP",
+            "nato_stock_num": "5340-99-805-0925",
+            "part_num": "3409"
+        },
+        {
+            "count": 8,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 10,
+            "name": "SCREW, TAPPING, THREAD FORMING",
+            "nato_stock_num": "5305-99-829-4335",
+            "part_num": "AB608047L"
+        },
+        {
+            "count": 8,
+            "dmc_army": "G1",
+            "included": true,
+            "key": 11,
+            "name": "WASHER, FLAT",
+            "nato_stock_num": "5310-99-759-2084",
+            "part_num": "WC104001L"
+        },
+        {
+            "annotation": "+ve",
+            "count": 4,
+            "dmc_army": "6MT4",
+            "included": true,
+            "key": 12,
+            "name": "TERMINAL, LUG",
+            "nato_stock_num": "5940-99-805-1311",
+            "part_num": "531587"
+        },
+        {
+            "annotation": "-ve",
+            "count": 4,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 13,
+            "name": "TERMINAL, RADIO BATTERY",
+            "nato_stock_num": "5940-99-820-7566",
+            "part_num": "531588"
+        },
+        {
+            "count": 2,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 14,
+            "name": "RETAINER, BATTERY",
+            "nato_stock_num": "6160-99-361-7589",
+            "part_num": "RRC8687"
+        },
+        {
+            "count": 4,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 15,
+            "name": "RETAINER, BATTERY",
+            "nato_stock_num": "6160-99-075-7968",
+            "part_num": "RRC8686"
+        },
+        {
+            "count": 12,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 16,
+            "name": "BOLT, HOOK",
+            "nato_stock_num": "5306-99-737-3399",
+            "part_num": "RRC2258"
+        },
+        {
+            "count": 12,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 17,
+            "name": "WASHER, FLAT",
+            "nato_stock_num": "5310-99-215-9928",
+            "part_num": "WA106042"
+        },
+        {
+            "count": 12,
+            "dmc_army": "G1",
+            "included": true,
+            "key": 18,
+            "name": "NUT, PLAIN, WING",
+            "nato_stock_num": "5310-99-941-6432",
+            "part_num": "NA106011"
+        },
+        {
+            "annotation": "+ve stowage",
+            "count": 1,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 19,
+            "name": "MARKER, IDENTIFICATION",
+            "nato_stock_num": "7690-99-593-2738",
+            "part_num": "RRC2298"
+        },
+        {
+            "annotation": "-ve stowage",
+            "count": 2,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 20,
+            "name": "MARKER, IDENTIFICATION",
+            "nato_stock_num": "7690-99-726-0139",
+            "part_num": "RRC5347"
+        }
+    ],
+    "table_path": "chapter_2-11/sub_chapter_2-11-31/Battery leads and fixings_4/table.png"
+}

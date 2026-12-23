@@ -1,0 +1,133 @@
+{
+    "annotation_name": "Seat, vehicular",
+    "diagram_path": "chapter_2-14/sub_chapter_2-14-2/Seat, vehicular_4/diagram.png",
+    "table_data": [
+        {
+            "count": 1,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 1,
+            "name": "SEAT, VEHICULAR",
+            "nato_stock_num": "2540-99-374-7358",
+            "part_num": "STC3568"
+        },
+        {
+            "count": 6,
+            "dmc_army": "G1",
+            "included": true,
+            "key": 2,
+            "name": "BOLT, MACHINE",
+            "nato_stock_num": "5306-99-122-4910",
+            "part_num": "FS110256"
+        },
+        {
+            "count": 6,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 3,
+            "name": "WASHER, LOCK",
+            "nato_stock_num": "5310-99-225-6322",
+            "part_num": "STC2698"
+        },
+        {
+            "count": 1,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 4,
+            "name": "CUSHION, SEAT BACK, VEHICULAR",
+            "nato_stock_num": "2540-99-591-3545",
+            "part_num": "STC2529"
+        },
+        {
+            "count": 2,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 5,
+            "name": "SOL T, MACHINE",
+            "nato_stock_num": "5306-99-355-4029",
+            "part_num": "BH108091L"
+        },
+        {
+            "count": 2,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 6,
+            "name": "WASHER, FLAT",
+            "nato_stock_num": "5310-99-725-6129",
+            "part_num": "STC2724"
+        },
+        {
+            "count": 1,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 7,
+            "name": "LOCK, SEAT, BACK",
+            "nato_stock_num": "2540-99-313-3740",
+            "part_num": "STC3922"
+        },
+        {
+            "count": 1,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 8,
+            "name": "BRACKET, ANGLE",
+            "nato_stock_num": "5340-99-955-8597",
+            "part_num": "HWU100060"
+        },
+        {
+            "count": 2,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 9,
+            "name": "SCREW, CAP, HEXAGON HEAD",
+            "nato_stock_num": "5305-99-737-6170",
+            "part_num": "FS106206"
+        },
+        {
+            "count": 2,
+            "dmc_army": "G1",
+            "included": true,
+            "key": 10,
+            "name": "WASHER, LOCK",
+            "nato_stock_num": "5310-12-156-4956",
+            "part_num": "STC2424"
+        },
+        {
+            "count": 2,
+            "dmc_army": "G1",
+            "included": true,
+            "key": 11,
+            "name": "WASHER, FLAT",
+            "nato_stock_num": "5310-99-139-0070",
+            "part_num": "WC106041L"
+        },
+        {
+            "count": 2,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 12,
+            "name": "NUT, PLAIN, BLIND RIVET",
+            "nato_stock_num": "5310-99-839-8071",
+            "part_num": "IZN100000"
+        },
+        {
+            "count": 1,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 13,
+            "name": "DISC, LUMINOUS",
+            "nato_stock_num": "9390-99-819-0095",
+            "part_num": "IPP100110"
+        },
+        {
+            "count": 1,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 14,
+            "name": "PLATE, INSTRUCTION",
+            "nato_stock_num": "9905-99-448-8127",
+            "part_num": "IPP100100"
+        }
+    ],
+    "table_path": "chapter_2-14/sub_chapter_2-14-2/Seat, vehicular_4/table.png"
+}

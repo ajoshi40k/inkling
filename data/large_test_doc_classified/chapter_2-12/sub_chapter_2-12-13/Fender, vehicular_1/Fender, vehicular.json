@@ -1,0 +1,230 @@
+{
+    "annotation_name": "Fender, vehicular",
+    "diagram_path": "chapter_2-12/sub_chapter_2-12-13/Fender, vehicular_1/diagram.png",
+    "table_data": [
+        {
+            "annotation": "RH, Front Ambulance",
+            "count": 1,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 1,
+            "name": "FENDER, VEHICULAR",
+            "nato_stock_num": "2510-99-770-1949",
+            "part_num": "ASR1956"
+        },
+        {
+            "annotation": "Nose",
+            "count": 1,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 2,
+            "name": "PANEL, BODY, VEHICULAR",
+            "nato_stock_num": "2510-99-075-8316",
+            "part_num": "ASR1894"
+        },
+        {
+            "count": 1,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 3,
+            "name": "PANEL, BODY, VEHICULAR",
+            "nato_stock_num": "2510-99-258-0495",
+            "part_num": "ASR1892"
+        },
+        {
+            "count": 8,
+            "dmc_army": "G1",
+            "included": true,
+            "key": 4,
+            "name": "RIVET, BLIND",
+            "nato_stock_num": "5320-99-970-3518",
+            "part_num": "78248"
+        },
+        {
+            "count": 1,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 5,
+            "name": "TIE PLATE ASSEMBLY",
+            "nato_stock_num": "2510-99-788-8113",
+            "part_num": "MRC6051"
+        },
+        {
+            "count": 8,
+            "dmc_army": "G1",
+            "included": true,
+            "key": 6,
+            "name": "RIVET, BLIND",
+            "nato_stock_num": "5320-99-970-3518",
+            "part_num": "78248"
+        },
+        {
+            "annotation": "LH, Front, Ambulance",
+            "count": 1,
+            "dmc_army": "7XD",
+            "included": false,
+            "key": 7,
+            "name": "FENDER, VEHICULAR",
+            "nato_stock_num": "2510-99-147-3281",
+            "part_num": "ASR1957"
+        },
+        {
+            "annotation": "Nose",
+            "count": 1,
+            "dmc_army": "7XD",
+            "included": false,
+            "key": 0,
+            "name": "PANEL, BODY, VEHICULAR",
+            "nato_stock_num": "2510-99-894-1259",
+            "part_num": "ASR1895"
+        },
+        {
+            "count": 1,
+            "dmc_army": "7XD",
+            "included": false,
+            "key": 9,
+            "name": "PANEL, BODY, VEHICULAR",
+            "nato_stock_num": "2510-99-810-5735",
+            "part_num": "ASR1893"
+        },
+        {
+            "count": 8,
+            "dmc_army": "G1",
+            "included": false,
+            "key": 10,
+            "name": "RIVET, BUND",
+            "nato_stock_num": "5320-99-970-3518",
+            "part_num": "78248"
+        },
+        {
+            "count": 1,
+            "dmc_army": "7XD",
+            "included": false,
+            "key": 11,
+            "name": "TIE PLATE ASSEMBLY",
+            "nato_stock_num": "2510-99-788-8114",
+            "part_num": "MRC6052"
+        },
+        {
+            "count": 8,
+            "dmc_army": "G1",
+            "included": false,
+            "key": 12,
+            "name": "RIVET, BLIND",
+            "nato_stock_num": "5320-99-970-3518",
+            "part_num": "78248"
+        },
+        {
+            "annotation": "RH, Outer",
+            "count": 1,
+            "dmc_army": "7Xb",
+            "included": true,
+            "key": 13,
+            "name": "PANEL, BODY, VEHICULAR",
+            "nato_stock_num": "2510-99-862-3275",
+            "part_num": "ALR4554"
+        },
+        {
+            "annotation": "LH, Outer",
+            "count": 1,
+            "dmc_army": "7XD",
+            "included": false,
+            "key": 14,
+            "name": "PANEL, BODY, VEHICULAR",
+            "nato_stock_num": "2510-99-301-8354",
+            "part_num": "MXC2913"
+        },
+        {
+            "count": 28,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 15,
+            "name": "SCREW, MACHINE",
+            "nato_stock_num": "5305-99-702-1699",
+            "part_num": "MXC2932"
+        },
+        {
+            "count": 28,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 16,
+            "name": "WASHER, FLAT",
+            "nato_stock_num": "5310-99-849-8006",
+            "part_num": "3900L"
+        },
+        {
+            "count": 26,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 17,
+            "name": "NUT, SPECIAL",
+            "nato_stock_num": "5310-99-849-8253",
+            "part_num": "302532"
+        },
+        {
+            "count": 2,
+            "dmc_army": "7XD",
+            "included": false,
+            "key": 18,
+            "name": "NUT, SHEET SPRING",
+            "nato_stock_num": "5310-99-670-3587",
+            "part_num": "AH614011L"
+        },
+        {
+            "annotation": "RH, Outer",
+            "count": 4,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 19,
+            "name": "SCREW, CAP: HEXAGON HEAD",
+            "nato_stock_num": "5305-99-122-5368",
+            "part_num": "SH108301L"
+        },
+        {
+            "count": 4,
+            "dmc_army": "G1",
+            "included": true,
+            "key": 20,
+            "name": "WASHER, FLAT",
+            "nato_stock_num": "5310-99-138-7965",
+            "part_num": "WC108051L"
+        },
+        {
+            "count": 4,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 21,
+            "name": "NUT, SHEET SPRING",
+            "nato_stock_num": "5310-99-500-5054",
+            "part_num": "ALR9350"
+        },
+        {
+            "count": 1,
+            "dmc_army": "G1",
+            "included": true,
+            "key": 22,
+            "name": "SCREW, CAP, HEXAGON HEAD",
+            "nato_stock_num": "5305-99-122-8666",
+            "part_num": "SH106351L"
+        },
+        {
+            "count": 1,
+            "dmc_army": "G1",
+            "included": true,
+            "key": 23,
+            "name": "WASHER, LOCK",
+            "nato_stock_num": "5310-99-208-6458",
+            "part_num": "WL106001"
+        },
+        {
+            "count": 8,
+            "dmc_army": "G1",
+            "included": true,
+            "key": 24,
+            "name": "RIVET, BLIND",
+            "nato_stock_num": "5320-99-120-9002",
+            "part_num": "RU612373L"
+        }
+    ],
+    "table_path": "chapter_2-12/sub_chapter_2-12-13/Fender, vehicular_1/table.png"
+}

@@ -1,0 +1,184 @@
+{
+    "annotation_name": "Tool stowage",
+    "diagram_path": "chapter_2-15/sub_chapter_2-15-3/Tool stowage_2/diagram.png",
+    "table_data": [
+        {
+            "count": 1,
+            "dmc_army": "6MT1",
+            "included": true,
+            "key": 1,
+            "name": "BRACKET, FIRE EXTINGUISHER",
+            "nato_stock_num": "4210-99-839-9904",
+            "part_num": "RRC8167"
+        },
+        {
+            "count": 1,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 2,
+            "name": "BRACKET, MOUNTING",
+            "nato_stock_num": "5340-99-215-6357",
+            "part_num": "RRC8410"
+        },
+        {
+            "annotation": ")Plate to",
+            "count": 4,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 3,
+            "name": "BOLT, MACHINE",
+            "nato_stock_num": "5306-99-770-8958",
+            "part_num": "FB108251"
+        },
+        {
+            "annotation": ")bulkhead",
+            "count": 4,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 4,
+            "name": "WASHER, FLAT",
+            "nato_stock_num": "5310-99-856-4224",
+            "part_num": "WA108056"
+        },
+        {
+            "annotation": ")",
+            "count": 2,
+            "dmc_army": "G1",
+            "included": true,
+            "key": 5,
+            "name": "NUT, SELF-LOCKING, HEXAGON",
+            "nato_stock_num": "5310-99-122-5496",
+            "part_num": "NY108041L"
+        },
+        {
+            "count": 6,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 6,
+            "name": "RIVET, BLIND",
+            "nato_stock_num": "5320-99-135-4157",
+            "part_num": "RRC8610"
+        },
+        {
+            "annotation": "Jack mounting",
+            "count": 1,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 7,
+            "name": "BRACKET, VEHICULAR COMPONENTS",
+            "nato_stock_num": "2590-99-052-0304",
+            "part_num": "RRC8621"
+        },
+        {
+            "count": 2,
+            "dmc_army": "G1",
+            "included": true,
+            "key": 8,
+            "name": "RIVET, BLIND",
+            "nato_stock_num": "5320-99-970-3518",
+            "part_num": "78248"
+        },
+        {
+            "count": 1,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 9,
+            "name": "STRAP, WEBBING",
+            "nato_stock_num": "5340-99-301-7192",
+            "part_num": "RRC8510"
+        },
+        {
+            "count": 1,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 10,
+            "name": "PLATE, REINFORCING",
+            "nato_stock_num": "2540-99-875-8021",
+            "part_num": "IPH100110"
+        },
+        {
+            "count": 2,
+            "dmc_army": "G1",
+            "included": true,
+            "key": 11,
+            "name": "RIVET, BLIND",
+            "nato_stock_num": "5320-99-970-3518",
+            "part_num": "78248"
+        },
+        {
+            "count": 6,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 12,
+            "name": "CLIP, SPRING TENSION",
+            "nato_stock_num": "5340-99-844-9595",
+            "part_num": "508035"
+        },
+        {
+            "count": 6,
+            "dmc_army": "G1",
+            "included": true,
+            "key": 13,
+            "name": "RIVET, BLIND",
+            "nato_stock_num": "5320-99-970-3518",
+            "part_num": "78248"
+        },
+        {
+            "annotation": "Wheel chock",
+            "count": 1,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 14,
+            "name": "BRACKET, ANGLE",
+            "nato_stock_num": "5340-99-060-4166",
+            "part_num": "RRC8576"
+        },
+        {
+            "count": 1,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 15,
+            "name": "STUD, TURNLOCK FASTENER",
+            "nato_stock_num": "5325-99-238-1216",
+            "part_num": "MXC6292LNF"
+        },
+        {
+            "count": 2,
+            "dmc_army": "G1",
+            "included": true,
+            "key": 16,
+            "name": "RIVET, BLIND",
+            "nato_stock_num": "5320-99-~70-3518",
+            "part_num": "78248"
+        },
+        {
+            "annotation": "Tool roll",
+            "count": 1,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 17,
+            "name": "BRACKET, MOUNTING",
+            "nato_stock_num": "5340-99-215-6358",
+            "part_num": "MWC9313"
+        },
+        {
+            "count": 4,
+            "dmc_army": "G1",
+            "included": true,
+            "key": 18,
+            "name": "RIVET, BLIND",
+            "nato_stock_num": "5320-99-970-3518",
+            "part_num": "78248"
+        },
+        {
+            "count": 1,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 19,
+            "name": "RING, RETENTION, JACK",
+            "nato_stock_num": "2590-99-562-4286",
+            "part_num": "371144"
+        }
+    ],
+    "table_path": "chapter_2-15/sub_chapter_2-15-3/Tool stowage_2/table.png"
+}

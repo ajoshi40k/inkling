@@ -1,0 +1,209 @@
+{
+    "annotation_name": "Housing, swivel pin",
+    "diagram_path": "chapter_2-4/sub_chapter_2-4-3/Housing, swivel pin_6/diagram.png",
+    "table_data": [
+        {
+            "annotation": "LH side",
+            "count": 1,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 1,
+            "name": "HOUSING, SWIVEL PIN",
+            "nato_stock_num": "2520-99-573-7684",
+            "part_num": "FTC5297"
+        },
+        {
+            "count": 1,
+            "dmc_army": "6MT1",
+            "included": true,
+            "key": 2,
+            "name": "PLUG, PIPE",
+            "nato_stock_num": "4730-99-923-5244",
+            "part_num": "3292"
+        },
+        {
+            "annotation": "0075mm",
+            "count": 2,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 3,
+            "name": "SHIM, KINGPIN",
+            "nato_stock_num": "2530-99-797-7039",
+            "part_num": "FRC2883"
+        },
+        {
+            "count": 2,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 4,
+            "name": "SWIVEL PIN",
+            "nato_stock_num": "2530-99-905-9545",
+            "part_num": "FTC2882"
+        },
+        {
+            "annotation": "RH, U1030",
+            "count": 1,
+            "included": true,
+            "key": 5,
+            "name": "BRACKET, BRAKE PIPE",
+            "nato_stock_num": "2530-99-797-7043",
+            "part_num": "FRC7202"
+        },
+        {
+            "count": 4,
+            "dmc_army": "7ML",
+            "included": true,
+            "key": 6,
+            "name": "BOLT",
+            "nato_stock_num": "5306-99-151-7069",
+            "part_num": "BX110076M"
+        },
+        {
+            "count": 2,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 7,
+            "name": "KINGPIN, STEERING KNUCKLE",
+            "nato_stock_num": "2530-99-797-7045",
+            "part_num": "FRC2894"
+        },
+        {
+            "count": 2,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 8,
+            "name": "GASKET",
+            "nato_stock_num": "5330-99-940-5914",
+            "part_num": "FTC3647"
+        },
+        {
+            "count": 4,
+            "dmc_army": "6MT7",
+            "included": true,
+            "key": 9,
+            "name": "BEARING, TAPERED, ROLLER",
+            "nato_stock_num": "3110-99-950-8998",
+            "part_num": "606666"
+        },
+        {
+            "count": 2,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 10,
+            "name": "BRACKET, RETAINING",
+            "nato_stock_num": "2530-99-797-7046",
+            "part_num": "FRC3725"
+        },
+        {
+            "count": 4,
+            "dmc_army": "G1",
+            "included": true,
+            "key": 11,
+            "name": "SCREW, CAP, HEXAGON HEAD",
+            "nato_stock_num": "5305-99-122-5253",
+            "part_num": "1372612"
+        },
+        {
+            "count": 2,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 12,
+            "name": "SCREW, CAP, HEXAGON HEAD",
+            "nato_stock_num": "5305-99-319-8611",
+            "part_num": "SH112505"
+        },
+        {
+            "count": 2,
+            "dmc_army": "G1",
+            "included": true,
+            "key": 13,
+            "name": "WASHER, FLAT",
+            "nato_stock_num": "5310-99-122-3036",
+            "part_num": "WB112081L"
+        },
+        {
+            "count": 2,
+            "dmc_army": "G1",
+            "included": true,
+            "key": 14,
+            "name": "NUT, PLAIN, HEXAGON",
+            "nato_stock_num": "5310-99-122-5304",
+            "part_num": "NT112041L"
+        },
+        {
+            "count": 2,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 15,
+            "name": "AXLE, SHOULDERED",
+            "nato_stock_num": "3040-99-513-8760",
+            "part_num": "FTC3154"
+        },
+        {
+            "count": 2,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 16,
+            "name": "BEARING, WASHER, THRUST",
+            "nato_stock_num": "3120-99-001-6889",
+            "part_num": "FTC56"
+        },
+        {
+            "count": 2,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 17,
+            "name": "SEAL, PLAIN",
+            "nato_stock_num": "5330-99.732-0468",
+            "part_num": "FTC5268"
+        },
+        {
+            "count": 2,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 18,
+            "name": "BEARING, ROLLER, NEEDLE",
+            "nato_stock_num": "3110-12-326-1173",
+            "part_num": "FTC861"
+        },
+        {
+            "count": 2,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 19,
+            "name": "GASKET",
+            "nato_stock_num": "5330-99-301-6681",
+            "part_num": "FTC3648"
+        },
+        {
+            "count": 12,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 20,
+            "name": "BOLT, MACHINE",
+            "nato_stock_num": "5306-99-301-9612",
+            "part_num": "SX110256M"
+        },
+        {
+            "annotation": "U1030",
+            "count": 2,
+            "dmc_army": "G1C",
+            "included": true,
+            "key": 21,
+            "name": "WASHER",
+            "nato_stock_num": "5310-99-137-9231",
+            "part_num": "WL108002"
+        },
+        {
+            "annotation": "one per swivel",
+            "count": 2,
+            "dmc_army": "7XD",
+            "included": false,
+            "key": 22,
+            "name": "GREASE, AUTOMOTIVE",
+            "nato_stock_num": "9150-99-911-1798",
+            "part_num": "STC3435"
+        }
+    ],
+    "table_path": "chapter_2-4/sub_chapter_2-4-3/Housing, swivel pin_6/table.png"
+}

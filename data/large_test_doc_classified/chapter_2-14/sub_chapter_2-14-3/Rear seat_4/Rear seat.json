@@ -1,0 +1,89 @@
+{
+    "annotation_name": "Rear seat",
+    "diagram_path": "chapter_2-14/sub_chapter_2-14-3/Rear seat_4/diagram.png",
+    "table_data": [
+        {
+            "annotation": "Kit contains one seat belt",
+            "count": 2,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 1,
+            "name": "SEAT BELT KIT COMPRISING",
+            "nato_stock_num": "2540-99-834-8997",
+            "part_num": "77-0679-06-"
+        },
+        {
+            "count": 3,
+            "included": true,
+            "key": 2,
+            "name": "MOUNTING BRACKET",
+            "nato_stock_num": "NP",
+            "part_num": "--"
+        },
+        {
+            "count": 1,
+            "included": true,
+            "key": 3,
+            "name": "SPACER",
+            "nato_stock_num": "NP",
+            "part_num": "--"
+        },
+        {
+            "count": 3,
+            "included": true,
+            "key": 4,
+            "name": "NUT 7/16 UNF",
+            "nato_stock_num": "NP",
+            "part_num": "--"
+        },
+        {
+            "count": 3,
+            "included": true,
+            "key": 5,
+            "name": "BOLT 7/16 UNF X 25 (BRACKET TO FLOOR)",
+            "nato_stock_num": "NP",
+            "part_num": "--"
+        },
+        {
+            "count": 3,
+            "included": true,
+            "key": 6,
+            "name": "SHAKEPROOF WASHER",
+            "nato_stock_num": "NP",
+            "part_num": "--"
+        },
+        {
+            "count": 1,
+            "included": true,
+            "key": 7,
+            "name": "BOLT 7/16 UNF X 40 (SEAT BELT REEL TO BRACKET)",
+            "nato_stock_num": "NP",
+            "part_num": "--"
+        },
+        {
+            "count": 2,
+            "included": true,
+            "key": 8,
+            "name": "SEAT BELT BUCKLE",
+            "nato_stock_num": "NP",
+            "part_num": "--"
+        },
+        {
+            "count": 2,
+            "included": true,
+            "key": 9,
+            "name": "BOLT 7/16 UNF X 20 (SEAT BELT BUCKLE TO BRACKET)",
+            "nato_stock_num": "NP",
+            "part_num": "--"
+        },
+        {
+            "count": 1,
+            "included": false,
+            "key": 10,
+            "name": "PX28 CORROSION PROTECTION CQ\\IIPOUND",
+            "nato_stock_num": "8030-99-657-7708",
+            "part_num": "-"
+        }
+    ],
+    "table_path": "chapter_2-14/sub_chapter_2-14-3/Rear seat_4/table.png"
+}

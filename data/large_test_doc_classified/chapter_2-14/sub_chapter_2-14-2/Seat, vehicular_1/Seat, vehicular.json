@@ -1,0 +1,193 @@
+{
+    "annotation_name": "Seat, vehicular",
+    "diagram_path": "chapter_2-14/sub_chapter_2-14-2/Seat, vehicular_1/diagram.png",
+    "table_data": [
+        {
+            "annotation": "90-2 off 110 - 4off",
+            "count": 1,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 1,
+            "name": "SEAT, VEHICULAR",
+            "nato_stock_num": "2540-99-591-3266",
+            "part_num": "RRC8572LOY"
+        },
+        {
+            "count": 1,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 2,
+            "name": "STRAP, WEBBING",
+            "nato_stock_num": "5340-99-973-6936",
+            "part_num": "RRC8463"
+        },
+        {
+            "annotation": ")Replaces",
+            "count": 1,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 3,
+            "name": "RIVET, BLIND",
+            "nato_stock_num": "5320-99-300-0709",
+            "part_num": "RU612183"
+        },
+        {
+            "annotation": ")large head )rivet",
+            "count": 1,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 4,
+            "name": "WASHER, FLAT",
+            "nato_stock_num": "5310-99-728-6157",
+            "part_num": "AFU1256"
+        },
+        {
+            "count": 1,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 5,
+            "name": "COVER, SEAT, VEHICULAR",
+            "nato_stock_num": "2540-99-641-7819",
+            "part_num": "RRC7896LOY"
+        },
+        {
+            "count": 1,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 6,
+            "name": "COVER, SEAT, VEHICULAR",
+            "nato_stock_num": "2540-99-129-8536",
+            "part_num": "RRC7897LOY"
+        },
+        {
+            "count": 1,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 7,
+            "name": "PAD, SEAT, VEHICULAR",
+            "nato_stock_num": "2540-99-500-0054",
+            "part_num": "RRC7898"
+        },
+        {
+            "count": 1,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 8,
+            "name": "COVER, SEAT, VEHICULAR",
+            "nato_stock_num": "2540-99-993-8466",
+            "part_num": "RRC7899"
+        },
+        {
+            "count": 2,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 9,
+            "name": "PIN, STRAIGHT, HEADED",
+            "nato_stock_num": "5315-99-363-9935",
+            "part_num": "RRC8481"
+        },
+        {
+            "count": 2,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 10,
+            "name": "WASHER",
+            "nato_stock_num": "5310-99-137-7185",
+            "part_num": "4075L"
+        },
+        {
+            "count": 2,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 11,
+            "name": "RING, RETAINING",
+            "nato_stock_num": "5325-99-270-5429",
+            "part_num": "AN108021"
+        },
+        {
+            "annotation": "Waterproof",
+            "count": 1,
+            "dmc_army": "7XDW",
+            "included": true,
+            "key": 112,
+            "name": "SEAT, VEHICULAR",
+            "nato_stock_num": "2540-99-573-6307",
+            "part_num": "HLD103500LOY"
+        },
+        {
+            "count": 1,
+            "dmc_army": "7XD",
+            "included": false,
+            "key": 13,
+            "name": "STRAP, WEBBING",
+            "nato_stock_num": "5340-99-973-6936",
+            "part_num": "RRC8463"
+        },
+        {
+            "annotation": ")Replaces",
+            "count": 1,
+            "dmc_army": "7XD",
+            "included": false,
+            "key": 14,
+            "name": "RIVET, BLIND",
+            "nato_stock_num": "5320-99-300-0709",
+            "part_num": "RU612183"
+        },
+        {
+            "annotation": ")large head )rivet",
+            "count": 1,
+            "dmc_army": "7XD",
+            "included": false,
+            "key": 15,
+            "name": "WASHER, FLAT",
+            "nato_stock_num": "5310-99-728-6157",
+            "part_num": "AFU1256"
+        },
+        {
+            "count": 1,
+            "dmc_army": "7XD",
+            "included": false,
+            "key": 16,
+            "name": "COVER, SEAT, VEHICULAR",
+            "nato_stock_num": "2540-99-641-7819",
+            "part_num": "RRC7896LOY"
+        },
+        {
+            "count": 1,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 117,
+            "name": "COVER, SEAT, VEHICULAR",
+            "nato_stock_num": "2540-99-129-8536",
+            "part_num": "RRC7897LOY"
+        },
+        {
+            "count": 1,
+            "dmc_army": "7XDW",
+            "included": false,
+            "key": 18,
+            "name": "COVER, SEAT, VEHICULAR",
+            "nato_stock_num": "2540-99-573-6311",
+            "part_num": "HVA101600"
+        },
+        {
+            "count": 1,
+            "dmc_army": "7XDW",
+            "included": true,
+            "key": 119,
+            "name": "COVER, SEAT, VEHICULAR",
+            "nato_stock_num": "2540-99-573-6312",
+            "part_num": "HVB100810"
+        },
+        {
+            "count": 2,
+            "dmc_army": "7XD",
+            "included": false,
+            "key": 20,
+            "name": "PIN, STRAIGHT, HEADED",
+            "nato_stock_num": "5315-99-363-9935",
+            "part_num": "RRC8481"
+        }
+    ],
+    "table_path": "chapter_2-14/sub_chapter_2-14-2/Seat, vehicular_1/table.png"
+}

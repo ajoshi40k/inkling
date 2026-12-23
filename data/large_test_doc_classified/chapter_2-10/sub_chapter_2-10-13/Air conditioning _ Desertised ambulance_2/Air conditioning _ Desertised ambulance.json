@@ -1,0 +1,43 @@
+{
+    "annotation_name": "Air conditioning _ Desertised ambulance",
+    "diagram_path": "chapter_2-10/sub_chapter_2-10-13/Air conditioning _ Desertised ambulance_2/diagram.png",
+    "table_data": [
+        {
+            "annotation": "U1030",
+            "count": 1,
+            "included": true,
+            "key": 1,
+            "name": "RECEIVER DRIER",
+            "nato_stock_num": "NP",
+            "part_num": "JRJ100700"
+        },
+        {
+            "annotation": "U1030",
+            "count": 1,
+            "included": true,
+            "key": 2,
+            "name": "BRACKET MOUNTING",
+            "nato_stock_num": "NP",
+            "part_num": "JRF100640"
+        },
+        {
+            "annotation": "U1030",
+            "count": 1,
+            "included": true,
+            "key": 3,
+            "name": "CLIP WORM PRIVE",
+            "nato_stock_num": "NP",
+            "part_num": "STC3975"
+        },
+        {
+            "annotation": "U1030",
+            "count": 2,
+            "included": true,
+            "key": 4,
+            "name": "SCREW M5 X 16",
+            "nato_stock_num": "NP",
+            "part_num": "FS105161P"
+        }
+    ],
+    "table_path": "chapter_2-10/sub_chapter_2-10-13/Air conditioning _ Desertised ambulance_2/table.png"
+}

@@ -1,0 +1,53 @@
+{
+    "annotation_name": "Screen wipers, front",
+    "diagram_path": "chapter_2-11/sub_chapter_2-11-32/Screen wipers, front_2/diagram.png",
+    "table_data": [
+        {
+            "count": 1,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 21,
+            "name": "SCREW, CAP, HEXAGON HEAD",
+            "nato_stock_num": "5305-99-437-8921",
+            "part_num": "FS106125L"
+        },
+        {
+            "count": 1,
+            "dmc_army": "7XDW",
+            "included": true,
+            "key": 22,
+            "name": "NUT, PLAIN, BLIND RIVET",
+            "nato_stock_num": "5310-99-623-6959",
+            "part_num": "ANR2388"
+        },
+        {
+            "annotation": "Sealed unit",
+            "count": 1,
+            "dmc_army": "7XDW",
+            "included": true,
+            "key": 23,
+            "name": "RACK, WINDSCREEN WIPER",
+            "nato_stock_num": "2540-99-573-6257",
+            "part_num": "DKV100000"
+        },
+        {
+            "annotation": ")NSS use",
+            "count": 1,
+            "included": true,
+            "key": 24,
+            "name": "GAITER",
+            "nato_stock_num": "NP"
+        },
+        {
+            "annotation": ")STC4295, )U1030 )NSS )supplied with )PRC8495, )U1030",
+            "count": 122222,
+            "dmc_army": "7XD6MT37XD",
+            "included": false,
+            "key": 0,
+            "name": "CLIP, GAITER  DRIVER ASSEMBLY  NUT WHEELBOX  WASHER  ARM, WINDSCREEN WIPER  BLADE, WINDSHIELD WIPER",
+            "nato_stock_num": "NP2540-99-770-0135NPNP2540-99-839-54052540-99-223-2190",
+            "part_num": "STC987PRC4276DKC000110PMD,"
+        }
+    ],
+    "table_path": "chapter_2-11/sub_chapter_2-11-32/Screen wipers, front_2/table.png"
+}

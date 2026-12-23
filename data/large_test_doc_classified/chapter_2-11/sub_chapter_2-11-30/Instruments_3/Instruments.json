@@ -1,0 +1,43 @@
+{
+    "annotation_name": "Instruments",
+    "diagram_path": "chapter_2-11/sub_chapter_2-11-30/Instruments_3/diagram.png",
+    "table_data": [
+        {
+            "count": 1,
+            "dmc_army": "46MT4",
+            "included": true,
+            "key": 1,
+            "name": "AMMETER",
+            "nato_stock_num": "6625-99-816-8510",
+            "part_num": "PRC5485"
+        },
+        {
+            "count": 1,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 2,
+            "name": "BRACKET, AMMETER LIGHT",
+            "nato_stock_num": "2540-99-825-5440",
+            "part_num": "579114"
+        },
+        {
+            "count": 1,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 3,
+            "name": "WIRING HARNESS",
+            "nato_stock_num": "2590-99-737-3389",
+            "part_num": "PRC5590"
+        },
+        {
+            "count": 1,
+            "dmc_army": "X5",
+            "included": true,
+            "key": 4,
+            "name": "LAMP, INCANDESCENT",
+            "nato_stock_num": "6240-99-995-1297",
+            "part_num": "500918"
+        }
+    ],
+    "table_path": "chapter_2-11/sub_chapter_2-11-30/Instruments_3/table.png"
+}

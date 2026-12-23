@@ -1,0 +1,133 @@
+{
+    "annotation_name": "diagram_2",
+    "diagram_path": "chapter_2-12/sub_chapter_2-12-41/diagram_2_2/diagram.png",
+    "table_data": [
+        {
+            "annotation": "Side, Soft top",
+            "count": 1,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 1,
+            "name": "RETAINER, SPARE TYRE",
+            "nato_stock_num": "2590-99-623-9062",
+            "part_num": "ANR5820"
+        },
+        {
+            "annotation": "Standard/ Bowman",
+            "count": 4,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 2,
+            "name": "SCREW, CAP, HEXAGON HEAD",
+            "nato_stock_num": "5306-99-400-7301",
+            "part_num": "FS108256"
+        },
+        {
+            "count": 1,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 3,
+            "name": "CLAMP, CARRIER, SPARE WHEEL",
+            "nato_stock_num": "2510-99-004-1334",
+            "part_num": "ANR5821"
+        },
+        {
+            "count": 2,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 4,
+            "name": "BOLT, MACHINE",
+            "nato_stock_num": "5306-99-215-6306",
+            "part_num": "ANR3719"
+        },
+        {
+            "count": 2,
+            "dmc_army": "7XD",
+            "included": false,
+            "key": 5,
+            "name": "GASKET",
+            "nato_stock_num": "5330-99-126-5074",
+            "part_num": "1PF100010"
+        },
+        {
+            "count": 2,
+            "dmc_army": "7XD",
+            "included": false,
+            "key": 6,
+            "name": "SEAL, FOAM",
+            "nato_stock_num": "2540-99-721-4413",
+            "part_num": "MRC8378"
+        },
+        {
+            "annotation": "See Mod Instruction No 29",
+            "count": 1,
+            "dmc_army": "7XD",
+            "included": false,
+            "key": 7,
+            "name": "KIT, RETAINER, BOWMAN COMPRISING",
+            "nato_stock_num": "2540-99-982-0182"
+        },
+        {
+            "annotation": "LH, U1030",
+            "count": 1,
+            "included": false,
+            "key": 8,
+            "name": "BRACKET, MOUNTING INNER",
+            "nato_stock_num": "NP",
+            "part_num": "LR2420003A"
+        },
+        {
+            "annotation": "RH, U1030",
+            "count": 1,
+            "included": true,
+            "key": 19,
+            "name": "BRACKET, MOUNTING INNER",
+            "nato_stock_num": "NP",
+            "part_num": "LR2420004A"
+        },
+        {
+            "annotation": "U1030",
+            "count": 1,
+            "included": false,
+            "key": 10,
+            "name": "MOUNT, SPARE WHEEL",
+            "nato_stock_num": "NP",
+            "part_num": "LR2420005A"
+        },
+        {
+            "annotation": "U1030",
+            "count": 3,
+            "included": false,
+            "key": 11,
+            "name": "SCREW, SOCKET HEAD, M12 X 40",
+            "nato_stock_num": "NP",
+            "part_num": "LR2420007A"
+        },
+        {
+            "annotation": "U1030",
+            "count": 3,
+            "included": false,
+            "key": 12,
+            "name": "WASHER, LOCK M12",
+            "nato_stock_num": "NP",
+            "part_num": "LR2420008A"
+        },
+        {
+            "count": 4,
+            "dmc_army": "7XD",
+            "included": false,
+            "key": 13,
+            "name": "SCREW, CAP, HEXAGON HEAD",
+            "nato_stock_num": "5305-99-454-3492"
+        },
+        {
+            "count": 1,
+            "dmc_army": "7XD",
+            "included": false,
+            "key": 14,
+            "name": "INSTALLATION KEY, 10 mm SEE CHAPTER 2-12-30, PAGE 3, FOR DETAILS OF HARD TOP BLANKING PLATE",
+            "nato_stock_num": "5120-99-599-6378"
+        }
+    ],
+    "table_path": "chapter_2-12/sub_chapter_2-12-41/diagram_2_2/table.png"
+}

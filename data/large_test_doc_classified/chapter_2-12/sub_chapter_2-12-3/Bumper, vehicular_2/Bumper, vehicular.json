@@ -1,0 +1,54 @@
+{
+    "annotation_name": "Bumper, vehicular",
+    "diagram_path": "chapter_2-12/sub_chapter_2-12-3/Bumper, vehicular_2/diagram.png",
+    "table_data": [
+        {
+            "annotation": "RH- Rear",
+            "count": 1,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 1,
+            "name": "BUMPER, VEHICULAR",
+            "nato_stock_num": "2540-99-617-9794",
+            "part_num": "ISG000040"
+        },
+        {
+            "count": 8,
+            "dmc_army": "G1",
+            "included": true,
+            "key": 2,
+            "name": "BOLT, MACHINE",
+            "nato_stock_num": "5306-99-124-3617",
+            "part_num": "BH110221L"
+        },
+        {
+            "annotation": "Black",
+            "count": 8,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 3,
+            "name": "WASHER, FLAT",
+            "nato_stock_num": "5310-99-569-7642",
+            "part_num": "WA110068L"
+        },
+        {
+            "count": 8,
+            "dmc_army": "G1",
+            "included": true,
+            "key": 4,
+            "name": "WASHER, FLAT",
+            "nato_stock_num": "5310-99-122-6476",
+            "part_num": "WA110061L"
+        },
+        {
+            "count": 8,
+            "dmc_army": "G1",
+            "included": true,
+            "key": 5,
+            "name": "NUT, SELF-LOCKING, HEXAGON",
+            "nato_stock_num": "5310-99-122-5497\"",
+            "part_num": "NY110047L"
+        }
+    ],
+    "table_path": "chapter_2-12/sub_chapter_2-12-3/Bumper, vehicular_2/table.png"
+}

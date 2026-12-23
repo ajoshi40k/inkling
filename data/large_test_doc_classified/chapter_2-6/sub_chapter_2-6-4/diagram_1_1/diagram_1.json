@@ -1,0 +1,163 @@
+{
+    "annotation_name": "diagram_1",
+    "diagram_path": "chapter_2-6/sub_chapter_2-6-4/diagram_1_1/diagram.png",
+    "table_data": [
+        {
+            "annotation": "RH Stg",
+            "count": 1,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 1,
+            "name": "CONTROL ASSEMBLY, PUSH-PULL",
+            "nato_stock_num": "2990-99-215-6079",
+            "part_num": "ANR1338"
+        },
+        {
+            "count": 1,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 2,
+            "name": "MOUNTING BRACKET, HAND THROTTLE CONTROL",
+            "nato_stock_num": "2590-99-254-7547",
+            "part_num": "NRC8734"
+        },
+        {
+            "count": 4,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 3,
+            "name": "SCREW, TAPPING, . THREAD FORMING",
+            "nato_stock_num": "5305-99-226-6217.",
+            "part_num": "AR610041L"
+        },
+        {
+            "count": 1,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 4,
+            "name": "COVER, HAND THROTTLE",
+            "nato_stock_num": "2590-99-788-8171",
+            "part_num": "MTC3611"
+        },
+        {
+            "count": 2,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 5,
+            "name": "SCREW",
+            "nato_stock_num": "5305-99-809-0434",
+            "part_num": "AB608031L"
+        },
+        {
+            "count": 2,
+            "dmc_army": "G1",
+            "included": true,
+            "key": 6,
+            "name": "WASHER, FLAT",
+            "nato_stock_num": "5310-99-139-0309",
+            "part_num": "WC105001L"
+        },
+        {
+            "count": 1,
+            "dmc_army": "Z99",
+            "included": true,
+            "key": 7,
+            "name": "GROMMET, PLASTIC",
+            "nato_stock_num": "5325-99-408-2874",
+            "part_num": "C976L"
+        },
+        {
+            "count": 1,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 8,
+            "name": "GROMMET, RUBBER",
+            "nato_stock_num": "5325-99-741-2059",
+            "part_num": "NRC6799"
+        },
+        {
+            "count": 1,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 9,
+            "name": "PLUG, BLANK",
+            "nato_stock_num": "5340-99-774-6796",
+            "part_num": "MTC1650"
+        },
+        {
+            "count": 1,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 10,
+            "name": "PIN, STRAIGHT, HEADED",
+            "nato_stock_num": "5315-99-824-6606",
+            "part_num": "562481"
+        },
+        {
+            "count": 1,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 11,
+            "name": "PIN, COTTER, SPLIT",
+            "nato_stock_num": "5315-99-870-5420",
+            "part_num": "PS102081L"
+        },
+        {
+            "annotation": "Non EGR-engine prefix 15L",
+            "count": 1,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 12,
+            "name": "LEVER, REMOTE CONTROL",
+            "nato_stock_num": "3040-99-052-0787",
+            "part_num": "NTC8011"
+        },
+        {
+            "count": 1,
+            "dmc_army": "G1",
+            "included": true,
+            "key": 13,
+            "name": "SCREW, CAP, HEXAGON HEAD",
+            "nato_stock_num": "5305-99-122-5360",
+            "part_num": "FS106167L"
+        },
+        {
+            "count": 1,
+            "dmc_army": "G1",
+            "included": true,
+            "key": 14,
+            "name": "WASHER, FLAT",
+            "nato_stock_num": "5310-99-139-0070",
+            "part_num": "WC106041L"
+        },
+        {
+            "count": 1,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 15,
+            "name": "BUSHING, SLEEVE",
+            "nato_stock_num": "3120-99-421-2212",
+            "part_num": "NTC8544"
+        },
+        {
+            "annotation": "Non EGR-engine prefix 15L",
+            "count": 1,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 16,
+            "name": "BRACKET, MOUNTING",
+            "nato_stock_num": "5340-99-925-3066",
+            "part_num": "ANR6373"
+        },
+        {
+            "count": 1,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 17,
+            "name": "SCREW, CAP, HEXAGON HEAD",
+            "nato_stock_num": "5306-99-400-7301",
+            "part_num": "FS108256"
+        }
+    ],
+    "table_path": "chapter_2-6/sub_chapter_2-6-4/diagram_1_1/table.png"
+}

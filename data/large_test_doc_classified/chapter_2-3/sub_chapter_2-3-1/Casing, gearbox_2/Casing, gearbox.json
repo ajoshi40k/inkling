@@ -1,0 +1,158 @@
+{
+    "annotation_name": "Casing, gearbox",
+    "diagram_path": "chapter_2-3/sub_chapter_2-3-1/Casing, gearbox_2/diagram.png",
+    "table_data": [
+        {
+            "annotation": "LH Stg only-",
+            "count": 1,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 24,
+            "name": "CLIP, SPRING TENSION",
+            "nato_stock_num": "5340-99-254-7591",
+            "part_num": "PRC3180"
+        },
+        {
+            "annotation": "LH Stg only-not supplied with transfer box assy",
+            "count": 1,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 25,
+            "name": "HEATSHIELD",
+            "nato_stock_num": "2540-99-810-5753",
+            "part_num": "ANR3227"
+        },
+        {
+            "count": 1,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 26,
+            "name": "COVER PLATE, TRANSFER BOX",
+            "nato_stock_num": "2520-99-792-0837",
+            "part_num": "FRC5415"
+        },
+        {
+            "count": 1,
+            "dmc_army": "HI",
+            "included": true,
+            "key": 27,
+            "name": "LIQUID GASKET",
+            "nato_stock_num": "8040-99-773-4080",
+            "part_num": "FRC6103"
+        },
+        {
+            "annotation": "Prefix 22D, suffix F & G",
+            "count": 10,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 28,
+            "name": "SCREW, CAP, HEXAGON HEAD",
+            "nato_stock_num": "5305-99-230-0092",
+            "part_num": "FS108251ML"
+        },
+        {
+            "annotation": "Prefix 43D, suffix G Suffix F & G- up to 691925",
+            "count": 1,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 29,
+            "name": "PLUG, SCREWED, MAGNETIC",
+            "nato_stock_num": "5365-99-823-7203",
+            "part_num": "599552"
+        },
+        {
+            "annotation": "Suffix F & G-up to 691925",
+            "count": 1,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 30,
+            "name": "GASKET, MAGNETIC PLUG",
+            "nato_stock_num": "5330-99-792-0835",
+            "part_num": "FRC4808"
+        },
+        {
+            "annotation": "Earth wire fixing",
+            "count": 1,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 31,
+            "name": "SCREW, CAP, HEXAGON HEAD",
+            "nato_stock_num": "5305-99-451-2559",
+            "part_num": "FS108061"
+        },
+        {
+            "count": 1,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 32,
+            "name": "PIN, HOLLOW",
+            "nato_stock_num": "5315-99-792-0833",
+            "part_num": "FRC2482"
+        },
+        {
+            "count": 1,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 33,
+            "name": "PIN, STRAIGHT, HEADED",
+            "nato_stock_num": "5315-99-823-8751",
+            "part_num": "571134"
+        },
+        {
+            "count": 2,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 34,
+            "name": "STUD, PLAIN",
+            "nato_stock_num": "5307-99-768-6962",
+            "part_num": "UYR500030"
+        },
+        {
+            "count": 1,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 35,
+            "name": "SCREW, CAP, HEXAGON HEAD",
+            "nato_stock_num": "5305-99-219-3197",
+            "part_num": "FB110091ML"
+        },
+        {
+            "count": 3,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 36,
+            "name": "SCREW, CAP, HEXAGON HEAD",
+            "nato_stock_num": "5305-99-976-1887",
+            "part_num": "FB110071ML"
+        },
+        {
+            "count": 2,
+            "dmc_army": "7FW",
+            "included": true,
+            "key": 37,
+            "name": "WASHER, LOCK",
+            "nato_stock_num": "5310-99-302-2421",
+            "part_num": "WL110001L"
+        },
+        {
+            "count": 2,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 38,
+            "name": "NUT, PLAIN, EXTENDED WASHER, HEXAGON",
+            "nato_stock_num": "5310-99-761-1086",
+            "part_num": "FN110046"
+        },
+        {
+            "annotation": "300m I",
+            "count": 1,
+            "dmc_army": "7XDW",
+            "included": false,
+            "key": 39,
+            "name": "SEALING COMPOUND",
+            "nato_stock_num": "8030-99-720-4947",
+            "part_num": "STC4404"
+        }
+    ],
+    "table_path": "chapter_2-3/sub_chapter_2-3-1/Casing, gearbox_2/table.png"
+}

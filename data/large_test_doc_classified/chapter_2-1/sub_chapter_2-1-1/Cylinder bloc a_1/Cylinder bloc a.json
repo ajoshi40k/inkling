@@ -1,0 +1,164 @@
+{
+    "annotation_name": "Cylinder bloc a",
+    "diagram_path": "chapter_2-1/sub_chapter_2-1-1/Cylinder bloc a_1/diagram.png",
+    "table_data": [
+        {
+            "annotation": "U1030",
+            "count": 1,
+            "included": true,
+            "key": 1,
+            "name": "CYLINDER BLOCK ASSY",
+            "nato_stock_num": "NP",
+            "part_num": "ERR6242"
+        },
+        {
+            "count": 10,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 2,
+            "name": "PIN, STRAIGHT, HEADLES,S",
+            "nato_stock_num": "5315-99-850-1611",
+            "part_num": "501593"
+        },
+        {
+            "count": 6,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 3,
+            "name": "PLUG",
+            "nato_stock_num": "2590-99-978-1407",
+            "part_num": "ERC4996"
+        },
+        {
+            "annotation": ")New )camshaft )required if )bearings are",
+            "count": 1,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 4,
+            "name": "BEARING, SLEEVE",
+            "nato_stock_num": "3120-99-425-4491",
+            "part_num": "ETC8442"
+        },
+        {
+            "annotation": ")changed",
+            "count": 3,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 5,
+            "name": "BEARING, SLEEVE",
+            "nato_stock_num": "3120-99-844-9929",
+            "part_num": "90519055"
+        },
+        {
+            "annotation": "U1030",
+            "count": 8,
+            "included": true,
+            "key": 6,
+            "name": "BOLT BEARING CAP",
+            "nato_stock_num": "NP",
+            "part_num": "ETC8074"
+        },
+        {
+            "annotation": "U1030",
+            "count": 2,
+            "included": true,
+            "key": 7,
+            "name": "BOLT BEARING CAP",
+            "nato_stock_num": "NP",
+            "part_num": "ERR3419"
+        },
+        {
+            "count": 1,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 8,
+            "name": "JET ASSEMBLY",
+            "nato_stock_num": "2815-99-408-1014",
+            "part_num": "ERR2767"
+        },
+        {
+            "count": 2,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 9,
+            "name": "PLUG, MACHINE THREAD",
+            "nato_stock_num": "5365-99-850-0459",
+            "part_num": "247127"
+        },
+        {
+            "count": 2,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 10,
+            "name": "PIN, HOLLOW",
+            "nato_stock_num": "5315-99-792-0833",
+            "part_num": "FRC2482"
+        },
+        {
+            "count": 2,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 11,
+            "name": "PLUG, SCREWED",
+            "nato_stock_num": "5365-99-788-7742",
+            "part_num": "ETC4922"
+        },
+        {
+            "count": 3,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 12,
+            "name": "PLUG, MACHINE THREAD",
+            "nato_stock_num": "5365-99-148-5392",
+            "part_num": "ERR5034"
+        },
+        {
+            "count": 2,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 13,
+            "name": "PIN, SPRING",
+            "nato_stock_num": "5315-99-832-3113",
+            "part_num": "ETC8352"
+        },
+        {
+            "count": 2,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 14,
+            "name": "PACKING STRIP, REAR MAIN BEARING",
+            "nato_stock_num": "2540-99-212-7539",
+            "part_num": "ERR913"
+        },
+        {
+            "annotation": "Up to engine 15L02424B + 25L03731A",
+            "count": 1,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 15,
+            "name": "SEAL ASSEMBLY, OIL",
+            "nato_stock_num": "5330-99-522-1039",
+            "part_num": "LUF100430"
+        },
+        {
+            "annotation": "Up to engine 15L02424B + 25L03731A",
+            "count": 1,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 16,
+            "name": "GASKET",
+            "nato_stock_num": "5330-99-244-7830",
+            "part_num": "ERR6811"
+        },
+        {
+            "count": 5,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 17,
+            "name": "SCREW, CAP, HEXAGON HEAD",
+            "nato_stock_num": "5306-99-400-7301",
+            "part_num": "FS108256"
+        }
+    ],
+    "table_path": "chapter_2-1/sub_chapter_2-1-1/Cylinder bloc a_1/table.png"
+}

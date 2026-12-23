@@ -1,0 +1,80 @@
+{
+    "annotation_name": "Box, accessories stowage",
+    "diagram_path": "chapter_2-12/sub_chapter_2-12-29/Box, accessories stowage_4/diagram.png",
+    "table_data": [
+        {
+            "count": 3,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 26,
+            "name": "RIVET, BLIND",
+            "nato_stock_num": "5320-99-234-1654",
+            "part_num": "STC3496"
+        },
+        {
+            "count": 6,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 27,
+            "name": "SCREW, MACHINE",
+            "nato_stock_num": "5305-99-739-6025",
+            "part_num": "STC2407"
+        },
+        {
+            "count": 6,
+            "dmc_army": "G1",
+            "included": true,
+            "key": 28,
+            "name": "NUT, SELF-LOCKING, HEXAGON",
+            "nato_stock_num": "5310-99-122-5494",
+            "part_num": "NY105041L"
+        },
+        {
+            "count": 6,
+            "dmc_army": "G1",
+            "included": true,
+            "key": 29,
+            "name": "WASHER, FLAT",
+            "nato_stock_num": "5310-99-122-3032",
+            "part_num": "WA105001L"
+        },
+        {
+            "count": 7,
+            "dmc_army": "G1",
+            "included": true,
+            "key": 30,
+            "name": "NUT, PLAIN, HEXAGON",
+            "nato_stock_num": "5310-99-122-5296",
+            "part_num": "NH108041L"
+        },
+        {
+            "count": 7,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 31,
+            "name": "WASHER, FLAT",
+            "nato_stock_num": "5310-99-861-8007",
+            "part_num": "STC2422"
+        },
+        {
+            "count": 7,
+            "dmc_army": "G1",
+            "included": true,
+            "key": 32,
+            "name": "WASHER, LOCK",
+            "nato_stock_num": "5310-99-101-0187",
+            "part_num": "STC2425"
+        },
+        {
+            "annotation": "1 litre",
+            "count": 1,
+            "dmc_army": "7XD",
+            "included": false,
+            "key": 33,
+            "name": "ADHESIVE",
+            "nato_stock_num": "8040-99-998-2139",
+            "part_num": "STC2426"
+        }
+    ],
+    "table_path": "chapter_2-12/sub_chapter_2-12-29/Box, accessories stowage_4/table.png"
+}

@@ -1,0 +1,154 @@
+{
+    "annotation_name": "Pipes,",
+    "diagram_path": "chapter_2-10/sub_chapter_2-10-4/Pipes,_3/diagram.png",
+    "table_data": [
+        {
+            "annotation": "Gearbox to cooler",
+            "count": 1,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 1,
+            "name": "PIPE, TRANSMISSION-OIL COOLER, FRONT",
+            "nato_stock_num": "4710-99-577-3808",
+            "part_num": "ESR2084"
+        },
+        {
+            "annotation": "Oil cooler to gearbox",
+            "count": 1,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 2,
+            "name": "PIPE, OIL COOLER-TRANSMISSION, FRONT",
+            "nato_stock_num": "4710-99-623-9025",
+            "part_num": "ESR2085"
+        },
+        {
+            "annotation": "Rear",
+            "count": 2,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 3,
+            "name": "TUBE ASSEMBLY, METAL",
+            "nato_stock_num": "4710-99-335-4881",
+            "part_num": "ESR2749"
+        },
+        {
+            "count": 1,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 4,
+            "name": "SCREW, CAP, HEXAGON HEAD",
+            "nato_stock_num": "5305-99-096A551",
+            "part_num": "FS106167L"
+        },
+        {
+            "count": 1,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 5,
+            "name": "WASHER, FLAT",
+            "nato_stock_num": "5310-99-215-9928",
+            "part_num": "WA106042"
+        },
+        {
+            "count": 1,
+            "dmc_army": "G1",
+            "included": true,
+            "key": 6,
+            "name": "NUT, PLAIN, BLIND RIVET",
+            "nato_stock_num": "5310-99-122-7704",
+            "part_num": "NN106011"
+        },
+        {
+            "count": 1,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 7,
+            "name": "SADDLE CLIP",
+            "nato_stock_num": "2540-99-825-4922",
+            "part_num": "ESR1584"
+        },
+        {
+            "count": 1,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 8,
+            "name": "STRAP, RETAINING",
+            "nato_stock_num": "5340-99-821-2102",
+            "part_num": "ESR2579"
+        },
+        {
+            "count": 1,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 9,
+            "name": "BRACKET, MOUNTING",
+            "nato_stock_num": "5340-99-535-6710",
+            "part_num": "ESR2416"
+        },
+        {
+            "count": 1,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 10,
+            "name": "WASHER, FLAT",
+            "nato_stock_num": "5310-99-215-9928",
+            "part_num": "WA106042"
+        },
+        {
+            "count": 1,
+            "dmc_army": "G1",
+            "included": true,
+            "key": 11,
+            "name": "BOLT, MACHINE",
+            "nato_stock_num": "5306-99-122-8674",
+            "part_num": "SH112201"
+        },
+        {
+            "count": 1,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 12,
+            "name": " NUT, SELF-LOCKING, HEXAGON",
+            "nato_stock_num": "5310-99-499-8033",
+            "part_num": "FY106046"
+        },
+        {
+            "count": 1,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 13,
+            "name": "WASHER, FLAT",
+            "nato_stock_num": "5310-99-215-9928",
+            "part_num": "WA106042"
+        },
+        {
+            "count": 1,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 14,
+            "name": "BRACKET, ANGLE",
+            "nato_stock_num": "5340-99-301-6795",
+            "part_num": "ESR2435"
+        },
+        {
+            "count": 1,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 15,
+            "name": "SADDLE CLIP",
+            "nato_stock_num": "2540-99-825-4922",
+            "part_num": "ESR1584"
+        },
+        {
+            "count": 1,
+            "dmc_army": "G1",
+            "included": true,
+            "key": 16,
+            "name": "SCREW, CAP, HEXAGON HEAD",
+            "nato_stock_num": "5305-99-122-5361",
+            "part_num": "SH106201"
+        }
+    ],
+    "table_path": "chapter_2-10/sub_chapter_2-10-4/Pipes,_3/table.png"
+}

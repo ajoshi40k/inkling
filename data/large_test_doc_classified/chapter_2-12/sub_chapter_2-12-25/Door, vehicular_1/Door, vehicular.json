@@ -1,0 +1,209 @@
+{
+    "annotation_name": "Door, vehicular",
+    "diagram_path": "chapter_2-12/sub_chapter_2-12-25/Door, vehicular_1/diagram.png",
+    "table_data": [
+        {
+            "annotation": "RH- Rear end",
+            "count": 1,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 1,
+            "name": "DOOR, VEHICULAR",
+            "nato_stock_num": "251-0-99-5\"91-3532",
+            "part_num": "STC2591"
+        },
+        {
+            "annotation": "LH- Rear end",
+            "count": 23,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 2,
+            "name": "RIVET, BLIND",
+            "nato_stock_num": "5320-99-720-4898",
+            "part_num": "STC2751"
+        },
+        {
+            "annotation": "LH- Rear end",
+            "count": 1,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 3,
+            "name": "DOOR, VEHICULAR",
+            "nato_stock_num": "2510-99-500-6043",
+            "part_num": "STC2590"
+        },
+        {
+            "count": 22,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 4,
+            "name": "RIVET, BLIND",
+            "nato_stock_num": "5320-99-720-4898",
+            "part_num": "STC2751"
+        },
+        {
+            "annotation": "Long",
+            "count": 1,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 5,
+            "name": "WATERSHED",
+            "nato_stock_num": "2540-99-244-8271",
+            "part_num": "STC2570"
+        },
+        {
+            "annotation": "Short",
+            "count": 1,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 6,
+            "name": "WATERSHED",
+            "nato_stock_num": "2540-99-399-8095",
+            "part_num": "STC2732"
+        },
+        {
+            "count": 1,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 7,
+            "name": "RIVET, BLIND",
+            "nato_stock_num": "5320-99-700-3229",
+            "part_num": "STC2452"
+        },
+        {
+            "count": 4,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 8,
+            "name": "HINGE, STRAP",
+            "nato_stock_num": "5340-15-147-6956",
+            "part_num": "STC2435"
+        },
+        {
+            "count": 4,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 9,
+            "name": "BRACKET, MOUNTING",
+            "nato_stock_num": "5340-99-535-7187",
+            "part_num": "STC2617"
+        },
+        {
+            "count": 4,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 10,
+            "name": "PIN, HINGE",
+            "nato_stock_num": "5315-15-147-9017.",
+            "part_num": "STC2436"
+        },
+        {
+            "count": 4,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 11,
+            "name": "NUT, SELF-LOCKING, HEXAGON",
+            "nato_stock_num": "5310-15-147-5726",
+            "part_num": "STC2437"
+        },
+        {
+            "annotation": "Backing hinge",
+            "count": 4,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 12,
+            "name": "PLATE, MOUNTING",
+            "nato_stock_num": "5340-99-663-6042",
+            "part_num": "STC2731"
+        },
+        {
+            "annotation": "Backing hinge",
+            "count": 16,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 13,
+            "name": "RIVET, BLIND",
+            "nato_stock_num": "5320-99-125-7225",
+            "part_num": "STC2704"
+        },
+        {
+            "count": 2,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 14,
+            "name": "STUD, FRICTION CATCH",
+            "nato_stock_num": "5340-99-343-1243",
+            "part_num": "STC2442"
+        },
+        {
+            "count": 2,
+            "dmc_army": "6MT13",
+            "included": true,
+            "key": 15,
+            "name": "CATCH, FRICTION",
+            "nato_stock_num": "5340-99-495-4527",
+            "part_num": "STC2441"
+        },
+        {
+            "annotation": "10m length",
+            "count": 1,
+            "dmc_army": "7XD",
+            "included": false,
+            "key": 16,
+            "name": "SEAL, NONMETALLIC SPECIAL SHAPED SECTION",
+            "nato_stock_num": "5330-99-417-8403",
+            "part_num": "STC3632"
+        },
+        {
+            "annotation": "11tr",
+            "count": 1,
+            "dmc_army": "7XD",
+            "included": false,
+            "key": 17,
+            "name": "ADHESIVE",
+            "nato_stock_num": "8040-99-998-2139",
+            "part_num": "STC2426"
+        },
+        {
+            "annotation": "320m I",
+            "count": 1,
+            "dmc_army": "33H",
+            "included": false,
+            "key": 18,
+            "name": "ADHESIVE",
+            "nato_stock_num": "8040-99-731-5568",
+            "part_num": "STC2439"
+        },
+        {
+            "annotation": "Black 310m!",
+            "count": 1,
+            "dmc_army": "7GVW",
+            "included": false,
+            "key": 19,
+            "name": "SEALANT",
+            "nato_stock_num": "8030-99-611-3031",
+            "part_num": "STC2427"
+        },
+        {
+            "annotation": "White 310m!",
+            "count": 1,
+            "dmc_army": "7GVW",
+            "included": false,
+            "key": 20,
+            "name": "ADHESIVE",
+            "nato_stock_num": "8040-99-256-4172",
+            "part_num": "STC2428"
+        },
+        {
+            "annotation": "50ml",
+            "count": 1,
+            "dmc_army": "H1",
+            "included": false,
+            "key": 21,
+            "name": "LOCKING SEALANT",
+            "nato_stock_num": "8030-99-762-3278",
+            "part_num": "STC2505"
+        }
+    ],
+    "table_path": "chapter_2-12/sub_chapter_2-12-25/Door, vehicular_1/table.png"
+}

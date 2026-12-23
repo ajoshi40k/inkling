@@ -1,0 +1,211 @@
+{
+    "annotation_name": "Lamp, stop, tail",
+    "diagram_path": "chapter_2-11/sub_chapter_2-11-3/Lamp, stop, tail_2/diagram.png",
+    "table_data": [
+        {
+            "annotation": "Std vehicles",
+            "count": 2,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 1,
+            "name": "STOP LIGHT, VEHICULAR",
+            "nato_stock_num": "6220-99-605-8263",
+            "part_num": "RRC8819"
+        },
+        {
+            "count": 2,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 2,
+            "name": "LAMPHOLDER",
+            "nato_stock_num": "6250-99-225-6181",
+            "part_num": "XBP100180"
+        },
+        {
+            "annotation": "NSS- U1030",
+            "count": 2,
+            "dmc_army": "X5",
+            "included": true,
+            "key": 3,
+            "name": "LAMP, FILAMENT",
+            "nato_stock_num": "6240-99-721-4768",
+            "part_num": "STC3066"
+        },
+        {
+            "annotation": "NSS- U1030 Waterproof",
+            "count": 2,
+            "included": true,
+            "key": 4,
+            "name": "SCREW",
+            "nato_stock_num": "NP"
+        },
+        {
+            "annotation": "Waterproof",
+            "count": 2,
+            "dmc_army": "7XDW",
+            "included": false,
+            "key": 5,
+            "name": "STOP LIGHT, VEHICULAR",
+            "nato_stock_num": "6220-99-573-6472",
+            "part_num": "XFD100090"
+        },
+        {
+            "count": 2,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 16,
+            "name": "LAMPHOLDER",
+            "nato_stock_num": "6250-99-225-6181",
+            "part_num": "XBP100180"
+        },
+        {
+            "annotation": "Std vehicles -from VA103529",
+            "count": 2,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 13,
+            "name": "TAILLIGHT, VEHICULAR",
+            "nato_stock_num": "6220-99-301-7200",
+            "part_num": "RRC8817"
+        },
+        {
+            "count": 2,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 14,
+            "name": "LAMPHOLDER",
+            "nato_stock_num": "6250-99-225-6181",
+            "part_num": "XBP100180"
+        },
+        {
+            "count": 2,
+            "dmc_army": "X5",
+            "included": true,
+            "key": 15,
+            "name": "LAMP, FILAMENT",
+            "nato_stock_num": "6240-99-721-4769",
+            "part_num": "STC3065"
+        },
+        {
+            "annotation": "Waterproof",
+            "count": 2,
+            "dmc_army": "7XDW",
+            "included": false,
+            "key": 17,
+            "name": "TAILLIGHT, VEHICULAR",
+            "nato_stock_num": "6220-99-573-6468",
+            "part_num": "XFB101540"
+        },
+        {
+            "count": 2,
+            "dmc_army": "7XD",
+            "included": false,
+            "key": 18,
+            "name": "LAMPHOLDER",
+            "nato_stock_num": "6250-99-225-6181",
+            "part_num": "XBP100180"
+        },
+        {
+            "count": 8,
+            "dmc_army": "G1",
+            "included": true,
+            "key": 25,
+            "name": "SHIELD, EXPANSION",
+            "nato_stock_num": "5310-99-137-6356",
+            "part_num": "RTC3745"
+        },
+        {
+            "annotation": "Std vehicles",
+            "count": 1,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 26,
+            "name": "LIGHT, UTILITY, VEHICULAR",
+            "nato_stock_num": "6220-99-517-3083",
+            "part_num": "RRC8693"
+        },
+        {
+            "count": 1,
+            "dmc_army": "X5",
+            "included": true,
+            "key": 27,
+            "name": "LAMP, FILAMENT",
+            "nato_stock_num": "6240-99-995-2120",
+            "part_num": "AMR1772"
+        },
+        {
+            "count": 2,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 28,
+            "name": "SCREW, CAP, HEXAGON HEAD",
+            "nato_stock_num": "5305-99-087-1557",
+            "part_num": "SH105551"
+        },
+        {
+            "annotation": "Waterproof",
+            "count": 1,
+            "dmc_army": "7XDW",
+            "included": false,
+            "key": 29,
+            "name": "LIGHT, UTILITY, VEHICULAR",
+            "nato_stock_num": "6220-99-573-6469",
+            "part_num": "XFC100630"
+        },
+        {
+            "count": 1,
+            "dmc_army": "X5",
+            "included": false,
+            "key": 30,
+            "name": "LAMP, FILAMENT",
+            "nato_stock_num": "6240-99-995-2120",
+            "part_num": "AMR1772"
+        },
+        {
+            "count": 2,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 131,
+            "name": "SCREW, CAP, HEXAGON HEAD",
+            "nato_stock_num": "5305-99-087-1557",
+            "part_num": "SH105551"
+        },
+        {
+            "count": 2,
+            "dmc_army": "G1",
+            "included": true,
+            "key": 32,
+            "name": "WASHER, FLAT",
+            "nato_stock_num": "5310-99-122-3032",
+            "part_num": "WA105001L"
+        },
+        {
+            "count": 2,
+            "dmc_army": "G1",
+            "included": true,
+            "key": 33,
+            "name": "WASHER, LOCK",
+            "nato_stock_num": "5310-99-941-6653",
+            "part_num": "WM702001L"
+        },
+        {
+            "count": 2,
+            "dmc_army": "G1",
+            "included": true,
+            "key": 34,
+            "name": "NUT, PLAIN, HEXAGON",
+            "nato_stock_num": "5310-99-122-5294",
+            "part_num": "NH105041L"
+        },
+        {
+            "count": 1,
+            "dmc_army": "6MT1",
+            "included": true,
+            "key": 35,
+            "name": "GROMMET, RUBBER",
+            "nato_stock_num": "5325-99-804-8119",
+            "part_num": "235113"
+        }
+    ],
+    "table_path": "chapter_2-11/sub_chapter_2-11-3/Lamp, stop, tail_2/table.png"
+}

@@ -1,0 +1,136 @@
+{
+    "annotation_name": "Roof platform support rails",
+    "diagram_path": "chapter_2-16/sub_chapter_2-16-4/Roof platform support rails_5/diagram.png",
+    "table_data": [
+        {
+            "annotation": "Full assembly including fixings Helicopter support U1030",
+            "count": 1,
+            "included": true,
+            "key": 1,
+            "name": "ROOF MOUNTED PLATFORM",
+            "nato_stock_num": "NP",
+            "part_num": "STC60679"
+        },
+        {
+            "annotation": "7m length",
+            "count": 1,
+            "included": true,
+            "key": 2,
+            "name": "ROPE WIRE PLASTIC COATED",
+            "nato_stock_num": "NP",
+            "part_num": "STC4423-"
+        },
+        {
+            "annotation": "U1030",
+            "count": 8,
+            "included": true,
+            "key": 3,
+            "name": "THIMBLE",
+            "nato_stock_num": "NP",
+            "part_num": "STC4425"
+        },
+        {
+            "annotation": "U1030",
+            "count": 8,
+            "included": true,
+            "key": 4,
+            "name": "CLAMP WIRE ROPE !ivIM",
+            "nato_stock_num": "NP",
+            "part_num": "STC4424"
+        },
+        {
+            "annotation": "U1030",
+            "count": 4,
+            "included": true,
+            "key": 5,
+            "name": "D SHACKLE",
+            "nato_stock_num": "NP",
+            "part_num": "STC4426"
+        },
+        {
+            "annotation": "U1030",
+            "count": 1,
+            "included": true,
+            "key": 6,
+            "name": "CLIP SPRING LOADED",
+            "nato_stock_num": "NP",
+            "part_num": "STC4427"
+        },
+        {
+            "annotation": "U1030",
+            "count": 4,
+            "included": true,
+            "key": 7,
+            "name": "SWORD PIN",
+            "nato_stock_num": "NP",
+            "part_num": "STC4422"
+        },
+        {
+            "annotation": "U1030",
+            "count": 4,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 8,
+            "name": "SOL T M 12 X 1 00",
+            "nato_stock_num": "5306-99-547-8287",
+            "part_num": "QYG500140"
+        },
+        {
+            "count": 8,
+            "dmc_army": "G1",
+            "included": true,
+            "key": 9,
+            "name": "WASHER, FLAT",
+            "nato_stock_num": "5310-99-122-6477",
+            "part_num": "WA112081L"
+        },
+        {
+            "count": 4,
+            "dmc_army": "G1",
+            "included": true,
+            "key": 10,
+            "name": "NUT, SELF-LOCKING, HEXAGON",
+            "nato_stock_num": "5310-99-122-5498",
+            "part_num": "NY112041L"
+        },
+        {
+            "annotation": ")U1030",
+            "count": 22,
+            "included": true,
+            "key": 11,
+            "name": "SCREW CSK HD M6 X30",
+            "nato_stock_num": "NP",
+            "part_num": "SA106301"
+        },
+        {
+            "annotation": ")Frame to",
+            "count": 22,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 12,
+            "name": "WASHER, FLAT",
+            "nato_stock_num": "5310-99-977-1694",
+            "part_num": "MRC5527"
+        },
+        {
+            "annotation": ")floor",
+            "count": 22,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 13,
+            "name": "NUT, SELF-LOCKING, HEXAGON",
+            "nato_stock_num": "5310-99-499-8033",
+            "part_num": "FY106046"
+        },
+        {
+            "annotation": "U1030",
+            "count": 15,
+            "included": true,
+            "key": 14,
+            "name": "RIVET FLOOR TO CROSS BAR",
+            "nato_stock_num": "NP",
+            "part_num": "STC4421"
+        }
+    ],
+    "table_path": "chapter_2-16/sub_chapter_2-16-4/Roof platform support rails_5/table.png"
+}

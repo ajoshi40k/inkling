@@ -1,0 +1,99 @@
+{
+    "annotation_name": "Ladder, roof access",
+    "diagram_path": "chapter_2-16/sub_chapter_2-16-4/Ladder, roof access_6/diagram.png",
+    "table_data": [
+        {
+            "count": 3,
+            "dmc_army": "7XDW",
+            "included": true,
+            "key": 1,
+            "name": "BOX, ACCESSORIES STOWAGE",
+            "nato_stock_num": "2540-99-573-6332",
+            "part_num": "IPR100000"
+        },
+        {
+            "count": 10,
+            "dmc_army": "G1",
+            "included": true,
+            "key": 2,
+            "name": "SCREW, CAP, HEXAGON HEAD",
+            "nato_stock_num": "5305-99-122-5255",
+            "part_num": "BH108091L"
+        },
+        {
+            "count": 25,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 3,
+            "name": "WASHER, FLAT",
+            "nato_stock_num": "5310-99-856-4224",
+            "part_num": "WA108056"
+        },
+        {
+            "count": 13,
+            "dmc_army": "G1",
+            "included": true,
+            "key": 4,
+            "name": "NUT, SELF-LOCKING, HEXAGON",
+            "nato_stock_num": "5310-99-122-5496",
+            "part_num": "NY108041L"
+        },
+        {
+            "annotation": "Front & rear",
+            "count": 4,
+            "dmc_army": "7XDW",
+            "included": true,
+            "key": 5,
+            "name": "RACK, BAGGAGE, VEHICULAR",
+            "nato_stock_num": "2590-99-573-6250",
+            "part_num": "CAN100150"
+        },
+        {
+            "count": 12,
+            "dmc_army": "G1",
+            "included": true,
+            "key": 6,
+            "name": "BOLT, MACHINE",
+            "nato_stock_num": "5306-99-122-2777",
+            "part_num": "BH110121L"
+        },
+        {
+            "count": 24,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 7,
+            "name": "WASHER, FLAT",
+            "nato_stock_num": "5310-99-464-0160",
+            "part_num": "WC110066"
+        },
+        {
+            "count": 12,
+            "dmc_army": "G1",
+            "included": true,
+            "key": 8,
+            "name": "NUT, SELF-LOCKING, HEXAGON",
+            "nato_stock_num": "5310-99-122-5497",
+            "part_num": "NY110047L"
+        },
+        {
+            "count": 12,
+            "dmc_army": "7XDW",
+            "included": true,
+            "key": 9,
+            "name": "SPACER",
+            "nato_stock_num": "5365-99-573-6256",
+            "part_num": "DJU100050"
+        },
+        {
+            "annotation": "Centre",
+            "count": 2,
+            "dmc_army": "7XDW",
+            "included": true,
+            "key": 10,
+            "name": "RACK, BAGGAGE, VEHICULAR",
+            "nato_stock_num": "2590-99-573-6251",
+            "part_num": "CAN100160"
+        }
+    ],
+    "table_path": "chapter_2-16/sub_chapter_2-16-4/Ladder, roof access_6/table.png"
+}

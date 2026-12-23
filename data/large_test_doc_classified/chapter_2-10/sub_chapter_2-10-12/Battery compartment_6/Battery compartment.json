@@ -1,0 +1,161 @@
+{
+    "annotation_name": "Battery compartment",
+    "diagram_path": "chapter_2-10/sub_chapter_2-10-12/Battery compartment_6/diagram.png",
+    "table_data": [
+        {
+            "count": 1,
+            "dmc_army": "7XDW",
+            "included": true,
+            "key": 1,
+            "name": "RADIATOR, VEHICULAR COMPARTMENT HEATER",
+            "nato_stock_num": "2540-99-573-6366",
+            "part_num": "IRC100030"
+        },
+        {
+            "count": 1,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 2,
+            "name": "BALL TAP",
+            "nato_stock_num": "4820-99-500-2119",
+            "part_num": "RRC7372"
+        },
+        {
+            "count": 1,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 3,
+            "name": "BRACKET, MOUNTING",
+            "nato_stock_num": "5340-99-795-1273",
+            "part_num": "RRC7180"
+        },
+        {
+            "count": 1,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 4,
+            "name": "MOUNT, RESILIENT",
+            "nato_stock_num": "5340-99-759-5527",
+            "part_num": "RRC7181"
+        },
+        {
+            "count": 1,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 5,
+            "name": "MOUNT, RESILIENT",
+            "nato_stock_num": "5340-99-234-3822",
+            "part_num": "RRC7182"
+        },
+        {
+            "count": 1,
+            "dmc_army": "7XDW",
+            "included": true,
+            "key": 6,
+            "name": "PIPE STUB",
+            "nato_stock_num": "4730-99-573-6370",
+            "part_num": "IRG100100"
+        },
+        {
+            "count": 1,
+            "dmc_army": "7XDW",
+            "included": true,
+            "key": 7,
+            "name": "CLAMP, LOOP",
+            "nato_stock_num": "5340-99-573-6384",
+            "part_num": "IYC100000"
+        },
+        {
+            "count": 1,
+            "dmc_army": "G1",
+            "included": true,
+            "key": 8,
+            "name": "SCREW, MACHINE",
+            "nato_stock_num": "5305-99-083-0779",
+            "part_num": "SE105161L"
+        },
+        {
+            "count": 4,
+            "dmc_army": "G1",
+            "included": true,
+            "key": 9,
+            "name": "WASHER, FLAT",
+            "nato_stock_num": "5310-99-122-3032",
+            "part_num": "WA105001L"
+        },
+        {
+            "count": 3,
+            "dmc_army": "G1",
+            "included": true,
+            "key": 10,
+            "name": "NUT, SELF-LOCKING, HEXAGON",
+            "nato_stock_num": "5310-99-122-5494",
+            "part_num": "NY105041L"
+        },
+        {
+            "count": 1,
+            "dmc_army": "7XDW",
+            "included": true,
+            "key": 11,
+            "name": "SPACER",
+            "nato_stock_num": "5365-99-573-6389",
+            "part_num": "IYF100040"
+        },
+        {
+            "annotation": "16-25mm",
+            "count": 2,
+            "dmc_army": "6MT1",
+            "included": true,
+            "key": 12,
+            "name": "CLAMP, HOSE",
+            "nato_stock_num": "4730-99-533-2960",
+            "part_num": "CN100258L"
+        },
+        {
+            "count": 1,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 13,
+            "name": "GROMMET, RUBBER",
+            "nato_stock_num": "5325-99-828-1012",
+            "part_num": "276054"
+        },
+        {
+            "count": 1,
+            "dmc_army": "7XDW",
+            "included": true,
+            "key": 14,
+            "name": "GUARD",
+            "nato_stock_num": "2540-99-781-9177",
+            "part_num": "NRC9379"
+        },
+        {
+            "count": 2,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 15,
+            "name": "SCREW, CAP, HEXAGON HEAD",
+            "nato_stock_num": "5305-99-096-4551",
+            "part_num": "FS106167L"
+        },
+        {
+            "count": 2,
+            "dmc_army": "G1",
+            "included": true,
+            "key": 16,
+            "name": "NUT, PLAIN, BLIND RIVET",
+            "nato_stock_num": "5310-99-138-4838",
+            "part_num": "NN106022L"
+        },
+        {
+            "count": 1,
+            "dmc_army": "7XDW",
+            "included": true,
+            "key": 17,
+            "name": "PLATE, INSTRUCTION",
+            "nato_stock_num": "9905-99-961-2058",
+            "part_num": "IPP100120"
+        }
+    ],
+    "table_path": "chapter_2-10/sub_chapter_2-10-12/Battery compartment_6/table.png"
+}

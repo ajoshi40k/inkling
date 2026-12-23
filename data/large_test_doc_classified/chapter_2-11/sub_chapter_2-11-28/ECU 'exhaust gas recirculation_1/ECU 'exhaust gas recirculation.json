@@ -1,0 +1,72 @@
+{
+    "annotation_name": "ECU 'exhaust gas recirculation",
+    "diagram_path": "chapter_2-11/sub_chapter_2-11-28/ECU 'exhaust gas recirculation_1/diagram.png",
+    "table_data": [
+        {
+            "count": 1,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 1,
+            "name": "ELECTRONIC CONTROL UNIT- EGR",
+            "nato_stock_num": "5963-99-005-0694",
+            "part_num": "RRC8775"
+        },
+        {
+            "count": 1,
+            "dmc_army": "7XDW",
+            "included": true,
+            "key": 2,
+            "name": "COVER, ACCESS",
+            "nato_stock_num": "5340-99-573-6447",
+            "part_num": "RRC8781"
+        },
+        {
+            "count": 1,
+            "dmc_army": "7XDW",
+            "included": true,
+            "key": 3,
+            "name": "GASKET",
+            "nato_stock_num": "5330-99-573-6448",
+            "part_num": "RRC8799"
+        },
+        {
+            "count": 2,
+            "dmc_army": "G1",
+            "included": true,
+            "key": 4,
+            "name": "SCREW, CAP, HEXAGON HEAD",
+            "nato_stock_num": "5305-99-122-5360",
+            "part_num": "FS106167L"
+        },
+        {
+            "count": 8,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 5,
+            "name": "BOLT, MACHINE",
+            "nato_stock_num": "5306-99-702-1830",
+            "part_num": "FS108207L"
+        },
+        {
+            "annotation": "Long",
+            "count": 4,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 6,
+            "name": "NUT, PLAIN, BLIND RIVET",
+            "nato_stock_num": "5310-01-450-3888",
+            "part_num": "AWR4731"
+        },
+        {
+            "annotation": "Short",
+            "count": 4,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 7,
+            "name": "NUT, PLAIN, BLIND RIVET",
+            "nato_stock_num": "5310-01-451-1950",
+            "part_num": "RRC8666"
+        }
+    ],
+    "table_path": "chapter_2-11/sub_chapter_2-11-28/ECU 'exhaust gas recirculation_1/table.png"
+}

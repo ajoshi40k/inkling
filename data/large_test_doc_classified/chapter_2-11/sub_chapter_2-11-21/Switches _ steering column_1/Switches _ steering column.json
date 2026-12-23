@@ -1,0 +1,27 @@
+{
+    "annotation_name": "Switches _ steering column",
+    "diagram_path": "chapter_2-11/sub_chapter_2-11-21/Switches _ steering column_1/diagram.png",
+    "table_data": [
+        {
+            "annotation": "Up to VA102315",
+            "count": 1,
+            "dmc_army": "6MT4",
+            "included": true,
+            "key": 1,
+            "name": "0 0 SWITCH, LEVER",
+            "nato_stock_num": "5930-99-797-8640",
+            "part_num": "PRC3875"
+        },
+        {
+            "annotation": "Up to VA102315",
+            "count": 1,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 2,
+            "name": "0 0 CONTROL, MULTIFUNCTION, AUTOMOTIVE",
+            "nato_stock_num": "2590-99-127-4385",
+            "part_num": "PRC7370"
+        }
+    ],
+    "table_path": "chapter_2-11/sub_chapter_2-11-21/Switches _ steering column_1/table.png"
+}

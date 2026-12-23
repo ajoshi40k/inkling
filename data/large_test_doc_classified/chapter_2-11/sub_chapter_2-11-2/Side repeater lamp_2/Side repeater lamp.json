@@ -1,0 +1,44 @@
+{
+    "annotation_name": "Side repeater lamp",
+    "diagram_path": "chapter_2-11/sub_chapter_2-11-2/Side repeater lamp_2/diagram.png",
+    "table_data": [
+        {
+            "annotation": "Up to WA158577",
+            "count": 2,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 1,
+            "name": "LENS, LIGHT",
+            "nato_stock_num": "6220-99-517-3082",
+            "part_num": "PRC9916"
+        },
+        {
+            "count": 2,
+            "dmc_army": "X5",
+            "included": true,
+            "key": 2,
+            "name": "LAMP, FILAMENT",
+            "nato_stock_num": "6240-99-995-2162",
+            "part_num": "AMR3333"
+        },
+        {
+            "count": 2,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 3,
+            "name": "RING, SEALING, TOROIDAL",
+            "nato_stock_num": "5330-99-832-3386",
+            "part_num": "AFU3112L"
+        },
+        {
+            "count": 2,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 4,
+            "name": "KIT, HARNESS",
+            "nato_stock_num": "6150-99-739-0899",
+            "part_num": "STC966"
+        }
+    ],
+    "table_path": "chapter_2-11/sub_chapter_2-11-2/Side repeater lamp_2/table.png"
+}

@@ -1,0 +1,46 @@
+{
+    "annotation_name": "Wheel, pneumatic tyre",
+    "diagram_path": "chapter_2-4/sub_chapter_2-4-7/Wheel, pneumatic tyre_1/diagram.png",
+    "table_data": [
+        {
+            "annotation": "Steel",
+            "count": 5,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 1,
+            "name": "WHEEL, PNEUMA TIC TYRE",
+            "nato_stock_num": "2530-99-752-8115",
+            "part_num": "ANR4583HYB"
+        },
+        {
+            "annotation": "Steel wheel",
+            "count": 20,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 2,
+            "name": "NUT, PLAIN, CONE SEAT, HEXAGON",
+            "nato_stock_num": "5310-99-052-0786",
+            "part_num": "RRD50010"
+        },
+        {
+            "count": 4,
+            "dmc_army": "6MT14",
+            "included": true,
+            "key": 3,
+            "name": "TYRE, PNEUMATIC G90",
+            "nato_stock_num": "2610-99-131-1549",
+            "part_num": "750X16"
+        },
+        {
+            "annotation": "Std fit",
+            "count": 5,
+            "dmc_army": "7XD",
+            "included": false,
+            "key": 4,
+            "name": "VALVE, SNAP IN-RUBBER",
+            "nato_stock_num": "2640-99-808-3079",
+            "part_num": "37861-80"
+        }
+    ],
+    "table_path": "chapter_2-4/sub_chapter_2-4-7/Wheel, pneumatic tyre_1/table.png"
+}

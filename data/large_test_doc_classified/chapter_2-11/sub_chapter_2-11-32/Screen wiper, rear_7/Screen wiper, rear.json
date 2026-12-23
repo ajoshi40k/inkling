@@ -1,0 +1,205 @@
+{
+    "annotation_name": "Screen wiper, rear",
+    "diagram_path": "chapter_2-11/sub_chapter_2-11-32/Screen wiper, rear_7/diagram.png",
+    "table_data": [
+        {
+            "count": 1,
+            "dmc_army": "7XDW",
+            "included": true,
+            "key": 1,
+            "name": "MOTOR, WINDSHIELD WIPER, ELECTRIC",
+            "nato_stock_num": "2540-99-573-6259",
+            "part_num": "DLB101680"
+        },
+        {
+            "count": 1,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 2,
+            "name": "MOTOR, WINDSHIELD WIPER, ELECTRIC",
+            "nato_stock_num": "2540-99-951-0215",
+            "part_num": "RRC8567"
+        },
+        {
+            "count": 1,
+            "dmc_army": "7XDW",
+            "included": true,
+            "key": 3,
+            "name": "HARNESS REAR DOOR",
+            "nato_stock_num": "6510-99-573-6505",
+            "part_num": "YMM109870"
+        },
+        {
+            "count": 1,
+            "dmc_army": "7XDW",
+            "included": true,
+            "key": 4,
+            "name": "BRACKET, MOUNTING",
+            "nato_stock_num": "5340-99-573-6260",
+            "part_num": "DLC100390"
+        },
+        {
+            "count": 2,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 5,
+            "name": "NUT PLAIN, EXTENDED WASHER, HEXAGON",
+            "nato_stock_num": "5310-99-601-8073",
+            "part_num": "FN106047L"
+        },
+        {
+            "count": 1,
+            "dmc_army": "7XDW",
+            "included": true,
+            "key": 6,
+            "name": "BRACKET, MOUNTING",
+            "nato_stock_num": "5340-99-573-6233",
+            "part_num": "AHU710090"
+        },
+        {
+            "count": 1,
+            "dmc_army": "7XDW",
+            "included": true,
+            "key": 7,
+            "name": "COVER, WINDSHIELD WIPER MOTOR",
+            "nato_stock_num": "2540-99-573-6262",
+            "part_num": "DLH100180"
+        },
+        {
+            "count": 11,
+            "dmc_army": "7XDW",
+            "included": true,
+            "key": 8,
+            "name": "NUT PLAIN, EXTENDED WASHER, HEXAGON",
+            "nato_stock_num": "5310-99-113-3926",
+            "part_num": "DYH10042L"
+        },
+        {
+            "count": 2,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 9,
+            "name": "SCREW, TAPPING, THREAD FORMING",
+            "nato_stock_num": "5305-99-977-2586",
+            "part_num": "AB606056"
+        },
+        {
+            "count": 1,
+            "dmc_army": "7XDW",
+            "included": true,
+            "key": 10,
+            "name": "PARTS KIT, WINDSHIELD WIPER MOTOR",
+            "nato_stock_num": "2540-99-573-6562",
+            "part_num": "STC4294"
+        },
+        {
+            "count": 1,
+            "dmc_army": "7XDW",
+            "included": true,
+            "key": 11,
+            "name": "GROMMET, NONMETALLIC",
+            "nato_stock_num": "5325-99-308-6032",
+            "part_num": "AMR3932"
+        },
+        {
+            "count": 1,
+            "dmc_army": "7XDW",
+            "included": true,
+            "key": 12,
+            "name": "PLUG, MACHINE THREAD",
+            "nato_stock_num": "5365-99-573-6333",
+            "part_num": "IPS100000"
+        },
+        {
+            "count": 1,
+            "dmc_army": "7XDW",
+            "included": true,
+            "key": 13,
+            "name": "SCREW, MACHINE",
+            "nato_stock_num": "5305-99-657-8317",
+            "part_num": "SE104201L"
+        },
+        {
+            "count": 1,
+            "dmc_army": "G1",
+            "included": true,
+            "key": 14,
+            "name": "WASHER, FLAT",
+            "nato_stock_num": "5310-99-122-3031",
+            "part_num": "WA104001"
+        },
+        {
+            "count": 1,
+            "dmc_army": "7XDW",
+            "included": true,
+            "key": 15,
+            "name": "GROMMET, NONMETALLIC",
+            "nato_stock_num": "5325-99-308-6032",
+            "part_num": "AMR3932"
+        },
+        {
+            "count": 1,
+            "dmc_army": "7XDW",
+            "included": true,
+            "key": 16,
+            "name": "WASHER, FLAT",
+            "nato_stock_num": "5310-99-802-2810",
+            "part_num": "AMR3933"
+        },
+        {
+            "count": 12,
+            "dmc_army": "7XDW",
+            "included": true,
+            "key": 17,
+            "name": "NUT, PLAIN, HEXAGON",
+            "nato_stock_num": "5310-99-297-5718",
+            "part_num": "AMR3934"
+        },
+        {
+            "count": 2,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 18,
+            "name": "SCREW, CAP, HEXAGON HEAD",
+            "nato_stock_num": "5305-99-437-8921",
+            "part_num": "FS106125L"
+        },
+        {
+            "count": 2,
+            "dmc_army": "7XDW",
+            "included": true,
+            "key": 19,
+            "name": "NUT, PLAIN, BLIND RIVET",
+            "nato_stock_num": "5310-99-623-6959",
+            "part_num": "ANR2388"
+        },
+        {
+            "count": 1,
+            "dmc_army": "7XDW",
+            "included": true,
+            "key": 20,
+            "name": "ARM, WINDSH_IELD WIPER",
+            "nato_stock_num": "2540-99-666-4479",
+            "part_num": "DKB102930"
+        },
+        {
+            "count": 1,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 21,
+            "name": "BLADE, WINDSHIELD WIPER",
+            "nato_stock_num": "2540-99-223-2190",
+            "part_num": "DKC00011CFMD"
+        },
+        {
+            "count": 1,
+            "dmc_army": "G1",
+            "included": true,
+            "key": 22,
+            "name": "NUT, PLAIN, HEXAGON",
+            "nato_stock_num": "5310-99-122-5296",
+            "part_num": "NH108041L"
+        }
+    ],
+    "table_path": "chapter_2-11/sub_chapter_2-11-32/Screen wiper, rear_7/table.png"
+}

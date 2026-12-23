@@ -1,0 +1,77 @@
+{
+    "annotation_name": "Heater controls",
+    "diagram_path": "chapter_2-10/sub_chapter_2-10-6/Heater controls_3/diagram.png",
+    "table_data": [
+        {
+            "count": 1,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 21,
+            "name": "CLAMP, LOOP",
+            "nato_stock_num": "2590-99-917-5960",
+            "part_num": "13H7343L"
+        },
+        {
+            "count": 1,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 22,
+            "name": "SCREW, MACHINE",
+            "nato_stock_num": "5305-99-732-5325",
+            "part_num": "SH104081L"
+        },
+        {
+            "count": 2,
+            "dmc_army": "Z1",
+            "included": true,
+            "key": 23,
+            "name": "STRAP, LINE SUPPORTING",
+            "nato_stock_num": "5340-99-112-6909",
+            "part_num": "UKC6684L"
+        },
+        {
+            "count": 1,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 24,
+            "name": "GROMMET, RUBBER",
+            "nato_stock_num": "5325-99-828-1012",
+            "part_num": "276054"
+        },
+        {
+            "annotation": "Waterproof",
+            "count": 1,
+            "dmc_army": "7XDW",
+            "included": true,
+            "key": 125,
+            "name": "CONTROL ASSEMBLY, HEATER",
+            "nato_stock_num": "2540-99-573-6393",
+            "part_num": "JFC102290"
+        },
+        {
+            "annotation": "NSS- U1030",
+            "count": 1,
+            "included": false,
+            "key": 26,
+            "name": "LEVER, FAN CONTROL",
+            "nato_stock_num": "NP"
+        },
+        {
+            "annotation": "NSS- U1030",
+            "count": 1,
+            "included": false,
+            "key": 27,
+            "name": "WIRING HARNESS",
+            "nato_stock_num": "NP"
+        },
+        {
+            "annotation": "NSS LJ1 030",
+            "count": 1,
+            "included": false,
+            "key": 28,
+            "name": "CABLE ASSEMBLY, CONTROL",
+            "nato_stock_num": "NP"
+        }
+    ],
+    "table_path": "chapter_2-10/sub_chapter_2-10-6/Heater controls_3/table.png"
+}

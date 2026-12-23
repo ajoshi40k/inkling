@@ -1,0 +1,241 @@
+{
+    "annotation_name": "diagram_1",
+    "diagram_path": "chapter_2-3/sub_chapter_2-3-8/diagram_1_1/diagram.png",
+    "table_data": [
+        {
+            "count": 1,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 1,
+            "name": "GEAR CHANGE ASSEMBLY",
+            "nato_stock_num": "2520-99-774-4390",
+            "part_num": "FRC9555"
+        },
+        {
+            "count": 1,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 2,
+            "name": "PLATE, SECURING, BOOT",
+            "nato_stock_num": "5340-99-792-9849",
+            "part_num": "FRC6873"
+        },
+        {
+            "count": 1,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 3,
+            "name": "BOOT, DUST AND MOISTURE SEAL",
+            "nato_stock_num": "2520-99-792-0924",
+            "part_num": "FRC6872"
+        },
+        {
+            "count": 4,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 4,
+            "name": "SCREW, CAP, HEXAGON HEAD",
+            "nato_stock_num": "5305-99-737-6170",
+            "part_num": "FS106206"
+        },
+        {
+            "count": 1,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 5,
+            "name": "GATE PLATE, FOUR WHEEL DRIVE",
+            "nato_stock_num": "2520-99-774-4395",
+            "part_num": "FRC8561"
+        },
+        {
+            "count": 1,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 6,
+            "name": ".GASKET",
+            "nato_stock_num": "5330-99-984-7545",
+            "part_num": "FTC4037"
+        },
+        {
+            "count": 1,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 7,
+            "name": "ARM, OPERATING HIGH/ LOW",
+            "nato_stock_num": "2520-99-792-0927",
+            "part_num": "FRC5478"
+        },
+        {
+            "count": 1,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 8,
+            "name": "SCREW, CAP, HEXAGON HEAD",
+            "nato_stock_num": "5305-99-108-5073",
+            "part_num": "FS106251ML"
+        },
+        {
+            "count": 2,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 9,
+            "name": "SCREW, CAP, HEXAGON HEAD",
+            "nato_stock_num": "5305-99-230-0092",
+            "part_num": "FS108251ML"
+        },
+        {
+            "count": 2,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 10,
+            "name": "SOL T, MACHINE",
+            "nato_stock_num": "5306-99-777-0763",
+            "part_num": "FB108111L"
+        },
+        {
+            "count": 1,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 11,
+            "name": "BUSH, SUPPORTING, CROSS-SHAFT",
+            "nato_stock_num": "2520-99-792-0915",
+            "part_num": "FRC5574"
+        },
+        {
+            "count": 2,
+            "dmc_army": "G1",
+            "included": true,
+            "key": 12,
+            "name": "SCREW, MACHINE",
+            "nato_stock_num": "5305-99-842-2051",
+            "part_num": "SF106201L"
+        },
+        {
+            "count": 1,
+            "dmc_army": "6MT1",
+            "included": true,
+            "key": 13,
+            "name": "RING, SEALING, TOROIDAL",
+            "nato_stock_num": "5330-99-537-6797",
+            "part_num": "FRC8292"
+        },
+        {
+            "count": 2,
+            "dmc_army": "6MT1",
+            "included": true,
+            "key": 14,
+            "name": "RING, SEALING, TOROIDAL",
+            "nato_stock_num": "5330-99-538-7773",
+            "part_num": "FRC4951"
+        },
+        {
+            "count": 1,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 15,
+            "name": "CRANK ARM, GEAR CHANGE",
+            "nato_stock_num": "2520-99-792-0911",
+            "part_num": "FRC5480"
+        },
+        {
+            "count": 1,
+            "dmc_army": "6MT1",
+            "included": true,
+            "key": 16,
+            "name": "RING, SEALING, TOROIDAL",
+            "nato_stock_num": "5330-99-792-0912",
+            "part_num": "FRC5479"
+        },
+        {
+            "count": 1,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 17,
+            "name": "CROSS SHAFT, TRANSFER GEAR CHANGE",
+            "nato_stock_num": "2520-99-774-4391",
+            "part_num": "FRC8203"
+        },
+        {
+            "count": 1,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 18,
+            "name": "PIN, GROOVED, HEADED",
+            "nato_stock_num": "5315-99-774-4393",
+            "part_num": "FRC8766"
+        },
+        {
+            "count": 2,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 19,
+            "name": "BUSHING, NONMETALLIC",
+            "nato_stock_num": "5340-99-792-0920",
+            "part_num": "FRC4499"
+        },
+        {
+            "count": 1,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 20,
+            "name": "RING, RETAINING",
+            "nato_stock_num": "5325-99-244-0288",
+            "part_num": "ETC7884"
+        },
+        {
+            "count": 1,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 21,
+            "name": "LEVER, GEAR CHANGE",
+            "nato_stock_num": "2520-99-774-4392",
+            "part_num": "FRC7487"
+        },
+        {
+            "count": 1,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 22,
+            "name": "BUSHING, NONMETALLIC",
+            "nato_stock_num": "5340-99-792-0918",
+            "part_num": "FRC5076"
+        },
+        {
+            "count": 1,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 23,
+            "name": "RING, RETAINING",
+            "nato_stock_num": "5325-99-873-8016",
+            "part_num": "CR120215L"
+        },
+        {
+            "count": 1,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 24,
+            "name": "GASKET",
+            "nato_stock_num": "5330-99-125-9309",
+            "part_num": "FTC4036"
+        },
+        {
+            "count": 1,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 25,
+            "name": "KNOB",
+            "nato_stock_num": "5355-99-016-8706",
+            "part_num": "FTC3852"
+        },
+        {
+            "count": 1,
+            "dmc_army": "46MT1",
+            "included": true,
+            "key": 26,
+            "name": "STRAP, LINE SUPPORTING",
+            "nato_stock_num": "5975-99-724-3170",
+            "part_num": "C43640"
+        }
+    ],
+    "table_path": "chapter_2-3/sub_chapter_2-3-8/diagram_1_1/table.png"
+}

@@ -1,0 +1,63 @@
+{
+    "annotation_name": "Seat, front",
+    "diagram_path": "chapter_2-14/sub_chapter_2-14-1/Seat, front_1/diagram.png",
+    "table_data": [
+        {
+            "count": 8,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 50,
+            "name": "WASHER, FLAT",
+            "nato_stock_num": "5310-99-856-4224",
+            "part_num": "WA108056"
+        },
+        {
+            "count": 8,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 51,
+            "name": "WASHER",
+            "nato_stock_num": "5365-99-434-8369",
+            "part_num": "AYF10001L"
+        },
+        {
+            "count": 8,
+            "dmc_army": "7XD",
+            "included": false,
+            "key": 52,
+            "name": "SCREW",
+            "nato_stock_num": "5305-99-416-7059",
+            "part_num": "FS108305L"
+        },
+        {
+            "count": 8,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 53,
+            "name": "PLATE ASSEMBLY, BUSH",
+            "nato_stock_num": "2540-99-319-8500",
+            "part_num": "AWR4731"
+        },
+        {
+            "annotation": ")",
+            "count": 8,
+            "dmc_army": "G1",
+            "included": true,
+            "key": 55,
+            "name": "RIVET, BLIND",
+            "nato_stock_num": "5320-99-631-0777",
+            "part_num": "RU608313L"
+        },
+        {
+            "annotation": ")",
+            "count": 4,
+            "dmc_army": "6MT1",
+            "included": true,
+            "key": 56,
+            "name": "PLUG, PROTECTIVE, DUST AND MOISTURE SEAL",
+            "nato_stock_num": "5340-99-810-8172",
+            "part_num": "338013"
+        }
+    ],
+    "table_path": "chapter_2-14/sub_chapter_2-14-1/Seat, front_1/table.png"
+}

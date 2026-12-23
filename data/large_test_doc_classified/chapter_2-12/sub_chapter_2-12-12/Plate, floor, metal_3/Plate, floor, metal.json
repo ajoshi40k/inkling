@@ -1,0 +1,52 @@
+{
+    "annotation_name": "Plate, floor, metal",
+    "diagram_path": "chapter_2-12/sub_chapter_2-12-12/Plate, floor, metal_3/diagram.png",
+    "table_data": [
+        {
+            "count": 1,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 1,
+            "name": "PLATE, FLOOR, METAL",
+            "nato_stock_num": "9535-99-301-8353",
+            "part_num": "STC2752"
+        },
+        {
+            "annotation": "U1030",
+            "count": 14,
+            "included": true,
+            "key": 2,
+            "name": "SCREW, CSK HD",
+            "nato_stock_num": "NP",
+            "part_num": "SF105161L"
+        },
+        {
+            "count": 14,
+            "dmc_army": "G1",
+            "included": true,
+            "key": 3,
+            "name": "WASHER, FLAT",
+            "nato_stock_num": "5310-99-122-3032",
+            "part_num": "WA105001"
+        },
+        {
+            "count": 14,
+            "dmc_army": "G1",
+            "included": true,
+            "key": 4,
+            "name": "NUT, SELF-LOCKING, HEXAGON",
+            "nato_stock_num": "5310-99-122-5494",
+            "part_num": "NY105041L"
+        },
+        {
+            "count": 8,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 5,
+            "name": "RIVET, BLIND",
+            "nato_stock_num": "5320-99-862-3304",
+            "part_num": "AFU1843"
+        }
+    ],
+    "table_path": "chapter_2-12/sub_chapter_2-12-12/Plate, floor, metal_3/table.png"
+}

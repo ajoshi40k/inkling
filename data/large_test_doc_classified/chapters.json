@@ -1,0 +1,102 @@
+{
+    "chapters": [
+        {
+            "chapter_number": "2-1",
+            "json_path": "./chapter_2-1/chapter_2-1.json",
+            "relative_path": "./chapter_2-1",
+            "title": "2-1"
+        },
+        {
+            "chapter_number": "2-2",
+            "json_path": "./chapter_2-2/chapter_2-2.json",
+            "relative_path": "./chapter_2-2",
+            "title": "2-2"
+        },
+        {
+            "chapter_number": "2-3",
+            "json_path": "./chapter_2-3/chapter_2-3.json",
+            "relative_path": "./chapter_2-3",
+            "title": "2-3"
+        },
+        {
+            "chapter_number": "2-4",
+            "json_path": "./chapter_2-4/chapter_2-4.json",
+            "relative_path": "./chapter_2-4",
+            "title": "2-4"
+        },
+        {
+            "chapter_number": "2-5",
+            "json_path": "./chapter_2-5/chapter_2-5.json",
+            "relative_path": "./chapter_2-5",
+            "title": "2-5"
+        },
+        {
+            "chapter_number": "2-6",
+            "json_path": "./chapter_2-6/chapter_2-6.json",
+            "relative_path": "./chapter_2-6",
+            "title": "2-6"
+        },
+        {
+            "chapter_number": "2-7",
+            "json_path": "./chapter_2-7/chapter_2-7.json",
+            "relative_path": "./chapter_2-7",
+            "title": "2-7"
+        },
+        {
+            "chapter_number": "2-8",
+            "json_path": "./chapter_2-8/chapter_2-8.json",
+            "relative_path": "./chapter_2-8",
+            "title": "2-8"
+        },
+        {
+            "chapter_number": "2-9",
+            "json_path": "./chapter_2-9/chapter_2-9.json",
+            "relative_path": "./chapter_2-9",
+            "title": "2-9"
+        },
+        {
+            "chapter_number": "2-10",
+            "json_path": "./chapter_2-10/chapter_2-10.json",
+            "relative_path": "./chapter_2-10",
+            "title": "2-10"
+        },
+        {
+            "chapter_number": "2-11",
+            "json_path": "./chapter_2-11/chapter_2-11.json",
+            "relative_path": "./chapter_2-11",
+            "title": "2-11"
+        },
+        {
+            "chapter_number": "2-12",
+            "json_path": "./chapter_2-12/chapter_2-12.json",
+            "relative_path": "./chapter_2-12",
+            "title": "2-12"
+        },
+        {
+            "chapter_number": "2-13",
+            "json_path": "./chapter_2-13/chapter_2-13.json",
+            "relative_path": "./chapter_2-13",
+            "title": "2-13"
+        },
+        {
+            "chapter_number": "2-14",
+            "json_path": "./chapter_2-14/chapter_2-14.json",
+            "relative_path": "./chapter_2-14",
+            "title": "2-14"
+        },
+        {
+            "chapter_number": "2-15",
+            "json_path": "./chapter_2-15/chapter_2-15.json",
+            "relative_path": "./chapter_2-15",
+            "title": "2-15"
+        },
+        {
+            "chapter_number": "2-16",
+            "json_path": "./chapter_2-16/chapter_2-16.json",
+            "relative_path": "./chapter_2-16",
+            "title": "2-16"
+        }
+    ],
+    "export_timestamp": "2025-07-09 03:54:25",
+    "source_document": "PDF Parser Export"
+}

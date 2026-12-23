@@ -1,0 +1,139 @@
+{
+    "annotation_name": "Roll protection, front",
+    "diagram_path": "chapter_2-12/sub_chapter_2-12-45/Roll protection, front_1/diagram.png",
+    "table_data": [
+        {
+            "annotation": "RH",
+            "count": 1,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 1,
+            "name": "BRACKET, VEHICULAR COMPONENTS",
+            "nato_stock_num": "2590-99-341-8251",
+            "part_num": "ALR9028"
+        },
+        {
+            "count": 18,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 2,
+            "name": "RIVET, BLIND",
+            "nato_stock_num": "5320-99-788-7398",
+            "part_num": "AFU1350"
+        },
+        {
+            "annotation": "Supplied complete wth diagonal brace",
+            "count": 1,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 3,
+            "name": "FRAMEWORK, ROLLOVER PROTECTION",
+            "nato_stock_num": "2510-99-215-6304",
+            "part_num": "ASR1785"
+        },
+        {
+            "count": 4,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 4,
+            "name": "BOLT, MACHINE",
+            "nato_stock_num": "5306-99-889-0488",
+            "part_num": "FS110306"
+        },
+        {
+            "count": 8,
+            "dmc_army": "G1",
+            "included": true,
+            "key": 5,
+            "name": "WASHER, FLAT",
+            "nato_stock_num": "5310-99-122-6476",
+            "part_num": "WA110061L"
+        },
+        {
+            "annotation": "RH",
+            "count": 4,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 6,
+            "name": "NUT, SELF-LOCKING, HEXAGON",
+            "nato_stock_num": "5310-99-215-8581",
+            "part_num": "FY110056"
+        },
+        {
+            "annotation": "RH LH",
+            "count": 1,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 7,
+            "name": "FRAME SECTION, STRUCTURAL, VEHICULAR",
+            "nato_stock_num": "2510-99-215-6305",
+            "part_num": "ALR5438"
+        },
+        {
+            "count": 2,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 8,
+            "name": "BOLT, MACHINE",
+            "nato_stock_num": "5306-99-889-0488",
+            "part_num": "FS110306"
+        },
+        {
+            "count": 4,
+            "dmc_army": "G1",
+            "included": true,
+            "key": 9,
+            "name": "WASHER, FLAT",
+            "nato_stock_num": "5310-99-122-6476",
+            "part_num": "WA110061L"
+        },
+        {
+            "annotation": "RH",
+            "count": 2,
+            "dmc_army": "G1",
+            "included": true,
+            "key": 10,
+            "name": "NUT, SELF-LOCKING, HEXAGON",
+            "nato_stock_num": "5310-99-122-5497",
+            "part_num": "NY110047L"
+        },
+        {
+            "annotation": "RH",
+            "count": 1,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 11,
+            "name": "BRACKET, VEHICULAR COMPONENTS",
+            "nato_stock_num": "2590-99-396-1141",
+            "part_num": "ASR1378"
+        },
+        {
+            "count": 4,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 12,
+            "name": "BOLT, MACHINE",
+            "nato_stock_num": "5306-99-889-0488",
+            "part_num": "FS110306"
+        },
+        {
+            "count": 4,
+            "dmc_army": "G1",
+            "included": true,
+            "key": 13,
+            "name": "WASHER, FLAT",
+            "nato_stock_num": "5310-99-122-6476",
+            "part_num": "WA110061L"
+        },
+        {
+            "count": 4,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 14,
+            "name": "NUT, PLAIN, CAP",
+            "nato_stock_num": "5310-99-938-2437",
+            "part_num": "ASR1184"
+        }
+    ],
+    "table_path": "chapter_2-12/sub_chapter_2-12-45/Roll protection, front_1/table.png"
+}

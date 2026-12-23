@@ -1,0 +1,100 @@
+{
+    "annotation_name": "GPMG barrel clamps",
+    "diagram_path": "chapter_2-15/sub_chapter_2-15-1/GPMG barrel clamps_7/diagram.png",
+    "table_data": [
+        {
+            "count": 1,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 1,
+            "name": "BARREL CLAMP, SMALL ASSY",
+            "nato_stock_num": "2590-99-980-8921",
+            "part_num": "30053-003"
+        },
+        {
+            "count": 1,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 2,
+            "name": "BARREL CLAMP, LARGE ASSY",
+            "nato_stock_num": "2590-99-958-1414",
+            "part_num": "30053-002"
+        },
+        {
+            "count": 4,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 3,
+            "name": "NUT, NYLOC M8 ZP BS 4929",
+            "nato_stock_num": "NP"
+        },
+        {
+            "count": 4,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 4,
+            "name": "WASHER, PLAIN M8 ZP BS 4320",
+            "nato_stock_num": "NP"
+        },
+        {
+            "count": 2,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 5,
+            "name": "SCREW, SOC CSK HD M8 x 20 LG ZP GRD 129 BS 4168",
+            "nato_stock_num": "NP"
+        },
+        {
+            "count": 4,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 6,
+            "name": "SCREW, HEX HD M6 x 12 LG GRD 88 ZP BS 3692",
+            "nato_stock_num": "NP"
+        },
+        {
+            "count": 4,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 7,
+            "name": "SPRING WASHER, M6 ZP BS 4464",
+            "nato_stock_num": "NP"
+        },
+        {
+            "count": 1,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 8,
+            "name": "LH SUPPORT BRACKET",
+            "nato_stock_num": "5340-99-212-9310",
+            "part_num": "30053-008"
+        },
+        {
+            "count": 1,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 9,
+            "name": "RH SUPPORT BRACKET",
+            "nato_stock_num": "5340-99-433-2636",
+            "part_num": "30053-007"
+        },
+        {
+            "count": 2,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 10,
+            "name": "SCREW, HEX HD M8 x 20 LG GRD 88 ZP BS 3692",
+            "nato_stock_num": "NP"
+        },
+        {
+            "count": 1,
+            "dmc_army": "7XD",
+            "included": false,
+            "key": 11,
+            "name": "INSERTS, LEATHER",
+            "nato_stock_num": "5340-99-567-1087",
+            "part_num": "30053-020"
+        }
+    ],
+    "table_path": "chapter_2-15/sub_chapter_2-15-1/GPMG barrel clamps_7/table.png"
+}

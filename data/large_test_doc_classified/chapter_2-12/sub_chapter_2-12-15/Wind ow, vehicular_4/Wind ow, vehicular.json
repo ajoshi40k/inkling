@@ -1,0 +1,268 @@
+{
+    "annotation_name": "Wind ow, vehicular",
+    "diagram_path": "chapter_2-12/sub_chapter_2-12-15/Wind ow, vehicular_4/diagram.png",
+    "table_data": [
+        {
+            "annotation": "LH",
+            "count": 1,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 1,
+            "name": "SIDESCREEN ASSEMBLY",
+            "nato_stock_num": "2540-99-591-1455",
+            "part_num": "MWC4747"
+        },
+        {
+            "annotation": "U1030",
+            "count": 1,
+            "included": true,
+            "key": 2,
+            "name": "SIDESCREEN UNGLAZED",
+            "nato_stock_num": "NP",
+            "part_num": "STC3865"
+        },
+        {
+            "count": 1,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 3,
+            "name": "RAIL",
+            "nato_stock_num": "2510-99-356-7733",
+            "part_num": "MTC6207"
+        },
+        {
+            "count": 4,
+            "dmc_army": "7XD",
+            "included": false,
+            "key": 4,
+            "name": "DRAUGHT SEAL",
+            "nato_stock_num": "2540-99-781-4217",
+            "part_num": "MUC3746"
+        },
+        {
+            "count": 4,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 5,
+            "name": "RIVET, BLIND",
+            "nato_stock_num": "5320-99-436-8373",
+            "part_num": "RN608343"
+        },
+        {
+            "count": 8,
+            "dmc_army": "G1",
+            "included": true,
+            "key": 6,
+            "name": "SCREW, TAPPING, THREAD FORMING",
+            "nato_stock_num": "5305-99-788-7255",
+            "part_num": "AB606031L"
+        },
+        {
+            "count": 1,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 7,
+            "name": "SLIDE RAIL, OUTER",
+            "nato_stock_num": "2590-99-978-2263",
+            "part_num": "MTC6209"
+        },
+        {
+            "count": 1,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 8,
+            "name": "RAIL",
+            "nato_stock_num": "2590-99-978-2928",
+            "part_num": "MTC6211"
+        },
+        {
+            "count": 6,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 9,
+            "name": "BLOCK, RUNNER",
+            "nato_stock_num": "2510-99-797-6078",
+            "part_num": "MTC6221"
+        },
+        {
+            "count": 2,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 10,
+            "name": "WINDOW, VEHICULAR",
+            "nato_stock_num": "2510-99-449-6133",
+            "part_num": "CUB102680"
+        },
+        {
+            "count": 2,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 11,
+            "name": "WINDOW, VEHICULAR",
+            "nato_stock_num": "2510-99-943-2546",
+            "part_num": "CUB102690"
+        },
+        {
+            "annotation": "Outer",
+            "count": 1,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 12,
+            "name": "FINGER PULL, WINDOW",
+            "nato_stock_num": "2540-99-004-0863",
+            "part_num": "MWC4791"
+        },
+        {
+            "annotation": "Inner",
+            "count": 1,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 13,
+            "name": "FINGER PULL, WINDOW",
+            "nato_stock_num": "2540-99-721-5130",
+            "part_num": "MTC6278"
+        },
+        {
+            "annotation": "Finger pull",
+            "count": 2,
+            "dmc_army": "7XD",
+            "included": false,
+            "key": 14,
+            "name": "GASKET",
+            "nato_stock_num": "5330-99-052-0292",
+            "part_num": "RRC7577"
+        },
+        {
+            "count": 2,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 15,
+            "name": "GASKET",
+            "nato_stock_num": "5330-99-126-3342",
+            "part_num": "MWC4753"
+        },
+        {
+            "count": 4,
+            "dmc_army": "7XD",
+            "included": false,
+            "key": 16,
+            "name": "GASKET",
+            "nato_stock_num": "5330-99-702-1710",
+            "part_num": "MWC4752"
+        },
+        {
+            "count": 1,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 17,
+            "name": "FELT, MECHANICAL, PREFORMED",
+            "nato_stock_num": "5330-99-769-9767",
+            "part_num": "MWC4757"
+        },
+        {
+            "annotation": "-",
+            "count": 1,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 18,
+            "name": "RAIL, DRAUGHT",
+            "nato_stock_num": "2510-99-253-3957",
+            "part_num": "MTC6215"
+        },
+        {
+            "annotation": "-",
+            "count": 2,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 19,
+            "name": "WEATHER STRIP",
+            "nato_stock_num": "2510-99-797-6076",
+            "part_num": "MTC6222"
+        },
+        {
+            "count": 4,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 20,
+            "name": "RUBBER",
+            "nato_stock_num": "2590-99-783-3799",
+            "part_num": "MTC7611"
+        },
+        {
+            "count": 1,
+            "dmc_army": "7XD.",
+            "included": true,
+            "key": 21,
+            "name": "CATCH ASSEMBLY",
+            "nato_stock_num": "2540-99-885-0581",
+            "part_num": "RRC4879"
+        },
+        {
+            "count": 2,
+            "dmc_army": "7XD-",
+            "included": true,
+            "key": 22,
+            "name": "KNOB",
+            "nato_stock_num": "5355-99-974-3749",
+            "part_num": "RRC4810"
+        },
+        {
+            "count": 2,
+            "dmc_army": "-7ML",
+            "included": true,
+            "key": 23,
+            "name": "SCREW, MACHINE",
+            "nato_stock_num": "5305-99-895-8904",
+            "part_num": "ADU1221L"
+        },
+        {
+            "annotation": "Window catch",
+            "count": 2,
+            "dmc_army": "7XD",
+            "included": false,
+            "key": 24,
+            "name": "GASKET",
+            "nato_stock_num": "5330-99-581-0562",
+            "part_num": "RRC7578"
+        },
+        {
+            "count": 4,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 25,
+            "name": "STUD, RECESSED AND STEPPED",
+            "nato_stock_num": "530(-99-721-5136",
+            "part_num": "VYR500010"
+        },
+        {
+            "count": 2,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 26,
+            "name": "SEAL, SPECIAL SHAF?D SECTION",
+            "nato_stock_num": "5330-99-721-5609",
+            "part_num": "RRC7575"
+        },
+        {
+            "annotation": "Long",
+            "count": 4,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 27,
+            "name": "RUBBER STRIP",
+            "nato_stock_num": "5330-99-742-2433",
+            "part_num": "MTC7549"
+        },
+        {
+            "annotation": "Short .",
+            "count": 4,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 28,
+            "name": "RUBBER STRIP",
+            "nato_stock_num": "5330-99-742-2434",
+            "part_num": "MTC7550"
+        }
+    ],
+    "table_path": "chapter_2-12/sub_chapter_2-12-15/Wind ow, vehicular_4/table.png"
+}

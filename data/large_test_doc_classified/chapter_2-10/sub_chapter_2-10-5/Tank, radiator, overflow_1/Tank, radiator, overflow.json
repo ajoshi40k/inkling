@@ -1,0 +1,80 @@
+{
+    "annotation_name": "Tank, radiator, overflow",
+    "diagram_path": "chapter_2-10/sub_chapter_2-10-5/Tank, radiator, overflow_1/diagram.png",
+    "table_data": [
+        {
+            "count": 1,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 1,
+            "name": "TANK, RADIATOR, OVERFLOW",
+            "nato_stock_num": "2930-99-346-9855",
+            "part_num": "PCF101590"
+        },
+        {
+            "annotation": "15 psi",
+            "count": 1,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 2,
+            "name": "CAP, FILLER OPENING",
+            "nato_stock_num": "5~40-99-052-0101",
+            "part_num": "NTC7161"
+        },
+        {
+            "count": 1,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 3,
+            "name": "BRACKET, MOUNTING",
+            "nato_stock_num": "5340-99-665-4483",
+            "part_num": "ESR2313"
+        },
+        {
+            "count": 1,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 4,
+            "name": "BLEED HOSE ASSEMBLY",
+            "nato_stock_num": "4720-99-991-2408",
+            "part_num": "PCH117840"
+        },
+        {
+            "count": 4,
+            "dmc_army": "G1",
+            "included": true,
+            "key": 5,
+            "name": "NUT, PLAIN, HEXAGON",
+            "nato_stock_num": "5310-99-122-5295",
+            "part_num": "NH106041L"
+        },
+        {
+            "count": 3,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 6,
+            "name": "CLAMP, HOSE",
+            "nato_stock_num": "4730-99-564-2831",
+            "part_num": "CN100168L"
+        },
+        {
+            "count": 4,
+            "dmc_army": "G1",
+            "included": true,
+            "key": 7,
+            "name": "SCREW, CAP, HEXAGON HEAD",
+            "nato_stock_num": "5305-99-122-5361",
+            "part_num": "SH106201"
+        },
+        {
+            "count": 6,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 8,
+            "name": "WASHER, FLAT",
+            "nato_stock_num": "5310-99-215-9928",
+            "part_num": "WA106042"
+        }
+    ],
+    "table_path": "chapter_2-10/sub_chapter_2-10-5/Tank, radiator, overflow_1/table.png"
+}

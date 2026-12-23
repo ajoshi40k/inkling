@@ -1,0 +1,86 @@
+{
+    "annotation_name": "Resuscitator sockets",
+    "diagram_path": "chapter_2-11/sub_chapter_2-11-24/Resuscitator sockets_2/diagram.png",
+    "table_data": [
+        {
+            "count": 1,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 1,
+            "name": "MARKER, IDENTIFICATION",
+            "nato_stock_num": "7690-99-702-2538",
+            "part_num": "STC2546"
+        },
+        {
+            "count": 1,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 2,
+            "name": "MARKER, IDENTIFICATION",
+            "nato_stock_num": "7690c99-987-8800",
+            "part_num": "STC3491"
+        },
+        {
+            "count": 1,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 3,
+            "name": "MARKER, IDENTIFICATION",
+            "nato_stock_num": "7690-99-126-4164",
+            "part_num": "STC3492"
+        },
+        {
+            "count": 1,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 4,
+            "name": "JUNCTION BOX",
+            "nato_stock_num": "6130-99-156-4659",
+            "part_num": "STC3462"
+        },
+        {
+            "count": 1,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 5,
+            "name": "COVER, JUNCTION BOX",
+            "nato_stock_num": "5975-99-348-9913",
+            "part_num": "STC3463"
+        },
+        {
+            "annotation": "DIN 12v",
+            "count": 1,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 6,
+            "name": "CONNECTOR, RECEPTACLE, ELECTRICAL",
+            "nato_stock_num": "5935-99-333-7913",
+            "part_num": "STC3471"
+        },
+        {
+            "count": 1,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 7,
+            "name": "COVER, ELECTRICAL CONNECTOR",
+            "nato_stock_num": "5935-99-591-3528",
+            "part_num": "STC3472"
+        },
+        {
+            "annotation": "Comprises item 9",
+            "count": 1,
+            "dmc_army": "Z32",
+            "included": true,
+            "key": 8,
+            "name": "CONNECTOR, FIXED, ELECTRICAL, 7 PIN",
+            "nato_stock_num": "5935-99-626-5472"
+        },
+        {
+            "count": 1,
+            "included": true,
+            "key": 9,
+            "name": "CONNECTOR, FIXED, ELECTRICAL J"
+        }
+    ],
+    "table_path": "chapter_2-11/sub_chapter_2-11-24/Resuscitator sockets_2/table.png"
+}

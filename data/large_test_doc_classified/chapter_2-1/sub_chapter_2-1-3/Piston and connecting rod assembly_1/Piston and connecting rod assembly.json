@@ -1,0 +1,123 @@
+{
+    "annotation_name": "Piston and connecting rod assembly",
+    "diagram_path": "chapter_2-1/sub_chapter_2-1-3/Piston and connecting rod assembly_1/diagram.png",
+    "table_data": [
+        {
+            "annotation": "standard, U1030",
+            "count": 4,
+            "included": true,
+            "key": 1,
+            "name": "PISTON ASSEMBLY",
+            "nato_stock_num": "NP",
+            "part_num": "ERR2410"
+        },
+        {
+            "annotation": "standard, U1030 omo",
+            "count": 4,
+            "included": true,
+            "key": 2,
+            "name": "KIT, PISTON RINGS",
+            "nato_stock_num": "NP",
+            "part_num": "STC958"
+        },
+        {
+            "annotation": "omo o/s, U1030",
+            "count": 4,
+            "included": false,
+            "key": 3,
+            "name": "PISTON ASSEMBLY",
+            "nato_stock_num": "NP",
+            "part_num": "STC298210"
+        },
+        {
+            "annotation": "0010 o/s supplied with piston assembly U1030",
+            "count": 1,
+            "included": false,
+            "key": 4,
+            "name": "KIT, PISTON RINGS",
+            "nato_stock_num": "NP"
+        },
+        {
+            "annotation": "0020 o/s, U1030",
+            "count": 4,
+            "included": false,
+            "key": 5,
+            "name": "PISTON ASSEMBLY",
+            "nato_stock_num": "NP",
+            "part_num": "STC298220"
+        },
+        {
+            "annotation": "0020 o/s supplied with piston assembly U1030",
+            "count": 1,
+            "included": false,
+            "key": 6,
+            "name": "KIT, PISTON RINGS",
+            "nato_stock_num": "NP"
+        },
+        {
+            "annotation": "U1030",
+            "count": 4,
+            "included": true,
+            "key": 7,
+            "name": "GUDGEON PIN",
+            "nato_stock_num": "NP",
+            "part_num": "ERR703"
+        },
+        {
+            "count": 8,
+            "dmc_army": "6MT1",
+            "included": true,
+            "key": 8,
+            "name": "RING, RETAINING",
+            "nato_stock_num": "5365-99-910-8281",
+            "part_num": "266945"
+        },
+        {
+            "annotation": "U1030",
+            "count": 4,
+            "included": true,
+            "key": 9,
+            "name": "CONNECTING ROD ASSEMBLY",
+            "nato_stock_num": "NP",
+            "part_num": "ERR7414"
+        },
+        {
+            "annotation": "U1030",
+            "count": 4,
+            "included": true,
+            "key": 10,
+            "name": "BUSH",
+            "nato_stock_num": "NP",
+            "part_num": "ERR2419"
+        },
+        {
+            "count": 8,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 11,
+            "name": "BOLT, RIBBED NECK",
+            "nato_stock_num": "5306-99-973-1626",
+            "part_num": "ETC7357"
+        },
+        {
+            "count": 8,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 12,
+            "name": "NUT, CONNECTING ROD",
+            "nato_stock_num": "5310-99-701-0923",
+            "part_num": "ETC8191"
+        },
+        {
+            "annotation": "Standard",
+            "count": 1,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 13,
+            "name": "BEARING HALF SET, SLEEVE",
+            "nato_stock_num": "3120-99-734-9121",
+            "part_num": "RTC2993"
+        }
+    ],
+    "table_path": "chapter_2-1/sub_chapter_2-1-3/Piston and connecting rod assembly_1/table.png"
+}

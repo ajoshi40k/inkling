@@ -1,0 +1,98 @@
+{
+    "annotation_name": "Intermediate shaft",
+    "diagram_path": "chapter_2-3/sub_chapter_2-3-4/Intermediate shaft_1/diagram.png",
+    "table_data": [
+        {
+            "count": 1,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 1,
+            "name": "SHAFT, SHOULDERED",
+            "nato_stock_num": "2520-99-739-2765",
+            "part_num": "IED500060"
+        },
+        {
+            "count": 1,
+            "dmc_army": "6MT1",
+            "included": true,
+            "key": 2,
+            "name": "RING, SEALING, TOROIDAL",
+            "nato_stock_num": "5330-99-537-6797",
+            "part_num": "FRC8292"
+        },
+        {
+            "count": 1,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 3,
+            "name": "GEAR CLUSTER, SPUR",
+            "nato_stock_num": "3020-99-774-4383",
+            "part_num": "IEH000120"
+        },
+        {
+            "annotation": "Suffix G, U1030",
+            "count": 2,
+            "included": true,
+            "key": 4,
+            "name": "BEARING",
+            "nato_stock_num": "NP",
+            "part_num": "STC3185"
+        },
+        {
+            "annotation": "Prefix 22D, suffix F & G",
+            "count": 1,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 5,
+            "name": "SPACER, SLEEVE",
+            "nato_stock_num": "2520-99-724-5844",
+            "part_num": "FRC7437"
+        },
+        {
+            "count": 2,
+            "dmc_army": "6MT1",
+            "included": true,
+            "key": 6,
+            "name": "RING, RETAINING",
+            "nato_stock_num": "5365-99-739-2764",
+            "part_num": "FRC7454"
+        },
+        {
+            "annotation": "U1030",
+            "count": 1,
+            "included": true,
+            "key": 7,
+            "name": "PLATE ANTI ROTATION",
+            "nato_stock_num": "NP",
+            "part_num": "RHB500030"
+        },
+        {
+            "count": 1,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 8,
+            "name": "NUT, SLEEVE",
+            "nato_stock_num": "5310-99-724-7224",
+            "part_num": "UYH500020"
+        },
+        {
+            "count": 1,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 9,
+            "name": "SCREW, CAP, HEXAGON HEAD",
+            "nato_stock_num": "5305-99-230-0092",
+            "part_num": "FS108251ML"
+        },
+        {
+            "count": 1,
+            "dmc_army": "6MT1",
+            "included": true,
+            "key": 10,
+            "name": "RING, SEALING, TOROIDAL",
+            "nato_stock_num": "5330-99-547-0869",
+            "part_num": "FRC7439"
+        }
+    ],
+    "table_path": "chapter_2-3/sub_chapter_2-3-4/Intermediate shaft_1/table.png"
+}

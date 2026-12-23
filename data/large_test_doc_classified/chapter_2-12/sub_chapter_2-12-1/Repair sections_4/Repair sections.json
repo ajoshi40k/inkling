@@ -1,0 +1,109 @@
+{
+    "annotation_name": "Repair sections",
+    "diagram_path": "chapter_2-12/sub_chapter_2-12-1/Repair sections_4/diagram.png",
+    "table_data": [
+        {
+            "annotation": "RH- U1030",
+            "count": 1,
+            "included": true,
+            "key": 21,
+            "name": "SPRING SEAT FRONT",
+            "nato_stock_num": "NP",
+            "part_num": "KVU101500"
+        },
+        {
+            "annotation": "LH- U1030",
+            "count": 1,
+            "included": false,
+            "key": 22,
+            "name": "SPRING SEAT FRONT",
+            "nato_stock_num": "NP",
+            "part_num": "KVU101510"
+        },
+        {
+            "annotation": "90- U1030",
+            "count": 2,
+            "included": true,
+            "key": 23,
+            "name": "SPRING SEAT REAR",
+            "nato_stock_num": "NP",
+            "part_num": "KVU101520"
+        },
+        {
+            "annotation": "110/130, U1030",
+            "count": 2,
+            "included": false,
+            "key": 24,
+            "name": "SPRING SEAT REAR",
+            "nato_stock_num": "NP",
+            "part_num": "KVU101530"
+        },
+        {
+            "annotation": "RH, U1030",
+            "count": 1,
+            "included": true,
+            "key": 25,
+            "name": "BRACKET C SPANNER",
+            "nato_stock_num": "NP",
+            "part_num": "KVU101540"
+        },
+        {
+            "annotation": "LH,U1030",
+            "count": 1,
+            "included": false,
+            "key": 27,
+            "name": "BRACKET C SPANNER",
+            "nato_stock_num": "NP",
+            "part_num": "KVU101550"
+        },
+        {
+            "annotation": "RH- U1030",
+            "count": 1,
+            "included": true,
+            "key": 29,
+            "name": "BRACKET REAR LINK",
+            "nato_stock_num": "NP",
+            "part_num": "KVU101580"
+        },
+        {
+            "annotation": "LH- U1030",
+            "count": 1,
+            "included": true,
+            "key": 130,
+            "name": "BRACKET REAR LINK",
+            "nato_stock_num": "NP",
+            "part_num": "KVU101590"
+        },
+        {
+            "annotation": "1 litre",
+            "count": 1,
+            "dmc_army": "7XDW",
+            "included": false,
+            "key": 31,
+            "name": "CORROSION PREVENTIVE COMPOUND",
+            "nato_stock_num": "8030-99-593-8152",
+            "part_num": "STC4357"
+        },
+        {
+            "annotation": "1 litre",
+            "count": 1,
+            "dmc_army": "7XDW",
+            "included": true,
+            "key": 132,
+            "name": "CORROSION PREVENTIVE COMPOUND",
+            "nato_stock_num": "8030-99-967-5715",
+            "part_num": "STC4371"
+        },
+        {
+            "annotation": "1 litre",
+            "count": 1,
+            "dmc_army": "7XDW",
+            "included": false,
+            "key": 33,
+            "name": "CORROSION PREVENTIVE COMPOUND",
+            "nato_stock_num": "8030-99-333-8032",
+            "part_num": "STC4372"
+        }
+    ],
+    "table_path": "chapter_2-12/sub_chapter_2-12-1/Repair sections_4/table.png"
+}

@@ -1,0 +1,159 @@
+{
+    "annotation_name": "Stretcher retention strap system",
+    "diagram_path": "chapter_2-12/sub_chapter_2-12-32/Stretcher retention strap system_3/diagram.png",
+    "table_data": [
+        {
+            "annotation": "TUM Battlefield Ambulance See Mod Instruction 26 Comprising items 2 to 19",
+            "count": 1,
+            "dmc_army": "7XD",
+            "included": false,
+            "key": 1,
+            "name": "STRETCHER RETENTION STRAP SYSTEM ~",
+            "nato_stock_num": "6530-99-613-6296",
+            "part_num": "56492-045"
+        },
+        {
+            "count": 8,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 2,
+            "name": "STRETCHER RETENTION STRAP",
+            "nato_stock_num": "5340-99-891-7387",
+            "part_num": "56492-001"
+        },
+        {
+            "count": 12,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 3,
+            "name": "VELCRO STOWAGE STRAP",
+            "nato_stock_num": "5340-99-147-6494",
+            "part_num": "56492-032"
+        },
+        {
+            "count": 6,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 4,
+            "name": "STOWAGE CHANNEL",
+            "nato_stock_num": "2540-99-498-8867",
+            "part_num": "56492-030"
+        },
+        {
+            "count": 2,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 5,
+            "name": "EXTENSION, FRONT RH",
+            "nato_stock_num": "2540-99-584-6427",
+            "part_num": "56492-009"
+        },
+        {
+            "count": 2,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 6,
+            "name": "EXTENSION, FRONT LH",
+            "nato_stock_num": "2540-99-297-6921",
+            "part_num": "56492-010"
+        },
+        {
+            "count": 4,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 7,
+            "name": "EXTENSION FRAME, REAR",
+            "nato_stock_num": "2540-99-549-5852",
+            "part_num": "56492-008"
+        },
+        {
+            "count": 8,
+            "included": true,
+            "key": 8,
+            "name": "SCREW, HEXAGON HEAD, M8 X25",
+            "nato_stock_num": "NP"
+        },
+        {
+            "count": 12,
+            "included": true,
+            "key": 9,
+            "name": "SCREW, HEXAGON HEAD, M8 X20",
+            "nato_stock_num": "NP"
+        },
+        {
+            "count": 4,
+            "included": true,
+            "key": 10,
+            "name": "SCREW, HEXAGON HEAD, M8 X 16",
+            "nato_stock_num": "NP"
+        },
+        {
+            "count": 12,
+            "included": true,
+            "key": 11,
+            "name": "SCREW, HEXAGON HEAD, M6 X 12",
+            "nato_stock_num": "NP"
+        },
+        {
+            "count": 12,
+            "included": true,
+            "key": 12,
+            "name": "WASHER, SPRING, M6",
+            "nato_stock_num": "NP"
+        },
+        {
+            "count": 32,
+            "included": true,
+            "key": 13,
+            "name": "WASHER, SPRING, M8",
+            "nato_stock_num": "NP"
+        },
+        {
+            "count": 24,
+            "included": true,
+            "key": 14,
+            "name": "WASHER, PLAIN, M8",
+            "nato_stock_num": "NP"
+        },
+        {
+            "count": 12,
+            "included": true,
+            "key": 15,
+            "name": "WASHER, PLAIN, M6",
+            "nato_stock_num": "NP"
+        },
+        {
+            "count": 16,
+            "included": false,
+            "key": 16,
+            "name": "RIVET, ALUMINIUM, 5 X 13",
+            "nato_stock_num": "NP"
+        },
+        {
+            "count": 8,
+            "included": true,
+            "key": 17,
+            "name": "SCREW, SOCKET HEAD, M8X35",
+            "nato_stock_num": "NP"
+        },
+        {
+            "count": 2,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 18,
+            "name": "LABEL, LH",
+            "nato_stock_num": "7690-99-665-9430",
+            "part_num": "56492-040"
+        },
+        {
+            "count": 2,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 19,
+            "name": "LABEL, RH",
+            "nato_stock_num": "9905-99666-5621",
+            "part_num": "56492-041"
+        }
+    ],
+    "table_path": "chapter_2-12/sub_chapter_2-12-32/Stretcher retention strap system_3/table.png"
+}

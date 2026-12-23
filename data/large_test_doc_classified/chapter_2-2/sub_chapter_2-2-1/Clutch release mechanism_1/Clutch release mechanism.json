@@ -1,0 +1,146 @@
+{
+    "annotation_name": "Clutch release mechanism",
+    "diagram_path": "chapter_2-2/sub_chapter_2-2-1/Clutch release mechanism_1/diagram.png",
+    "table_data": [
+        {
+            "count": 1,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 1,
+            "name": "CARRIER, CLUTCH RELEASE BEARING",
+            "nato_stock_num": "2520-99-807-4047",
+            "part_num": "FTC5218"
+        },
+        {
+            "count": 1,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 2,
+            "name": "BOLT, MACHINE",
+            "nato_stock_num": "5306-99-943-7502",
+            "part_num": "FB108091L"
+        },
+        {
+            "count": 1,
+            "dmc_army": "G1",
+            "included": true,
+            "key": 3,
+            "name": "SCREW, CAP, HEXAGON HEAD",
+            "nato_stock_num": "5305-99-122-5254",
+            "part_num": "FB108081L"
+        },
+        {
+            "annotation": "Gearbox suffix- J",
+            "count": 1,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 4,
+            "name": "SHIFTER FORK, VEHICULAR",
+            "nato_stock_num": "2520-99-363-2256",
+            "part_num": "FTC2957"
+        },
+        {
+            "annotation": "Gearbox",
+            "count": 1,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 5,
+            "name": "STAPLE, CLUTCH SLEEVE",
+            "nato_stock_num": "2540-99-729-9840",
+            "part_num": "FRC3416"
+        },
+        {
+            "annotation": "Gearbox suffix- J",
+            "count": 1,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 6,
+            "name": "BEARING, BALL, ANNULAR",
+            "nato_stock_num": "3110-99-313-8019",
+            "part_num": "FTC5200"
+        },
+        {
+            "count": 2,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 7,
+            "name": "SLIPPER PAD, CLUTCH LEVER",
+            "nato_stock_num": "2540-99-729-9839",
+            "part_num": "FRC5255"
+        },
+        {
+            "count": 1,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 8,
+            "name": ", CLIP, SPRING TENSION",
+            "nato_stock_num": "5340-99-729-9842",
+            "part_num": "FRC3327"
+        },
+        {
+            "annotation": "Gearbox suffix- J",
+            "count": 1,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 9,
+            "name": "PUSH ROD, CLUTCH",
+            "nato_stock_num": "2520-99-832-3404",
+            "part_num": "FTC5199"
+        },
+        {
+            "count": 1,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 10,
+            "name": "SLAVE CYLINDER, CLUTCH",
+            "nato_stock_num": "2520-99-463-6161",
+            "part_num": "FTC5202"
+        },
+        {
+            "count": 1,
+            "dmc_army": "7XD",
+            "included": false,
+            "key": 11,
+            "name": "PARTS KIT, SLAVE CYLINDER CLUTCH",
+            "nato_stock_num": "2520-99-461-1138",
+            "part_num": "STC2818"
+        },
+        {
+            "count": 2,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 12,
+            "name": "SCREW, CAP, HEXAGON HEAD",
+            "nato_stock_num": "5306-99-400-7301",
+            "part_num": "FS108256"
+        },
+        {
+            "count": 1,
+            "dmc_army": "6MT9",
+            "included": true,
+            "key": 13,
+            "name": "EXCLUDER, DUST",
+            "nato_stock_num": "2530-99-802-3999",
+            "part_num": "594091"
+        },
+        {
+            "count": 1,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 14,
+            "name": "VALVE, BLEEDER, HYDRAULIC SYSTEM",
+            "nato_stock_num": "4820-99-880-0032",
+            "part_num": "606733"
+        },
+        {
+            "count": 2,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 15,
+            "name": "PIN, HOLLOW",
+            "nato_stock_num": "5315-99-792-0826",
+            "part_num": "FRC2481"
+        }
+    ],
+    "table_path": "chapter_2-2/sub_chapter_2-2-1/Clutch release mechanism_1/table.png"
+}

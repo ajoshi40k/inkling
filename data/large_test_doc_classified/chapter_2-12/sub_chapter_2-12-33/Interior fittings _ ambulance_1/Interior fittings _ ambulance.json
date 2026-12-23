@@ -1,0 +1,200 @@
+{
+    "annotation_name": "Interior fittings _ ambulance",
+    "diagram_path": "chapter_2-12/sub_chapter_2-12-33/Interior fittings _ ambulance_1/diagram.png",
+    "table_data": [
+        {
+            "count": 2,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 1,
+            "name": "VENT GRILL",
+            "nato_stock_num": "5340-99-147-3298",
+            "part_num": "STC3539"
+        },
+        {
+            "count": 2,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 2,
+            "name": "FILTER ELEMENT, AIR CONDITIONING",
+            "nato_stock_num": "4130-99-327-7941",
+            "part_num": "STC3540"
+        },
+        {
+            "count": 212,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 3,
+            "name": "FILTER ELEMENT, AIR CONDITIONING",
+            "nato_stock_num": "4130-99-599-0676",
+            "part_num": "STC3541"
+        },
+        {
+            "count": 1212,
+            "dmc_army": "G1",
+            "included": true,
+            "key": 4,
+            "name": "SCREW, MACHINE",
+            "nato_stock_num": "5305-99-135-0424",
+            "part_num": "SE104161L"
+        },
+        {
+            "count": 12,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 5,
+            "name": "WASHER, LOCK",
+            "nato_stock_num": "5310-99-830-1429",
+            "part_num": "STC2423"
+        },
+        {
+            "count": 2,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 6,
+            "name": "COVER, VENT",
+            "nato_stock_num": "2540-99-976-0332",
+            "part_num": "IQN100000"
+        },
+        {
+            "count": 4,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 7,
+            "name": "VENTILATOR, AIR CIRCULATING",
+            "nato_stock_num": "2540-99-083-3914",
+            "part_num": "STC3445"
+        },
+        {
+            "count": 8,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 8,
+            "name": "SCREW, CAP, HEXAGON HEAD",
+            "nato_stock_num": "5305-99-737-6170",
+            "part_num": "FS106206"
+        },
+        {
+            "count": 8,
+            "dmc_army": "G1",
+            "included": true,
+            "key": 9,
+            "name": "WASHER, LOCK",
+            "nato_stock_num": "5310-12-156-4956",
+            "part_num": "STC2424"
+        },
+        {
+            "count": 8,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 10,
+            "name": "NUT, PLAIN, BLIND RIVET",
+            "nato_stock_num": "5310-99-839-8071",
+            "part_num": "IZN100000"
+        },
+        {
+            "count": 6,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 11,
+            "name": "HANDLE, BOW",
+            "nato_stock_num": "5340-99-215-7477",
+            "part_num": "STC3538"
+        },
+        {
+            "count": 24,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 12,
+            "name": "SCREW, MACHINE",
+            "nato_stock_num": "5305-99-192-1465",
+            "part_num": "SE105201L"
+        },
+        {
+            "count": 24,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 13,
+            "name": "WASHER, LOCK",
+            "nato_stock_num": "5310-99-810-6058",
+            "part_num": "STC2693"
+        },
+        {
+            "annotation": "Track with 3 holders",
+            "count": 2,
+            "dmc_army": "6MT13",
+            "included": true,
+            "key": 14,
+            "name": "HOOK, INFUSION BOTTLE",
+            "nato_stock_num": "2540-99-973-6998",
+            "part_num": "STC2668"
+        },
+        {
+            "count": 6,
+            "dmc_army": "6MT13",
+            "included": true,
+            "key": 15,
+            "name": "HOOK, INFUSION BOTTLE",
+            "nato_stock_num": "2540-99-800-2685",
+            "part_num": "STC3695"
+        },
+        {
+            "count": 4,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 16,
+            "name": "INSERT",
+            "nato_stock_num": "5340-99-346-4090",
+            "part_num": "IQZ100000"
+        },
+        {
+            "annotation": "Attendant seat looker",
+            "count": 6,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 17,
+            "name": "STRAP, WEBBING",
+            "nato_stock_num": "5340-99-810-5797",
+            "part_num": "STC3570"
+        },
+        {
+            "count": 6,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 18,
+            "name": "NET POCKET ASSEMBLY",
+            "nato_stock_num": "2540-99-301-8396",
+            "part_num": "AWR3815LUM"
+        },
+        {
+            "count": 42,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 19,
+            "name": "NUT, STAMPED",
+            "nato_stock_num": "5310-99-810-5798",
+            "part_num": "BTR9905"
+        },
+        {
+            "annotation": "320m I",
+            "count": 1,
+            "dmc_army": "33H",
+            "included": false,
+            "key": 20,
+            "name": "ADHESIVE",
+            "nato_stock_num": "8040-99-731-5568",
+            "part_num": "STC2439"
+        },
+        {
+            "annotation": "50ml",
+            "count": 1,
+            "dmc_army": "H1",
+            "included": true,
+            "key": 121,
+            "name": "LOCKING SEALANT",
+            "nato_stock_num": "8030-99-762-3278",
+            "part_num": "STC2505"
+        }
+    ],
+    "table_path": "chapter_2-12/sub_chapter_2-12-33/Interior fittings _ ambulance_1/table.png"
+}

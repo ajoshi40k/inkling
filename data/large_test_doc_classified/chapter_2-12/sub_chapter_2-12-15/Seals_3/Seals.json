@@ -1,0 +1,36 @@
+{
+    "annotation_name": "Seals",
+    "diagram_path": "chapter_2-12/sub_chapter_2-12-15/Seals_3/diagram.png",
+    "table_data": [
+        {
+            "annotation": "RH,AII models",
+            "count": 1,
+            "dmc_army": "7XDW",
+            "included": true,
+            "key": 1,
+            "name": "SEAL, NONMETALLIC SPECIAL SHAPED SECTION",
+            "nato_stock_num": "5330-99-585-8265",
+            "part_num": "LR024954"
+        },
+        {
+            "annotation": "Lower",
+            "count": 2,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 2,
+            "name": "SEAL, NONMETALLIC SPECIAL SHAPED SECTION",
+            "nato_stock_num": "5330-99-500-5064",
+            "part_num": "ALR6250"
+        },
+        {
+            "count": 20,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 3,
+            "name": "RIVET",
+            "nato_stock_num": "5320-99-229-4215",
+            "part_num": "ALR6280"
+        }
+    ],
+    "table_path": "chapter_2-12/sub_chapter_2-12-15/Seals_3/table.png"
+}

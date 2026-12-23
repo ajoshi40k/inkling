@@ -1,0 +1,142 @@
+{
+    "annotation_name": "diagram_2",
+    "diagram_path": "chapter_2-10/sub_chapter_2-10-10/diagram_2_2/diagram.png",
+    "table_data": [
+        {
+            "count": 1,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 1,
+            "name": "BLOWER MOTOR",
+            "nato_stock_num": "2540-99-863-4614",
+            "part_num": "STC4117"
+        },
+        {
+            "count": 1,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 2,
+            "name": "HEAT EXCHANGER",
+            "nato_stock_num": "2540-99-480-7482",
+            "part_num": "STC4118"
+        },
+        {
+            "count": 1,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 3,
+            "name": "GASKET AND SEAL SET",
+            "nato_stock_num": "5330-99-682-6374",
+            "part_num": "STC4121"
+        },
+        {
+            "count": 1,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 4,
+            "name": "PRINTED CIRCUIT BOARD",
+            "nato_stock_num": "5998-99-973-9021",
+            "part_num": "STC4119"
+        },
+        {
+            "count": 1,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 5,
+            "name": "SWITCH, THERMOSTATIC",
+            "nato_stock_num": "5930-99-175-4865",
+            "part_num": "STC4122"
+        },
+        {
+            "count": 1,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 6,
+            "name": "SENSOR, TEMPERATURE",
+            "nato_stock_num": "5905-99-792-3289",
+            "part_num": "STC4123"
+        },
+        {
+            "count": 1,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 7,
+            "name": "STRAINER ELEMENT, SEDIMENT",
+            "nato_stock_num": "4730-99-189-1801",
+            "part_num": "STC4120"
+        },
+        {
+            "count": 1,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 8,
+            "name": "MIXTURE SCREW AND LOCKER",
+            "nato_stock_num": "2540-99-285-9974",
+            "part_num": "STC4124"
+        },
+        {
+            "count": 1,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 9,
+            "name": "GASKET",
+            "nato_stock_num": "5330-99-779-5234",
+            "part_num": "STC4132"
+        },
+        {
+            "count": 1,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 10,
+            "name": "GROMMET BLANK, NONMETALLIC",
+            "nato_stock_num": "5325-99-273-7747",
+            "part_num": "STC4133"
+        },
+        {
+            "annotation": "U1030",
+            "count": 1,
+            "included": true,
+            "key": 11,
+            "name": "CAP END INTAKE",
+            "nato_stock_num": "NP",
+            "part_num": "STC4134"
+        },
+        {
+            "annotation": "U1030",
+            "count": 1,
+            "included": true,
+            "key": 12,
+            "name": "CAP END OUTLET",
+            "nato_stock_num": "NP",
+            "part_num": "STC4135"
+        },
+        {
+            "count": 1,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 13,
+            "name": "WIRING HARNESS",
+            "nato_stock_num": "6150-99-766-7046",
+            "part_num": "STC4136"
+        },
+        {
+            "count": 1,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 14,
+            "name": "WIRING HARNESS",
+            "nato_stock_num": "6150-99-260-8213",
+            "part_num": "STC4137"
+        },
+        {
+            "annotation": "U1030",
+            "count": 1,
+            "included": true,
+            "key": 15,
+            "name": "COVER HARNESS AND GLOW PLUG",
+            "nato_stock_num": "NP",
+            "part_num": "STC4139"
+        }
+    ],
+    "table_path": "chapter_2-10/sub_chapter_2-10-10/diagram_2_2/table.png"
+}

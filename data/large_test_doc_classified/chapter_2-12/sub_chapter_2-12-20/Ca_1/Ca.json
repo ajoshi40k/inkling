@@ -1,0 +1,173 @@
+{
+    "annotation_name": "Ca",
+    "diagram_path": "chapter_2-12/sub_chapter_2-12-20/Ca_1/diagram.png",
+    "table_data": [
+        {
+            "annotation": "Ambulance",
+            "count": 1,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 1,
+            "name": "0 BODY ASSEMBLY",
+            "nato_stock_num": "2510-99-517-3498",
+            "part_num": "MWC9340"
+        },
+        {
+            "annotation": "RH",
+            "count": 1,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 2,
+            "name": "0 BRACKET, ANGLE",
+            "nato_stock_num": "5340-99-788-8143",
+            "part_num": "MTC2106"
+        },
+        {
+            "annotation": "RH",
+            "count": 1,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 3,
+            "name": "0 ANGLE ASSEMBLY, REINFORCING",
+            "nato_stock_num": "5340-99-788-8148",
+            "part_num": "MTC2224"
+        },
+        {
+            "count": 4,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 4,
+            "name": "oSCREW,CAP,HEXAGON HEAD",
+            "nato_stock_num": "5305-99-096-4551",
+            "part_num": "FS106167L"
+        },
+        {
+            "count": 4,
+            "dmc_army": "G1",
+            "included": true,
+            "key": 5,
+            "name": "0 WASHER, LOCK",
+            "nato_stock_num": "5310-99-208-6458",
+            "part_num": "WL106002"
+        },
+        {
+            "count": 4,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 6,
+            "name": "0 WASHER, FLAT",
+            "nato_stock_num": "5310-99-215-9928",
+            "part_num": "WA106042"
+        },
+        {
+            "count": 4,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 7,
+            "name": "oSCREW,CAP,HEXAGON HEAD",
+            "nato_stock_num": "5305-99-096-4551",
+            "part_num": "FS106167L"
+        },
+        {
+            "count": 8,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 8,
+            "name": "0 WASHER, FLAT",
+            "nato_stock_num": "5310-99-977-1694",
+            "part_num": "MRC5527"
+        },
+        {
+            "count": 4,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 9,
+            "name": "0 NUT, SELF-LOCKING, HEXAGON",
+            "nato_stock_num": "5310-99-499-8033",
+            "part_num": "FY106046"
+        },
+        {
+            "count": 8,
+            "dmc_army": "G1",
+            "included": true,
+            "key": 10,
+            "name": "0 RIVET, BLIND",
+            "nato_stock_num": "5320-99-970-3518",
+            "part_num": "78248"
+        },
+        {
+            "annotation": "Inner",
+            "count": 2,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 11,
+            "name": "0 BRACKET, MOUNTING, BODY",
+            "nato_stock_num": "5340-99-156-3637",
+            "part_num": "NRC6951"
+        },
+        {
+            "count": 8,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 12,
+            "name": "0 SPACER, PLATE",
+            "nato_stock_num": "5365-99-254-7479",
+            "part_num": "NRC4693"
+        },
+        {
+            "count": 16,
+            "dmc_army": "G1",
+            "included": true,
+            "key": 13,
+            "name": "OSCREW,CAP,HEXAGON HEAD",
+            "nato_stock_num": "5305-99-122-5361",
+            "part_num": "SH106201"
+        },
+        {
+            "count": 16,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 14,
+            "name": "0 WASHER, FLAT",
+            "nato_stock_num": "5310-99-215-9928",
+            "part_num": "WA106042"
+        },
+        {
+            "count": 16,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 15,
+            "name": "0 NUT, SELF-LOCKING, HEXAGON",
+            "nato_stock_num": "5310-99-499-8033",
+            "part_num": "FY106046"
+        },
+        {
+            "count": 8,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 16,
+            "name": "0 BOLT, MACHINE",
+            "nato_stock_num": "5306-99-702-1830",
+            "part_num": "FS108207L"
+        },
+        {
+            "count": 16,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 17,
+            "name": "0 WASHER, FLAT",
+            "nato_stock_num": "5310-99-856-4224",
+            "part_num": "WA108056"
+        },
+        {
+            "count": 8,
+            "dmc_army": "G1",
+            "included": true,
+            "key": 18,
+            "name": "0 NUT, SELF-LOCKING, HEXAGON",
+            "nato_stock_num": "5310-99-122-5496",
+            "part_num": "NY108041L"
+        }
+    ],
+    "table_path": "chapter_2-12/sub_chapter_2-12-20/Ca_1/table.png"
+}

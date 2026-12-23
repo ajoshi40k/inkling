@@ -1,0 +1,44 @@
+{
+    "annotation_name": "Mains haft, transfer box",
+    "diagram_path": "chapter_2-3/sub_chapter_2-3-3/Mains haft, transfer box_1/diagram.png",
+    "table_data": [
+        {
+            "annotation": "Suffix F, U1030 Suffix G,",
+            "count": 1,
+            "included": true,
+            "key": 1,
+            "name": "GEAR, MAINSHAFT 26 TOOTH",
+            "nato_stock_num": "NP",
+            "part_num": "FTC5089"
+        },
+        {
+            "annotation": "Suffix F & G-up to transfer box 677403",
+            "count": 1,
+            "dmc_army": "6MT1",
+            "included": true,
+            "key": 2,
+            "name": "SEAL, PLAIN",
+            "nato_stock_num": "5330-99-792-0781",
+            "part_num": "ICV100000"
+        },
+        {
+            "count": 2,
+            "dmc_army": "46MT7",
+            "included": true,
+            "key": 3,
+            "name": "BEARING, ROLLER, TAPERED",
+            "nato_stock_num": "3110-99-950-1494",
+            "part_num": "FRC5564"
+        },
+        {
+            "annotation": "U1030",
+            "count": 1,
+            "included": true,
+            "key": 4,
+            "name": "SPACER, RING - 315mm",
+            "nato_stock_num": "NP",
+            "part_num": "FRC9926"
+        }
+    ],
+    "table_path": "chapter_2-3/sub_chapter_2-3-3/Mains haft, transfer box_1/table.png"
+}

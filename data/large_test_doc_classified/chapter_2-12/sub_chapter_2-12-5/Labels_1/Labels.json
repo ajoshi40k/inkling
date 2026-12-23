@@ -1,0 +1,113 @@
+{
+    "annotation_name": "Labels",
+    "diagram_path": "chapter_2-12/sub_chapter_2-12-5/Labels_1/diagram.png",
+    "table_data": [
+        {
+            "count": 1,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 1,
+            "name": "WARNING LABEL, 24 VOLTS SUPPLY",
+            "nato_stock_num": "6220-99-764-0831",
+            "part_num": "598701"
+        },
+        {
+            "count": 2,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 2,
+            "name": "RIVET, BLIND",
+            "nato_stock_num": "5320-99-004-0323",
+            "part_num": "RU608123L"
+        },
+        {
+            "count": 1,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 3,
+            "name": "LABEL",
+            "nato_stock_num": "7690-99-553-2679",
+            "part_num": "BTR358"
+        },
+        {
+            "annotation": "Diff lock Located on front of fuse box cover",
+            "count": 1,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 4,
+            "name": "LABEL",
+            "nato_stock_num": "2590-99-605-8262",
+            "part_num": "BTR2308"
+        },
+        {
+            "count": 1,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 5,
+            "name": "LABEL, ROTATING COMPONENTS",
+            "nato_stock_num": "2590-99-225-6190",
+            "part_num": "PAK500070"
+        },
+        {
+            "annotation": "Rad plug",
+            "count": 1,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 6,
+            "name": "PLATE, INSTRUCTION",
+            "nato_stock_num": "9905-99-641-7792",
+            "part_num": "ERR321"
+        },
+        {
+            "annotation": "Headlamp levelling",
+            "count": 1,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 7,
+            "name": "MARKER, IDENTIFICATION",
+            "nato_stock_num": "7690-99-301-8366",
+            "part_num": "PRC8171"
+        },
+        {
+            "annotation": "40 psi.- Tyre pressure",
+            "count": 2,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 8,
+            "name": "PLATE, INSTRUCTION",
+            "nato_stock_num": "9905-99-433-2007",
+            "part_num": "STC4364"
+        },
+        {
+            "annotation": "60 psi-Ambulance",
+            "count": 2,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 9,
+            "name": "PLATE, INSTRUCTION",
+            "nato_stock_num": "9905-99-803-5752",
+            "part_num": "STC4365"
+        },
+        {
+            "annotation": "Wading preparation -waterproof vehicles",
+            "count": 1,
+            "dmc_army": "7XDW",
+            "included": true,
+            "key": 10,
+            "name": "MARKER, IDENTIFICATION",
+            "nato_stock_num": "7690-99-297-5719",
+            "part_num": "STC4367"
+        },
+        {
+            "annotation": "Air-conditioning -desertised ambulance",
+            "count": 1,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 11,
+            "name": "PLATE, INSTRUCTION",
+            "nato_stock_num": "9905-99-830-1432",
+            "part_num": "BAC103710"
+        }
+    ],
+    "table_path": "chapter_2-12/sub_chapter_2-12-5/Labels_1/table.png"
+}

@@ -1,0 +1,176 @@
+{
+    "annotation_name": "Screen wipers, front",
+    "diagram_path": "chapter_2-11/sub_chapter_2-11-32/Screen wipers, front_1/diagram.png",
+    "table_data": [
+        {
+            "annotation": "RH Stg",
+            "count": 1,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 1,
+            "name": "MOTOR, WINDSHIELD WIPER, ELECTRIC",
+            "nato_stock_num": "2540-99-052-0323",
+            "part_num": "DLE000040"
+        },
+        {
+            "count": 1,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 2,
+            "name": "GEAR AND LINKAGE, WINDSHIELD WIPER MOTOR",
+            "nato_stock_num": "2540-99-158-4640",
+            "part_num": "517646"
+        },
+        {
+            "count": 1,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 3,
+            "name": "RACK",
+            "nato_stock_num": "2540-99-781-4207",
+            "part_num": "STC4843"
+        },
+        {
+            "count": 1,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 4,
+            "name": "FERRULE",
+            "nato_stock_num": "2815-99-250-2611",
+            "part_num": "DLY000010"
+        },
+        {
+            "count": 1,
+            "dmc_army": "6MT3",
+            "included": true,
+            "key": 5,
+            "name": "STRAP AND SLEEVE ASSEMBLY",
+            "nato_stock_num": "2540-99-824-3663",
+            "part_num": "BHA4790L"
+        },
+        {
+            "count": 1,
+            "dmc_army": "6MT3",
+            "included": true,
+            "key": 6,
+            "name": "MOUNT, RESILIENT",
+            "nato_stock_num": "5340-99-819-8231",
+            "part_num": "150844"
+        },
+        {
+            "annotation": "NSN Change",
+            "count": 1,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 7,
+            "name": "SPACER, PLATE",
+            "nato_stock_num": "5365-99-250-0821",
+            "part_num": "STC3072"
+        },
+        {
+            "count": 2,
+            "dmc_army": "G1",
+            "included": true,
+            "key": 8,
+            "name": "SCREW, MACHINE",
+            "nato_stock_num": "5305-99-122-6643",
+            "part_num": "SE106161L"
+        },
+        {
+            "annotation": "RH Stg",
+            "count": 1,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 9,
+            "name": "CASING, WIPER DRIVE",
+            "nato_stock_num": "2540-99-720-8160",
+            "part_num": "PRC3671"
+        },
+        {
+            "count": 1,
+            "dmc_army": "6MT3",
+            "included": true,
+            "key": 10,
+            "name": "PIPE, STEEL",
+            "nato_stock_num": "4710-99-721-4439",
+            "part_num": "DOS500040"
+        },
+        {
+            "count": 1,
+            "dmc_army": "6MT3",
+            "included": true,
+            "key": 11,
+            "name": "CASING, OUTER",
+            "nato_stock_num": "2540-99-809-7059",
+            "part_num": "DOS500030"
+        },
+        {
+            "count": 2,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 12,
+            "name": "WHEELBOX, WINDSCREEN WIPER",
+            "nato_stock_num": "2540-99-495-7006",
+            "part_num": "PRC8495"
+        },
+        {
+            "count": 2,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 13,
+            "name": "DRIVER ASSEMBLY",
+            "nato_stock_num": "2540-99-770-0135",
+            "part_num": "STC987"
+        },
+        {
+            "annotation": "RH Stg",
+            "count": 2,
+            "dmc_army": "6MT3",
+            "included": true,
+            "key": 14,
+            "name": "ARM, WINDSCREEN WIPER",
+            "nato_stock_num": "2540-99-839-5405",
+            "part_num": "PRC4276"
+        },
+        {
+            "count": 2,
+            "dmc_army": "7XD.",
+            "included": true,
+            "key": 15,
+            "name": "BLADE, WINDSHIELD WIPER",
+            "nato_stock_num": "2540-99-223-2190",
+            "part_num": "DKC000110PMD"
+        },
+        {
+            "annotation": ")Fixing",
+            "count": 1,
+            "dmc_army": "G1",
+            "included": true,
+            "key": 16,
+            "name": "SCREW, MACHINE",
+            "nato_stock_num": "5305-99-122-6643",
+            "part_num": "SE106161L"
+        },
+        {
+            "annotation": ")bonding lead",
+            "count": 1,
+            "dmc_army": "G1",
+            "included": true,
+            "key": 17,
+            "name": "WASHER, FLAT",
+            "nato_stock_num": "5310-99-122-6474",
+            "part_num": "WA106001L"
+        },
+        {
+            "annotation": ")",
+            "count": 1,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 18,
+            "name": "NUT, PLAIN, BLIND RIVET",
+            "nato_stock_num": "5310-99-126-4176",
+            "part_num": "AWR6715"
+        }
+    ],
+    "table_path": "chapter_2-11/sub_chapter_2-11-32/Screen wipers, front_1/table.png"
+}

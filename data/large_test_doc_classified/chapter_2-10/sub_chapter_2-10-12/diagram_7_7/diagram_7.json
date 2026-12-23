@@ -1,0 +1,224 @@
+{
+    "annotation_name": "diagram_7",
+    "diagram_path": "chapter_2-10/sub_chapter_2-10-12/diagram_7_7/diagram.png",
+    "table_data": [
+        {
+            "annotation": "RH",
+            "count": 1,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 1,
+            "name": "RADIATOR, VEHICULAR COMPARTMENT HEATER",
+            "nato_stock_num": "2540-99-125-9691",
+            "part_num": "RRC7178"
+        },
+        {
+            "annotation": "LH",
+            "count": 1,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 2,
+            "name": "RADIATOR, VEHICULAR COMPARTMENT HEATER",
+            "nato_stock_num": "2540-99-020-7270",
+            "part_num": "RRC7179"
+        },
+        {
+            "annotation": "110 only",
+            "count": 2,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 3,
+            "name": "RADIATOR, VEHICULAR COMPARTMENT HEATER",
+            "nato_stock_num": "2540-99-820-9946",
+            "part_num": "RRC7177"
+        },
+        {
+            "annotation": "RH",
+            "count": 1,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 4,
+            "name": "END COVER, RADIATOR",
+            "nato_stock_num": "2990-99-851-0185",
+            "part_num": "RRC7183"
+        },
+        {
+            "annotation": "110 only",
+            "count": 2,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 5,
+            "name": "COVER, RADIATOR",
+            "nato_stock_num": "2540-99-987-5137",
+            "part_num": "RRC7047"
+        },
+        {
+            "count": 8,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 6,
+            "name": "BRACKET, MOUNTING",
+            "nato_stock_num": "5340-99-795-1273",
+            "part_num": "RRC7180"
+        },
+        {
+            "count": 8,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 7,
+            "name": "MOUNT, RESILIENT",
+            "nato_stock_num": "5340-99-759-5527",
+            "part_num": "RRC7181"
+        },
+        {
+            "count": 8,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 8,
+            "name": "MOUNT, RESILIENT",
+            "nato_stock_num": "5340-99-234-3822",
+            "part_num": "RRC7182"
+        },
+        {
+            "annotation": "Fixing covers",
+            "count": 8,
+            "dmc_army": "G1",
+            "included": true,
+            "key": 9,
+            "name": "SCREW, TAPPING, THREAD FORMING",
+            "nato_stock_num": "5305-99-788-7256",
+            "part_num": "AB606044L"
+        },
+        {
+            "annotation": ")Fixing",
+            "count": 8,
+            "dmc_army": "G1",
+            "included": true,
+            "key": 10,
+            "name": "SCREW, MACHINE",
+            "nato_stock_num": "5305-99-083-0779",
+            "part_num": "SE105161L"
+        },
+        {
+            "annotation": ")",
+            "count": 24,
+            "dmc_army": "G1",
+            "included": true,
+            "key": 11,
+            "name": "WASHER, FLAT",
+            "nato_stock_num": "5310-99-122-3032",
+            "part_num": "WA105001L"
+        },
+        {
+            "annotation": ")",
+            "count": 16,
+            "dmc_army": "G1",
+            "included": true,
+            "key": 12,
+            "name": "NUT, SELF-LOCKING, HEXAGON",
+            "nato_stock_num": "5310-99-122-5494",
+            "part_num": "NY105041L"
+        },
+        {
+            "annotation": "110 only",
+            "count": 4,
+            "dmc_army": "7XDW",
+            "included": true,
+            "key": 13,
+            "name": "PIPE, METALLIC",
+            "nato_stock_num": "4710-99-573-6557",
+            "part_num": "RRC7465"
+        },
+        {
+            "count": 2,
+            "dmc_army": "7XDW",
+            "included": true,
+            "key": 14,
+            "name": "CLAMP, LOOP",
+            "nato_stock_num": "5340-99-573-6384",
+            "part_num": "IYC100000"
+        },
+        {
+            "count": 2,
+            "dmc_army": "G1",
+            "included": true,
+            "key": 15,
+            "name": "SCREW, CAP, HEXAGON HEAD",
+            "nato_stock_num": "5305-99-122-5363",
+            "part_num": "SH106301L"
+        },
+        {
+            "count": 2,
+            "dmc_army": "7XDW",
+            "included": true,
+            "key": 16,
+            "name": "SPACER",
+            "nato_stock_num": "5365-99-573-6389",
+            "part_num": "IYF100040"
+        },
+        {
+            "count": 2,
+            "dmc_army": "G1",
+            "included": true,
+            "key": 17,
+            "name": "NUT, PLAIN, BLIND RIVET",
+            "nato_stock_num": "5310-99-138-4838",
+            "part_num": "NN106022L"
+        },
+        {
+            "count": 2,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 18,
+            "name": "HOSE, PREFORMED",
+            "nato_stock_num": "4720-99-151-0229",
+            "part_num": "IRN100030"
+        },
+        {
+            "count": 2,
+            "dmc_army": "7XDW",
+            "included": true,
+            "key": 19,
+            "name": "PIPE",
+            "nato_stock_num": "4710-99-398-9159",
+            "part_num": "STC4339"
+        },
+        {
+            "count": 1,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 20,
+            "name": "BALL TAP",
+            "nato_stock_num": "4820-99-500-2119",
+            "part_num": "RRC7372"
+        },
+        {
+            "count": 1,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 21,
+            "name": "GROMMET, RUBBER",
+            "nato_stock_num": "5325-99-828-1012",
+            "part_num": "276054"
+        },
+        {
+            "count": 14,
+            "dmc_army": "6MT1",
+            "included": true,
+            "key": 22,
+            "name": "CLAMP, HOSE",
+            "nato_stock_num": "4730-99-533-2960",
+            "part_num": "CN100258L"
+        },
+        {
+            "count": 1,
+            "dmc_army": "7XDW",
+            "included": true,
+            "key": 23,
+            "name": "COVER, ACCESS",
+            "nato_stock_num": "5340-99-573-6360",
+            "part_num": "IQJ100030"
+        }
+    ],
+    "table_path": "chapter_2-10/sub_chapter_2-10-12/diagram_7_7/table.png"
+}

@@ -1,0 +1,16 @@
+{
+    "annotation_name": "Engine, stripped assembly",
+    "diagram_path": "chapter_2-1/chapter_data_block/Engine, stripped assembly_2/diagram.png",
+    "table_data": [
+        {
+            "count": 1,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 1,
+            "name": "ENGINE, STRIPPED ASSY When replacing non EGR engines up to 15L01620A use new front cover ERR7147, gasket ERR7293 and boost pipe MSP1 00980",
+            "nato_stock_num": "2815-99-257-9201",
+            "part_num": "STC4723N"
+        }
+    ],
+    "table_path": "chapter_2-1/chapter_data_block/Engine, stripped assembly_2/table.png"
+}

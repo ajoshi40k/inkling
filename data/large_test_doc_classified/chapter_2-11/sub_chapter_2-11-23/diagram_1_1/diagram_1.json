@@ -1,0 +1,227 @@
+{
+    "annotation_name": "diagram_1",
+    "diagram_path": "chapter_2-11/sub_chapter_2-11-23/diagram_1_1/diagram.png",
+    "table_data": [
+        {
+            "count": 11,
+            "dmc_army": "7XDW",
+            "included": true,
+            "key": 1,
+            "name": "SWITCH BOX",
+            "nato_stock_num": "5930-99-573-6314",
+            "part_num": "IPC100000"
+        },
+        {
+            "count": 1,
+            "dmc_army": "7XDW",
+            "included": true,
+            "key": 2,
+            "name": "PANEL, VEHICULAR OPERATION",
+            "nato_stock_num": "2510-99-573-6299",
+            "part_num": "FBX100360"
+        },
+        {
+            "count": 1,
+            "dmc_army": "7XDW",
+            "included": true,
+            "key": 3,
+            "name": "GASKET",
+            "nato_stock_num": "5330-99-573-6362",
+            "part_num": "IQL100010"
+        },
+        {
+            "count": 8,
+            "dmc_army": "G1",
+            "included": true,
+            "key": 4,
+            "name": "SCREW, MACHINE",
+            "nato_stock_num": "5305-99-135-0431",
+            "part_num": "SE105201L"
+        },
+        {
+            "count": 1,
+            "dmc_army": "7XDW",
+            "included": true,
+            "key": 5,
+            "name": "COVER, ACCESS",
+            "nato_stock_num": "5340-99-573-6300",
+            "part_num": "FCL101020"
+        },
+        {
+            "count": 1,
+            "dmc_army": "7XDW",
+            "included": true,
+            "key": 6,
+            "name": "GASKET",
+            "nato_stock_num": "5330-99-573-6361",
+            "part_num": "IQL100000"
+        },
+        {
+            "count": 11,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 7,
+            "name": "SCREW",
+            "nato_stock_num": "5305-99-780-2231",
+            "part_num": "MTC9968"
+        },
+        {
+            "count": 1,
+            "dmc_army": "6MT1",
+            "included": true,
+            "key": 8,
+            "name": "GROMMET, RUBBER",
+            "nato_stock_num": "5325-99-277-6621",
+            "part_num": "ERC5830"
+        },
+        {
+            "count": 1,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 9,
+            "name": "NUT, PLAIN, BLIND RIVET",
+            "nato_stock_num": "5310-99-702-1797",
+            "part_num": "NN105011"
+        },
+        {
+            "count": 1,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 10,
+            "name": "MODULE, WARNING LIGHT",
+            "nato_stock_num": "6220-99-096-4805",
+            "part_num": "AMR5149"
+        },
+        {
+            "count": 1,
+            "dmc_army": "6MT4",
+            "included": true,
+            "key": 11,
+            "name": "PANEL, PRINTED CIRCUIT",
+            "nato_stock_num": "5999-99-797-3850",
+            "part_num": "AEU2721"
+        },
+        {
+            "count": 13,
+            "dmc_army": "6MT3",
+            "included": true,
+            "key": 12,
+            "name": "LAMPHOLDER",
+            "nato_stock_num": "6250-99-797-3848",
+            "part_num": "RTC3878"
+        },
+        {
+            "count": 518,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 13,
+            "name": "LAMPHOLDER",
+            "nato_stock_num": "6250-99-396-1153",
+            "part_num": "STC3086"
+        },
+        {
+            "count": 182,
+            "dmc_army": "X5",
+            "included": true,
+            "key": 14,
+            "name": "LAMP, FILAMENT",
+            "nato_stock_num": "6240-99-737-7104",
+            "part_num": "PRC2268"
+        },
+        {
+            "count": 22,
+            "dmc_army": "7XDW",
+            "included": true,
+            "key": 15,
+            "name": "SCREW, MACHINE",
+            "nato_stock_num": "5305-99-552-9495",
+            "part_num": "SG104165"
+        },
+        {
+            "count": 2,
+            "dmc_army": "G1",
+            "included": true,
+            "key": 16,
+            "name": "WASHER, FLAT",
+            "nato_stock_num": "5310-99-122-3031",
+            "part_num": "WA104002"
+        },
+        {
+            "count": 2,
+            "dmc_army": "G1",
+            "included": true,
+            "key": 17,
+            "name": "NUT, PLAIN, HEXAGON",
+            "nato_stock_num": "5310-99-122-6456",
+            "part_num": "NH104041L"
+        },
+        {
+            "count": 7,
+            "dmc_army": "G1",
+            "included": true,
+            "key": 18,
+            "name": "SCREW, TAPPING, THREAD FORMING",
+            "nato_stock_num": "5305-99-788-7848",
+            "part_num": "AB608051L"
+        },
+        {
+            "annotation": "Six way",
+            "count": 71,
+            "dmc_army": "7XDW",
+            "included": true,
+            "key": 19,
+            "name": "NUT, SHEET SPRING",
+            "nato_stock_num": "5310-99-182-6051",
+            "part_num": "BTR475"
+        },
+        {
+            "annotation": "Six way lighting",
+            "count": 13,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 20,
+            "name": " CABLE ASSEMBLY, SPECIAL PURPOSE, ELECTRICAL, BRANCHED",
+            "nato_stock_num": "6150-99-500-5023",
+            "part_num": "AMR2569."
+        },
+        {
+            "count": 3,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 21,
+            "name": "SCREW",
+            "nato_stock_num": "5305-99-513-2244",
+            "part_num": "70667"
+        },
+        {
+            "count": 31,
+            "dmc_army": "G1",
+            "included": true,
+            "key": 22,
+            "name": "WASHER, FLAT",
+            "nato_stock_num": "5310-99-139-0309",
+            "part_num": "WC105001L"
+        },
+        {
+            "annotation": "Map lamp",
+            "count": 1,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 23,
+            "name": "NAMEPLATE, SWITCH",
+            "nato_stock_num": "9905-99-828-4748",
+            "part_num": "348797"
+        },
+        {
+            "annotation": "Map lamp",
+            "count": 1,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 24,
+            "name": "SWITCH, TOGGLE",
+            "nato_stock_num": "5930-99-670-4581",
+            "part_num": "AMR4911"
+        }
+    ],
+    "table_path": "chapter_2-11/sub_chapter_2-11-23/diagram_1_1/table.png"
+}

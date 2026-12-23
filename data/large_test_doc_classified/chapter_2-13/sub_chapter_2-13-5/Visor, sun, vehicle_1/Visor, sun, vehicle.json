@@ -1,0 +1,69 @@
+{
+    "annotation_name": "Visor, sun, vehicle",
+    "diagram_path": "chapter_2-13/sub_chapter_2-13-5/Visor, sun, vehicle_1/diagram.png",
+    "table_data": [
+        {
+            "annotation": "RH",
+            "count": 1,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 1,
+            "name": "VISOR, SUN, VEHICLE",
+            "nato_stock_num": "2540-99-535-6828",
+            "part_num": "MXC1394LUH"
+        },
+        {
+            "annotation": "LH",
+            "count": 1,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 2,
+            "name": "VISOR, SUN, VEHICLE",
+            "nato_stock_num": "2540-99-432-6922",
+            "part_num": "MXC1395LUH"
+        },
+        {
+            "count": 4,
+            "dmc_army": "G1",
+            "included": true,
+            "key": 3,
+            "name": "SCREW, TAPPING, THREAD FORMING",
+            "nato_stock_num": "5305-99-137-2811",
+            "part_num": "AB614061L"
+        },
+        {
+            "count": 4,
+            "dmc_army": "G1",
+            "included": true,
+            "key": 4,
+            "name": "WASHER, LOCK",
+            "nato_stock_num": "5310-99-208-6458",
+            "part_num": "WL106002"
+        },
+        {
+            "count": 4,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 5,
+            "name": "WASHER, FLAT",
+            "nato_stock_num": "5310-99-215-9928",
+            "part_num": "WA106042"
+        },
+        {
+            "count": 4,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 6,
+            "name": "NUT, SPECIAL",
+            "nato_stock_num": "5310-99-849-8253",
+            "part_num": "302532"
+        },
+        {
+            "count": 1,
+            "included": false,
+            "key": 0,
+            "name": ""
+        }
+    ],
+    "table_path": "chapter_2-13/sub_chapter_2-13-5/Visor, sun, vehicle_1/table.png"
+}

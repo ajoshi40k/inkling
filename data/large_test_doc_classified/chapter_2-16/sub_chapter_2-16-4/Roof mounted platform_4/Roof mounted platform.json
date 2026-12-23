@@ -1,0 +1,52 @@
+{
+    "annotation_name": "Roof mounted platform",
+    "diagram_path": "chapter_2-16/sub_chapter_2-16-4/Roof mounted platform_4/diagram.png",
+    "table_data": [
+        {
+            "annotation": "Jump start unit-Helicopter support U1030",
+            "count": 1,
+            "included": true,
+            "key": 1,
+            "name": "BOX, STOWAGE",
+            "nato_stock_num": "NP",
+            "part_num": "STC60681"
+        },
+        {
+            "annotation": "NSS- U1030",
+            "count": 4,
+            "included": true,
+            "key": 2,
+            "name": "CAP BOLT COVER",
+            "nato_stock_num": "NP"
+        },
+        {
+            "count": 4,
+            "dmc_army": "G1",
+            "included": true,
+            "key": 3,
+            "name": "SCREW, CAP, HEXAGON HEAD",
+            "nato_stock_num": "5306-99-400-7301",
+            "part_num": "FS108256"
+        },
+        {
+            "annotation": "Front-",
+            "count": 2,
+            "dmc_army": "7WMK",
+            "included": true,
+            "key": 4,
+            "name": "WASHER PLAIN 5/16",
+            "nato_stock_num": "5310-99-941-8623",
+            "part_num": "RTC610"
+        },
+        {
+            "count": 4,
+            "dmc_army": "G1",
+            "included": true,
+            "key": 5,
+            "name": "NUT, SELF-LOCKING, HEXAGON",
+            "nato_stock_num": "5310-99-122-5496",
+            "part_num": "NY108041L"
+        }
+    ],
+    "table_path": "chapter_2-16/sub_chapter_2-16-4/Roof mounted platform_4/table.png"
+}

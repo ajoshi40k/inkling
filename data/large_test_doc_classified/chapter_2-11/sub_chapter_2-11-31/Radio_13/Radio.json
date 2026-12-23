@@ -1,0 +1,221 @@
+{
+    "annotation_name": "Radio",
+    "diagram_path": "chapter_2-11/sub_chapter_2-11-31/Radio_13/diagram.png",
+    "table_data": [
+        {
+            "count": 2,
+            "included": true,
+            "key": 21,
+            "name": "SPACER, LOWER MOUNTING",
+            "nato_stock_num": "NP",
+            "part_num": "34166-0612"
+        },
+        {
+            "count": 1,
+            "included": true,
+            "key": 22,
+            "name": "P CLIP, RUBBER LINED",
+            "nato_stock_num": "NP",
+            "part_num": "34166-097"
+        },
+        {
+            "count": 2,
+            "included": true,
+            "key": 23,
+            "name": "NUTSERTM6",
+            "nato_stock_num": "NP"
+        },
+        {
+            "count": 2,
+            "included": true,
+            "key": 24,
+            "name": "WASHER, SPRING M6",
+            "nato_stock_num": "NP"
+        },
+        {
+            "count": 2,
+            "included": true,
+            "key": 25,
+            "name": "SCREW, HEXAGON HEAD, M6 x 16",
+            "nato_stock_num": "NP"
+        },
+        {
+            "count": 1,
+            "dmc_army": "7XD",
+            "included": false,
+            "key": 26,
+            "name": "RELAY MOUNTING PLATE",
+            "nato_stock_num": "5945-99-749-7116",
+            "part_num": "34166-036"
+        },
+        {
+            "count": 1,
+            "dmc_army": "7XD",
+            "included": false,
+            "key": 27,
+            "name": "RELAY",
+            "nato_stock_num": "5945-99-603-6267",
+            "part_num": "34166-033"
+        },
+        {
+            "count": 1,
+            "dmc_army": "Z32",
+            "included": false,
+            "key": 28,
+            "name": "CIRCUIT BREAKER 1 OOA",
+            "nato_stock_num": "5925-99-730-9013",
+            "part_num": "34166-017"
+        },
+        {
+            "count": 1,
+            "dmc_army": "7XD",
+            "included": false,
+            "key": 29,
+            "name": "CIRCUIT BREAKER 40A",
+            "nato_stock_num": "5925-99-147-4048",
+            "part_num": "34166-018"
+        },
+        {
+            "count": 1,
+            "dmc_army": "7XD",
+            "included": false,
+            "key": 30,
+            "name": "POST TERMINAL INSULATED",
+            "nato_stock_num": "5940-99-127-2180",
+            "part_num": "34166-083"
+        },
+        {
+            "count": 2,
+            "dmc_army": "7XD",
+            "included": false,
+            "key": 31,
+            "name": "FUSE HOLDER",
+            "nato_stock_num": "5940-99-763-8234",
+            "part_num": "34166-086"
+        },
+        {
+            "count": 1,
+            "dmc_army": "7XD",
+            "included": false,
+            "key": 32,
+            "name": "DIODE ASSY - LONG",
+            "nato_stock_num": "5961-99-670-9511",
+            "part_num": "34166-081"
+        },
+        {
+            "count": 1,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 33,
+            "name": "SWITCH BOX ASSEMBLY",
+            "nato_stock_num": "5963-99-213-0111",
+            "part_num": "34166-005"
+        },
+        {
+            "count": 1,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 134,
+            "name": "SWITCH BOX",
+            "nato_stock_num": "5963-99-401-2357",
+            "part_num": "34166-069"
+        },
+        {
+            "count": 1,
+            "dmc_army": "7XD",
+            "included": false,
+            "key": 35,
+            "name": "SWITCH",
+            "nato_stock_num": "5930-99-831-6545",
+            "part_num": "34166-065"
+        },
+        {
+            "count": 1,
+            "included": true,
+            "key": 36,
+            "name": "MOUNTING BRACKET KIT - SWITCH BOX",
+            "nato_stock_num": "NP",
+            "part_num": "34166-070"
+        },
+        {
+            "count": 1,
+            "included": true,
+            "key": 37,
+            "name": "MOUNTING BRACKET",
+            "nato_stock_num": "NP",
+            "part_num": "34166-041"
+        },
+        {
+            "count": 4,
+            "included": true,
+            "key": 38,
+            "name": "SCREW, HEXAGON HEAD, M4 X 12",
+            "nato_stock_num": "NP"
+        },
+        {
+            "count": 4,
+            "included": true,
+            "key": 39,
+            "name": "NUT, NYLOC, M4",
+            "nato_stock_num": "NP"
+        },
+        {
+            "count": 4,
+            "included": true,
+            "key": 40,
+            "name": "WASHER, PLAIN, M4",
+            "nato_stock_num": "NP"
+        },
+        {
+            "count": 2,
+            "included": true,
+            "key": 41,
+            "name": "CABLE TIE, RELEASABLE",
+            "nato_stock_num": "NP",
+            "part_num": "341066-096"
+        },
+        {
+            "annotation": "Not Winter/ Water",
+            "count": 1,
+            "included": true,
+            "key": 42,
+            "name": "GROMMET",
+            "nato_stock_num": "NP",
+            "part_num": "341066-057"
+        },
+        {
+            "annotation": "Not Winter/ Water",
+            "count": 1,
+            "included": true,
+            "key": 43,
+            "name": "IDENTIFICATION SLEEVE +VE",
+            "nato_stock_num": "NP"
+        },
+        {
+            "annotation": "Not Winter/ Water",
+            "count": 1,
+            "included": true,
+            "key": 44,
+            "name": "TERMINAL, 6 MM, INSULATED, RED RING",
+            "nato_stock_num": "NP"
+        },
+        {
+            "count": 1,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 45,
+            "name": "BUZZER AND TEST SWITCHASSY",
+            "nato_stock_num": "5999-99-509-6952",
+            "part_num": "34166-071"
+        },
+        {
+            "count": 1,
+            "included": true,
+            "key": 46,
+            "name": "LABEL",
+            "nato_stock_num": "NP",
+            "part_num": "34166-095"
+        }
+    ],
+    "table_path": "chapter_2-11/sub_chapter_2-11-31/Radio_13/table.png"
+}

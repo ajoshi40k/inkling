@@ -1,0 +1,106 @@
+{
+    "annotation_name": "Heater, coolant, engine",
+    "diagram_path": "chapter_2-10/sub_chapter_2-10-12/Heater, coolant, engine_1/diagram.png",
+    "table_data": [
+        {
+            "count": 3,
+            "dmc_army": "7XDW",
+            "included": true,
+            "key": 19,
+            "name": "SCREW, CAP, SOCKET HEAD",
+            "nato_stock_num": "5305-99-370-9048",
+            "part_num": "SJ108308"
+        },
+        {
+            "count": 1,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 20,
+            "name": "BOLT, MACHINE",
+            "nato_stock_num": "5306-99-702-1830",
+            "part_num": "FS108207L"
+        },
+        {
+            "count": 1,
+            "dmc_army": "G1",
+            "included": true,
+            "key": 21,
+            "name": "WASHER, LOCK",
+            "nato_stock_num": "5310-99-137-9231",
+            "part_num": "WL108002"
+        },
+        {
+            "count": 1,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 22,
+            "name": "WASHER, FLAT",
+            "nato_stock_num": "5310-99-856-4224",
+            "part_num": "WA108056"
+        },
+        {
+            "count": 1,
+            "dmc_army": "G1",
+            "included": true,
+            "key": 23,
+            "name": "SCREW, CAP, HEXAGON HEAD",
+            "nato_stock_num": "5305-99-122-5359",
+            "part_num": "SH106121L"
+        },
+        {
+            "count": 1,
+            "dmc_army": "G1",
+            "included": true,
+            "key": 24,
+            "name": "WASHER, LOCK",
+            "nato_stock_num": "5310-99-208-6458",
+            "part_num": "WL106002"
+        },
+        {
+            "count": 2,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 25,
+            "name": "NUT, SELF-LOCKING, HEXAGON",
+            "nato_stock_num": "5310-99-499-8033",
+            "part_num": "FY106046"
+        },
+        {
+            "count": 3,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 26,
+            "name": "WASHER, FLAT",
+            "nato_stock_num": "5310-99-215-9928",
+            "part_num": "WA106042"
+        },
+        {
+            "count": 1,
+            "dmc_army": "7XDW",
+            "included": true,
+            "key": 27,
+            "name": "BRACKET, MOUNTING",
+            "nato_stock_num": "5340-99-573-6342",
+            "part_num": "IPU100130"
+        },
+        {
+            "count": 5,
+            "dmc_army": "7XDW",
+            "included": true,
+            "key": 28,
+            "name": "CLAMP, LOOP",
+            "nato_stock_num": "5340-99-573-6538",
+            "part_num": "AFU1280"
+        },
+        {
+            "count": 5,
+            "dmc_army": "7XDW",
+            "included": true,
+            "key": 29,
+            "name": "SCREW, CAP, HEXAGON HEAD",
+            "nato_stock_num": "5305-99-410-5183",
+            "part_num": "FS106127L"
+        }
+    ],
+    "table_path": "chapter_2-10/sub_chapter_2-10-12/Heater, coolant, engine_1/table.png"
+}

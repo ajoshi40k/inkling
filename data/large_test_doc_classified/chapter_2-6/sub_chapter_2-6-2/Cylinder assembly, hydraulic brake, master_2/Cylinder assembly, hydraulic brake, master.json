@@ -1,0 +1,161 @@
+{
+    "annotation_name": "Cylinder assembly, hydraulic brake, master",
+    "diagram_path": "chapter_2-6/sub_chapter_2-6-2/Cylinder assembly, hydraulic brake, master_2/diagram.png",
+    "table_data": [
+        {
+            "count": 1,
+            "dmc_army": "6MT9I",
+            "included": true,
+            "key": 1,
+            "name": "CYLINDER ASSEMBLY, HYDRAULIC BRAKE, MASTER",
+            "nato_stock_num": "2530-99-809-1064",
+            "part_num": "STC500100"
+        },
+        {
+            "count": 1,
+            "dmc_army": "6MT9",
+            "included": true,
+            "key": 2,
+            "name": "WASHER, FLAT",
+            "nato_stock_num": "5310-99-836-5178",
+            "part_num": "264767"
+        },
+        {
+            "count": 1,
+            "dmc_army": "6MT9",
+            "included": true,
+            "key": 3,
+            "name": "CAP, FILLER OPENING",
+            "nato_stock_num": "2530-99-786-8608",
+            "part_num": "SJL500030"
+        },
+        {
+            "count": 2,
+            "dmc_army": "G1",
+            "included": true,
+            "key": 4,
+            "name": "NUT, PLAIN, HEXAGON",
+            "nato_stock_num": "5310-99-136-1526",
+            "part_num": "NT605041L"
+        },
+        {
+            "count": 1,
+            "dmc_army": "G1",
+            "included": true,
+            "key": 5,
+            "name": "NUT, SELF-LOCKING, HEXAGON",
+            "nato_stock_num": "5310-99-941-3525",
+            "part_num": "NY605042"
+        },
+        {
+            "count": 1,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 6,
+            "name": "GASKET",
+            "nato_stock_num": "5330-99-864-6839",
+            "part_num": "ANR5308"
+        },
+        {
+            "count": 2,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 7,
+            "name": "SCREW, CAP, HEXAGON HEAD",
+            "nato_stock_num": "5305-99-255-9131",
+            "part_num": "1372612"
+        },
+        {
+            "count": 4,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 8,
+            "name": "WASHER, FLAT",
+            "nato_stock_num": "5310-99-856-4224",
+            "part_num": "WA108056"
+        },
+        {
+            "count": 2,
+            "dmc_army": "G1",
+            "included": true,
+            "key": 9,
+            "name": "NUT, SELF-LOCKING, HEXAGON",
+            "nato_stock_num": "5310-99-122-5496",
+            "part_num": "NY108041L"
+        },
+        {
+            "count": 1,
+            "dmc_army": "6MT9",
+            "included": true,
+            "key": 10,
+            "name": "ADAPTER, STRAIGHT, PIPE TO TUBE",
+            "nato_stock_num": "4730-99-836-5244",
+            "part_num": "512650"
+        },
+        {
+            "count": 1,
+            "dmc_army": "46MT9",
+            "included": true,
+            "key": 11,
+            "name": "WASHER, FLAT",
+            "nato_stock_num": "5310-99-881-2459",
+            "part_num": "233220"
+        },
+        {
+            "annotation": "RH Stg",
+            "count": 1,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 12,
+            "name": "TUBE ASSEMBLY, METAL",
+            "nato_stock_num": "4710-99-535-6685",
+            "part_num": "ANR2162"
+        },
+        {
+            "count": 1,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 13,
+            "name": "CLIP, SPRING TENSION",
+            "nato_stock_num": "5340-99-702-1420",
+            "part_num": "NTC1175"
+        },
+        {
+            "count": 2,
+            "dmc_army": "G1",
+            "included": true,
+            "key": 14,
+            "name": "NUT, PLAIN, HEXAGON",
+            "nato_stock_num": "5310-99-136-1528",
+            "part_num": "NT607041L"
+        },
+        {
+            "count": 2,
+            "dmc_army": "G1",
+            "included": true,
+            "key": 15,
+            "name": "WASHER, LOCK",
+            "nato_stock_num": "5310-99-700-8321",
+            "part_num": "WF600071L"
+        },
+        {
+            "count": 1,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 16,
+            "name": "HOSE ASSEMBLY, NONMETALLIC",
+            "nato_stock_num": "4720-99-980-8528",
+            "part_num": "NTC9055"
+        },
+        {
+            "count": 1,
+            "dmc_army": "6MT9",
+            "included": false,
+            "key": 17,
+            "name": "PARTS KIT, HYDRAULIC BRAKE WHEEL CYLINDER ASSEMBLY",
+            "nato_stock_num": "2530-99-824-0663",
+            "part_num": "STC500090"
+        }
+    ],
+    "table_path": "chapter_2-6/sub_chapter_2-6-2/Cylinder assembly, hydraulic brake, master_2/table.png"
+}

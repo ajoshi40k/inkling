@@ -1,0 +1,155 @@
+{
+    "annotation_name": "diagram_3",
+    "diagram_path": "chapter_2-13/sub_chapter_2-13-1/diagram_3_3/diagram.png",
+    "table_data": [
+        {
+            "count": 1,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 1,
+            "name": "COWL, INSTRUMENT PANEL",
+            "nato_stock_num": "2590-99-788-8158",
+            "part_num": "MTC2808"
+        },
+        {
+            "count": 5,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 2,
+            "name": "SCREW",
+            "nato_stock_num": "5305-99-788-7580",
+            "part_num": "AZ610081"
+        },
+        {
+            "count": 5,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 3,
+            "name": "WASHER, FLAT",
+            "nato_stock_num": "5310-99-788-7396",
+            "part_num": "EYF500050"
+        },
+        {
+            "count": 5,
+            "dmc_army": "G1",
+            "included": true,
+            "key": 4,
+            "name": "WASHER, LOCK",
+            "nato_stock_num": "5310-99-977-1102",
+            "part_num": "WL105001L"
+        },
+        {
+            "count": 5,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 5,
+            "name": "LOKUT NUT",
+            "nato_stock_num": "2590-99-321-5616",
+            "part_num": "CZA4705L"
+        },
+        {
+            "annotation": "RH Stg",
+            "count": 1,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 6,
+            "name": "BASE STIFFENER-PANEL COWL",
+            "nato_stock_num": "2590-99-611-3922",
+            "part_num": "MUC7598"
+        },
+        {
+            "annotation": "RH Stg",
+            "count": 1,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 7,
+            "name": "PANEL, INSTRUMENT MOUNTING, VEHICULAR",
+            "nato_stock_num": "2540-99-788-8233",
+            "part_num": "MTC5458"
+        },
+        {
+            "count": 2,
+            "dmc_army": "G1",
+            "included": true,
+            "key": 8,
+            "name": "SCREW, TAPPING, THREAD FORMING",
+            "nato_stock_num": "5305-99-788-7270",
+            "part_num": "AD606044L"
+        },
+        {
+            "count": 2,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 9,
+            "name": "WASHER, FINISHING",
+            "nato_stock_num": "5310-99-840-0483",
+            "part_num": "WK606214L"
+        },
+        {
+            "count": 2,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 10,
+            "name": "NUT, SHEET SPRING",
+            "nato_stock_num": "5310-99-702-3243",
+            "part_num": "MWC9322"
+        },
+        {
+            "count": 2,
+            "dmc_army": "G1",
+            "included": true,
+            "key": 11,
+            "name": "SCREW, TAPPING, THREAD FORMING",
+            "nato_stock_num": "5305-99c788-7256",
+            "part_num": "AB606044L"
+        },
+        {
+            "count": 2,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 12,
+            "name": "WASHER, LOCK No 6",
+            "nato_stock_num": "5310-99-573-7699",
+            "part_num": "WF704064"
+        },
+        {
+            "count": 2,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 13,
+            "name": "NUT, SHEET SPRING",
+            "nato_stock_num": "5310-99-702-3243",
+            "part_num": "MWC9322"
+        },
+        {
+            "annotation": "RH",
+            "count": 2,
+            "dmc_army": "G1B",
+            "included": true,
+            "key": 14,
+            "name": "SCREW No 8 x 1/2",
+            "nato_stock_num": "530q-99-977-3255",
+            "part_num": "RYP500500"
+        },
+        {
+            "annotation": "RH",
+            "count": 2,
+            "dmc_army": "G1C",
+            "included": true,
+            "key": 15,
+            "name": "WASHER, FLAT M4",
+            "nato_stock_num": "5310-99-1223031",
+            "part_num": "WA104002"
+        },
+        {
+            "annotation": "Refer to Mod Instruction No 18",
+            "count": 4,
+            "included": true,
+            "key": 16,
+            "name": "NUT, SHEET SPRING FOR DETAILS OF WARNING LIGHT BLACKOUT COVER REFER to CH 2-12-30",
+            "nato_stock_num": "NP",
+            "part_num": "AJ608031"
+        }
+    ],
+    "table_path": "chapter_2-13/sub_chapter_2-13-1/diagram_3_3/table.png"
+}

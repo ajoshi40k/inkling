@@ -1,0 +1,80 @@
+{
+    "annotation_name": "Bonnet release safety catch",
+    "diagram_path": "chapter_2-12/sub_chapter_2-12-12/Bonnet release safety catch_1/diagram.png",
+    "table_data": [
+        {
+            "count": 1,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 1,
+            "name": "PLATE, CATCH",
+            "nato_stock_num": "2590-99-591-3274",
+            "part_num": "MWC3339"
+        },
+        {
+            "annotation": "Safety catch -",
+            "count": 1,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 2,
+            "name": "PLATE, ADJUSTING",
+            "nato_stock_num": "2590-99-809-0406",
+            "part_num": "FPN000010"
+        },
+        {
+            "count": 1,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 3,
+            "name": "SCREW, CAP, HEXAGON HEAD",
+            "nato_stock_num": "5305~99-737-6170",
+            "part_num": "FS106206"
+        },
+        {
+            "count": 1,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 4,
+            "name": "WASHER, FLAT",
+            "nato_stock_num": "5310-99-215-9928",
+            "part_num": "WA106042"
+        },
+        {
+            "count": 1,
+            "dmc_army": "G1",
+            "included": true,
+            "key": 5,
+            "name": "WASHER, LOCK",
+            "nato_stock_num": "5310-99-208-6458",
+            "part_num": "WL106002"
+        },
+        {
+            "count": 1,
+            "dmc_army": "G1",
+            "included": true,
+            "key": 6,
+            "name": "NUT, PLAIN, HEXAGON",
+            "nato_stock_num": "5310-99-122-5295",
+            "part_num": "NH106041L"
+        },
+        {
+            "count": 1,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 7,
+            "name": "SPRING, HELICAL, EXTENSION",
+            "nato_stock_num": "5360-99-825-6033",
+            "part_num": "LR014058"
+        },
+        {
+            "annotation": "Desertised ambulance, U1030",
+            "count": 1,
+            "included": true,
+            "key": 8,
+            "name": "BRACKET, HOOK GUIDE",
+            "nato_stock_num": "2590-99-219-6360",
+            "part_num": "STC3995"
+        }
+    ],
+    "table_path": "chapter_2-12/sub_chapter_2-12-12/Bonnet release safety catch_1/table.png"
+}

@@ -1,0 +1,127 @@
+{
+    "annotation_name": "Sprung arm - lower",
+    "diagram_path": "chapter_2-12/sub_chapter_2-12-31/Sprung arm - lower_4/diagram.png",
+    "table_data": [
+        {
+            "count": 4,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 1,
+            "name": "ARM ASSEMBLY",
+            "nato_stock_num": "2540-99-702-4101",
+            "part_num": "STC4254"
+        },
+        {
+            "count": 4,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 2,
+            "name": "STRIP, WEAR",
+            "nato_stock_num": "2540-99-234-4027",
+            "part_num": "STC4255"
+        },
+        {
+            "count": 44,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 3,
+            "name": "SPRING, HELICAL, COMPRESSION",
+            "nato_stock_num": "5360-99-838-6316",
+            "part_num": "IQV100000"
+        },
+        {
+            "count": 4,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 4,
+            "name": "BUMPER, NONMETALLIC",
+            "nato_stock_num": "5340-99-974-8611",
+            "part_num": "IPF100000"
+        },
+        {
+            "count": 8,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 5,
+            "name": "BEARING, SLEEVE",
+            "nato_stock_num": "3120-99-799-0067",
+            "part_num": "10s1oopoo"
+        },
+        {
+            "count": 8,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 6,
+            "name": "BOLT, PIVOT",
+            "nato_stock_num": "5306-99-877-0974",
+            "part_num": "IYG100000"
+        },
+        {
+            "annotation": "RH-One RH",
+            "count": 8,
+            "dmc_army": "7XDW",
+            "included": true,
+            "key": 7,
+            "name": "NUT, SELF-LOCKING, EXTENDED WASHER, HEXAGON",
+            "nato_stock_num": "5310-99-125-4621",
+            "part_num": "FY110046"
+        },
+        {
+            "annotation": "RH-One RH and one LH are fitted to each lower stretcher frame",
+            "count": 2,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 8,
+            "name": "HOUSING, SPRING -",
+            "nato_stock_num": "2540-99-196-0146",
+            "part_num": "STC4256"
+        },
+        {
+            "count": 8,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 9,
+            "name": "BOLT, MACHINE",
+            "nato_stock_num": "5306-99-605-2725",
+            "part_num": "BH108067"
+        },
+        {
+            "count": 8,
+            "dmc_army": "07XD",
+            "included": true,
+            "key": 10,
+            "name": "WASHER, FLAT",
+            "nato_stock_num": "5310-99-856-4224",
+            "part_num": "WA108056"
+        },
+        {
+            "count": 8,
+            "dmc_army": "G1",
+            "included": true,
+            "key": 11,
+            "name": "NUT, SELF-LOCKING, HEXAGON",
+            "nato_stock_num": "5310-99-122-5496",
+            "part_num": "NY108041L"
+        },
+        {
+            "annotation": "Fitted to inner housings only",
+            "count": 2,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 12,
+            "name": "STRIP, WEAR",
+            "nato_stock_num": "2540-99-471-1436",
+            "part_num": "IQP100020"
+        },
+        {
+            "count": 1,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 113,
+            "name": "ADHESIVE",
+            "nato_stock_num": "8040-99-586-0751",
+            "part_num": "STC4240"
+        }
+    ],
+    "table_path": "chapter_2-12/sub_chapter_2-12-31/Sprung arm - lower_4/table.png"
+}

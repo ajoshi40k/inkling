@@ -1,0 +1,35 @@
+{
+    "annotation_name": "Fuse boxes",
+    "diagram_path": "chapter_2-11/sub_chapter_2-11-12/Fuse boxes_2/diagram.png",
+    "table_data": [
+        {
+            "annotation": "Underbonnet",
+            "count": 1,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 1,
+            "name": "FUSEHOLDER",
+            "nato_stock_num": "5920-99-317-6370",
+            "part_num": "AMR2983"
+        },
+        {
+            "annotation": "20A",
+            "count": 1,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 2,
+            "name": "FUSE, ENCLOSED LINK",
+            "nato_stock_num": "5920-99-549-1588",
+            "part_num": "YQG10007"
+        },
+        {
+            "annotation": "NSP- U1030",
+            "count": 1,
+            "included": true,
+            "key": 3,
+            "name": "LABEL FUSE",
+            "nato_stock_num": "NP"
+        }
+    ],
+    "table_path": "chapter_2-11/sub_chapter_2-11-12/Fuse boxes_2/table.png"
+}

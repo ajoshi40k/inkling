@@ -1,0 +1,182 @@
+{
+    "annotation_name": "Capping assembly",
+    "diagram_path": "chapter_2-12/sub_chapter_2-12-21/Capping assembly_4/diagram.png",
+    "table_data": [
+        {
+            "annotation": "110- RH Top",
+            "count": 1,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 1,
+            "name": "CAPPING ASSEMBLY",
+            "nato_stock_num": "2510-99-391-0830",
+            "part_num": "ALR9826"
+        },
+        {
+            "annotation": "110- LH Top",
+            "count": 1,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 2,
+            "name": "CAPPING ASSEMBLY",
+            "nato_stock_num": "2510-99-258-0180",
+            "part_num": "ALR9827"
+        },
+        {
+            "annotation": "Side capping",
+            "count": 22,
+            "dmc_army": "G1",
+            "included": true,
+            "key": 3,
+            "name": "RIVET, BLIND",
+            "nato_stock_num": "5320-99-970-3518",
+            "part_num": "78248"
+        },
+        {
+            "annotation": "Side capping",
+            "count": 2,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 4,
+            "name": "RIVET, BLIND",
+            "nato_stock_num": "5320-99-490-7832",
+            "part_num": "BTR8535"
+        },
+        {
+            "count": 1,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 5,
+            "name": "CAPPING",
+            "nato_stock_num": "2510-99-940-5957",
+            "part_num": "ASR1418"
+        },
+        {
+            "annotation": "Front panel capping",
+            "count": 12,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 6,
+            "name": "RIVET, BLIND",
+            "nato_stock_num": "5320-99-788-7398",
+            "part_num": "AFU1350"
+        },
+        {
+            "annotation": "Front panel capping",
+            "count": 4,
+            "dmc_army": "G1",
+            "included": true,
+            "key": 7,
+            "name": "RIVET, BLIND",
+            "nato_stock_num": "5320-99-970-3518",
+            "part_num": "78248"
+        },
+        {
+            "annotation": "RH",
+            "count": 1,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 8,
+            "name": "BRACKET, ANGLE",
+            "nato_stock_num": "5340-99-125-4650",
+            "part_num": "ASR2452"
+        },
+        {
+            "annotation": "LH",
+            "count": 1,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 9,
+            "name": "BRACKET, ANGLE",
+            "nato_stock_num": "5340-99-627-6994",
+            "part_num": "ASR2451"
+        },
+        {
+            "count": 2,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 10,
+            "name": "ASSEMBLY, ANTILUCE COTTER",
+            "nato_stock_num": "2510-99-009-0593",
+            "part_num": "RRC3967"
+        },
+        {
+            "count": 2,
+            "dmc_army": "G1",
+            "included": true,
+            "key": 11,
+            "name": "WASHER, FLAT",
+            "nato_stock_num": "5310-99-122-6477",
+            "part_num": "WA112081L"
+        },
+        {
+            "count": 2,
+            "dmc_army": "G1",
+            "included": true,
+            "key": 12,
+            "name": "NUT, SELF-LOCKING, HEXAGON",
+            "nato_stock_num": "5310-99-122-5498",
+            "part_num": "NY112041L"
+        },
+        {
+            "annotation": "RH",
+            "count": 1,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 13,
+            "name": "PANEL, BODY, VEHICULAR",
+            "nato_stock_num": "2510-99-998-9195",
+            "part_num": "AQL710440"
+        },
+        {
+            "annotation": "LH",
+            "count": 1,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 14,
+            "name": "PANEL, BODY, VEHICULAR",
+            "nato_stock_num": "2510-99-256-4051",
+            "part_num": "AQL710031"
+        },
+        {
+            "count": 1,
+            "dmc_army": "G1",
+            "included": true,
+            "key": 15,
+            "name": "RIVET, BLIND",
+            "nato_stock_num": "5320-99-970-3518",
+            "part_num": "78248"
+        },
+        {
+            "annotation": ")Hard top only",
+            "count": 1,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 16,
+            "name": "SCREW, CAP, SOCKET HEAD",
+            "nato_stock_num": "5305-99-031-7504",
+            "part_num": "ALR6871"
+        },
+        {
+            "annotation": ")",
+            "count": 1,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 17,
+            "name": "WASHER, FLAT",
+            "nato_stock_num": "5310-99-984-7098",
+            "part_num": "WA110065"
+        },
+        {
+            "annotation": ")",
+            "count": 1,
+            "dmc_army": "G1",
+            "included": true,
+            "key": 18,
+            "name": "NUT, SELF-LOCKING, HEXAGON",
+            "nato_stock_num": "5310-99-122-5497",
+            "part_num": "NY110047L"
+        }
+    ],
+    "table_path": "chapter_2-12/sub_chapter_2-12-21/Capping assembly_4/table.png"
+}

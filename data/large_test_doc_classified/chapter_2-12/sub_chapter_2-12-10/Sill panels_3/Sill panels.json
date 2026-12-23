@@ -1,0 +1,90 @@
+{
+    "annotation_name": "Sill panels",
+    "diagram_path": "chapter_2-12/sub_chapter_2-12-10/Sill panels_3/diagram.png",
+    "table_data": [
+        {
+            "count": 2,
+            "dmc_army": "G1",
+            "included": true,
+            "key": 21,
+            "name": "NUT, SELF-LOCKING, HEXAGON",
+            "nato_stock_num": "5310-99-122-5496",
+            "part_num": "NY108041L"
+        },
+        {
+            "count": 2,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 22,
+            "name": "BRACKET, ANGLE",
+            "nato_stock_num": "5340-99-818-0434",
+            "part_num": "ALR6469"
+        },
+        {
+            "count": 4,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 23,
+            "name": "SCREW, CAP, HEXAGON HEAD",
+            "nato_stock_num": "5305-99-737-6170",
+            "part_num": "FS106206"
+        },
+        {
+            "count": 4,
+            "dmc_army": "G1",
+            "included": true,
+            "key": 24,
+            "name": "NUT, SELF-LOCKING, HEXAGON",
+            "nato_stock_num": "5310-99-139-5313",
+            "part_num": "NY106041"
+        },
+        {
+            "annotation": "Front",
+            "count": 2,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 25,
+            "name": "STAY",
+            "nato_stock_num": "2510-99-788-8106",
+            "part_num": "ASU710130"
+        },
+        {
+            "count": 2,
+            "dmc_army": "G1",
+            "included": true,
+            "key": 26,
+            "name": "SCREW, CAP, HEXAGON HEAD",
+            "nato_stock_num": "5305-99-122-5361",
+            "part_num": "SH106201"
+        },
+        {
+            "count": 4,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 27,
+            "name": "PLAIN WASHER",
+            "nato_stock_num": "5310-99-754-3600",
+            "part_num": "MRC5525"
+        },
+        {
+            "count": 2,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 28,
+            "name": "NUT, SELF-LOCKING, HEXAGON",
+            "nato_stock_num": "5310-99-499-8033",
+            "part_num": "FY106046"
+        },
+        {
+            "annotation": "Sill panel 10mm x 10mm",
+            "count": 2,
+            "dmc_army": "7XD",
+            "included": false,
+            "key": 29,
+            "name": "SEAL, NONMETALLIC STRIP",
+            "nato_stock_num": "5330-99-707-2537",
+            "part_num": "ALR6368"
+        }
+    ],
+    "table_path": "chapter_2-12/sub_chapter_2-12-10/Sill panels_3/table.png"
+}

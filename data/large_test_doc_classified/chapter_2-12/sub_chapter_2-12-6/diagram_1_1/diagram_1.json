@@ -1,0 +1,127 @@
+{
+    "annotation_name": "diagram_1",
+    "diagram_path": "chapter_2-12/sub_chapter_2-12-6/diagram_1_1/diagram.png",
+    "table_data": [
+        {
+            "annotation": "RH Stg",
+            "count": 1,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 1,
+            "name": "PANEL, BODY, VEHICULAR",
+            "nato_stock_num": "2510-99-573-7708",
+            "part_num": "ASR1532"
+        },
+        {
+            "count": 2,
+            "dmc_army": "G1",
+            "included": true,
+            "key": 2,
+            "name": "BOLT, MACHINE",
+            "nato_stock_num": "5306-99-788-8131",
+            "part_num": "AYG500080"
+        },
+        {
+            "count": 10,
+            "dmc_army": "G1",
+            "included": true,
+            "key": 3,
+            "name": "WASHER, PLAT",
+            "nato_stock_num": "5310-99-122.6477",
+            "part_num": "WA112081L"
+        },
+        {
+            "count": 2,
+            "dmc_army": "G1",
+            "included": true,
+            "key": 4,
+            "name": "NUT, SELF-LOCKING, HEXAGON",
+            "nato_stock_num": "5310-99-122-5498",
+            "part_num": "NY112041L"
+        },
+        {
+            "count": 4,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 5,
+            "name": "SCREW, MACHINE",
+            "nato_stock_num": "5305-99-788-7401",
+            "part_num": "AFU1499"
+        },
+        {
+            "count": 4,
+            "dmc_army": "G1",
+            "included": true,
+            "key": 6,
+            "name": "WASHER, FLAT",
+            "nato_stock_num": "5310-99-138-7965",
+            "part_num": "WC108051L"
+        },
+        {
+            "count": 4,
+            "dmc_army": "G1",
+            "included": true,
+            "key": 7,
+            "name": "WASHER, LOCK",
+            "nato_stock_num": "5310-99-137-9231",
+            "part_num": "WL108002"
+        },
+        {
+            "count": 4,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 8,
+            "name": "NUT, PLAIN, EXTENDED WASHER, HEXAGON",
+            "nato_stock_num": "5310-99-499-8033",
+            "part_num": "FN108046"
+        },
+        {
+            "count": 1,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 9,
+            "name": "SEAL, DRAIN CHANNEL",
+            "nato_stock_num": "2540-99-951-3900",
+            "part_num": "MWC2567"
+        },
+        {
+            "annotation": ")Winterised",
+            "count": 1,
+            "dmc_army": "G1",
+            "included": true,
+            "key": 10,
+            "name": "NUT, PLAIN, BLIND RIVET",
+            "nato_stock_num": "5310-99-138-4838",
+            "part_num": "NN106022L"
+        },
+        {
+            "annotation": ")vehicles-dash suppied without earth stud, replace with Nutsert NN106022L and screw SH1 06121 L if required",
+            "count": 1,
+            "dmc_army": "G1",
+            "included": true,
+            "key": 11,
+            "name": "SCREW, CAP, HEXAGON HEAD",
+            "nato_stock_num": "5305-99-122-5359",
+            "part_num": "SH106121L"
+        },
+        {
+            "count": 2,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 12,
+            "name": "PLUG, PROTECTIVE, DUST AND MOISTURE SEAL",
+            "nato_stock_num": "5340-99-805-4997",
+            "part_num": "338015"
+        },
+        {
+            "count": 1,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 13,
+            "name": "PROTECTOR",
+            "nato_stock_num": "2540-99-161-4003",
+            "part_num": "MUC4138"
+        }
+    ],
+    "table_path": "chapter_2-12/sub_chapter_2-12-6/diagram_1_1/table.png"
+}

@@ -1,0 +1,178 @@
+{
+    "annotation_name": "Pump, cooling system, engine",
+    "diagram_path": "chapter_2-1/sub_chapter_2-1-6/Pump, cooling system, engine_1/diagram.png",
+    "table_data": [
+        {
+            "count": 1,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 1,
+            "name": "PUMP, COOLING SYSTEM, ENGINE",
+            "nato_stock_num": "2930-99-940-5457",
+            "part_num": "PEB500090"
+        },
+        {
+            "count": 1,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 2,
+            "name": "GASKET",
+            "nato_stock_num": "5330-99-391-0683",
+            "part_num": "ERR3284"
+        },
+        {
+            "count": 5,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 3,
+            "name": "SCREW, CAP, HEXAGON HEAD",
+            "nato_stock_num": "5305-99-255-9131",
+            "part_num": "1372612"
+        },
+        {
+            "count": 1,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 4,
+            "name": "PIPE, STUB",
+            "nato_stock_num": "4730-99-749-5056",
+            "part_num": "PEP102841"
+        },
+        {
+            "count": 1,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 5,
+            "name": "CASING, ENGINE",
+            "nato_stock_num": "2815-99-924-2782",
+            "part_num": "ERR3736"
+        },
+        {
+            "count": 31,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 6,
+            "name": "BOLT, MACHINE",
+            "nato_stock_num": "5306-99-392-1066",
+            "part_num": "FC108247"
+        },
+        {
+            "count": 1,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 7,
+            "name": "BRACKET, ANGLE",
+            "nato_stock_num": "5340-99-417-7076",
+            "part_num": "ERR5259"
+        },
+        {
+            "count": 1,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 8,
+            "name": "HOSE, NONMETALLIC",
+            "nato_stock_num": "4720-99-244-6733",
+            "part_num": "ERR5099"
+        },
+        {
+            "count": 2,
+            "dmc_army": "6MT1",
+            "included": true,
+            "key": 9,
+            "name": "CLAMP, HOSE",
+            "nato_stock_num": "4730-99-798-0799",
+            "part_num": "CN100308L"
+        },
+        {
+            "count": 1,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 10,
+            "name": "STUD, PLAIN",
+            "nato_stock_num": "5307-99-613-3752",
+            "part_num": "TE110151"
+        },
+        {
+            "count": 1,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 11,
+            "name": "TENSIONER PULLEY ASSEMBLY",
+            "nato_stock_num": "3950-99-453-6316",
+            "part_num": "ERR4708"
+        },
+        {
+            "count": 1,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 12,
+            "name": "NUT, PLAIN, EXTENDED WASHER, HEXAGON",
+            "nato_stock_num": "5310-99-762-3074",
+            "part_num": "FN110046"
+        },
+        {
+            "count": 1,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 13,
+            "name": "GASKET",
+            "nato_stock_num": "5330-99-125-4644",
+            "part_num": "PET100790"
+        },
+        {
+            "count": 1,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 14,
+            "name": "STUD, PLAIN",
+            "nato_stock_num": "5307-99-787-9346",
+            "part_num": "ERR5691"
+        },
+        {
+            "count": 1,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 15,
+            "name": "BOLT, MACHINE",
+            "nato_stock_num": "5306-99-898-5003",
+            "part_num": "FC108137"
+        },
+        {
+            "count": 1,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 16,
+            "name": "BOLT, MACHINE",
+            "nato_stock_num": "5306-99-404-9053",
+            "part_num": "FB108261"
+        },
+        {
+            "count": 2,
+            "dmc_army": "7FW",
+            "included": true,
+            "key": 17,
+            "name": "NUT",
+            "nato_stock_num": "5310-99-244-6989",
+            "part_num": "FX108046"
+        },
+        {
+            "count": 1,
+            "dmc_army": "7XO",
+            "included": true,
+            "key": 18,
+            "name": "PULLEY, GROOVE",
+            "nato_stock_num": "3020-99-832-3114",
+            "part_num": "ERR3734"
+        },
+        {
+            "count": 3,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 19,
+            "name": "BOLT, MACHINE",
+            "nato_stock_num": "5306-99-663-3020",
+            "part_num": "FS108127"
+        }
+    ],
+    "table_path": "chapter_2-1/sub_chapter_2-1-6/Pump, cooling system, engine_1/table.png"
+}

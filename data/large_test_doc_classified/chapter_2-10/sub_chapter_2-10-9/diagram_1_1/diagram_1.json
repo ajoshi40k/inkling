@@ -1,0 +1,74 @@
+{
+    "annotation_name": "diagram_1",
+    "diagram_path": "chapter_2-10/sub_chapter_2-10-9/diagram_1_1/diagram.png",
+    "table_data": [
+        {
+            "annotation": "RH Stg",
+            "count": 1,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 1,
+            "name": "HOSE, PREFORMED",
+            "nato_stock_num": "4720-99-075-7873",
+            "part_num": "BTR6165"
+        },
+        {
+            "annotation": "RH Stg",
+            "count": 1,
+            "dmc_army": "7XD.",
+            "included": true,
+            "key": 2,
+            "name": "HOSE, PREFORMED",
+            "nato_stock_num": "4720-99-902-3224",
+            "part_num": "BTR6164"
+        },
+        {
+            "annotation": "LH Stg",
+            "count": 1,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 3,
+            "name": "HOSE, PREFORMED",
+            "nato_stock_num": "4720-99-027-3049",
+            "part_num": "BTR8396"
+        },
+        {
+            "annotation": "LH Stg",
+            "count": 1,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 4,
+            "name": "HOSE, PREFORMED",
+            "nato_stock_num": "4720-99-215-6105",
+            "part_num": "BTR8395"
+        },
+        {
+            "count": 4,
+            "dmc_army": "6MT1",
+            "included": true,
+            "key": 5,
+            "name": "CLAMP, HOSE",
+            "nato_stock_num": "4730-99-533-2960",
+            "part_num": "CN100258L"
+        },
+        {
+            "count": 1,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 6,
+            "name": "PIPE ASSEMBLY",
+            "nato_stock_num": "4710-99-406-9021",
+            "part_num": "ERR4531"
+        },
+        {
+            "count": 1,
+            "dmc_army": "6MT1",
+            "included": true,
+            "key": 7,
+            "name": "CLIP, CABLE",
+            "nato_stock_num": "5340-99-741-2060",
+            "part_num": "NRC8332"
+        }
+    ],
+    "table_path": "chapter_2-10/sub_chapter_2-10-9/diagram_1_1/table.png"
+}

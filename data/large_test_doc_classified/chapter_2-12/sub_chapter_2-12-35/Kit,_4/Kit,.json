@@ -1,0 +1,148 @@
+{
+    "annotation_name": "Kit,",
+    "diagram_path": "chapter_2-12/sub_chapter_2-12-35/Kit,_4/diagram.png",
+    "table_data": [
+        {
+            "annotation": "Ambulance-Winterised",
+            "count": 1,
+            "dmc_army": "7XDW",
+            "included": true,
+            "key": 1,
+            "name": "KIT, SNOW COVERS",
+            "nato_stock_num": "2540-99-568-5323",
+            "part_num": "STC4413"
+        },
+        {
+            "count": 1,
+            "dmc_army": "7XDW",
+            "included": true,
+            "key": 2,
+            "name": "BLIND, WINDSCREEN, VEHICULAR",
+            "nato_stock_num": "2540-99-399-0817",
+            "part_num": "STC4417"
+        },
+        {
+            "annotation": "RH",
+            "count": 1,
+            "dmc_army": "7XDW",
+            "included": true,
+            "key": 3,
+            "name": "BLIND, GRILLE, RADIATOR",
+            "nato_stock_num": "2540-99-573-6320",
+            "part_num": "IPK100050"
+        },
+        {
+            "annotation": "RH",
+            "count": 1,
+            "dmc_army": "7XDW",
+            "included": true,
+            "key": 4,
+            "name": "BLIND, WINDOW, VEHICULAR",
+            "nato_stock_num": "2540-99-288-6645",
+            "part_num": "STC4416"
+        },
+        {
+            "annotation": "LH",
+            "count": 1,
+            "dmc_army": "7XDW",
+            "included": true,
+            "key": 5,
+            "name": "BLIND, WINDOW, VEHICULAR",
+            "nato_stock_num": "2540-99-614-0511",
+            "part_num": "STC4415"
+        },
+        {
+            "count": 1,
+            "dmc_army": "7XDW",
+            "included": true,
+            "key": 6,
+            "name": "BAG, STOWAGE, WATERPROOF",
+            "nato_stock_num": "2540-99-573-6338",
+            "part_num": "IPT100070"
+        },
+        {
+            "count": 1,
+            "dmc_army": "7XDW",
+            "included": true,
+            "key": 7,
+            "name": "DOOR, ACCESS",
+            "nato_stock_num": "5340-99-573-6248",
+            "part_num": "BPA710010"
+        },
+        {
+            "count": 1,
+            "dmc_army": "7XDW",
+            "included": true,
+            "key": 8,
+            "name": "SEAL",
+            "nato_stock_num": "5330-99-385-8117",
+            "part_num": "WLB100040"
+        },
+        {
+            "annotation": ")Remove for )ambulance",
+            "count": 1,
+            "dmc_army": "7XDW",
+            "included": true,
+            "key": 9,
+            "name": "STUD, TURNLOCK FASTENER",
+            "nato_stock_num": "5325-99-879-5105",
+            "part_num": "WLF100060"
+        },
+        {
+            "annotation": ")application",
+            "count": 1,
+            "dmc_army": "7XDW",
+            "included": true,
+            "key": 10,
+            "name": "SEAL",
+            "nato_stock_num": "5330-99-610-3872",
+            "part_num": "BYF100080"
+        },
+        {
+            "count": 3,
+            "dmc_army": "7XDW",
+            "included": true,
+            "key": 11,
+            "name": "RIVET, BLIND",
+            "nato_stock_num": "5320-99-924-8074",
+            "part_num": "RU613253L"
+        },
+        {
+            "count": 1,
+            "dmc_army": "6MT13",
+            "included": true,
+            "key": 12,
+            "name": "FASTENER, FRICTION",
+            "nato_stock_num": "5340-99-624-8072",
+            "part_num": "STC2471"
+        },
+        {
+            "count": 4,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 13,
+            "name": "RIVET, BLIND",
+            "nato_stock_num": "5320-99-796-6492",
+            "part_num": "RN608223"
+        },
+        {
+            "count": 5,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 14,
+            "name": "STAPLE, HOOD STRAP",
+            "nato_stock_num": "2540-99-730-8462",
+            "part_num": "RRC3966"
+        },
+        {
+            "count": 10,
+            "dmc_army": "7XDW",
+            "included": true,
+            "key": 15,
+            "name": "RIVET, BLIND",
+            "nato_stock_num": "5320-99-156-2364",
+            "part_num": "RU613373L"
+        }
+    ],
+    "table_path": "chapter_2-12/sub_chapter_2-12-35/Kit,_4/table.png"
+}

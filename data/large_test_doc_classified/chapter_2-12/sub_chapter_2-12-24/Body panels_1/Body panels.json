@@ -1,0 +1,263 @@
+{
+    "annotation_name": "Body panels",
+    "diagram_path": "chapter_2-12/sub_chapter_2-12-24/Body panels_1/diagram.png",
+    "table_data": [
+        {
+            "annotation": "RH",
+            "count": 1,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 1,
+            "name": "FENDER, VEHICULAR",
+            "nato_stock_num": "2510-99-836-3540",
+            "part_num": "STC2555"
+        },
+        {
+            "count": 12,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 2,
+            "name": "SCREW, MACHINE",
+            "nato_stock_num": "5305-99-796-7536",
+            "part_num": "RYG500650"
+        },
+        {
+            "count": 12,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 3,
+            "name": "WASHER, FLAT",
+            "nato_stock_num": "5310-99-167-4752",
+            "part_num": "STC2421"
+        },
+        {
+            "count": 1,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 4,
+            "name": "PANEL, BODY, VEHICULAR",
+            "nato_stock_num": "2510-99-173-0520",
+            "part_num": "STC2524"
+        },
+        {
+            "count": 8,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 5,
+            "name": "RIVET, BLIND",
+            "nato_stock_num": "5320-99-700-3229",
+            "part_num": "STC2452"
+        },
+        {
+            "count": 1,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 6,
+            "name": "PANEL, BODY, VEHICULAR",
+            "nato_stock_num": "2510-99-623-9215",
+            "part_num": "STC3663"
+        },
+        {
+            "annotation": "Sides+ roof",
+            "count": 3,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 7,
+            "name": "SIGN",
+            "nato_stock_num": "9905-99-850-0406",
+            "part_num": "STC2532"
+        },
+        {
+            "annotation": "Sides+ roof",
+            "count": 6,
+            "dmc_army": "7XD",
+            "included": false,
+            "key": 8,
+            "name": "SIGN, FACE, ADHESIVE",
+            "nato_stock_num": "9905-99-860-5279",
+            "part_num": "STC3465"
+        },
+        {
+            "annotation": "Rear",
+            "count": 1,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 9,
+            "name": "SIGN",
+            "nato_stock_num": "9905-99-814-9590",
+            "part_num": "STC2533"
+        },
+        {
+            "annotation": "Rear",
+            "count": 2,
+            "dmc_army": "7XD",
+            "included": false,
+            "key": 10,
+            "name": "SIGN FACE, ADHESIVE",
+            "nato_stock_num": "9905-99-709-0892",
+            "part_num": "STC3466"
+        },
+        {
+            "count": 8,
+            "dmc_army": "6MT13",
+            "included": true,
+            "key": 11,
+            "name": "FASTENER, FRICTION",
+            "nato_stock_num": "5340-99-624-8072",
+            "part_num": "STC2471"
+        },
+        {
+            "count": 34,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 12,
+            "name": "RIVET, BLIND",
+            "nato_stock_num": "5320-99-134-2011",
+            "part_num": "STC3464"
+        },
+        {
+            "count": 32,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 13,
+            "name": "RIVET, BLIND",
+            "nato_stock_num": "5320-99-796-6492",
+            "part_num": "RN608223"
+        },
+        {
+            "count": 2,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 14,
+            "name": "VENTILATOR, AIR CIRCULATING",
+            "nato_stock_num": "2540-99-973-6996",
+            "part_num": "STC3467"
+        },
+        {
+            "count": 20,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 15,
+            "name": "RIVET, BLIND",
+            "nato_stock_num": "5320-99-627-8668",
+            "part_num": "STC3468"
+        },
+        {
+            "annotation": "Less sealant",
+            "count": 1,
+            "dmc_army": "7XD",
+            "included": false,
+            "key": 16,
+            "name": "!=~:PAIR KIT, VEHICULAR BODY",
+            "nato_stock_num": "2510-99-001-6974",
+            "part_num": "STC3667"
+        },
+        {
+            "count": 1,
+            "dmc_army": "NE",
+            "included": false,
+            "key": 17,
+            "name": "RIVET, BLIND",
+            "nato_stock_num": "5320-99-796-0641",
+            "part_num": "STC2453"
+        },
+        {
+            "annotation": "Aluminium",
+            "count": 1,
+            "dmc_army": "7XD",
+            "included": false,
+            "key": 18,
+            "name": "RIVET, BLIND",
+            "nato_stock_num": "5320-99-862-3304",
+            "part_num": "AFU1843"
+        },
+        {
+            "annotation": "Steel",
+            "count": 1,
+            "dmc_army": "7XD",
+            "included": false,
+            "key": 19,
+            "name": "RIVET, BLIND",
+            "nato_stock_num": "5320-~9-375-3598",
+            "part_num": "IYQ100000"
+        },
+        {
+            "count": 1,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 120,
+            "name": "RIVET, BLIND",
+            "nato_stock_num": "5320-99-700-3229",
+            "part_num": "STC2452"
+        },
+        {
+            "count": 1,
+            "dmc_army": "7XD",
+            "included": false,
+            "key": 21,
+            "name": "RIVET, BLIND",
+            "nato_stock_num": "5320-99-134-2011",
+            "part_num": "STC3464"
+        },
+        {
+            "annotation": "11tr",
+            "count": 1,
+            "dmc_army": "7XD",
+            "included": false,
+            "key": 22,
+            "name": "ADHESIVE",
+            "nato_stock_num": "8040-99-998-2139",
+            "part_num": "STC2426"
+        },
+        {
+            "annotation": "320m I.",
+            "count": 1,
+            "dmc_army": "33H",
+            "included": false,
+            "key": 23,
+            "name": "ADHESIVE",
+            "nato_stock_num": "8040-99-731-5568",
+            "part_num": "STC2439"
+        },
+        {
+            "annotation": "Black 310ml",
+            "count": 1,
+            "dmc_army": "7GVW",
+            "included": true,
+            "key": 124,
+            "name": "SEALANT",
+            "nato_stock_num": "8030-99-611-3031",
+            "part_num": "STC2427"
+        },
+        {
+            "annotation": "White 310ml",
+            "count": 1,
+            "dmc_army": "7GVW",
+            "included": false,
+            "key": 25,
+            "name": "ADHESIVE",
+            "nato_stock_num": "8040-99-256-4172",
+            "part_num": "STC2428"
+        },
+        {
+            "annotation": "50ml",
+            "count": 1,
+            "dmc_army": "H1",
+            "included": false,
+            "key": 26,
+            "name": "LOCKING SEALANT",
+            "nato_stock_num": "8030-99-762-3278",
+            "part_num": "STC2505"
+        },
+        {
+            "annotation": "Sides",
+            "count": 2,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 27,
+            "name": "SIGN, VINYL, AMBULANCE",
+            "nato_stock_num": "7530-99-435-8119"
+        }
+    ],
+    "table_path": "chapter_2-12/sub_chapter_2-12-24/Body panels_1/table.png"
+}

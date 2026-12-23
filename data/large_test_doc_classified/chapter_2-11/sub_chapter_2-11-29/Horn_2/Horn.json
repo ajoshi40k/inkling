@@ -1,0 +1,144 @@
+{
+    "annotation_name": "Horn",
+    "diagram_path": "chapter_2-11/sub_chapter_2-11-29/Horn_2/diagram.png",
+    "table_data": [
+        {
+            "count": 1,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 1,
+            "name": "AMPLIFIER, AUDIO FREQUENCY",
+            "nato_stock_num": "5963-99-663-6041",
+            "part_num": "STC3669"
+        },
+        {
+            "count": 4,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 2,
+            "name": "SCREW, CAP, HEXAGON HEAD",
+            "nato_stock_num": "5305-99-096-4551",
+            "part_num": "FS106167L"
+        },
+        {
+            "count": 4,
+            "dmc_army": "G1",
+            "included": true,
+            "key": 3,
+            "name": "NUT, PLAIN, BLIND RIVET",
+            "nato_stock_num": "5310-99-138-4838",
+            "part_num": "NN106022L"
+        },
+        {
+            "count": 4,
+            "dmc_army": "G1",
+            "included": true,
+            "key": 4,
+            "name": "WASHER, LOCK",
+            "nato_stock_num": "5310-12-156-4956",
+            "part_num": "STC2424"
+        },
+        {
+            "count": 1,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 5,
+            "name": "SIREN, ELECTRIC MOTOR OPERA TED",
+            "nato_stock_num": "6350-01-450-5252",
+            "part_num": "STC3670"
+        },
+        {
+            "count": 1,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 6,
+            "name": "PLATE, MOUNTING",
+            "nato_stock_num": "5340-99-430-5202",
+            "part_num": "STC4246"
+        },
+        {
+            "count": 1,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 7,
+            "name": "PLATE, MOUNTING",
+            "nato_stock_num": "5340-99-603-2559",
+            "part_num": "STC4245"
+        },
+        {
+            "count": 1,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 8,
+            "name": "BUSHING, ELECTRICAL CONDUCTOR",
+            "nato_stock_num": "5975-99-957-4765",
+            "part_num": "STC3476"
+        },
+        {
+            "count": 1,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 9,
+            "name": "NUT, PLAIN, HEXAGON",
+            "nato_stock_num": "5310-99-411-1443",
+            "part_num": "STC3477"
+        },
+        {
+            "count": 1,
+            "dmc_army": "7XDW.",
+            "included": true,
+            "key": 10,
+            "name": "GROMMET, NONMETALLIC",
+            "nato_stock_num": "5325-99-573-6453",
+            "part_num": "STC4247"
+        },
+        {
+            "count": 4,
+            "dmc_army": "7XDW",
+            "included": true,
+            "key": 11,
+            "name": "BOLT, MACHINE",
+            "nato_stock_num": "5306-99-573-6247",
+            "part_num": "BH505161L"
+        },
+        {
+            "count": 4,
+            "dmc_army": "G1",
+            "included": true,
+            "key": 12,
+            "name": "WASHER, LOCK",
+            "nato_stock_num": "5310-99-101-0187",
+            "part_num": "STC2425"
+        },
+        {
+            "count": 8,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 13,
+            "name": "RIVET, BLIND",
+            "nato_stock_num": "5320-99-125-7225",
+            "part_num": "STC2704"
+        },
+        {
+            "annotation": "Black 310ml",
+            "count": 1,
+            "dmc_army": "7GVW",
+            "included": false,
+            "key": 14,
+            "name": "SEALANT",
+            "nato_stock_num": "8030-99-611-3031",
+            "part_num": "STC2427"
+        },
+        {
+            "annotation": "50ml",
+            "count": 1,
+            "dmc_army": "H1",
+            "included": false,
+            "key": 15,
+            "name": "LOCKING SEALANT",
+            "nato_stock_num": "8030-99-762-3278",
+            "part_num": "STC2505!"
+        }
+    ],
+    "table_path": "chapter_2-11/sub_chapter_2-11-29/Horn_2/table.png"
+}

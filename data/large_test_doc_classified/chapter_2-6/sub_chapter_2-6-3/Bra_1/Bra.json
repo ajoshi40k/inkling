@@ -1,0 +1,218 @@
+{
+    "annotation_name": "Bra",
+    "diagram_path": "chapter_2-6/sub_chapter_2-6-3/Bra_1/diagram.png",
+    "table_data": [
+        {
+            "count": 1,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 1,
+            "name": "PEDAL, CONTROL",
+            "nato_stock_num": "2540-99-027-6772",
+            "part_num": "NTC1210"
+        },
+        {
+            "count": 1,
+            "dmc_army": "7FW",
+            "included": true,
+            "key": 2,
+            "name": "COVER, FOOT PEDAL",
+            "nato_stock_num": "2520-99-874-1494",
+            "part_num": "SKE500060"
+        },
+        {
+            "annotation": "Part of NTC1210",
+            "count": 2,
+            "dmc_army": "6MT1",
+            "included": true,
+            "key": 3,
+            "name": "BEARING, SLEEVE",
+            "nato_stock_num": "3120-99-819-1851",
+            "part_num": "564816"
+        },
+        {
+            "count": 1,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 4,
+            "name": "SHAFT, STRAIGHT",
+            "nato_stock_num": "2540-99-299-0390",
+            "part_num": "NTC7933"
+        },
+        {
+            "count": 1,
+            "dmc_army": "G1",
+            "included": true,
+            "key": 5,
+            "name": "PIN, GROOVED, HEADLESS",
+            "nato_stock_num": "5315-99-942-3567",
+            "part_num": "50446"
+        },
+        {
+            "annotation": "U1030",
+            "count": 1,
+            "included": true,
+            "key": 6,
+            "name": "BRACKET, MOUNTING",
+            "nato_stock_num": "NP",
+            "part_num": "NTC7933"
+        },
+        {
+            "count": 6,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 7,
+            "name": "SCREW, PAINT CLEARING",
+            "nato_stock_num": "5305-99-741-7926",
+            "part_num": "SYG500010"
+        },
+        {
+            "count": 6,
+            "dmc_army": "G1",
+            "included": true,
+            "key": 8,
+            "name": "WASHER, LOCK",
+            "nato_stock_num": "5310-99-137-9231",
+            "part_num": "WL108002"
+        },
+        {
+            "count": 6,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 9,
+            "name": "WASHER, FLAT",
+            "nato_stock_num": "5310-99-856-4224",
+            "part_num": "WA108056"
+        },
+        {
+            "annotation": "Up to TA995737",
+            "count": 1,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 10,
+            "name": "GASKET",
+            "nato_stock_num": "5330-99-790-2927",
+            "part_num": "MUC7506"
+        },
+        {
+            "count": 1,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 11,
+            "name": "GROMMET BLANK, NONMETALLIC",
+            "nato_stock_num": "5340-99-788-7536",
+            "part_num": "AFU2627"
+        },
+        {
+            "count": 2,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 12,
+            "name": "CAPPLUG, PROTECTIVE, DUST AND MOISTURE SEAL",
+            "nato_stock_num": "5340-99-788-7536",
+            "part_num": "AFU2627"
+        },
+        {
+            "count": 2,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 13,
+            "name": "SPRING, HELICAL, EXTENSION",
+            "nato_stock_num": "5360-99-824-2748",
+            "part_num": "569291"
+        },
+        {
+            "count": 1,
+            "dmc_army": "6MT1",
+            "included": false,
+            "key": 14,
+            "name": "TUBING, PLASTICS",
+            "nato_stock_num": "4720-99-741-2061",
+            "part_num": "NRC7869"
+        },
+        {
+            "count": 1,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 15,
+            "name": "PIN, STRAIGHT HEADED",
+            "nato_stock_num": "5315-99-808-7511",
+            "part_num": "PC112291"
+        },
+        {
+            "count": 1,
+            "dmc_army": "G1",
+            "included": true,
+            "key": 16,
+            "name": "WASHER, FLAT",
+            "nato_stock_num": "5310-99-122-6477",
+            "part_num": "WA112081L"
+        },
+        {
+            "count": 1,
+            "dmc_army": "G1",
+            "included": true,
+            "key": 17,
+            "name": "PIN, COITER, SPLIT",
+            "nato_stock_num": "5315-99-138-2208",
+            "part_num": "PS106201"
+        },
+        {
+            "count": 1,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 18,
+            "name": "SWITCH, PUSH",
+            "nato_stock_num": "5930-99-797-8645",
+            "part_num": "PRC4297"
+        },
+        {
+            "count": 1,
+            "dmc_army": "6MT1",
+            "included": true,
+            "key": 19,
+            "name": "NUT, PLAIN, HEXAGON",
+            "nato_stock_num": "5310-99-830-3153",
+            "part_num": "BMK1903"
+        },
+        {
+            "annotation": "Waterproof",
+            "count": 1,
+            "dmc_army": ".7XDW",
+            "included": false,
+            "key": 20,
+            "name": "PARTS KIT, BRAKE BOOSTER",
+            "nato_stock_num": "2530-99-573-6559",
+            "part_num": "STC4292"
+        },
+        {
+            "count": 1,
+            "dmc_army": "7XDW",
+            "included": true,
+            "key": 21,
+            "name": "BRACKET, MOUNTING",
+            "nato_stock_num": "5340-99-573-6450",
+            "part_num": "SKU101310"
+        },
+        {
+            "count": 1,
+            "dmc_army": "7XDW",
+            "included": true,
+            "key": 22,
+            "name": "CLIP",
+            "nato_stock_num": "5340-99-573-6437",
+            "part_num": "PYC101100"
+        },
+        {
+            "annotation": "Metal elbow",
+            "count": 1,
+            "dmc_army": "7XDW",
+            "included": true,
+            "key": 23,
+            "name": "TUBING ASSEMBLY, NONMETALLIC",
+            "nato_stock_num": "4720-99-573-6457",
+            "part_num": "WFP102170"
+        }
+    ],
+    "table_path": "chapter_2-6/sub_chapter_2-6-3/Bra_1/table.png"
+}

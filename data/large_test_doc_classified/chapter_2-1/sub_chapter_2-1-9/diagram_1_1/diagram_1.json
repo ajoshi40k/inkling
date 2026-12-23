@@ -1,0 +1,142 @@
+{
+    "annotation_name": "diagram_1",
+    "diagram_path": "chapter_2-1/sub_chapter_2-1-9/diagram_1_1/diagram.png",
+    "table_data": [
+        {
+            "count": 4,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 1,
+            "name": "ROCKER ARM, ENGINE POPPET VALVE RH",
+            "nato_stock_num": "2815-99-474-4893",
+            "part_num": "ERR3343"
+        },
+        {
+            "annotation": "U1030",
+            "count": 4,
+            "included": true,
+            "key": 2,
+            "name": "BUSH ROCKER ARM",
+            "nato_stock_num": "NP",
+            "part_num": "ERR1203"
+        },
+        {
+            "count": 4,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 3,
+            "name": "ROCKER ARM ASSEMBLY, ENGINE POPPET VALVE LH",
+            "nato_stock_num": "2815-99-832-8545",
+            "part_num": "ERR3342"
+        },
+        {
+            "annotation": "U1030",
+            "count": 4,
+            "included": true,
+            "key": 4,
+            "name": "BUSH ROCKER ARM",
+            "nato_stock_num": "NP",
+            "part_num": "ERR1203"
+        },
+        {
+            "count": 4,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 5,
+            "name": "SPRING, ROCKER SHAFT",
+            "nato_stock_num": "2815-99-733-6057",
+            "part_num": "ERR2405"
+        },
+        {
+            "count": 1,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 6,
+            "name": "SHAFT, ROCKER ARM, ENGINE POPPET VALVE",
+            "nato_stock_num": "2815-99-201-8354",
+            "part_num": "ERR4848"
+        },
+        {
+            "count": 2,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 7,
+            "name": "PLUG",
+            "nato_stock_num": "2815-99-967-6117",
+            "part_num": "ERR3457"
+        },
+        {
+            "count": 6,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 8,
+            "name": "SPACER, RING",
+            "nato_stock_num": "5365-99-241-5581",
+            "part_num": "ERR1209"
+        },
+        {
+            "count": 2,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 9,
+            "name": "SPACER, RING",
+            "nato_stock_num": "5365-99-108-5067",
+            "part_num": "ERR2732"
+        },
+        {
+            "count": 8,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 10,
+            "name": "SCREW, ADJUSTING, VALVE TAPPET",
+            "nato_stock_num": "2815-99-396-1085",
+            "part_num": "ERR4883"
+        },
+        {
+            "count": 8,
+            "dmc_army": "G1",
+            "included": true,
+            "key": 11,
+            "name": "NUT, PLAIN, HEXAGON",
+            "nato_stock_num": "5310-99-139-7831",
+            "part_num": "ERR560"
+        },
+        {
+            "count": 5,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 12,
+            "name": "BRACKET, ROCKER ARM ENGINE POPPET VALVE",
+            "nato_stock_num": "2815-99-337-8340",
+            "part_num": "ERR3779"
+        },
+        {
+            "count": 3,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 13,
+            "name": "STUD, PLAIN",
+            "nato_stock_num": "5307-99-708-8025",
+            "part_num": "ERR4687"
+        },
+        {
+            "count": 2,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 14,
+            "name": "BOLT, MACHINE",
+            "nato_stock_num": "5306-99-386-7655",
+            "part_num": "FB108101L"
+        },
+        {
+            "count": 3,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 15,
+            "name": "NUT, PLAIN, EXTENDED WASHER, HEXAGON",
+            "nato_stock_num": "5310-99-499-8033",
+            "part_num": "FN108046"
+        }
+    ],
+    "table_path": "chapter_2-1/sub_chapter_2-1-9/diagram_1_1/table.png"
+}

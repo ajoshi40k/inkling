@@ -1,0 +1,188 @@
+{
+    "annotation_name": "Steenn",
+    "diagram_path": "chapter_2-5/sub_chapter_2-5-1/Steenn_1/diagram.png",
+    "table_data": [
+        {
+            "count": 1,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 1,
+            "name": "STEERING WHEEL",
+            "nato_stock_num": "2530-99-198-9040",
+            "part_num": "QTB502130"
+        },
+        {
+            "count": 1,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 2,
+            "name": "RING, STRIKER",
+            "nato_stock_num": "2530-99-729-2949",
+            "part_num": "NRC7636"
+        },
+        {
+            "count": 1,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 3,
+            "name": "NUT, PLAIN, HEXAGON",
+            "nato_stock_num": "5310-99-257-9949",
+            "part_num": "CRC209"
+        },
+        {
+            "count": 1,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 4,
+            "name": "WASHER, LOCK",
+            "nato_stock_num": "5310-99-563-0752",
+            "part_num": "WE114002"
+        },
+        {
+            "count": 1,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 5,
+            "name": "MARKER, IDENTIFICATION",
+            "nato_stock_num": "7690-99-147-1395",
+            "part_num": "NTC8848"
+        },
+        {
+            "count": 1,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 6,
+            "name": "STEERING GEAR",
+            "nato_stock_num": "2530-99-439-2249",
+            "part_num": "NTC9068"
+        },
+        {
+            "count": 1,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 7,
+            "name": "TIE, STEERING COLUMN",
+            "nato_stock_num": "2530-99-254-7556",
+            "part_num": "AHU710480"
+        },
+        {
+            "count": 1,
+            "dmc_army": "G1",
+            "included": true,
+            "key": 8,
+            "name": "BOLT, MACHINE",
+            "nato_stock_num": "5306-99-122-5370",
+            "part_num": "SH110161L"
+        },
+        {
+            "count": 1,
+            "dmc_army": "G1",
+            "included": true,
+            "key": 9,
+            "name": "BOLT, MACHINE",
+            "nato_stock_num": "5306-99-122-4910",
+            "part_num": "FS110256"
+        },
+        {
+            "count": 2,
+            "dmc_army": "G1",
+            "included": true,
+            "key": 10,
+            "name": "WASHER, FLAT",
+            "nato_stock_num": "5310-99-122-6476",
+            "part_num": "WA110066"
+        },
+        {
+            "count": 2,
+            "dmc_army": "G1",
+            "included": true,
+            "key": 11,
+            "name": "WASHER, LOCK",
+            "nato_stock_num": "5310-99-138-9228",
+            "part_num": "WL110001L"
+        },
+        {
+            "count": 1,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 12,
+            "name": "NUT, PLAIN, EXTENDED WASHER, HEXAGON",
+            "nato_stock_num": "5310-99-761-1086",
+            "part_num": "FN110046"
+        },
+        {
+            "annotation": "Waterproof",
+            "count": 1,
+            "dmc_army": "7XDW",
+            "included": true,
+            "key": 13,
+            "name": "CLIP",
+            "nato_stock_num": "5340-99-573-6440",
+            "part_num": "QMI100000"
+        },
+        {
+            "count": 1,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 14,
+            "name": "BRACKET, DOUBLE ANGLE",
+            "nato_stock_num": "5340-99-075-8018",
+            "part_num": "NRC7127"
+        },
+        {
+            "count": 2,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 15,
+            "name": "SCREW, CAP, HEXAGON HEAD",
+            "nato_stock_num": "5306-99-400-7301",
+            "part_num": "FS108256"
+        },
+        {
+            "count": 4,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 16,
+            "name": "BOLT, MACHINE",
+            "nato_stock_num": "5306-99-702-1830",
+            "part_num": "FS108207L"
+        },
+        {
+            "count": 6,
+            "dmc_army": "G1",
+            "included": true,
+            "key": 17,
+            "name": "WASHER, FLAT",
+            "nato_stock_num": "5310-99-138-7965",
+            "part_num": "WC108051L"
+        },
+        {
+            "count": 6,
+            "dmc_army": "G1",
+            "included": true,
+            "key": 18,
+            "name": "NUT, SELF-LOCKING, HEXAGON",
+            "nato_stock_num": "5310-99-122-5496",
+            "part_num": "NY108041L"
+        },
+        {
+            "count": 1,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 19,
+            "name": "UNIVERSAL JOINT",
+            "nato_stock_num": "2530-99-721-3509",
+            "part_num": "NRC7387"
+        },
+        {
+            "count": 1,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 20,
+            "name": "COUPLING, SHAFT, FLEXIBLE",
+            "nato_stock_num": "3010-99-825-6050",
+            "part_num": "NRC7704"
+        }
+    ],
+    "table_path": "chapter_2-5/sub_chapter_2-5-1/Steenn_1/table.png"
+}

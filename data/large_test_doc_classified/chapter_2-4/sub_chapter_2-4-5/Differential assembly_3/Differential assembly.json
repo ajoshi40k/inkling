@@ -1,0 +1,137 @@
+{
+    "annotation_name": "Differential assembly",
+    "diagram_path": "chapter_2-4/sub_chapter_2-4-5/Differential assembly_3/diagram.png",
+    "table_data": [
+        {
+            "annotation": "U1030",
+            "count": 1,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 1,
+            "name": "DIFFERENTIAL ASSEMBLY",
+            "nato_stock_num": "2520-99-212-8695",
+            "part_num": "TBB000270"
+        },
+        {
+            "annotation": "U1030",
+            "count": 1,
+            "included": true,
+            "key": 2,
+            "name": "HOUSING PINION",
+            "nato_stock_num": "NP",
+            "part_num": "FTC3511"
+        },
+        {
+            "annotation": "Diff/axle case",
+            "count": 10,
+            "dmc_army": "G1",
+            "included": true,
+            "key": 3,
+            "name": "NUT, SELF-LOCKING, HEXAGON",
+            "nato_stock_num": "5310-99-943-4299",
+            "part_num": "NY606041L"
+        },
+        {
+            "count": 2,
+            "included": true,
+            "key": 4,
+            "name": "LOCK RING",
+            "nato_stock_num": "2520-99-792-6565",
+            "part_num": "FTC4210"
+        },
+        {
+            "annotation": "Bearing cap",
+            "count": 4,
+            "dmc_army": "G1",
+            "included": true,
+            "key": 5,
+            "name": "SCREW, CAP, HEXAGON HEAD",
+            "nato_stock_num": "5305-99-122-2812",
+            "part_num": "BH116111"
+        },
+        {
+            "count": 2,
+            "dmc_army": "G1",
+            "included": true,
+            "key": 6,
+            "name": "PIN, SPRING",
+            "nato_stock_num": "5315-99-277-6327",
+            "part_num": "576159"
+        },
+        {
+            "annotation": "U1030",
+            "count": 1,
+            "included": true,
+            "key": 7,
+            "name": "BEARING PINION",
+            "nato_stock_num": "NP",
+            "part_num": "STC2808"
+        },
+        {
+            "count": 1,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 8,
+            "name": "PARTS KIT, FLANGE, COMPANION, UNIVERSAL JOINT",
+            "nato_stock_num": "2520-99-591-3538",
+            "part_num": "STC3124"
+        },
+        {
+            "count": 1,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 9,
+            "name": "SEAL, PLAIN",
+            "nato_stock_num": "5330-99-968-1877",
+            "part_num": "FTC4851"
+        },
+        {
+            "annotation": "NSS se STC3124, U1030",
+            "count": 1,
+            "included": true,
+            "key": 10,
+            "name": "DEFLECTOR DIRT AND LIQUID",
+            "nato_stock_num": "NP"
+        },
+        {
+            "annotation": "Up to axle 48S01898A",
+            "count": 1,
+            "dmc_army": "G1",
+            "included": true,
+            "key": 11,
+            "name": "NUT, SELF-LOCKING, HEXAGON",
+            "nato_stock_num": "5310-99-122-5503",
+            "part_num": "NY116041L"
+        },
+        {
+            "annotation": "From axle 48S01899A",
+            "count": 1,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 12,
+            "name": "BOLT, MACHINE",
+            "nato_stock_num": "5306-99-126-7302",
+            "part_num": "FS112301P"
+        },
+        {
+            "annotation": "From axle 48S01899A",
+            "count": 1,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 13,
+            "name": "WASHER, FLAT",
+            "nato_stock_num": "5310-99-551-2985",
+            "part_num": "FTC5413"
+        },
+        {
+            "annotation": "U1030",
+            "count": 1,
+            "included": true,
+            "key": 14,
+            "name": "SPACER 24605mm",
+            "nato_stock_num": "NP",
+            "part_num": "TKC100030"
+        }
+    ],
+    "table_path": "chapter_2-4/sub_chapter_2-4-5/Differential assembly_3/table.png"
+}

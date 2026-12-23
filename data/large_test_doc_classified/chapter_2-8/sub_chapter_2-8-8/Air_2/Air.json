@@ -1,0 +1,210 @@
+{
+    "annotation_name": "Air",
+    "diagram_path": "chapter_2-8/sub_chapter_2-8-8/Air_2/diagram.png",
+    "table_data": [
+        {
+            "annotation": "U1265",
+            "count": 1,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 1,
+            "name": "AIR CLEANER",
+            "nato_stock_num": "2940-99-790-4887",
+            "part_num": "FPG070135"
+        },
+        {
+            "annotation": "U1265",
+            "count": 1,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 2,
+            "name": "CAP VAC VALVE",
+            "nato_stock_num": "2940-99-932-7477",
+            "part_num": "P522958"
+        },
+        {
+            "annotation": "U1265",
+            "count": 1,
+            "included": true,
+            "key": 3,
+            "name": "BODY AIR CLEANER",
+            "nato_stock_num": "NP",
+            "part_num": "P778756"
+        },
+        {
+            "annotation": "U1265",
+            "count": 1,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 4,
+            "name": "SAFETY ELEMENT (INNER)",
+            "nato_stock_num": "2940-13-118-2077",
+            "part_num": "P775300"
+        },
+        {
+            "annotation": "U1265",
+            "count": 1,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 5,
+            "name": "MAIN ELEMENT (OUTER)",
+            "nato_stock_num": "2940-99-352-4425",
+            "part_num": "P783498"
+        },
+        {
+            "annotation": "U1265",
+            "count": 1,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 6,
+            "name": "END COVER",
+            "nato_stock_num": "2940-99-225-8661",
+            "part_num": "P778758"
+        },
+        {
+            "annotation": "U1265",
+            "count": 1,
+            "included": true,
+            "key": 7,
+            "name": "DUMP VALVE",
+            "nato_stock_num": "NP",
+            "part_num": "P522958"
+        },
+        {
+            "annotation": "U1265",
+            "count": 1,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 8,
+            "name": "MOUNTING BAND ASSY",
+            "nato_stock_num": "5340-99-152-1123",
+            "part_num": "P777731"
+        },
+        {
+            "annotation": "U1265",
+            "count": 2,
+            "included": true,
+            "key": 9,
+            "name": "WASHER",
+            "nato_stock_num": "NP",
+            "part_num": "P782859"
+        },
+        {
+            "annotation": "U1265",
+            "count": 2,
+            "included": true,
+            "key": 10,
+            "name": "SPRING",
+            "nato_stock_num": "NP",
+            "part_num": "P782842"
+        },
+        {
+            "annotation": "U1265",
+            "count": 2,
+            "included": true,
+            "key": 11,
+            "name": "BOLT",
+            "nato_stock_num": "NP",
+            "part_num": "P782845"
+        },
+        {
+            "annotation": "U1265",
+            "count": 2,
+            "included": true,
+            "key": 12,
+            "name": "BRACKET",
+            "nato_stock_num": "NP",
+            "part_num": "P782806"
+        },
+        {
+            "annotation": "U1265",
+            "count": 2,
+            "included": true,
+            "key": 13,
+            "name": "WASHER",
+            "nato_stock_num": ".NP",
+            "part_num": "P7827880"
+        },
+        {
+            "annotation": "U1265",
+            "count": 2,
+            "included": true,
+            "key": 14,
+            "name": "NYLOC NUT",
+            "nato_stock_num": "NP",
+            "part_num": "P782868"
+        },
+        {
+            "count": 1,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 15,
+            "name": "HOSE ASSEMBLY",
+            "nato_stock_num": "4730-99-348-9821",
+            "part_num": "ESR2731"
+        },
+        {
+            "count": 1,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 16,
+            "name": "HOSEASSY",
+            "nato_stock_num": "2940-99-702-1437",
+            "part_num": "ESR3028"
+        },
+        {
+            "count": 1,
+            "included": true,
+            "key": 17,
+            "name": "HOSEASSY",
+            "nato_stock_num": "NP",
+            "part_num": "ESR3032"
+        },
+        {
+            "count": 4,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 18,
+            "name": "CLAMP, HOSE",
+            "nato_stock_num": "4730-99-350-5693",
+            "part_num": "PYC102350"
+        },
+        {
+            "count": 2,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 19,
+            "name": "CLAMP, HOSE",
+            "nato_stock_num": "4730-99-464-5693",
+            "part_num": "CN100909"
+        },
+        {
+            "count": 1,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 20,
+            "name": "BRACKET, MOUNTING",
+            "nato_stock_num": "2940-99-052-0119",
+            "part_num": "ESR3162"
+        },
+        {
+            "count": 1,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 21,
+            "name": "HOSE, BREATHER",
+            "nato_stock_num": "4720-99-452-1137",
+            "part_num": "LLH500200"
+        },
+        {
+            "count": 1,
+            "dmc_army": "6MT1",
+            "included": true,
+            "key": 22,
+            "name": "CLAMP, HOSE",
+            "nato_stock_num": "4730-99-533-2960",
+            "part_num": "CN1002S8L"
+        }
+    ],
+    "table_path": "chapter_2-8/sub_chapter_2-8-8/Air_2/table.png"
+}

@@ -1,0 +1,34 @@
+{
+    "annotation_name": "Vacuum pump, rotary",
+    "diagram_path": "chapter_2-1/sub_chapter_2-1-19/Vacuum pump, rotary_1/diagram.png",
+    "table_data": [
+        {
+            "count": 5,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 2,
+            "name": "BOLT, MACHINE",
+            "nato_stock_num": "5306-99-702-1830",
+            "part_num": "FS108207L"
+        },
+        {
+            "count": 1,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 3,
+            "name": "GASKET",
+            "nato_stock_num": "5330-99-563-5893",
+            "part_num": "ERR2027"
+        },
+        {
+            "count": 1,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 4,
+            "name": "PLATE, CLIP RETAINER",
+            "nato_stock_num": "5340-99-788-7729",
+            "part_num": "ERC9404"
+        }
+    ],
+    "table_path": "chapter_2-1/sub_chapter_2-1-19/Vacuum pump, rotary_1/table.png"
+}

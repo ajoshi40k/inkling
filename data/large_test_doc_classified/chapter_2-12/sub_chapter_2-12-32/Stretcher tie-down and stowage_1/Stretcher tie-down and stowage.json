@@ -1,0 +1,159 @@
+{
+    "annotation_name": "Stretcher tie-down and stowage",
+    "diagram_path": "chapter_2-12/sub_chapter_2-12-32/Stretcher tie-down and stowage_1/diagram.png",
+    "table_data": [
+        {
+            "annotation": "Front .",
+            "count": 2,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 1,
+            "name": "STRAP, WEBBING",
+            "nato_stock_num": "5340-99-138-3174",
+            "part_num": "IPM100040"
+        },
+        {
+            "count": 20,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 2,
+            "name": "BRACKET, MOUNTING",
+            "nato_stock_num": "5340-99-126-4205",
+            "part_num": "STC3529"
+        },
+        {
+            "annotation": "Crail",
+            "count": 16,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 3,
+            "name": "BUMPER, NONMETALLIC",
+            "nato_stock_num": "5340-99-301-8395",
+            "part_num": "STC3530"
+        },
+        {
+            "annotation": "Crail",
+            "count": 16,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 4,
+            "name": "FITTING",
+            "nato_stock_num": "2540-99-258-0514",
+            "part_num": "STC3531"
+        },
+        {
+            "annotation": "Crail",
+            "count": 16,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 5,
+            "name": "ADAPTOR",
+            "nato_stock_num": "2540-99-371-0439",
+            "part_num": "STC3532"
+        },
+        {
+            "annotation": "Crail",
+            "count": 16,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 6,
+            "name": "SCREW, CAP, HEXAGON HEAD",
+            "nato_stock_num": "5305-99-737-6170",
+            "part_num": "FS106206"
+        },
+        {
+            "annotation": "Crail",
+            "count": 16,
+            "dmc_army": "G1",
+            "included": true,
+            "key": 7,
+            "name": "WASHER, LOCK",
+            "nato_stock_num": "5310-12-156-4956",
+            "part_num": "STC2424"
+        },
+        {
+            "count": 6,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 8,
+            "name": "STRAP, WEBBING",
+            "nato_stock_num": "5340-99-663-6097",
+            "part_num": "STC2544"
+        },
+        {
+            "annotation": "Front brackets",
+            "count": 2,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 9,
+            "name": "CLASP, STRAP",
+            "nato_stock_num": "5340-99-430-0117",
+            "part_num": "EDZ100170"
+        },
+        {
+            "annotation": "Front brackets",
+            "count": 2,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 10,
+            "name": "PACKER",
+            "nato_stock_num": "5340-99-641-7793",
+            "part_num": "IQU100000"
+        },
+        {
+            "count": 6,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 11,
+            "name": "BRACKET, DOUBLE ANGLE",
+            "nato_stock_num": "5340-99-974-7301",
+            "part_num": "STC3648"
+        },
+        {
+            "count": 36,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 12,
+            "name": "RIVET, BLIND",
+            "nato_stock_num": "5320-99-700-3229",
+            "part_num": "STC2452"
+        },
+        {
+            "count": 4,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 13,
+            "name": "PLATE, MOUNTING",
+            "nato_stock_num": "5340-99-170-5055",
+            "part_num": "IPH100010"
+        },
+        {
+            "count": 4,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 14,
+            "name": "PLATE, CLAMPING",
+            "nato_stock_num": "5340-99-800-2271",
+            "part_num": "IPH100000"
+        },
+        {
+            "count": 18,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 15,
+            "name": "RIVET, BLIND",
+            "nato_stock_num": "5320-99-250-0822",
+            "part_num": "RJ612183"
+        },
+        {
+            "count": 8,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 16,
+            "name": "SCREW, CAP, SOCKET HEAD",
+            "nato_stock_num": "5305-99-742-0123",
+            "part_num": "SJ106160"
+        }
+    ],
+    "table_path": "chapter_2-12/sub_chapter_2-12-32/Stretcher tie-down and stowage_1/table.png"
+}

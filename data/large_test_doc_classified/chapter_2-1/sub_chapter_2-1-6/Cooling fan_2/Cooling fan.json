@@ -1,0 +1,61 @@
+{
+    "annotation_name": "Cooling fan",
+    "diagram_path": "chapter_2-1/sub_chapter_2-1-6/Cooling fan_2/diagram.png",
+    "table_data": [
+        {
+            "count": 1,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 1,
+            "name": "IMPELLER, FAN, AXIAL",
+            "nato_stock_num": "2930-99-925-2999",
+            "part_num": "ERR2789"
+        },
+        {
+            "count": 1,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 2,
+            "name": "VISCOUS UNIT",
+            "nato_stock_num": "2930-99-203-5045",
+            "part_num": "ERR2266"
+        },
+        {
+            "count": 1,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 3,
+            "name": "PULLEY, GROOVE",
+            "nato_stock_num": "3020-99-547-9683",
+            "part_num": "ERR3735"
+        },
+        {
+            "count": 4,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 4,
+            "name": "SOL T, MACHINE",
+            "nato_stock_num": "5306-99-663-3020",
+            "part_num": "FS108127"
+        },
+        {
+            "count": 4,
+            "dmc_army": "G1",
+            "included": true,
+            "key": 5,
+            "name": "SCREW, CAP, HEXAGON HEAD",
+            "nato_stock_num": "5305-99-122-5365",
+            "part_num": "SH108161L"
+        },
+        {
+            "count": 1,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 6,
+            "name": "BELT, FLAT",
+            "nato_stock_num": "3030-01-448-7838",
+            "part_num": "ERR5911"
+        }
+    ],
+    "table_path": "chapter_2-1/sub_chapter_2-1-6/Cooling fan_2/table.png"
+}

@@ -1,0 +1,64 @@
+{
+    "annotation_name": "Starter, engine, electrical",
+    "diagram_path": "chapter_2-1/sub_chapter_2-1-24/Starter, engine, electrical_1/diagram.png",
+    "table_data": [
+        {
+            "count": 1,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 1,
+            "name": "STARTER, ENGINE, ELECTRICAL",
+            "nato_stock_num": "2920-99-940-0250",
+            "part_num": "NAD500220"
+        },
+        {
+            "annotation": ")",
+            "count": 1,
+            "dmc_army": "7XDW",
+            "included": true,
+            "key": 2,
+            "name": "GASKET",
+            "nato_stock_num": "5330-99-573-6409",
+            "part_num": "NAI100000"
+        },
+        {
+            "annotation": "Starter to engine",
+            "count": 1,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 3,
+            "name": "NUT, PLAIN, EXTENDED WASHER, HEXAGON",
+            "nato_stock_num": "5310-99-761-1086",
+            "part_num": "FN110046"
+        },
+        {
+            "count": 2,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 4,
+            "name": "SOL T, MACHINE",
+            "nato_stock_num": "5306-99-889-0488",
+            "part_num": "FS110306"
+        },
+        {
+            "count": 1,
+            "dmc_army": "G1",
+            "included": true,
+            "key": 5,
+            "name": "WASHER, LOCK",
+            "nato_stock_num": "5310-99-137-9231",
+            "part_num": "WL108002"
+        },
+        {
+            "annotation": "Electrical connection",
+            "count": 1,
+            "dmc_army": "G1",
+            "included": true,
+            "key": 6,
+            "name": "NUT, PLAIN, HEXAGON",
+            "nato_stock_num": "5310-99-122-5296",
+            "part_num": "NH108041L"
+        }
+    ],
+    "table_path": "chapter_2-1/sub_chapter_2-1-24/Starter, engine, electrical_1/table.png"
+}

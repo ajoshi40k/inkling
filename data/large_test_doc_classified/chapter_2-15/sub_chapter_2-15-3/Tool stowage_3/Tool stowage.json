@@ -1,0 +1,155 @@
+{
+    "annotation_name": "Tool stowage",
+    "diagram_path": "chapter_2-15/sub_chapter_2-15-3/Tool stowage_3/diagram.png",
+    "table_data": [
+        {
+            "count": 1,
+            "dmc_army": "6MT1",
+            "included": true,
+            "key": 1,
+            "name": "BRACKET, FIRE EXTINGUISHER",
+            "nato_stock_num": "4210-99-839-9904",
+            "part_num": "RRC8167"
+        },
+        {
+            "count": 4,
+            "dmc_army": "G1",
+            "included": true,
+            "key": 2,
+            "name": "SCREW, CAP, HEXAGON HEAD",
+            "nato_stock_num": "5305-99-122-5356",
+            "part_num": "SH105161L"
+        },
+        {
+            "count": 4,
+            "dmc_army": "G1",
+            "included": true,
+            "key": 3,
+            "name": "WASHER, LOCK",
+            "nato_stock_num": "5310-12-146-3828",
+            "part_num": "WE105001L"
+        },
+        {
+            "count": 4,
+            "dmc_army": "G1",
+            "included": true,
+            "key": 4,
+            "name": "NUT, PLAIN, BLIND RIVET",
+            "nato_stock_num": "5310-99-629-3331",
+            "part_num": "NN105021L"
+        },
+        {
+            "count": 4,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 5,
+            "name": "CLIP, SPRING TENSION",
+            "nato_stock_num": "5340-99-844-9595",
+            "part_num": "508035"
+        },
+        {
+            "annotation": "Tool roll",
+            "count": 1,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 6,
+            "name": "BRACKET, MOUNTING",
+            "nato_stock_num": "5340-99-215-6358",
+            "part_num": "MWC9313"
+        },
+        {
+            "count": 4,
+            "dmc_army": "G1",
+            "included": true,
+            "key": 7,
+            "name": "RIVET, BLIND",
+            "nato_stock_num": "5320-99-970-3518",
+            "part_num": "78248"
+        },
+        {
+            "count": 1,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 8,
+            "name": "RING, RETENTION, JACK",
+            "nato_stock_num": "2590-99-562-4286",
+            "part_num": "371144"
+        },
+        {
+            "count": 2,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 9,
+            "name": "CLAMP, STOWAGE, VEHICULAR",
+            "nato_stock_num": "2540-99-008-1133",
+            "part_num": "STC2462"
+        },
+        {
+            "count": 4,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 10,
+            "name": "SCREW, MACHINE",
+            "nato_stock_num": "5305-99-229-4216",
+            "part_num": "STC3392"
+        },
+        {
+            "annotation": "Extension",
+            "count": 2,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 11,
+            "name": "PIPE, EXHAUST",
+            "nato_stock_num": "2990-99-173-0651",
+            "part_num": "STC3928"
+        },
+        {
+            "count": 4,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 12,
+            "name": "CLIP, SPRING TENSION",
+            "nato_stock_num": "5340-99-052-1319",
+            "part_num": "STC3929"
+        },
+        {
+            "annotation": "use 10 x x",
+            "count": 4,
+            "dmc_army": "G1",
+            "included": true,
+            "key": 13,
+            "name": "SCREW, MACHINE",
+            "nato_stock_num": "5305-99-122-5273",
+            "part_num": "SE103121"
+        },
+        {
+            "annotation": "use 10 x ~ x 50mm- for jack handle stowage U1030",
+            "count": 2,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 14,
+            "name": "PAD, CUSHIONING",
+            "nato_stock_num": "2590-99-735-2259",
+            "part_num": "DMM100080"
+        },
+        {
+            "annotation": "10 X 30 X 120mm- for exhaust pipe stowage NSS- U1030",
+            "count": 2,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 15,
+            "name": "PAD, CUSHIONING",
+            "nato_stock_num": "2590-99-735-2259",
+            "part_num": "DMM100080"
+        },
+        {
+            "annotation": "NSS- U1030",
+            "count": 1,
+            "included": true,
+            "key": 16,
+            "name": "PLATE, STIFFENING",
+            "nato_stock_num": "NP("
+        }
+    ],
+    "table_path": "chapter_2-15/sub_chapter_2-15-3/Tool stowage_3/table.png"
+}

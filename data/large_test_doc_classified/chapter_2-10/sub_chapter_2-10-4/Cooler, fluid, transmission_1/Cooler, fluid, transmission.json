@@ -1,0 +1,80 @@
+{
+    "annotation_name": "Cooler, fluid, transmission",
+    "diagram_path": "chapter_2-10/sub_chapter_2-10-4/Cooler, fluid, transmission_1/diagram.png",
+    "table_data": [
+        {
+            "annotation": "Except Desertised Ambulance",
+            "count": 1,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 1,
+            "name": "COOLER, FLUID, TRANSMISSION",
+            "nato_stock_num": "2520-99-934-6677",
+            "part_num": "ESR3229"
+        },
+        {
+            "count": 1,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 2,
+            "name": "FRAME, OIL COOLER",
+            "nato_stock_num": "2590-99-840-3754",
+            "part_num": "ESR489"
+        },
+        {
+            "count": 4,
+            "dmc_army": "G1",
+            "included": true,
+            "key": 3,
+            "name": "NUT, PLAIN, HEXAGON",
+            "nato_stock_num": "5310-99-122-5295",
+            "part_num": "NH106041L"
+        },
+        {
+            "count": 4,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 4,
+            "name": "BOLT, U",
+            "nato_stock_num": "5306-99-125-9210",
+            "part_num": "NRC7459"
+        },
+        {
+            "count": 8,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 5,
+            "name": "NUT, SELF-LOCKING, HEXAGON",
+            "nato_stock_num": "5310-99-499-8033",
+            "part_num": "FY106046"
+        },
+        {
+            "count": 2,
+            "dmc_army": "G1",
+            "included": true,
+            "key": 6,
+            "name": "SCREW, CAP, HEXAGON HEAD",
+            "nato_stock_num": "5305-99-122-5359",
+            "part_num": "SH106121L"
+        },
+        {
+            "count": 2,
+            "dmc_army": "G1",
+            "included": true,
+            "key": 7,
+            "name": "SCREW, CAP, HEXAGON HEAD",
+            "nato_stock_num": "5305-99-122-5362",
+            "part_num": "SH106251L"
+        },
+        {
+            "count": 8,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 8,
+            "name": "WASHER, FLAT",
+            "nato_stock_num": "5~10-99-215-9928",
+            "part_num": "WA106042"
+        }
+    ],
+    "table_path": "chapter_2-10/sub_chapter_2-10-4/Cooler, fluid, transmission_1/table.png"
+}

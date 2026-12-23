@@ -1,0 +1,134 @@
+{
+    "annotation_name": "Brake pipes - rear",
+    "diagram_path": "chapter_2-7/sub_chapter_2-7-3/Brake pipes - rear_1/diagram.png",
+    "table_data": [
+        {
+            "annotation": "90",
+            "count": 1,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 1,
+            "name": "TUBE ASSEMBLY, METAL",
+            "nato_stock_num": "4710-99-831-4034",
+            "part_num": "ANR2775"
+        },
+        {
+            "count": 1,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 2,
+            "name": "HOSE ASSEMBLY, NONMETALLIC",
+            "nato_stock_num": "4720-99-839-_5412",
+            "part_num": "NRC9455"
+        },
+        {
+            "count": 1,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 3,
+            "name": "WASHER, LOCK",
+            "nato_stock_num": "5310-99-600-3798",
+            "part_num": "WF110001L"
+        },
+        {
+            "count": 1,
+            "dmc_army": "G1",
+            "included": true,
+            "key": 4,
+            "name": "NUT, PLAIN, HEXAGON",
+            "nato_stock_num": "5310-99-830-2718",
+            "part_num": "CRC1487"
+        },
+        {
+            "count": 1,
+            "dmc_army": "6MT9",
+            "included": true,
+            "key": 5,
+            "name": "TEE, PIPE",
+            "nato_stock_num": "4730-99-838-2191",
+            "part_num": "NRC4251"
+        },
+        {
+            "count": 1,
+            "dmc_army": "G1",
+            "included": true,
+            "key": 6,
+            "name": "SCREW, CAP, HEXAGON HEAD",
+            "nato_stock_num": "5305-99-122-5245",
+            "part_num": "BH106061L"
+        },
+        {
+            "count": 2,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 7,
+            "name": "WASHER, FLAT",
+            "nato_stock_num": "5310-99-215-9928",
+            "part_num": "WA106042"
+        },
+        {
+            "count": 1,
+            "dmc_army": "G1",
+            "included": true,
+            "key": 8,
+            "name": "NUT, PLAIN, HEXAGON",
+            "nato_stock_num": "5310-99-122-5295",
+            "part_num": "NH106041L"
+        },
+        {
+            "count": 1,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 9,
+            "name": "TUBE ASSEMBLY, METAL",
+            "nato_stock_num": "4710-99-709-4823",
+            "part_num": "ANR4978"
+        },
+        {
+            "count": 1,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 10,
+            "name": "TUBE ASSEMBLY, METAL",
+            "nato_stock_num": "4710-99-885-1179",
+            "part_num": "ANR4979"
+        },
+        {
+            "count": 3,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 11,
+            "name": "CLIP, PIPE",
+            "nato_stock_num": "5340-99-768-8162",
+            "part_num": "NTC8242"
+        },
+        {
+            "count": 3,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 12,
+            "name": "CLIP, BRAKE PIPE",
+            "nato_stock_num": "2530-99-830-2724",
+            "part_num": "CRC1250L"
+        },
+        {
+            "count": 2,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 13,
+            "name": "PIPE CLIP, PLASTICS",
+            "nato_stock_num": "2530-99-825-6920",
+            "part_num": "79127"
+        },
+        {
+            "count": 1,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 14,
+            "name": "BRACKET, VEHICULAR COMPONENTS",
+            "nato_stock_num": "2590-99-702-1835",
+            "part_num": "FTC4889"
+        }
+    ],
+    "table_path": "chapter_2-7/sub_chapter_2-7-3/Brake pipes - rear_1/table.png"
+}

@@ -1,0 +1,229 @@
+{
+    "annotation_name": "Roof fixings",
+    "diagram_path": "chapter_2-12/sub_chapter_2-12-30/Roof fixings_4/diagram.png",
+    "table_data": [
+        {
+            "count": 6,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 1,
+            "name": "NUT PLATE ASSEMBLY",
+            "nato_stock_num": "5310-99-788-8167",
+            "part_num": "AHR710280"
+        },
+        {
+            "count": 6,
+            "dmc_army": "G1",
+            "included": true,
+            "key": 2,
+            "name": "WASHER, FLAT",
+            "nato_stock_num": "5310-99-122-6474",
+            "part_num": "WA106042"
+        },
+        {
+            "count": 6,
+            "dmc_army": "7FW",
+            "included": true,
+            "key": 3,
+            "name": "WASHER, LOCK",
+            "nato_stock_num": "5310-99-966-2649",
+            "part_num": "WL106041"
+        },
+        {
+            "count": 6,
+            "dmc_army": "G1",
+            "included": true,
+            "key": 4,
+            "name": "SCREW, CAP, HEXAGON HEAD",
+            "nato_stock_num": "5305-99-122-5362",
+            "part_num": "SH106251"
+        },
+        {
+            "count": 2,
+            "dmc_army": "G1",
+            "included": true,
+            "key": 5,
+            "name": "SCREW, CAP, HEXAGON HEAD",
+            "nato_stock_num": "5305-99-122-5362",
+            "part_num": "SH106251"
+        },
+        {
+            "count": 4,
+            "dmc_army": "G1",
+            "included": true,
+            "key": 6,
+            "name": "WASHER, FLAT",
+            "nato_stock_num": "5310-99-122-6474",
+            "part_num": "WA106042"
+        },
+        {
+            "count": 2,
+            "dmc_army": "G1",
+            "included": true,
+            "key": 7,
+            "name": "NUT, SELF-LOCKING, HEXAGON",
+            "nato_stock_num": "5310-99-138-8423",
+            "part_num": "NY106041L"
+        },
+        {
+            "annotation": "Brackets secured to bodyside by inner panel fixings",
+            "count": 8,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 8,
+            "name": "BRACKET, DOUBLE ANGLE",
+            "nato_stock_num": "5340-99-010-0738",
+            "part_num": "ASR1131"
+        },
+        {
+            "count": 8,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 9,
+            "name": "BOLT, TEE HEAD",
+            "nato_stock_num": "5306-99-021-8989",
+            "part_num": "MTC3557"
+        },
+        {
+            "count": 8,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 10,
+            "name": "WASHER, FLAT",
+            "nato_stock_num": "5310-99-856-4224",
+            "part_num": "WA108056"
+        },
+        {
+            "count": 8,
+            "dmc_army": "G1",
+            "included": true,
+            "key": 11,
+            "name": "NUT, SELF-LOCKING, HEXAGON",
+            "nato_stock_num": "5310-99-122-5496",
+            "part_num": "NY108041L"
+        },
+        {
+            "count": 2,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 12,
+            "name": "BRACKET, MOUNTING",
+            "nato_stock_num": "5340-99-127-2457",
+            "part_num": "AYH100780"
+        },
+        {
+            "count": 2,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 13,
+            "name": "STUD ASSEMBLY, MOUNTING",
+            "nato_stock_num": "5307-99-300-8826",
+            "part_num": "AYR500110"
+        },
+        {
+            "count": 4,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 14,
+            "name": "BOLT, TEE HEAD",
+            "nato_stock_num": "5306-99-021-8989",
+            "part_num": "MTC3557"
+        },
+        {
+            "count": 4,
+            "dmc_army": "G1",
+            "included": true,
+            "key": 15,
+            "name": "NUT, PLAIN, HEXAGON",
+            "nato_stock_num": "5310-99-122-5296",
+            "part_num": "NH108041L"
+        },
+        {
+            "count": 4,
+            "dmc_army": "G1",
+            "included": true,
+            "key": 16,
+            "name": "NUT, SELF-LOCKING, HEXAGON",
+            "nato_stock_num": "5310-99-122-5496",
+            "part_num": "NY108041L"
+        },
+        {
+            "count": 4,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 17,
+            "name": "WASHER, FLAT",
+            "nato_stock_num": "5310-99-856-4224",
+            "part_num": "WA108056"
+        },
+        {
+            "count": 4,
+            "dmc_army": "G1",
+            "included": true,
+            "key": 18,
+            "name": "WASHER, LOCK",
+            "nato_stock_num": "5310-99-137-9231",
+            "part_num": "WL108002"
+        },
+        {
+            "count": 6,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 19,
+            "name": "WASHER, FLAT",
+            "nato_stock_num": "5310-99-136-5496",
+            "part_num": "WP185L"
+        },
+        {
+            "annotation": ")Roll cage",
+            "count": 4,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 20,
+            "name": "BRACKET, VEHICULAR COMPONENTS",
+            "nato_stock_num": "2590-99-306-3053",
+            "part_num": "RRC8602"
+        },
+        {
+            "annotation": ")",
+            "count": 2,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 21,
+            "name": "NUT PLATE",
+            "nato_stock_num": "2540-99-413-8062",
+            "part_num": "ASR1848"
+        },
+        {
+            "annotation": ")",
+            "count": 8,
+            "dmc_army": "G1",
+            "included": true,
+            "key": 22,
+            "name": "SCREW, CAP, HEXAGON HEAD",
+            "nato_stock_num": "5306-99-400-7301",
+            "part_num": "FS108256"
+        },
+        {
+            "annotation": ")",
+            "count": 8,
+            "dmc_army": "G1",
+            "included": true,
+            "key": 23,
+            "name": "WASHER, LOCK",
+            "nato_stock_num": "5310-99-137-9231",
+            "part_num": "WL108002"
+        },
+        {
+            "annotation": ")",
+            "count": 8,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 24,
+            "name": "WASHER, FLAT",
+            "nato_stock_num": "5310-99-856-4224",
+            "part_num": "WA108056"
+        }
+    ],
+    "table_path": "chapter_2-12/sub_chapter_2-12-30/Roof fixings_4/table.png"
+}

@@ -1,0 +1,228 @@
+{
+    "annotation_name": "Pump, fuel, metering and distributing",
+    "diagram_path": "chapter_2-1/sub_chapter_2-1-16/Pump, fuel, metering and distributing_1/diagram.png",
+    "table_data": [
+        {
+            "annotation": "Non-EGR engine prefix 15L",
+            "count": 1,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 1,
+            "name": "PUMP, FUEL, METERING AND\" DISTRIBUTING",
+            "nato_stock_num": "2910-12-341-1167",
+            "part_num": "ERR5056"
+        },
+        {
+            "count": 1,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 2,
+            "name": "SOLENOID, ELECTRICAL",
+            "nato_stock_num": "2920-99-096-4299",
+            "part_num": "STC3315"
+        },
+        {
+            "count": 1,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 3,
+            "name": "SOL T, FLUID PASSAGE",
+            "nato_stock_num": "4730-99-810-5754",
+            "part_num": "STC3597"
+        },
+        {
+            "annotation": "EGR engine prefix 25L",
+            "count": 1,
+            "dmc_army": "7XD",
+            "included": false,
+            "key": 4,
+            "name": "PUMP, FUEL, METERING AND DISTRIBUTION",
+            "nato_stock_num": "2910-99-670-4635",
+            "part_num": "ERR7299"
+        },
+        {
+            "count": 1,
+            "dmc_army": "7XD",
+            "included": false,
+            "key": 5,
+            "name": "SOLENOID, ELECTRICAL",
+            "nato_stock_num": "2920-99-037-0642",
+            "part_num": "STC3819"
+        },
+        {
+            "count": 1,
+            "dmc_army": "7XD",
+            "included": false,
+            "key": 6,
+            "name": "SOL T, FLUID PASSAGE",
+            "nato_stock_num": "4730-99-810-5754",
+            "part_num": "STC3597"
+        },
+        {
+            "count": 1,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 7,
+            "name": "POTENTIOMETER",
+            "nato_stock_num": "2920-99-500-6057",
+            "part_num": "STC3820"
+        },
+        {
+            "annotation": "Waterproof engine prefix 25L",
+            "count": 1,
+            "dmc_army": "7XDW",
+            "included": false,
+            "key": 0,
+            "name": "PUMP, FUEL, METERING AND DISTRIBUTION",
+            "nato_stock_num": "2910-99-573-6403",
+            "part_num": "MJQ100100"
+        },
+        {
+            "count": 1,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 19,
+            "name": "\"SOLENOID, ELECTRICAL",
+            "nato_stock_num": "2920-99-037-0642",
+            "part_num": "STC3819"
+        },
+        {
+            "count": 1,
+            "dmc_army": "7XD",
+            "included": false,
+            "key": 10,
+            "name": "SOL T, FLUID PASSAGE",
+            "nato_stock_num": "4730-99-810-5754",
+            "part_num": "STC3597"
+        },
+        {
+            "count": 1,
+            "dmc_army": "7XD",
+            "included": false,
+            "key": 11,
+            "name": "POTENTIOMETER",
+            "nato_stock_num": "2920-99-500-6057",
+            "part_num": "STC3820"
+        },
+        {
+            "count": 1,
+            "dmc_army": "7XDW",
+            "included": true,
+            "key": 12,
+            "name": "BOOT, DUST AND MOISTURE SEAL",
+            "nato_stock_num": "5340-99-573-6405",
+            "part_num": "MVC100040"
+        },
+        {
+            "count": 1,
+            "dmc_army": "7XDW",
+            "included": true,
+            "key": 13,
+            "name": "CONNECTOR",
+            "nato_stock_num": "2910-99-573-6404",
+            "part_num": "MS0100020"
+        },
+        {
+            "count": 1,
+            "dmc_army": "7XDW",
+            "included": true,
+            "key": 14,
+            "name": "WIRING HARNESS",
+            "nato_stock_num": "6150-99-573-6523",
+            "part_num": "YSB107190"
+        },
+        {
+            "count": 2,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 15,
+            "name": "WASHER, FLAT",
+            "nato_stock_num": "5310-99-930-7388",
+            "part_num": "ERR894"
+        },
+        {
+            "count": 1,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 16,
+            "name": "GASKET",
+            "nato_stock_num": "5330-99-016-8704",
+            "part_num": "ERR2023"
+        },
+        {
+            "count": 3,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 17,
+            "name": "NUT, PLAIN, EXTENDED WASHER, HEXAGON",
+            "nato_stock_num": "5310-99-499-8033",
+            "part_num": "FN108046"
+        },
+        {
+            "count": 1,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 18,
+            "name": "BRACKET, ANGLE",
+            "nato_stock_num": "5340-99-445-2023",
+            "part_num": "ERR6835"
+        },
+        {
+            "count": 2,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 20,
+            "name": "SOL T, MACHINE",
+            "nato_stock_num": "5306-99-702-1830",
+            "part_num": "FS108207L"
+        },
+        {
+            "count": 3,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 21,
+            "name": "SOL T, MACHINE",
+            "nato_stock_num": "5306-99-386-7655",
+            "part_num": "FB108101L"
+        },
+        {
+            "count": 1,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 22,
+            "name": "PULLEY, TIMING BELT",
+            "nato_stock_num": "3020-99-168-9930",
+            "part_num": "ERR3545"
+        },
+        {
+            "count": 1,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 23,
+            "name": "PLATE, RETAINING",
+            "nato_stock_num": "2815-99-957-4232",
+            "part_num": "ERR2216"
+        },
+        {
+            "annotation": "\\",
+            "count": 3,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 24,
+            "name": "SCREW, CAP, HEXAGON HEAD",
+            "nato_stock_num": "5305-99-500-5203",
+            "part_num": "FS108161L"
+        },
+        {
+            "annotation": "\\",
+            "count": 1,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 25,
+            "name": "PLATE, CLIP RETAINER",
+            "nato_stock_num": "5340-99-788-7729",
+            "part_num": "ERC9404"
+        }
+    ],
+    "table_path": "chapter_2-1/sub_chapter_2-1-16/Pump, fuel, metering and distributing_1/table.png"
+}

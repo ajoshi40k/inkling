@@ -1,0 +1,246 @@
+{
+    "annotation_name": "Mountings",
+    "diagram_path": "chapter_2-12/sub_chapter_2-12-21/Mountings_5/diagram.png",
+    "table_data": [
+        {
+            "count": 3,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 1,
+            "name": "PANEL, BODY, VEHICULAR",
+            "nato_stock_num": "2510-99-258-0181",
+            "part_num": "ALR7121"
+        },
+        {
+            "count": 6,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 2,
+            "name": "MOUNT, RESILIENT",
+            "nato_stock_num": "2510-99-850-1665",
+            "part_num": "332582"
+        },
+        {
+            "count": 12,
+            "dmc_army": "G1",
+            "included": true,
+            "key": 3,
+            "name": "RIVET, BLIND",
+            "nato_stock_num": "5320-99-120-9002",
+            "part_num": "RU612373L"
+        },
+        {
+            "annotation": ")Floor plate",
+            "count": 1,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 4,
+            "name": "PIN-RIVET, GROOVED",
+            "nato_stock_num": "5320-99-139-3661",
+            "part_num": "AYT500030"
+        },
+        {
+            "annotation": "R)",
+            "count": 1,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 5,
+            "name": "COLLAR",
+            "nato_stock_num": "2590-99-225-6987",
+            "part_num": "AAU6774"
+        },
+        {
+            "count": 2,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 6,
+            "name": "STAY",
+            "nato_stock_num": "2510-99-911-6070",
+            "part_num": "MUC9220"
+        },
+        {
+            "count": 4,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 7,
+            "name": "SCREW, CAP, HEXAGON HEAD",
+            "nato_stock_num": "5305-99-737-6170",
+            "part_num": "FS106206"
+        },
+        {
+            "count": 8,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 8,
+            "name": "WASHER, FLAT",
+            "nato_stock_num": "5310-99-215-9928",
+            "part_num": "WA106042"
+        },
+        {
+            "count": 4,
+            "dmc_army": "G1",
+            "included": true,
+            "key": 9,
+            "name": "WASHER, LOCK",
+            "nato_stock_num": "5310-99-208-6458",
+            "part_num": "WL106002"
+        },
+        {
+            "count": 4,
+            "dmc_army": "G1",
+            "included": true,
+            "key": 10,
+            "name": "NUT, PLAIN, HEXAGON",
+            "nato_stock_num": "5310-99-122-5295",
+            "part_num": "NH106041L"
+        },
+        {
+            "count": 2,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 11,
+            "name": "BRACKET, VEHICULAR COMPONENTS",
+            "nato_stock_num": "2590-99-446-3877",
+            "part_num": "ANR5901"
+        },
+        {
+            "annotation": ")Bracket to",
+            "count": 2,
+            "dmc_army": "G1",
+            "included": true,
+            "key": 12,
+            "name": "BOLT, MACHINE",
+            "nato_stock_num": "5306-99-122-4909",
+            "part_num": "SH110201L"
+        },
+        {
+            "annotation": ")chassis",
+            "count": 2,
+            "dmc_army": "G1",
+            "included": true,
+            "key": 13,
+            "name": "WASHER, FLAT",
+            "nato_stock_num": "5310-99-122-6476",
+            "part_num": "WA110001L"
+        },
+        {
+            "annotation": ")Bracket to",
+            "count": 2,
+            "dmc_army": "G1",
+            "included": true,
+            "key": 14,
+            "name": "BOLT, MACHINE",
+            "nato_stock_num": "5306-99-124-3617",
+            "part_num": "BH110221L"
+        },
+        {
+            "annotation": ")body",
+            "count": 4,
+            "dmc_army": "G1",
+            "included": true,
+            "key": 15,
+            "name": "WASHER, FLAT",
+            "nato_stock_num": "5310-99-122-6476",
+            "part_num": "WA110061L"
+        },
+        {
+            "annotation": ")",
+            "count": 2,
+            "dmc_army": "G1",
+            "included": true,
+            "key": 16,
+            "name": "NUT, SELF-LOCKING, HEXAGON",
+            "nato_stock_num": "5310-99-122-5497",
+            "part_num": "NY110047L"
+        },
+        {
+            "annotation": ")Bracket to",
+            "count": 4,
+            "dmc_army": "G1",
+            "included": true,
+            "key": 17,
+            "name": "SCREW, CAP, HEXAGON HEAD",
+            "nato_stock_num": "5306-99-400-7301",
+            "part_num": "FS108256"
+        },
+        {
+            "annotation": ")body",
+            "count": 4,
+            "dmc_army": "G1",
+            "included": true,
+            "key": 18,
+            "name": "WASHER, FLAT",
+            "nato_stock_num": "5310-99-138-7965",
+            "part_num": "WC108051L"
+        },
+        {
+            "annotation": ")",
+            "count": 4,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 19,
+            "name": "PLAIN WASHER",
+            "nato_stock_num": "2520-99-796-5406",
+            "part_num": "VYF500090"
+        },
+        {
+            "annotation": ")",
+            "count": 4,
+            "dmc_army": "G1",
+            "included": true,
+            "key": 20,
+            "name": "NUT, SELF-LOCKING, HEXAGON",
+            "nato_stock_num": "5310-99-122-5496",
+            "part_num": "NY108041L"
+        },
+        {
+            "annotation": ")Bracket to",
+            "count": 8,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 21,
+            "name": "SCREW, CAP, HEXAGON HEAD",
+            "nato_stock_num": "5305-99-737-6170",
+            "part_num": "FS106206"
+        },
+        {
+            "annotation": ")chassis",
+            "count": 16,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 22,
+            "name": "WASHER, FLAT",
+            "nato_stock_num": "5310-99-215-9928",
+            "part_num": "WA106042"
+        },
+        {
+            "annotation": ")",
+            "count": 8,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 23,
+            "name": "NUT, SELF-LOCKING, HEXAGON",
+            "nato_stock_num": "5310-99-499~8033",
+            "part_num": "FY106046"
+        },
+        {
+            "count": 2,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 24,
+            "name": "BRACKET, MOUNTING",
+            "nato_stock_num": "5340-99-702-2560",
+            "part_num": "ANR5889"
+        },
+        {
+            "count": 2,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 25,
+            "name": "FLANGE FINISHER",
+            "nato_stock_num": "2540-99-701-7788",
+            "part_num": "EDV500210"
+        }
+    ],
+    "table_path": "chapter_2-12/sub_chapter_2-12-21/Mountings_5/table.png"
+}

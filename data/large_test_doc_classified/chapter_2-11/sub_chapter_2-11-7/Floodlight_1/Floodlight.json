@@ -1,0 +1,133 @@
+{
+    "annotation_name": "Floodlight",
+    "diagram_path": "chapter_2-11/sub_chapter_2-11-7/Floodlight_1/diagram.png",
+    "table_data": [
+        {
+            "count": 1,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 1,
+            "name": "SPOTLIGHT",
+            "nato_stock_num": "6220-99-301-8625",
+            "part_num": "STC2594"
+        },
+        {
+            "annotation": "U1030",
+            "count": 1,
+            "included": true,
+            "key": 2,
+            "name": "LAMP, FILAMENT",
+            "nato_stock_num": "NP",
+            "part_num": "STC4451"
+        },
+        {
+            "count": 1,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 3,
+            "name": "CONNECTOR, PLUG, ELECTRICAL",
+            "nato_stock_num": "5935-99-147-3276",
+            "part_num": "STC2498"
+        },
+        {
+            "count": 11,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 4,
+            "name": "CABLE ASSEMBLY, SPECIAL PURPOSE, ELECTRICAL",
+            "nato_stock_num": "6150-99-722-8367",
+            "part_num": "STC2609"
+        },
+        {
+            "count": 1,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 5,
+            "name": "BRACKET, LIGHT RETENSION",
+            "nato_stock_num": "6220-99-940-6053",
+            "part_num": "STC2729"
+        },
+        {
+            "count": 8,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 6,
+            "name": "RIVET, BLIND",
+            "nato_stock_num": "5320-99-700-3229",
+            "part_num": "STC2452"
+        },
+        {
+            "count": 1,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 7,
+            "name": "CONNECTOR, RECEPTACLE, ELECTRICAL",
+            "nato_stock_num": "5935-99-902-3439",
+            "part_num": "STC2667"
+        },
+        {
+            "count": 1,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 8,
+            "name": "CONNECTOR, RECEPTACLE, ELECTRICAL",
+            "nato_stock_num": "5935-99-500-6034",
+            "part_num": "STC2492"
+        },
+        {
+            "count": 4,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 9,
+            "name": ", SCREW, MACHINE",
+            "nato_stock_num": "5305-99-271-0389",
+            "part_num": "$TC2726"
+        },
+        {
+            "count": 4,
+            "dmc_army": "G1",
+            "included": true,
+            "key": 10,
+            "name": "WASHER, FLAT",
+            "nato_stock_num": "5310-99-122-3030",
+            "part_num": "WA103001"
+        },
+        {
+            "count": 4,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 11,
+            "name": "NUT, SELF-LOCKING, HEXAGON",
+            "nato_stock_num": "5310-99-452-3924",
+            "part_num": "STC2727"
+        },
+        {
+            "count": 1,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 12,
+            "name": "LIGHT, EXTENSION",
+            "nato_stock_num": "6230-99-663-6026",
+            "part_num": "STC4844"
+        },
+        {
+            "count": 1,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 13,
+            "name": "LAMP, INCANDESCENT",
+            "nato_stock_num": "6240-99-573-6013",
+            "part_num": "STC3460"
+        },
+        {
+            "count": 1,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 14,
+            "name": "CONNECTOR, PLUG, ELECTRICAL",
+            "nato_stock_num": "5935-99-147-3276",
+            "part_num": "STC2498"
+        }
+    ],
+    "table_path": "chapter_2-11/sub_chapter_2-11-7/Floodlight_1/table.png"
+}

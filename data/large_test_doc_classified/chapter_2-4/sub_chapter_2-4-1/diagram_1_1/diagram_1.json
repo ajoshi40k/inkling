@@ -1,0 +1,81 @@
+{
+    "annotation_name": "diagram_1",
+    "diagram_path": "chapter_2-4/sub_chapter_2-4-1/diagram_1_1/diagram.png",
+    "table_data": [
+        {
+            "annotation": "Front, U1030",
+            "count": 1,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 1,
+            "name": "PROPELLER SHAFT",
+            "nato_stock_num": "2520-99-839-9963",
+            "part_num": "TVB100610"
+        },
+        {
+            "annotation": "U1030",
+            "count": 2,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 2,
+            "name": "PARTS KIT, UNIVERSAL JOINT",
+            "nato_stock_num": "2520-99-834-3765",
+            "part_num": "STC4807"
+        },
+        {
+            "count": 8,
+            "dmc_army": "6MT10",
+            "included": true,
+            "key": 3,
+            "name": "CIRCLIP",
+            "nato_stock_num": "5340-99-836-8540",
+            "part_num": "242522"
+        },
+        {
+            "count": 2,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 4,
+            "name": "LUBRICATOR",
+            "nato_stock_num": "4930-99-208-9923",
+            "part_num": "TYL100030"
+        },
+        {
+            "count": 1,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 5,
+            "name": "BOOT, DUST AND MOISTURE SEAL",
+            "nato_stock_num": "2520-99-834-0531",
+            "part_num": "TVE100000"
+        },
+        {
+            "count": 1,
+            "dmc_army": "6MT1",
+            "included": true,
+            "key": 6,
+            "name": "LUBRICATING NIPPLE",
+            "nato_stock_num": "4730-99-943-9374",
+            "part_num": "234532"
+        },
+        {
+            "count": 8,
+            "dmc_army": "G1",
+            "included": true,
+            "key": 7,
+            "name": "NUT, SELF-LOCKING, HEXAGON",
+            "nato_stock_num": "5310-99-137-4330",
+            "part_num": "FL384/17"
+        },
+        {
+            "count": 4,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 8,
+            "name": "BOLT, MACHINE",
+            "nato_stock_num": "5306-99-755-7762-",
+            "part_num": "509045P-"
+        }
+    ],
+    "table_path": "chapter_2-4/sub_chapter_2-4-1/diagram_1_1/table.png"
+}

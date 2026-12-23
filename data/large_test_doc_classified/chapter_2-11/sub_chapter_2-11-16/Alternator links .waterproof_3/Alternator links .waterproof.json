@@ -1,0 +1,35 @@
+{
+    "annotation_name": "Alternator links .waterproof",
+    "diagram_path": "chapter_2-11/sub_chapter_2-11-16/Alternator links .waterproof_3/diagram.png",
+    "table_data": [
+        {
+            "annotation": "Upper (FFR)",
+            "count": 1,
+            "dmc_army": "7XDW",
+            "included": true,
+            "key": 1,
+            "name": "BRACKET, MOUNTING",
+            "nato_stock_num": "5340-99-550-1718",
+            "part_num": "AHU710120"
+        },
+        {
+            "count": 1,
+            "dmc_army": "7XDW",
+            "included": true,
+            "key": 2,
+            "name": "WIRING HARNESS",
+            "nato_stock_num": "6150-99-733-1080",
+            "part_num": "STC4361"
+        },
+        {
+            "count": 1,
+            "dmc_army": "7XDW",
+            "included": true,
+            "key": 3,
+            "name": "DUMMY CONNECTOR, PLUG",
+            "nato_stock_num": "5935-99-499-7534",
+            "part_num": "IPS100030"
+        }
+    ],
+    "table_path": "chapter_2-11/sub_chapter_2-11-16/Alternator links .waterproof_3/table.png"
+}

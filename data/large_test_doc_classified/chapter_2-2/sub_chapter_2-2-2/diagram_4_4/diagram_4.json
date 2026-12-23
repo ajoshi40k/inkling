@@ -1,0 +1,61 @@
+{
+    "annotation_name": "diagram_4",
+    "diagram_path": "chapter_2-2/sub_chapter_2-2-2/diagram_4_4/diagram.png",
+    "table_data": [
+        {
+            "count": 1,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 24,
+            "name": "SPRING, TORSION/ COMPRESSION",
+            "nato_stock_num": "5360-99-548-4010",
+            "part_num": "FTC4483"
+        },
+        {
+            "annotation": "U1030",
+            "count": 1,
+            "included": true,
+            "key": 25,
+            "name": "CAM INHIBITION",
+            "nato_stock_num": "NP",
+            "part_num": "FTC3713"
+        },
+        {
+            "annotation": "U1030",
+            "count": 1,
+            "included": true,
+            "key": 26,
+            "name": "INTERLOCK",
+            "nato_stock_num": "NP",
+            "part_num": "FTC3587"
+        },
+        {
+            "count": 1,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 27,
+            "name": "0-RING",
+            "nato_stock_num": "5331-99-736-4041",
+            "part_num": "FTC3975"
+        },
+        {
+            "count": 1,
+            "dmc_army": "G1",
+            "included": true,
+            "key": 28,
+            "name": "SCREW, CAP, HEXAGON HEAD",
+            "nato_stock_num": "5305-99-122-5360",
+            "part_num": "FS106167L"
+        },
+        {
+            "count": 1,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 29,
+            "name": "PIPE, PLASTICS, SEMI-RIGID",
+            "nato_stock_num": "2520-99-943-1117",
+            "part_num": "FRC9430"
+        }
+    ],
+    "table_path": "chapter_2-2/sub_chapter_2-2-2/diagram_4_4/table.png"
+}

@@ -1,0 +1,116 @@
+{
+    "annotation_name": "Cooler, fiUI ' r",
+    "diagram_path": "chapter_2-10/sub_chapter_2-10-4/Cooler, fiUI ' r_2/diagram.png",
+    "table_data": [
+        {
+            "annotation": "Desertised Ambulance",
+            "count": 1,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 1,
+            "name": "COOLER, FLUID, TRANSMISSION",
+            "nato_stock_num": "2520-99-934-6677",
+            "part_num": "ESR3229"
+        },
+        {
+            "count": 1,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 2,
+            "name": "BRACKET, MOUNTING",
+            "nato_stock_num": "5340-99-987-4915",
+            "part_num": "UBU100470"
+        },
+        {
+            "count": 2,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 3,
+            "name": "BRACKET, MOUNTING",
+            "nato_stock_num": "5340-99-357-7725",
+            "part_num": "UBU100480"
+        },
+        {
+            "count": 2,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 4,
+            "name": "BOLT, U",
+            "nato_stock_num": "5306-99-125-9210",
+            "part_num": "NRC7459"
+        },
+        {
+            "count": 4,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 5,
+            "name": "WASHER, FLAT",
+            "nato_stock_num": "5310-99-215-9928",
+            "part_num": "WA106042"
+        },
+        {
+            "count": 4,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 6,
+            "name": "NUT, SELF-LOCKING, HEXAGON",
+            "nato_stock_num": "5310-99-499-8033",
+            "part_num": "FY106046"
+        },
+        {
+            "count": 2,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 7,
+            "name": "SCREW, MACHINE",
+            "nato_stock_num": "5305-99-493-5012",
+            "part_num": "SP105101L"
+        },
+        {
+            "count": 2,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 8,
+            "name": "NUT, PLAIN, EXTENDED WASHER, HEXAGON",
+            "nato_stock_num": "5310-99-414-6661",
+            "part_num": "FN105047L."
+        },
+        {
+            "count": 2,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 9,
+            "name": "SCREW, CAP, HEXAGON HEAD",
+            "nato_stock_num": "5305-99-690-6664",
+            "part_num": "DBP8146"
+        },
+        {
+            "count": 2,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 10,
+            "name": "SCREW, CAP, HEXAGON HEAD",
+            "nato_stock_num": "5305-99-737-6170",
+            "part_num": "FS106206"
+        },
+        {
+            "count": 4,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 11,
+            "name": "WASHER, FLAT",
+            "nato_stock_num": "5310-99-215-9928",
+            "part_num": "WA106042"
+        },
+        {
+            "count": 4,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 12,
+            "name": "NUT, SELF-LOCKIN~, HEXAGON",
+            "nato_stock_num": "5310-99-499-8033",
+            "part_num": "FY106046"
+        }
+    ],
+    "table_path": "chapter_2-10/sub_chapter_2-10-4/Cooler, fiUI ' r_2/table.png"
+}

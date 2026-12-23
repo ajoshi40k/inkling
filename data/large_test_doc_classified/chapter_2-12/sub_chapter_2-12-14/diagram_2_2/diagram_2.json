@@ -1,0 +1,135 @@
+{
+    "annotation_name": "diagram_2",
+    "diagram_path": "chapter_2-12/sub_chapter_2-12-14/diagram_2_2/diagram.png",
+    "table_data": [
+        {
+            "count": 1,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 1,
+            "name": "FRAME, WINDSCREEN, VEHICULAR",
+            "nato_stock_num": "2510-99-740-0893",
+            "part_num": "MUC2594"
+        },
+        {
+            "count": 1,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 2,
+            "name": "WINDSCREEN, VEHICULAR",
+            "nato_stock_num": "2510-99-839-5431",
+            "part_num": "CMB500710"
+        },
+        {
+            "count": 1,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 3,
+            "name": "SEAL, RUBBER SPECIAL SHAPED SECTION",
+            "nato_stock_num": "5330~99~740~0894",
+            "part_num": "MUC3733"
+        },
+        {
+            "annotation": "RH",
+            "count": 1,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 4,
+            "name": "BRACKET, MOUNTING",
+            "nato_stock_num": "5340-99-001-6972",
+            "part_num": "MUC7911"
+        },
+        {
+            "count": 2,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 5,
+            "name": "GASKET",
+            "nato_stock_num": "5330-99-126-0575",
+            "part_num": "MXC9982"
+        },
+        {
+            "count": 2,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 6,
+            "name": "GASKET",
+            "nato_stock_num": "5330-99-377-5153",
+            "part_num": "MXC9983"
+        },
+        {
+            "count": 2,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 7,
+            "name": "WASHER, FLAT",
+            "nato_stock_num": "5310-99-001-6973",
+            "part_num": "AYF500090"
+        },
+        {
+            "count": 2,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 8,
+            "name": "SPACER., PLATE",
+            "nato_stock_num": "5365-99-973-3638",
+            "part_num": "LR016689"
+        },
+        {
+            "count": 2,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 9,
+            "name": "PLATE, MOUNTING",
+            "nato_stock_num": "5340-99-215-7409",
+            "part_num": "LR016671"
+        },
+        {
+            "count": 6,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 10,
+            "name": "BOLT, MACHINE",
+            "nato_stock_num": "5306-99-386-7655",
+            "part_num": "FB108101L"
+        },
+        {
+            "count": 6,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 11,
+            "name": "WASHER, FLAT",
+            "nato_stock_num": "5310-99-856-4224",
+            "part_num": "WA108056"
+        },
+        {
+            "count": 1,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 12,
+            "name": "SEAL, NONMETALLIC STRIP",
+            "nato_stock_num": "5330-99-488-6082",
+            "part_num": "LR016690"
+        },
+        {
+            "annotation": "RH",
+            "count": 1,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 13,
+            "name": "MOULDING, TRIM",
+            "nato_stock_num": "2510-99-788-8230",
+            "part_num": "MTC5212"
+        },
+        {
+            "count": 4,
+            "dmc_army": "G1",
+            "included": true,
+            "key": 14,
+            "name": "SCREW, TAPPING, THREAD FORMING",
+            "nato_stock_num": "5305-99-788-7258",
+            "part_num": "AB606084"
+        }
+    ],
+    "table_path": "chapter_2-12/sub_chapter_2-12-14/diagram_2_2/table.png"
+}

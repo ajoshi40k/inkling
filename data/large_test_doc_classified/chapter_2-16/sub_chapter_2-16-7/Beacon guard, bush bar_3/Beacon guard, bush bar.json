@@ -1,0 +1,89 @@
+{
+    "annotation_name": "Beacon guard, bush bar",
+    "diagram_path": "chapter_2-16/sub_chapter_2-16-7/Beacon guard, bush bar_3/diagram.png",
+    "table_data": [
+        {
+            "count": 1,
+            "included": true,
+            "key": 1,
+            "name": ". BEACON GUARD",
+            "nato_stock_num": "NP",
+            "part_num": "MSP0113"
+        },
+        {
+            "count": 1,
+            "included": true,
+            "key": 2,
+            "name": "BUSH BAR, FRONT ASSY",
+            "nato_stock_num": "NP",
+            "part_num": "MSP0125"
+        },
+        {
+            "count": 2,
+            "included": true,
+            "key": 3,
+            "name": "REAR LAMP, GUARDS, FORMED",
+            "nato_stock_num": "NP",
+            "part_num": "MSP0112"
+        },
+        {
+            "count": 6,
+            "dmc_army": "G1",
+            "included": true,
+            "key": 4,
+            "name": "SCREW, CAP, HEXAGON HEAD",
+            "nato_stock_num": "5305-99-122-5360",
+            "part_num": "FS106167L"
+        },
+        {
+            "count": 4,
+            "dmc_army": "G1",
+            "included": true,
+            "key": 5,
+            "name": "SETSCREW, HEX HD, M1 CX 40 LONG",
+            "nato_stock_num": "5305-99-122-4910",
+            "part_num": "C"
+        },
+        {
+            "count": 18,
+            "dmc_army": "G1",
+            "included": true,
+            "key": 6,
+            "name": "WASHER, FLAT",
+            "nato_stock_num": "5310-99-122-6476"
+        },
+        {
+            "count": 4,
+            "dmc_army": "G1",
+            "included": true,
+            "key": 7,
+            "name": "NUT, SELF LOCKING, HEXAGON",
+            "nato_stock_num": "5310-99-122-5497"
+        },
+        {
+            "count": 8,
+            "dmc_army": "G1",
+            "included": true,
+            "key": 8,
+            "name": "WASHER, LOCK",
+            "nato_stock_num": "5310-99-208-6458"
+        },
+        {
+            "count": 1,
+            "dmc_army": "G1",
+            "included": true,
+            "key": 9,
+            "name": "WASHER, FLAT",
+            "nato_stock_num": "5310-99-122-6474"
+        },
+        {
+            "count": 10,
+            "dmc_army": "G1",
+            "included": true,
+            "key": 10,
+            "name": "NUT, PLAIN, BLIND RIVET",
+            "nato_stock_num": "5310-99-138-4838"
+        }
+    ],
+    "table_path": "chapter_2-16/sub_chapter_2-16-7/Beacon guard, bush bar_3/table.png"
+}

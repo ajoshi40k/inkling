@@ -1,0 +1,196 @@
+{
+    "annotation_name": "Hood, engine compartment",
+    "diagram_path": "chapter_2-12/sub_chapter_2-12-12/Hood, engine compartment_2/diagram.png",
+    "table_data": [
+        {
+            "count": 1,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 1,
+            "name": "HOOD, ENGINE COMPARTMENT",
+            "nato_stock_num": "2510-99-429-1906",
+            "part_num": "ALR8069"
+        },
+        {
+            "count": 2,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 2,
+            "name": "HINGE, HOOD, VEHICULAR",
+            "nato_stock_num": "2510-99-796-6161",
+            "part_num": "AHU710010"
+        },
+        {
+            "count": 6,
+            "dmc_army": "G1",
+            "included": true,
+            "key": 3,
+            "name": "SCREW, MACHINE",
+            "nato_stock_num": "5305-99-842-2051",
+            "part_num": "SF106201L"
+        },
+        {
+            "count": 6,
+            "dmc_army": "G1",
+            "included": true,
+            "key": 4,
+            "name": "WASHER, FLAT",
+            "nato_stock_num": "5310-99-122-3033",
+            "part_num": "WB106041L"
+        },
+        {
+            "count": 6,
+            "dmc_army": "G1",
+            "included": true,
+            "key": 5,
+            "name": "WASHER, LOCK",
+            "nato_stock_num": "5310-99-208-6458",
+            "part_num": "WL106002"
+        },
+        {
+            "count": 6,
+            "dmc_army": "G1",
+            "included": true,
+            "key": 6,
+            "name": "NUT, PLAIN, HEXAGON",
+            "nato_stock_num": "5310-99-122-5295",
+            "part_num": "NH106041L"
+        },
+        {
+            "count": 2,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 7,
+            "name": "BUSH, BONNET HINGE",
+            "nato_stock_num": "2540-99-824-3038",
+            "part_num": "346849"
+        },
+        {
+            "count": 1,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 8,
+            "name": "CATCH, HOOD, VEHICULAR",
+            "nato_stock_num": "2590-99-535-6814",
+            "part_num": "AGB710020"
+        },
+        {
+            "count": 1,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 9,
+            "name": "HOOK, SAFETY",
+            "nato_stock_num": "2590-99-310-8710",
+            "part_num": "MUC6457"
+        },
+        {
+            "count": 3,
+            "dmc_army": "G1",
+            "included": true,
+            "key": 10,
+            "name": "SCREW, MACHINE",
+            "nato_stock_num": "5305-99-122-6643",
+            "part_num": "SE106161L"
+        },
+        {
+            "count": 3,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 11,
+            "name": "WASHER, LOCK",
+            "nato_stock_num": "5310-99-495-6411",
+            "part_num": "WF106001L"
+        },
+        {
+            "count": 3,
+            "dmc_army": "G1",
+            "included": true,
+            "key": 12,
+            "name": "NUT, PLAIN, BLIND RIVET",
+            "nato_stock_num": "5310-99-138-4838",
+            "part_num": "NN106022L"
+        },
+        {
+            "count": 4,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 13,
+            "name": "BUMPER, RUBBER",
+            "nato_stock_num": "5340-99-825-6031",
+            "part_num": "391287"
+        },
+        {
+            "count": 4,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 14,
+            "name": "SCREW",
+            "nato_stock_num": "5305-99-192-4958",
+            "part_num": "SE108404L"
+        },
+        {
+            "count": 4,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 15,
+            "name": "NUT, PLAIN, HEXAGON",
+            "nato_stock_num": "5310-99-909-5980",
+            "part_num": "NH108044"
+        },
+        {
+            "count": 4,
+            "dmc_army": "G1",
+            "included": true,
+            "key": 16,
+            "name": "NUT, PLAIN, BLIND RIVET",
+            "nato_stock_num": "5310-99-786-8369",
+            "part_num": "NN108021"
+        },
+        {
+            "count": 2,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 17,
+            "name": "BUMPER, RUBBER",
+            "nato_stock_num": "2510-99-796-6152",
+            "part_num": "MRC6270"
+        },
+        {
+            "count": 1,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 18,
+            "name": "ROD, HOOD, VEHICULAR",
+            "nato_stock_num": "2510-99-517-3063",
+            "part_num": "ALR9022"
+        },
+        {
+            "count": 1,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 19,
+            "name": "CLIP, SPRING TENSION",
+            "nato_stock_num": "5340-99-254-7591",
+            "part_num": "PRC3180"
+        },
+        {
+            "count": 1,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 20,
+            "name": "GROMMET",
+            "nato_stock_num": "5325-99-075-8022",
+            "part_num": "AYA10004L"
+        },
+        {
+            "count": 1,
+            "dmc_army": "7XD",
+            "included": false,
+            "key": 21,
+            "name": "SEAL, DRAIN CHANNEL",
+            "nato_stock_num": "2540-99-951-3900",
+            "part_num": "MWC2567"
+        }
+    ],
+    "table_path": "chapter_2-12/sub_chapter_2-12-12/Hood, engine compartment_2/table.png"
+}

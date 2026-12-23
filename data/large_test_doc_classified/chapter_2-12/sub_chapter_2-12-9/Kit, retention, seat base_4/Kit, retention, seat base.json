@@ -1,0 +1,146 @@
+{
+    "annotation_name": "Kit, retention, seat base",
+    "diagram_path": "chapter_2-12/sub_chapter_2-12-9/Kit, retention, seat base_4/diagram.png",
+    "table_data": [
+        {
+            "annotation": "Vehicles without EGR-with stowage mat between seats Up to",
+            "count": 1,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 1,
+            "name": "BRACKET, RETAINING",
+            "nato_stock_num": "2540-99-317-6517",
+            "part_num": "RRC8365"
+        },
+        {
+            "annotation": "Up to VA102315",
+            "count": 1,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 2,
+            "name": "PLATE ASSEMBLY, BUSH",
+            "nato_stock_num": "2540-99-319-8500",
+            "part_num": "AWR47314"
+        },
+        {
+            "annotation": "Up to VA102315 )From",
+            "count": 42,
+            "dmc_army": "G1",
+            "included": true,
+            "key": 3,
+            "name": "RIVET, BLIND",
+            "nato_stock_num": "5320-99-631-0777",
+            "part_num": "RU608313L"
+        },
+        {
+            "annotation": ")From )VA102316",
+            "count": 24,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 4,
+            "name": "NUT, PLAIN, BLIND RIVET",
+            "nato_stock_num": "5310-01-450-3888",
+            "part_num": "AWR4731"
+        },
+        {
+            "annotation": ")VA102316",
+            "count": 44,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 5,
+            "name": "NUT, PLAIN, BLIND RIVET",
+            "nato_stock_num": "5310-01-451-1950",
+            "part_num": "RRC8666"
+        },
+        {
+            "count": 41,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 6,
+            "name": "SCREW, MACHINE",
+            "nato_stock_num": "5305-99-300-0789",
+            "part_num": "SE108201L"
+        },
+        {
+            "annotation": "Up to",
+            "count": 14,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 7,
+            "name": "MAT, FLOOR",
+            "nato_stock_num": "2540-99-870-0209",
+            "part_num": "RRC8378"
+        },
+        {
+            "annotation": "Up to VA102315 )From",
+            "count": 44,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 8,
+            "name": "FASTENER, DRIVE",
+            "nato_stock_num": "5325-99-442-4547",
+            "part_num": "AFU1897LDE"
+        },
+        {
+            "annotation": ")From )VA102316",
+            "count": 4,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 9,
+            "name": "SCREW, MACHINE",
+            "nato_stock_num": "5305-99-300-0789",
+            "part_num": "SE108201L"
+        },
+        {
+            "annotation": ")VA102316 Vehicles with",
+            "count": 4,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 10,
+            "name": "WASHER, FLAT",
+            "nato_stock_num": "5310-99-856-4224",
+            "part_num": "WA108056"
+        },
+        {
+            "annotation": "Vehicles with EGR- with ECU box assembly between seats )Fixing bar",
+            "count": 12,
+            "dmc_army": "7XD",
+            "included": false,
+            "key": 11,
+            "name": "BRACKET, RETAINING",
+            "nato_stock_num": "2540-99-317-6517",
+            "part_num": "RRC8365AWR4731"
+        },
+        {
+            "annotation": ")Fixing bar )",
+            "count": 22,
+            "dmc_army": "7XD",
+            "included": false,
+            "key": 12,
+            "name": "NUT, PLAIN, BLIND RIVET",
+            "nato_stock_num": "5310-01-450-3888",
+            "part_num": "AWR4731"
+        },
+        {
+            "annotation": ") )",
+            "count": 2,
+            "dmc_army": "7XD",
+            "included": false,
+            "key": 13,
+            "name": "NUT, PLAIN, BLIND RIVET",
+            "nato_stock_num": "5310-01-451-1950",
+            "part_num": "RRC866q"
+        },
+        {
+            "annotation": ")",
+            "count": 4,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 114,
+            "name": "BOLT, MACHINE",
+            "nato_stock_num": "5306-99-702-1830",
+            "part_num": "FS108207L"
+        }
+    ],
+    "table_path": "chapter_2-12/sub_chapter_2-12-9/Kit, retention, seat base_4/table.png"
+}

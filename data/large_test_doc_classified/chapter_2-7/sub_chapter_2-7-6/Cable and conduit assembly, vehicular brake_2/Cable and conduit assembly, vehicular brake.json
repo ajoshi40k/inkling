@@ -1,0 +1,36 @@
+{
+    "annotation_name": "Cable and conduit assembly, vehicular brake",
+    "diagram_path": "chapter_2-7/sub_chapter_2-7-6/Cable and conduit assembly, vehicular brake_2/diagram.png",
+    "table_data": [
+        {
+            "count": 1,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 1,
+            "name": "CABLE AND CONDUIT ASSEMBLY, VEHICULAR BRAKE",
+            "nato_stock_num": "2530-99-926-3511",
+            "part_num": "SPB500200"
+        },
+        {
+            "annotation": "LH Stg only",
+            "count": 1,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 2,
+            "name": "BRACKET, VEHICULAR COMPONENTS",
+            "nato_stock_num": "2590-99-096-4411",
+            "part_num": "ANR3227"
+        },
+        {
+            "annotation": "LH Stg only",
+            "count": 1,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 3,
+            "name": "CLIP, SPRING TENSION",
+            "nato_stock_num": "5340-99-254-7591",
+            "part_num": "PRC3180"
+        }
+    ],
+    "table_path": "chapter_2-7/sub_chapter_2-7-6/Cable and conduit assembly, vehicular brake_2/table.png"
+}

@@ -1,0 +1,116 @@
+{
+    "annotation_name": "Air cleaner mountings",
+    "diagram_path": "chapter_2-8/sub_chapter_2-8-8/Air cleaner mountings_4/diagram.png",
+    "table_data": [
+        {
+            "count": 1,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 1,
+            "name": "BRACKET, MOUNTING",
+            "nato_stock_num": "5340-99-599-0128",
+            "part_num": "ERR2850"
+        },
+        {
+            "count": 1,
+            "dmc_army": "JXD",
+            "included": true,
+            "key": 2,
+            "name": "BRACKET, MOUNTING",
+            "nato_stock_num": "5340-99-215-9081",
+            "part_num": "ERR2851"
+        },
+        {
+            "count": 1,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 3,
+            "name": "SCREW, CAP, HEXAGON HEAD",
+            "nato_stock_num": "5305-99-500-5203",
+            "part_num": "FS108161L"
+        },
+        {
+            "count": 1,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 4,
+            "name": "NUT, PLAIN, EXTENDED WASHER, HEXAGON",
+            "nato_stock_num": "5310-99-499-8033",
+            "part_num": "FN108046"
+        },
+        {
+            "count": 1,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 5,
+            "name": "BOLT, MACHINE",
+            "nato_stock_num": "5306-99-702-1830",
+            "part_num": "FS108207L"
+        },
+        {
+            "count": 2,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 6,
+            "name": "CLAMP, LOOP",
+            "nato_stock_num": "5340-99-968-1898",
+            "part_num": "ERR4688"
+        },
+        {
+            "count": 4,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 7,
+            "name": "MOUNT, RESILIENT",
+            "nato_stock_num": "5340-99-372-4325",
+            "part_num": "ERR2337"
+        },
+        {
+            "count": 1,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 8,
+            "name": "CLIP, SPRING TENSION",
+            "nato_stock_num": "5340-99-808-7620",
+            "part_num": "ESR1373"
+        },
+        {
+            "count": 2,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 9,
+            "name": "NUT, PLAIN, EXTENDED WASHER, HEXAGON",
+            "nato_stock_num": "5310-99-601-8073",
+            "part_num": "FN106047L"
+        },
+        {
+            "count": 1,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 10,
+            "name": "BRACKET, ANGLE",
+            "nato_stock_num": "5340-99-800-3982",
+            "part_num": "NRC2089"
+        },
+        {
+            "count": 2,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 11,
+            "name": "NUT, PLAIN, EXTENDED WASHER, HEXAGON",
+            "nato_stock_num": "5310-99-601-8073",
+            "part_num": "FN106047L"
+        },
+        {
+            "annotation": "Waterproof",
+            "count": 2,
+            "dmc_army": "7XDW",
+            "included": true,
+            "key": 12,
+            "name": "SPACER",
+            "nato_stock_num": "5365-99-573-6407",
+            "part_num": "MYF100830"
+        }
+    ],
+    "table_path": "chapter_2-8/sub_chapter_2-8-8/Air cleaner mountings_4/table.png"
+}

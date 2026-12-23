@@ -1,0 +1,88 @@
+{
+    "annotation_name": "Screen wiper, rear",
+    "diagram_path": "chapter_2-11/sub_chapter_2-11-32/Screen wiper, rear_6/diagram.png",
+    "table_data": [
+        {
+            "count": 1,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 1,
+            "name": "MOTOR, WINDSHIELD WIPER, ELECTRIC",
+            "nato_stock_num": "2540-99-951-0215",
+            "part_num": "RRC8567"
+        },
+        {
+            "count": 2,
+            "dmc_army": "7XDW",
+            "included": true,
+            "key": 2,
+            "name": "GROMMET, NONMETALLIC",
+            "nato_stock_num": "5325-99-308-6032",
+            "part_num": "AMR3932"
+        },
+        {
+            "count": 1,
+            "dmc_army": "7XDW",
+            "included": true,
+            "key": 3,
+            "name": "WASHER, FLAT",
+            "nato_stock_num": "5310-99-802-2810",
+            "part_num": "AMR3933"
+        },
+        {
+            "count": 1,
+            "dmc_army": "7XDW",
+            "included": true,
+            "key": 4,
+            "name": "NUT, PLAIN, HEXAGON",
+            "nato_stock_num": "5310-99-297-5718",
+            "part_num": "AMR3934"
+        },
+        {
+            "count": 1,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 5,
+            "name": "SCREW, PAINT CLEARING",
+            "nato_stock_num": "5305-99-771-8383",
+            "part_num": "GG106252"
+        },
+        {
+            "count": 1,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 6,
+            "name": "WASHER, FLAT",
+            "nato_stock_num": "5310-99-977-1694",
+            "part_num": "MRC5527"
+        },
+        {
+            "count": 1,
+            "dmc_army": "G1",
+            "included": true,
+            "key": 7,
+            "name": "NUT, PLAIN, HEXAGON",
+            "nato_stock_num": "5310-99-122-5296",
+            "part_num": "NH108041L"
+        },
+        {
+            "count": 1,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 8,
+            "name": "ARM, WINDSHIELD WIPER",
+            "nato_stock_num": "2540-99-300-3292",
+            "part_num": "PRC8558"
+        },
+        {
+            "count": 1,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 9,
+            "name": "BLADE, WINDSHIELD WIPER",
+            "nato_stock_num": "2540-99-223-2190",
+            "part_num": "DKC000110PMD"
+        }
+    ],
+    "table_path": "chapter_2-11/sub_chapter_2-11-32/Screen wiper, rear_6/table.png"
+}

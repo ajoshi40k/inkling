@@ -1,0 +1,192 @@
+{
+    "annotation_name": "Seat bases, covers and fittings",
+    "diagram_path": "chapter_2-12/sub_chapter_2-12-9/Seat bases, covers and fittings_2/diagram.png",
+    "table_data": [
+        {
+            "annotation": "110 and Ambulance",
+            "count": 1,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 1,
+            "name": "0 PANEL, BODY, VEHICULAR",
+            "nato_stock_num": "2510-99-517-5174",
+            "part_num": "ALR7228"
+        },
+        {
+            "annotation": "Tool locker",
+            "count": 1,
+            "dmc_army": "7XDW",
+            "included": true,
+            "key": 2,
+            "name": "0 0 PANEL, BODY, VEHICULAR",
+            "nato_stock_num": "2510-99-129-8534",
+            "part_num": "ALR9346"
+        },
+        {
+            "count": 1,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 3,
+            "name": "\" 0 TRAY, BATTERY",
+            "nato_stock_num": "6160-99-726-0106",
+            "part_num": "MXC8556"
+        },
+        {
+            "count": 1,
+            "dmc_army": "G1",
+            "included": true,
+            "key": 4,
+            "name": "0 0 RIVET, BLIND",
+            "nato_stock_num": "5320-99-970-3518",
+            "part_num": "78248"
+        },
+        {
+            "annotation": "110 and Ambulance-Winterised",
+            "count": 1,
+            "dmc_army": ".7XDW",
+            "included": false,
+            "key": 5,
+            "name": "0 PANEL, BODY, VEHICULAR",
+            "nato_stock_num": "2510-99-573-6244",
+            "part_num": "AXL710010"
+        },
+        {
+            "annotation": "Tool locker",
+            "count": 1,
+            "dmc_army": "7XDW",
+            "included": false,
+            "key": 6,
+            "name": "0 0 PANEL, BODY, VEHICULAR",
+            "nato_stock_num": "2510-99-129-8534",
+            "part_num": "ALR9346"
+        },
+        {
+            "count": 1,
+            "dmc_army": "7XDW",
+            "included": false,
+            "key": 7,
+            "name": "0 0 TRAY, BATTERY",
+            "nato_stock_num": "6160-99-573-6488",
+            "part_num": "YJC100920"
+        },
+        {
+            "count": 1,
+            "dmc_army": "G1",
+            "included": false,
+            "key": 0,
+            "name": ": 0 RIVET, BLIND",
+            "nato_stock_num": "5320-99-970-3518",
+            "part_num": "78248"
+        },
+        {
+            "count": 5,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 9,
+            "name": "oSCREW,CAP,HEXAGON HEAD",
+            "nato_stock_num": "5305-99-737-6170",
+            "part_num": "FS106206"
+        },
+        {
+            "count": 2,
+            "dmc_army": "G1",
+            "included": false,
+            "key": 10,
+            "name": "0 SCREW, MACHINE",
+            "nato_stock_num": "5305-99-135-0442",
+            "part_num": "SE106256"
+        },
+        {
+            "count": 7,
+            "dmc_army": "G1",
+            "included": true,
+            "key": 11,
+            "name": "0 WASHER, FLAT",
+            "nato_stock_num": "5310-99-139-0070",
+            "part_num": "WC106041L"
+        },
+        {
+            "count": 7,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 12,
+            "name": "0 NUT, SELF-LOCKING, HEXAGON",
+            "nato_stock_num": "5310-99-499-8033",
+            "part_num": "FY106046"
+        },
+        {
+            "count": 8,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 13,
+            "name": "OSCREW,CAP,HEXAGON HEAD",
+            "nato_stock_num": "5305-99-737-6170",
+            "part_num": "FS106206"
+        },
+        {
+            "count": 16,
+            "dmc_army": "7FW",
+            "included": true,
+            "key": 14,
+            "name": "0 WASHER,LOCK",
+            "nato_stock_num": "5310-99-966-2649",
+            "part_num": "WL106041"
+        },
+        {
+            "count": 8,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 15,
+            "name": "0 NUT, SELF-LOCKING, HEXAGON",
+            "nato_stock_num": "5310-99-499-8033",
+            "part_num": "FY106046"
+        },
+        {
+            "count": 4,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 16,
+            "name": "0 SCREW, CAP, HEXAGON HEAD",
+            "nato_stock_num": "5305-99-737-6170",
+            "part_num": "FS106206"
+        },
+        {
+            "count": 4,
+            "dmc_army": "G1",
+            "included": true,
+            "key": 17,
+            "name": "0 WASHER, FLAT",
+            "nato_stock_num": "5310-99-139-0070",
+            "part_num": "WC106041L"
+        },
+        {
+            "count": 4,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 18,
+            "name": "0 NUT, GRIP",
+            "nato_stock_num": "5310-99-668-7687",
+            "part_num": "NK106082"
+        },
+        {
+            "count": 1,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 19,
+            "name": "0 GUARD, WIRING HARNESS",
+            "nato_stock_num": "2540-99-386-6470",
+            "part_num": "RRC8703"
+        },
+        {
+            "annotation": "RH",
+            "count": 1,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 20,
+            "name": "0 BRACKET, ANGLE",
+            "nato_stock_num": "5340-99-805-5680",
+            "part_num": "ASR1860"
+        }
+    ],
+    "table_path": "chapter_2-12/sub_chapter_2-12-9/Seat bases, covers and fittings_2/table.png"
+}

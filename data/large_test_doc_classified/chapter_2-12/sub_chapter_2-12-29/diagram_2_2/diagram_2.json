@@ -1,0 +1,165 @@
+{
+    "annotation_name": "diagram_2",
+    "diagram_path": "chapter_2-12/sub_chapter_2-12-29/diagram_2_2/diagram.png",
+    "table_data": [
+        {
+            "annotation": "110-Bodyside",
+            "count": 22,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 1,
+            "name": "DOOR, ACCESS",
+            "nato_stock_num": "5340-99-771-3872",
+            "part_num": "LR024931"
+        },
+        {
+            "count": 2,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 2,
+            "name": "SEAL, NONMETALLIC SPECIAL SHAPED SECTION",
+            "nato_stock_num": "5330-99-435-6695",
+            "part_num": "RRC8525"
+        },
+        {
+            "count": 11,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 4,
+            "name": "RIVET, BLIND",
+            "nato_stock_num": "5320-99-135-4157",
+            "part_num": "RRC8610"
+        },
+        {
+            "annotation": "RH",
+            "count": 14,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 5,
+            "name": "BOX, ACCESSORIES STOWAGE",
+            "nato_stock_num": "2540-99-301-7122",
+            "part_num": "RRC8574"
+        },
+        {
+            "count": 4,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 6,
+            "name": "TREADSTRIP",
+            "nato_stock_num": "2510-99-883-8766",
+            "part_num": "RRC3925"
+        },
+        {
+            "count": 12,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 7,
+            "name": "RIVET, BLIND",
+            "nato_stock_num": "5320-99-676-3937",
+            "part_num": "RA612346"
+        },
+        {
+            "annotation": "LH",
+            "count": 1,
+            "dmc_army": "7XD",
+            "included": false,
+            "key": 0,
+            "name": "BOX, ACCESSORIES STOWAGE",
+            "nato_stock_num": "2540-99-453-6529",
+            "part_num": "RRC8573"
+        },
+        {
+            "count": 4,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 19,
+            "name": "TREADSTRIP",
+            "nato_stock_num": "2510-99-883-8766",
+            "part_num": "RRC3925"
+        },
+        {
+            "count": 12,
+            "dmc_army": "7XD",
+            "included": false,
+            "key": 10,
+            "name": "RIVET, BLIND",
+            "nato_stock_num": "5320-99-676-3937",
+            "part_num": "RA612346"
+        },
+        {
+            "annotation": "Rear",
+            "count": 1,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 11,
+            "name": "TREADSTRIP",
+            "nato_stock_num": "2510-99-883-8766",
+            "part_num": "RRC3925"
+        },
+        {
+            "annotation": "Rear",
+            "count": 3,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 12,
+            "name": "RIVET, BLIND",
+            "nato_stock_num": "5320-99-507-2202",
+            "part_num": "RRC8611"
+        },
+        {
+            "count": 1,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 13,
+            "name": "STRAP, WEBBING",
+            "nato_stock_num": "5340-99-008-1086",
+            "part_num": "RRC8543"
+        },
+        {
+            "count": 1,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 14,
+            "name": "STRAP, WEBBING",
+            "nato_stock_num": "5340-99-258-0182",
+            "part_num": "RRC8544"
+        },
+        {
+            "count": 2,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 15,
+            "name": "PLATE, REINFORCING",
+            "nato_stock_num": "2540-99-875-8021",
+            "part_num": "IPH100110"
+        },
+        {
+            "count": 4,
+            "dmc_army": "G1",
+            "included": true,
+            "key": 16,
+            "name": "RIVET, BLIND",
+            "nato_stock_num": "5320-99-970-3518",
+            "part_num": "78248"
+        },
+        {
+            "count": 2,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 17,
+            "name": "STAPLE, HOOD STRAP",
+            "nato_stock_num": "2540-99-730-8462",
+            "part_num": "RRC3966"
+        },
+        {
+            "count": 4,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 18,
+            "name": "RIVET, BLIND .-",
+            "nato_stock_num": "5320-99-135-4157",
+            "part_num": "RRC8610"
+        }
+    ],
+    "table_path": "chapter_2-12/sub_chapter_2-12-29/diagram_2_2/table.png"
+}

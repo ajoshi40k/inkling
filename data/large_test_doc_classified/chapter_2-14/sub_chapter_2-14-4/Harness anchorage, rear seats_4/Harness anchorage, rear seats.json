@@ -1,0 +1,71 @@
+{
+    "annotation_name": "Harness anchorage, rear seats",
+    "diagram_path": "chapter_2-14/sub_chapter_2-14-4/Harness anchorage, rear seats_4/diagram.png",
+    "table_data": [
+        {
+            "count": 8,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 1,
+            "name": "BRACKET, DOUBLE ANGLE",
+            "nato_stock_num": "5340-99-887-6781",
+            "part_num": "ALR6722"
+        },
+        {
+            "annotation": "RH",
+            "count": 1,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 2,
+            "name": "BRACKET, DOUBLE ANGLE",
+            "nato_stock_num": "5340-99-611-5333",
+            "part_num": "ALR9198"
+        },
+        {
+            "count": 6,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 3,
+            "name": "BRACKET, VEHICULAR COMPONENTS",
+            "nato_stock_num": "2590-99-219-7960",
+            "part_num": "RRC8187"
+        },
+        {
+            "count": 6,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 4,
+            "name": "ANCHOR PLATE ASSEMBLY",
+            "nato_stock_num": "2590-99-301-7191",
+            "part_num": "MXC7264"
+        },
+        {
+            "count": 16,
+            "dmc_army": "G1",
+            "included": true,
+            "key": 5,
+            "name": "RIVET, BLIND",
+            "nato_stock_num": "5320-99-970-3518",
+            "part_num": "78248"
+        },
+        {
+            "count": 4,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 6,
+            "name": "SCREW, MACHINE",
+            "nato_stock_num": "5305-99-234-4403",
+            "part_num": "RRC8188"
+        },
+        {
+            "count": 4,
+            "dmc_army": "G1",
+            "included": true,
+            "key": 7,
+            "name": "WASHER, LOCK",
+            "nato_stock_num": "5310-99-700-8321",
+            "part_num": "WF600071L"
+        }
+    ],
+    "table_path": "chapter_2-14/sub_chapter_2-14-4/Harness anchorage, rear seats_4/table.png"
+}

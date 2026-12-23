@@ -1,0 +1,198 @@
+{
+    "annotation_name": "diagram_3",
+    "diagram_path": "chapter_2-11/sub_chapter_2-11-32/diagram_3_3/diagram.png",
+    "table_data": [
+        {
+            "count": 1,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 1,
+            "name": "RESERVOIR, WINDSHIELD WASHER",
+            "nato_stock_num": "2540-99-300-7631",
+            "part_num": "PRC5744"
+        },
+        {
+            "annotation": "55mm",
+            "count": 1,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 2,
+            "name": "CAP, FILLER OPENING",
+            "nato_stock_num": "5340-99-875-9992",
+            "part_num": "DMG10001L"
+        },
+        {
+            "count": 1,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 3,
+            "name": "PUMP, WINDSHIELD WIPER, AUTOMOTIVE",
+            "nato_stock_num": "2540-99-517-3104",
+            "part_num": "PRC3615"
+        },
+        {
+            "count": 1,
+            "dmc_army": "6MT1",
+            "included": true,
+            "key": 4,
+            "name": "GROMMET, RUBBER",
+            "nato_stock_num": "5325-99-761-5391",
+            "part_num": "RTC3959"
+        },
+        {
+            "count": 2,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 5,
+            "name": "NUT, PLAIN, HEXAGON",
+            "nato_stock_num": "5310-99-950-3624",
+            "part_num": "NH106047L"
+        },
+        {
+            "count": 2,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 6,
+            "name": "WASHER, LOCK",
+            "nato_stock_num": "5310-99-700-7215",
+            "part_num": "WL106007L"
+        },
+        {
+            "count": 2,
+            "dmc_army": "G1",
+            "included": true,
+            "key": 7,
+            "name": "WASHER, FLAT",
+            "nato_stock_num": "5310-99-137-2348",
+            "part_num": "WC106047"
+        },
+        {
+            "annotation": "RH Stg",
+            "count": 1,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 8,
+            "name": "BRACKET, MOUNTING",
+            "nato_stock_num": "5340-99-223-6420",
+            "part_num": "RRC8364"
+        },
+        {
+            "count": 2,
+            "dmc_army": "G1",
+            "included": true,
+            "key": 9,
+            "name": "NUT, PLAIN, BLIND RIVET",
+            "nato_stock_num": "5310-99-138-4838",
+            "part_num": "NN106022L"
+        },
+        {
+            "count": 3,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 10,
+            "name": "SCREW, CAP, HEXAGON HEAD",
+            "nato_stock_num": "5305-99-501-1146",
+            "part_num": "SH106207L"
+        },
+        {
+            "count": 3,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 11,
+            "name": "WASHER, LOCK",
+            "nato_stock_num": "5310-99-700-7215",
+            "part_num": "WL106007L"
+        },
+        {
+            "count": 3,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 12,
+            "name": "WASHER, FLAT",
+            "nato_stock_num": "5310-99-441-3048",
+            "part_num": "WA106047L"
+        },
+        {
+            "count": 3,
+            "dmc_army": "7XDW",
+            "included": true,
+            "key": 13,
+            "name": "CLAMP, LOOP",
+            "nato_stock_num": "5340-99-573-6538",
+            "part_num": "AFU1280"
+        },
+        {
+            "count": 1,
+            "dmc_army": "6MT6",
+            "included": true,
+            "key": 14,
+            "name": "TUBING, PLASTICS",
+            "nato_stock_num": "4710-99-805-7843",
+            "part_num": "RTC3650"
+        },
+        {
+            "count": 1,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 15,
+            "name": "VALVE, CHECK",
+            "nato_stock_num": "4820-99-425-5018",
+            "part_num": "AMR6676"
+        },
+        {
+            "count": 3,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 16,
+            "name": "CABLE TIE",
+            "nato_stock_num": "5340-99-820-5371",
+            "part_num": "RTC222"
+        },
+        {
+            "count": 1,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 17,
+            "name": "PLUG, PROTECTIVE, DUST AND MOISTURE SEAL",
+            "nato_stock_num": "5340-99-805-4997",
+            "part_num": "338015"
+        },
+        {
+            "count": 1,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 18,
+            "name": "NOZZLE, WINDSHIELD WASHER ASSEMBLY",
+            "nato_stock_num": "2540-99-126-3397",
+            "part_num": "AMR3025"
+        },
+        {
+            "count": 1,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 19,
+            "name": "CLAMP, HOSE",
+            "nato_stock_num": "4730-99-748-0515",
+            "part_num": "AMR3012"
+        },
+        {
+            "count": 1,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 20,
+            "name": "WIRING HARNESS",
+            "nato_stock_num": "6150-99-888-9169",
+            "part_num": "AMR1632"
+        },
+        {
+            "count": 2,
+            "dmc_army": "7XDW",
+            "included": true,
+            "key": 21,
+            "name": "STRAP, LINE SUPPORTING",
+            "nato_stock_num": "5340-99-573-6114",
+            "part_num": "YQR10016L"
+        }
+    ],
+    "table_path": "chapter_2-11/sub_chapter_2-11-32/diagram_3_3/table.png"
+}

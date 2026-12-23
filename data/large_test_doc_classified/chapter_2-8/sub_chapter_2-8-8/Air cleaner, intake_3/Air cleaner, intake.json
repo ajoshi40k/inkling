@@ -1,0 +1,102 @@
+{
+    "annotation_name": "Air cleaner, intake",
+    "diagram_path": "chapter_2-8/sub_chapter_2-8-8/Air cleaner, intake_3/diagram.png",
+    "table_data": [
+        {
+            "annotation": "Waterproof",
+            "count": 1,
+            "dmc_army": "7XDW",
+            "included": true,
+            "key": 1,
+            "name": "AIR CLEANER, INTAKE",
+            "nato_stock_num": "2940-99-573-6413",
+            "part_num": "PHB102510"
+        },
+        {
+            "count": 1,
+            "dmc_army": "7XDW",
+            "included": true,
+            "key": 2,
+            "name": "FILTER ELEMENT, INTAKE AIR CLEANER",
+            "nato_stock_num": "2940-99-573-6417",
+            "part_num": "PHE100490"
+        },
+        {
+            "count": 1,
+            "dmc_army": "7XDW",
+            "included": true,
+            "key": 3,
+            "name": "PARTS KIT, AIR FILTER",
+            "nato_stock_num": "2940-99-573-6391",
+            "part_num": "JAE100130"
+        },
+        {
+            "count": 1,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 4,
+            "name": "HOSE ASSEMBLY",
+            "nato_stock_num": "4730-99-810-5756",
+            "part_num": "ESR3111"
+        },
+        {
+            "count": 1,
+            "dmc_army": "7XDW",
+            "included": true,
+            "key": 5,
+            "name": "HOSE, AIR DUCT",
+            "nato_stock_num": "4720-99-573-6418",
+            "part_num": "PHH100300"
+        },
+        {
+            "annotation": "16-25mm",
+            "count": 1,
+            "dmc_army": "6MT1",
+            "included": true,
+            "key": 6,
+            "name": "CLAMP, HOSE",
+            "nato_stock_num": "4730-99-533-2960",
+            "part_num": "CN100258L"
+        },
+        {
+            "annotation": "50-70mm",
+            "count": 1,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 7,
+            "name": "CLAMP, HOSE",
+            "nato_stock_num": "4730-99-350-5693",
+            "part_num": "PYC102350"
+        },
+        {
+            "annotation": "60-80mm",
+            "count": 1,
+            "dmc_army": "7XDW",
+            "included": true,
+            "key": 8,
+            "name": "CLAMP, HOSE",
+            "nato_stock_num": "4730-99-292-8332",
+            "part_num": "CN100709"
+        },
+        {
+            "annotation": "70-90mm",
+            "count": 2,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 9,
+            "name": "CLAMP, HOSE",
+            "nato_stock_num": "4730-99-464-7026",
+            "part_num": "CN100909"
+        },
+        {
+            "count": 2,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 10,
+            "name": "STRAP, LINE SUPPORTING",
+            "nato_stock_num": "5340-99-599-0136",
+            "part_num": "ESR3301"
+        }
+    ],
+    "table_path": "chapter_2-8/sub_chapter_2-8-8/Air cleaner, intake_3/table.png"
+}

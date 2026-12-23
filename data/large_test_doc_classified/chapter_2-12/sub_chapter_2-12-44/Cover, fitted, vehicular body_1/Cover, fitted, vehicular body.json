@@ -1,0 +1,91 @@
+{
+    "annotation_name": "Cover, fitted, vehicular body",
+    "diagram_path": "chapter_2-12/sub_chapter_2-12-44/Cover, fitted, vehicular body_1/diagram.png",
+    "table_data": [
+        {
+            "annotation": "90",
+            "count": 1,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 1,
+            "name": "COVER, FITTED, VEHICULAR BODY",
+            "nato_stock_num": "2540-99-215-6303",
+            "part_num": "RRC8709"
+        },
+        {
+            "count": 2,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 2,
+            "name": "ROPE, FIBROUS",
+            "nato_stock_num": "4020-99-581-5656",
+            "part_num": "RRC8796"
+        },
+        {
+            "count": 2,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 3,
+            "name": "ROPE, FIBROUS",
+            "nato_stock_num": "4020-99-878-8032",
+            "part_num": "DJZ100030"
+        },
+        {
+            "count": 5,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 4,
+            "name": "CORD ASSEMBLY, ELASTIC",
+            "nato_stock_num": "4020-99-951-8403",
+            "part_num": "STC4005"
+        },
+        {
+            "annotation": "Waterproof vehicles",
+            "count": 1,
+            "dmc_army": "7XDW",
+            "included": true,
+            "key": 15,
+            "name": "COVER, FITTED, VEHICULAR BODY",
+            "nato_stock_num": "2540-99-573-6377",
+            "part_num": "IRM100030"
+        },
+        {
+            "annotation": "Front section",
+            "count": 1,
+            "dmc_army": "7XDW",
+            "included": false,
+            "key": 6,
+            "name": "COVER, FITTED, VEHICULAR BODY",
+            "nato_stock_num": "2540-99-573-6376",
+            "part_num": "IRM100020"
+        },
+        {
+            "count": 2,
+            "dmc_army": "7XD",
+            "included": false,
+            "key": 7,
+            "name": "ROPE, FIBROUS",
+            "nato_stock_num": "4020-99-581-5656",
+            "part_num": "RRC8796"
+        },
+        {
+            "count": 2,
+            "dmc_army": "7XD",
+            "included": false,
+            "key": 8,
+            "name": "ROPE, FIBROUS",
+            "nato_stock_num": "4020-99-878-8032",
+            "part_num": "DJZ100030"
+        },
+        {
+            "count": 5,
+            "dmc_army": "7XD",
+            "included": false,
+            "key": 9,
+            "name": "CORD ASSEMBLY, ELASTIC",
+            "nato_stock_num": "4020-99-951-8403",
+            "part_num": "STC4005"
+        }
+    ],
+    "table_path": "chapter_2-12/sub_chapter_2-12-44/Cover, fitted, vehicular body_1/table.png"
+}

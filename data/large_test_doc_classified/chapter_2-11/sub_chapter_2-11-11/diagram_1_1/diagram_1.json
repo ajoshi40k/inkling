@@ -1,0 +1,209 @@
+{
+    "annotation_name": "diagram_1",
+    "diagram_path": "chapter_2-11/sub_chapter_2-11-11/diagram_1_1/diagram.png",
+    "table_data": [
+        {
+            "annotation": "Standard vehicle - non EGR -engine prefix 15L",
+            "count": 1,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 1,
+            "name": "WIRING HARNESS, MAIN, BRANCHED",
+            "nato_stock_num": "6150-99-075-8003",
+            "part_num": "RRC8624"
+        },
+        {
+            "count": 2,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 2,
+            "name": "CLAMP, LOOP",
+            "nato_stock_num": "5340-99-840-3122",
+            "part_num": "C39377L"
+        },
+        {
+            "count": 12,
+            "dmc_army": "G1",
+            "included": true,
+            "key": 3,
+            "name": "NUT, PLAIN, HEXAGON",
+            "nato_stock_num": "5310-99-122-5295",
+            "part_num": "NH106041L"
+        },
+        {
+            "count": 22,
+            "dmc_army": "G1",
+            "included": true,
+            "key": 4,
+            "name": "SCREW, CAP, HEXAGON HEAD",
+            "nato_stock_num": "5305-99-122-5363",
+            "part_num": "SH106301L"
+        },
+        {
+            "count": 2,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 5,
+            "name": "WASHER, FLAT",
+            "nato_stock_num": "5310-99-215-9928",
+            "part_num": "WA106042"
+        },
+        {
+            "count": 4,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 6,
+            "name": "ROLLER, LINEAR-ROTARY MOTION",
+            "nato_stock_num": "3120-99-702-1796",
+            "part_num": "390939"
+        },
+        {
+            "count": 5,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 7,
+            "name": "STRAP, TIE DOWN",
+            "nato_stock_num": "5975-99-787-7254",
+            "part_num": "AAU3686"
+        },
+        {
+            "count": 12,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 8,
+            "name": "CLIP, SPRING TENSION",
+            "nato_stock_num": "5340-99-788-7393",
+            "part_num": "AFU1090L"
+        },
+        {
+            "count": 1,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 9,
+            "name": "CLIP, CABLE",
+            "nato_stock_num": "5340-99-824-8426",
+            "part_num": "345662"
+        },
+        {
+            "count": 7,
+            "dmc_army": "6MT1",
+            "included": true,
+            "key": 10,
+            "name": "STRAP, LINE SUPPORTING",
+            "nato_stock_num": "5340-99-195-5122",
+            "part_num": "568680"
+        },
+        {
+            "count": 2,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 11,
+            "name": "CLIP, SPRING TENSION",
+            "nato_stock_num": "5340-99-254-7590",
+            "part_num": "PRC3025"
+        },
+        {
+            "annotation": "Not fitted to winterised vehicles",
+            "count": 1,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 12,
+            "name": "COVER, HARNESS",
+            "nato_stock_num": "2540-99-919-6290",
+            "part_num": "AMR4741"
+        },
+        {
+            "count": 4,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 13,
+            "name": "RIVET, BLIND",
+            "nato_stock_num": "5320-99-648-0477",
+            "part_num": "BRC8089L"
+        },
+        {
+            "count": 1,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 14,
+            "name": "NUT, PLAIN, EXTENDED WASHER, HEXAGON",
+            "nato_stock_num": "5310-99-499-8033",
+            "part_num": "FN108046"
+        },
+        {
+            "count": 1,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 15,
+            "name": "WASHER, FLAT",
+            "nato_stock_num": "5310-99-856-4224",
+            "part_num": "WA108056"
+        },
+        {
+            "count": 2,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 16,
+            "name": "PLATE, MOUNTING, GROMMET",
+            "nato_stock_num": "5340-99-551-1793",
+            "part_num": "AMR3098"
+        },
+        {
+            "count": 8,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 17,
+            "name": "SCREW, TAPPING, THREAD FORMING",
+            "nato_stock_num": "5305-99-226-6217",
+            "part_num": "AR610041L"
+        },
+        {
+            "annotation": "Earth",
+            "count": 1,
+            "dmc_army": "G1",
+            "included": true,
+            "key": 18,
+            "name": "NUT, PLAIN, HEXAGON",
+            "nato_stock_num": "5310-99-122-5295",
+            "part_num": "NH106041L"
+        },
+        {
+            "annotation": "Earth",
+            "count": 1,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 19,
+            "name": "WASHER, FLAT",
+            "nato_stock_num": "5310-99-215-9928",
+            "part_num": "WA106042"
+        },
+        {
+            "count": 7,
+            "dmc_army": "46MT1",
+            "included": true,
+            "key": 20,
+            "name": "STRAP, LINE SUPPORTING",
+            "nato_stock_num": "5975-99-724-3170",
+            "part_num": "C43640"
+        },
+        {
+            "count": 2,
+            "dmc_army": "7XDW",
+            "included": true,
+            "key": 21,
+            "name": "STRAP, LINE SUPPORTING",
+            "nato_stock_num": "5340-99-573-6114",
+            "part_num": "YQR10016L"
+        },
+        {
+            "count": 5,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 22,
+            "name": "CLIP, SPRING TENSION",
+            "nato_stock_num": "5340-99-500-5166",
+            "part_num": "RRC8055"
+        }
+    ],
+    "table_path": "chapter_2-11/sub_chapter_2-11-11/diagram_1_1/table.png"
+}

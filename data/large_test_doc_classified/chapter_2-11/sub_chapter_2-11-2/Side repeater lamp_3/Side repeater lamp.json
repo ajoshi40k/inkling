@@ -1,0 +1,54 @@
+{
+    "annotation_name": "Side repeater lamp",
+    "diagram_path": "chapter_2-11/sub_chapter_2-11-2/Side repeater lamp_3/diagram.png",
+    "table_data": [
+        {
+            "annotation": "From WA158578",
+            "count": 2,
+            "dmc_army": "7XDW",
+            "included": true,
+            "key": 1,
+            "name": "0 0 LIGHT, MARKER, CLEARANCE",
+            "nato_stock_num": "6220-99-573-6474",
+            "part_num": "XGB100241"
+        },
+        {
+            "count": 2,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 2,
+            "name": "0 0 0 LAMPHOLDER",
+            "nato_stock_num": "6250-99-484-3161",
+            "part_num": "XXP100220"
+        },
+        {
+            "count": 2,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 3,
+            "name": "0 0 0 RING, SEALING, TOROIDAL",
+            "nato_stock_num": "5330-99c832-3386",
+            "part_num": "AFU3112L"
+        },
+        {
+            "count": 2,
+            "dmc_army": "X5",
+            "included": true,
+            "key": 4,
+            "name": "0 0 LAMP, FILAMENT",
+            "nato_stock_num": "6240-99-995-2162",
+            "part_num": "AMR3333"
+        },
+        {
+            "annotation": "100g tube Waterproof",
+            "count": 1,
+            "dmc_army": "7XDW",
+            "included": false,
+            "key": 5,
+            "name": "0 0 GREASE, SILICONE",
+            "nato_stock_num": "9150-99-355-4031",
+            "part_num": "STC4358"
+        }
+    ],
+    "table_path": "chapter_2-11/sub_chapter_2-11-2/Side repeater lamp_3/table.png"
+}

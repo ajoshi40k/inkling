@@ -1,0 +1,17 @@
+{
+    "annotation_name": "Axle assembly, automotive, driving",
+    "diagram_path": "chapter_2-4/sub_chapter_2-4-4/Axle assembly, automotive, driving_1/diagram.png",
+    "table_data": [
+        {
+            "annotation": "Rear- 90 Prefix - 41 S, suffix- A",
+            "count": 1,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 1,
+            "name": "AXLE ASSEMBLY, AUTOMOTIVE, DRIVING",
+            "nato_stock_num": "2530-99-957-4399",
+            "part_num": "FTC5306"
+        }
+    ],
+    "table_path": "chapter_2-4/sub_chapter_2-4-4/Axle assembly, automotive, driving_1/table.png"
+}

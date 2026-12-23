@@ -1,0 +1,97 @@
+{
+    "annotation_name": "Valve, heater control, vehicular",
+    "diagram_path": "chapter_2-10/sub_chapter_2-10-12/Valve, heater control, vehicular_4/diagram.png",
+    "table_data": [
+        {
+            "count": 1,
+            "dmc_army": "7XDW",
+            "included": true,
+            "key": 1,
+            "name": "0 VALVE, HEATER CONTROL, VEHICULAR",
+            "nato_stock_num": "2540-99-573-6396",
+            "part_num": "JJC100620"
+        },
+        {
+            "count": 2,
+            "dmc_army": "7XDW",
+            "included": true,
+            "key": 2,
+            "name": "0 TEE, HOSE",
+            "nato_stock_num": "4730-99-573-6553",
+            "part_num": "IZS100000"
+        },
+        {
+            "count": 1,
+            "dmc_army": "7XDW",
+            "included": true,
+            "key": 3,
+            "name": "0 HOSE, PREFORMED",
+            "nato_stock_num": "4720-99-573-6399",
+            "part_num": "JJH100050"
+        },
+        {
+            "count": 1,
+            "dmc_army": "7XDW",
+            "included": true,
+            "key": 4,
+            "name": "0 HOSE, PREFORMED",
+            "nato_stock_num": "4720-99-573-6400",
+            "part_num": "JJH100060"
+        },
+        {
+            "count": 1,
+            "dmc_army": "7XDW0",
+            "included": true,
+            "key": 560,
+            "name": "0 HOSE, PREFORMED",
+            "nato_stock_num": "4720-99-573-6398",
+            "part_num": "JJH100040"
+        },
+        {
+            "count": 1,
+            "dmc_army": "07XDW",
+            "included": true,
+            "key": 60,
+            "name": "0 HOSE, PREFORMED",
+            "nato_stock_num": "4720-99-573-6397",
+            "part_num": "JJH100030"
+        },
+        {
+            "count": 1,
+            "dmc_army": "7XDW",
+            "included": true,
+            "key": 7,
+            "name": "0 HOSE, PREFORMED",
+            "nato_stock_num": "4720-99-483-1909",
+            "part_num": "IRH100040"
+        },
+        {
+            "count": 1,
+            "dmc_army": "7XDW",
+            "included": true,
+            "key": 8,
+            "name": "0 HOSE, PREFORMED",
+            "nato_stock_num": "4720-99-573-6401",
+            "part_num": "JJH100070"
+        },
+        {
+            "count": 11,
+            "dmc_army": "46MT1",
+            "included": true,
+            "key": 9,
+            "name": "0 CLAMP, HOSE",
+            "nato_stock_num": "4730-99-798-0799",
+            "part_num": "CN100308L"
+        },
+        {
+            "count": 1,
+            "dmc_army": "6MT1",
+            "included": true,
+            "key": 10,
+            "name": "0 CLAMP, HOSE",
+            "nato_stock_num": "4730-99-533-2960",
+            "part_num": "CN100258L"
+        }
+    ],
+    "table_path": "chapter_2-10/sub_chapter_2-10-12/Valve, heater control, vehicular_4/table.png"
+}

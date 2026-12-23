@@ -1,0 +1,138 @@
+{
+    "annotation_name": "Bracket, light retention",
+    "diagram_path": "chapter_2-12/sub_chapter_2-12-26/Bracket, light retention_1/diagram.png",
+    "table_data": [
+        {
+            "annotation": "RH",
+            "count": 1,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 1,
+            "name": "BRACKET, LIGHT RETENTION",
+            "nato_stock_num": "6220-99-301-8356",
+            "part_num": "STC2572"
+        },
+        {
+            "annotation": "LH",
+            "count": 1,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 2,
+            "name": "BRACKET, LIGHT RETENTION",
+            "nato_stock_num": "6220-99-957-4773",
+            "part_num": "STC2571"
+        },
+        {
+            "annotation": "RH",
+            "count": 1,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 3,
+            "name": "PLATE, MOUNTING",
+            "nato_stock_num": "5340-99-084-5000",
+            "part_num": "STC2574"
+        },
+        {
+            "annotation": "LH",
+            "count": 1,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 4,
+            "name": "PLATE, MOUNTING",
+            "nato_stock_num": "5340-99-722-8369",
+            "part_num": "STC2573"
+        },
+        {
+            "count": 8,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 5,
+            "name": "SCREW, MACHINE",
+            "nato_stock_num": "5305-99-304-2009",
+            "part_num": "SE105161L"
+        },
+        {
+            "count": 16,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 6,
+            "name": "SCREW, MACHINE",
+            "nato_stock_num": "5305-99-317-0011",
+            "part_num": "SE105201L"
+        },
+        {
+            "count": 8,
+            "dmc_army": "G1",
+            "included": true,
+            "key": 7,
+            "name": "NUT, SELF-LOCKING, HEXAGON",
+            "nato_stock_num": "5310-99-122-5494",
+            "part_num": "NY105041L"
+        },
+        {
+            "count": 24,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 8,
+            "name": "WASHER, FLAT",
+            "nato_stock_num": "5310-99-425-7059",
+            "part_num": "STC2694"
+        },
+        {
+            "count": 16,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 9,
+            "name": "WASHER, LOCK",
+            "nato_stock_num": "5310-99-810-6058",
+            "part_num": "STC2693"
+        },
+        {
+            "count": 8,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 10,
+            "name": "NUT, PLAIN, CLINCH",
+            "nato_stock_num": "5310-99-902-3440",
+            "part_num": "STC2738"
+        },
+        {
+            "count": 16,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 11,
+            "name": "NUT, PLAIN, BLIND RIVET",
+            "nato_stock_num": "5310-99-033-3569",
+            "part_num": "STC3646"
+        },
+        {
+            "count": 8,
+            "dmc_army": "G1",
+            "included": true,
+            "key": 12,
+            "name": "BOLT, MACHINE",
+            "nato_stock_num": "5306-99-124-3617",
+            "part_num": "BH110221L"
+        },
+        {
+            "count": 8,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 13,
+            "name": "WASHER, FLAT",
+            "nato_stock_num": "5310-99-984-7098",
+            "part_num": "WA110065"
+        },
+        {
+            "annotation": "50ml",
+            "count": 1,
+            "dmc_army": "H1",
+            "included": true,
+            "key": 114,
+            "name": "LOCKING SEALANT",
+            "nato_stock_num": "8030-99-762-3278",
+            "part_num": "STC2505"
+        }
+    ],
+    "table_path": "chapter_2-12/sub_chapter_2-12-26/Bracket, light retention_1/table.png"
+}

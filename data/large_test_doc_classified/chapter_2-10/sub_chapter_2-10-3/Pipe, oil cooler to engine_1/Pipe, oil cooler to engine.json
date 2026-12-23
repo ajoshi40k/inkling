@@ -1,0 +1,115 @@
+{
+    "annotation_name": "Pipe, oil cooler to engine",
+    "diagram_path": "chapter_2-10/sub_chapter_2-10-3/Pipe, oil cooler to engine_1/diagram.png",
+    "table_data": [
+        {
+            "count": 1,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 1,
+            "name": "PIPE, OIL COOLER TO ENGINE",
+            "nato_stock_num": "4710-99-752-8013",
+            "part_num": "PBP500190"
+        },
+        {
+            "count": 2,
+            "dmc_army": "7XD",
+            "included": false,
+            "key": 2,
+            "name": "RING, SEALING, TOROIDAL",
+            "nato_stock_num": "5330-99-149-8373",
+            "part_num": "ESR1594L"
+        },
+        {
+            "count": 2,
+            "dmc_army": "7XD",
+            "included": false,
+            "key": 3,
+            "name": "RING, SEALING, TOROIDAL",
+            "nato_stock_num": "5330-99-149-8373",
+            "part_num": "ESR1594L"
+        },
+        {
+            "count": 1,
+            "dmc_army": "7XD",
+            "included": false,
+            "key": 4,
+            "name": "PIPE, OIL COOLER TO ENGINE",
+            "nato_stock_num": "4710-99-752-8013",
+            "part_num": "PBP500190"
+        },
+        {
+            "count": 2,
+            "dmc_army": "7XD",
+            "included": false,
+            "key": 5,
+            "name": "RING, SEALING, TOROIDAL",
+            "nato_stock_num": "5330-99-149-8373",
+            "part_num": "ESR1594L"
+        },
+        {
+            "count": 1,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 6,
+            "name": "PIPE, ENGINE TO OIL COOLER",
+            "nato_stock_num": "4710-99-125-4651",
+            "part_num": "PBP500200"
+        },
+        {
+            "count": 2,
+            "dmc_army": "7XD",
+            "included": false,
+            "key": 7,
+            "name": "RING, SEALING, TOROIDAL",
+            "nato_stock_num": "5330-99-149-8373",
+            "part_num": "ESR1594L"
+        },
+        {
+            "count": 2,
+            "dmc_army": "7XD",
+            "included": false,
+            "key": 0,
+            "name": "RING, SEALING, TOROIDAL",
+            "nato_stock_num": "5330-99-149-8373",
+            "part_num": "ESR1594L"
+        },
+        {
+            "count": 2,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 9,
+            "name": "STRAP, RETAINING",
+            "nato_stock_num": "5340-99-430-9420",
+            "part_num": "NTC6847"
+        },
+        {
+            "count": 1,
+            "dmc_army": "G1",
+            "included": true,
+            "key": 10,
+            "name": "NUT, SELF-LOCKING, HEXAGON",
+            "nato_stock_num": "5310-99-138-8423",
+            "part_num": "NY106041L"
+        },
+        {
+            "count": 1,
+            "dmc_army": "G1",
+            "included": true,
+            "key": 11,
+            "name": "SCREW, CAP, HEXAGON HEAD",
+            "nato_stock_num": "5305-99-122-5360",
+            "part_num": "FS106167L"
+        },
+        {
+            "count": 2,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 12,
+            "name": "WASHER, FLAT",
+            "nato_stock_num": "5310-99-215-9928",
+            "part_num": "WA106042"
+        }
+    ],
+    "table_path": "chapter_2-10/sub_chapter_2-10-3/Pipe, oil cooler to engine_1/table.png"
+}

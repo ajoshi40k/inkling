@@ -1,0 +1,36 @@
+{
+    "annotation_name": "Transfer gearbox",
+    "diagram_path": "chapter_2-3/chapter_data_block/Transfer gearbox_1/diagram.png",
+    "table_data": [
+        {
+            "annotation": "Annotation .",
+            "count": 1,
+            "dmc_army": "DMC",
+            "included": true,
+            "key": 1,
+            "name": "Item name",
+            "nato_stock_num": "NATOstock",
+            "part_num": "PartNo/"
+        },
+        {
+            "annotation": "(NSCM)",
+            "count": 1,
+            "dmc_army": "Army",
+            "included": false,
+            "key": 0,
+            "name": "",
+            "nato_stock_num": "number",
+            "part_num": "DwgNo"
+        },
+        {
+            "annotation": "NLA Use item 1 (5) U1030",
+            "count": 1,
+            "included": true,
+            "key": 2,
+            "name": "TRANSFER BOX STRIPPED",
+            "nato_stock_num": "2520-99-226-6513",
+            "part_num": "STC3609"
+        }
+    ],
+    "table_path": "chapter_2-3/chapter_data_block/Transfer gearbox_1/table.png"
+}

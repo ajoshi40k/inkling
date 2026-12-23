@@ -1,0 +1,98 @@
+{
+    "annotation_name": "diagram_2",
+    "diagram_path": "chapter_2-2/sub_chapter_2-2-2/diagram_2_2/diagram.png",
+    "table_data": [
+        {
+            "count": 1,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 1,
+            "name": "HOUSING, FRICTION CLUTCH",
+            "nato_stock_num": "2340-99-366-5311",
+            "part_num": "FTC3921"
+        },
+        {
+            "count": 1,
+            "dmc_army": "6MT1",
+            "included": true,
+            "key": 2,
+            "name": "PLUG, EXPANSION",
+            "nato_stock_num": "5340-99-792-0894",
+            "part_num": "FRC6110"
+        },
+        {
+            "count": 6,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 3,
+            "name": "SCREW, CAP, HEXAGON HEAD",
+            "nato_stock_num": "5305-99-957-4398",
+            "part_num": "FS112401L"
+        },
+        {
+            "count": 1,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 4,
+            "name": "PIN, HOLLOW",
+            "nato_stock_num": "5315-99-792-0822",
+            "part_num": "UKC25L"
+        },
+        {
+            "count": 4,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 5,
+            "name": "SCREW, CAP, HEXAGON HEAD",
+            "nato_stock_num": "5305-99-896-0088",
+            "part_num": "FB110071L"
+        },
+        {
+            "count": 9,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 6,
+            "name": "NUT, PLAIN, EXTENDED WASHER, HEXAGON",
+            "nato_stock_num": "5310-99-762-3074",
+            "part_num": "FN110046"
+        },
+        {
+            "count": 1,
+            "dmc_army": "G1",
+            "included": true,
+            "key": 7,
+            "name": "SCREW, CAP, HEXAGON HEAD",
+            "nato_stock_num": "5305-99-977-1990",
+            "part_num": "SH108141L"
+        },
+        {
+            "count": 2,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 8,
+            "name": "PIN, STRAIGHT, HEADED",
+            "nato_stock_num": "5315-99-823-8751",
+            "part_num": "571134"
+        },
+        {
+            "count": 1,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 9,
+            "name": "CLAMP, LOOP",
+            "nato_stock_num": "5340-99-796-7486",
+            "part_num": "622324"
+        },
+        {
+            "annotation": "300m I",
+            "count": 1,
+            "dmc_army": "7XDW",
+            "included": false,
+            "key": 10,
+            "name": "SEALING COMPOUND",
+            "nato_stock_num": "8030-99-720-4947",
+            "part_num": "STC4404"
+        }
+    ],
+    "table_path": "chapter_2-2/sub_chapter_2-2-2/diagram_2_2/table.png"
+}

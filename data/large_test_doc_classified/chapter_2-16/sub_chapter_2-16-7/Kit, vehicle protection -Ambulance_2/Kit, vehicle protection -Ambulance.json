@@ -1,0 +1,107 @@
+{
+    "annotation_name": "Kit, vehicle protection -Ambulance",
+    "diagram_path": "chapter_2-16/sub_chapter_2-16-7/Kit, vehicle protection -Ambulance_2/diagram.png",
+    "table_data": [
+        {
+            "count": 8,
+            "dmc_army": "G1",
+            "included": true,
+            "key": 21,
+            "name": "SCREW, CAP HEXAGON HEAD",
+            "nato_stock_num": "5305-99-122-5361"
+        },
+        {
+            "count": 2,
+            "dmc_army": "G1",
+            "included": true,
+            "key": 22,
+            "name": "SCREW, CAP, HEXAGON HEAD",
+            "nato_stock_num": "5305-99-122-8666"
+        },
+        {
+            "count": 2,
+            "dmc_army": "G1",
+            "included": true,
+            "key": 23,
+            "name": "SCREW, CAP, HEXAGON HEAD",
+            "nato_stock_num": "5306-99-400-7301",
+            "part_num": "FS108256"
+        },
+        {
+            "count": 1,
+            "dmc_army": "G1",
+            "included": true,
+            "key": 24,
+            "name": "WASHER, FLAT",
+            "nato_stock_num": "5310-99-122-6474"
+        },
+        {
+            "count": 4,
+            "included": true,
+            "key": 25,
+            "name": "SKT SCREW BUTION HD M6 X 30 LONG",
+            "nato_stock_num": "NP",
+            "part_num": "SB106300"
+        },
+        {
+            "count": 2,
+            "included": true,
+            "key": 26,
+            "name": "SKT SCREW BUTION HD M6X40 LONG",
+            "nato_stock_num": "NP",
+            "part_num": "SB106400"
+        },
+        {
+            "count": 8,
+            "dmc_army": "G1",
+            "included": true,
+            "key": 27,
+            "name": "NUT, SELF-LOCKING, HEXAGON",
+            "nato_stock_num": "5310-99-119-3324",
+            "part_num": "NY104041L"
+        },
+        {
+            "count": 12,
+            "dmc_army": "G1",
+            "included": true,
+            "key": 28,
+            "name": "NUT, SELF LOCKING, HEXAGON,M6",
+            "nato_stock_num": "5310-99-138-8423"
+        },
+        {
+            "count": 4,
+            "dmc_army": "G1",
+            "included": true,
+            "key": 29,
+            "name": "NUT, SELF LOCKING, HEXAGON, M8",
+            "nato_stock_num": "5310-99-122-5496"
+        },
+        {
+            "count": 4,
+            "dmc_army": "G1",
+            "included": true,
+            "key": 30,
+            "name": "NUT, SELF LOCKING, HEXAGON",
+            "nato_stock_num": "5310-99-122-5497"
+        },
+        {
+            "count": 8,
+            "dmc_army": "G1",
+            "included": true,
+            "key": 31,
+            "name": "WASHER, FLAT",
+            "nato_stock_num": "5310-99-122-3031",
+            "part_num": "WA104002"
+        },
+        {
+            "count": 18,
+            "dmc_army": "G1",
+            "included": false,
+            "key": 32,
+            "name": "RIVET, ALLOY, 48 X 95 LONG CSK",
+            "nato_stock_num": "5320-99-120-9002",
+            "part_num": "RU612373L"
+        }
+    ],
+    "table_path": "chapter_2-16/sub_chapter_2-16-7/Kit, vehicle protection -Ambulance_2/table.png"
+}

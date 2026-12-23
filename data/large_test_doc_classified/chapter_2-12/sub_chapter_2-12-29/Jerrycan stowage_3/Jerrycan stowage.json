@@ -1,0 +1,179 @@
+{
+    "annotation_name": "Jerrycan stowage",
+    "diagram_path": "chapter_2-12/sub_chapter_2-12-29/Jerrycan stowage_3/diagram.png",
+    "table_data": [
+        {
+            "count": 1,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 19,
+            "name": "SEAL, NONMETALLIC SPECIAL SHAPED SECTION",
+            "nato_stock_num": "5330-99-968-1992",
+            "part_num": "MUC3610"
+        },
+        {
+            "annotation": ")Box to sill",
+            "count": 2,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 20,
+            "name": "SCREW, MACHINE",
+            "nato_stock_num": "5305-99-796-7536",
+            "part_num": "SE106201"
+        },
+        {
+            "annotation": ")",
+            "count": 2,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 21,
+            "name": "WASHER, FLAT",
+            "nato_stock_num": "5310-99-215-9928",
+            "part_num": "WA106042"
+        },
+        {
+            "annotation": ")",
+            "count": 2,
+            "dmc_army": "G1",
+            "included": true,
+            "key": 22,
+            "name": "NUT, SELF-LOCKING, HEXAGON",
+            "nato_stock_num": "5310-99-139-5313",
+            "part_num": "NY106041"
+        },
+        {
+            "count": 1,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 23,
+            "name": "ASSEMBLY, ANTILUCE COTTER",
+            "nato_stock_num": "2510-99-009-0593",
+            "part_num": "RRC3967"
+        },
+        {
+            "count": 1,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 24,
+            "name": "PLATE, REINFORCING",
+            "nato_stock_num": "2540-99-446-0194",
+            "part_num": "RRC8333"
+        },
+        {
+            "count": 1,
+            "dmc_army": "G1",
+            "included": true,
+            "key": 25,
+            "name": "NUT, SELF-LOCKING, HEXAGON",
+            "nato_stock_num": "5310-99-122-5498",
+            "part_num": "NY112041L"
+        },
+        {
+            "annotation": "Box to body",
+            "count": 1,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 126,
+            "name": "RIVET, BLIND",
+            "nato_stock_num": "5320-99-135-4157",
+            "part_num": "RRC8610"
+        },
+        {
+            "count": 4,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 27,
+            "name": "PAD, CUSHIONING",
+            "nato_stock_num": "2590-99-370-8411",
+            "part_num": "NTC7294"
+        },
+        {
+            "count": 1,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 28,
+            "name": "FRAME SECTION, STRUCTURAL, VEHICULAR",
+            "nato_stock_num": "2510-99-973-3616",
+            "part_num": "RRC7606"
+        },
+        {
+            "annotation": "Up to VA125116",
+            "count": 1,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 29,
+            "name": "SPACER, PLATE",
+            "nato_stock_num": "5365-99-723-1822",
+            "part_num": "RRC5205"
+        },
+        {
+            "annotation": ")Selective -)depending )on riurrber of",
+            "count": 4,
+            "dmc_army": "G1",
+            "included": true,
+            "key": 30,
+            "name": "SCREW, CAP, HEXAGON HEAD",
+            "nato_stock_num": "5305-99-122-5255",
+            "part_num": "BH108091L"
+        },
+        {
+            "count": 4,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 31,
+            "name": "WASHER, FLAT",
+            "nato_stock_num": "5310-99-856-4224",
+            "part_num": "WA108056"
+        },
+        {
+            "count": 4,
+            "dmc_army": "G1",
+            "included": true,
+            "key": 32,
+            "name": "NUT, SELF-LOCKING, HEXAGON",
+            "nato_stock_num": "5310-99-122-5496",
+            "part_num": "NY108041L"
+        },
+        {
+            "annotation": "LH locker",
+            "count": 1,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 33,
+            "name": "LABEL, WATER STOWAGE",
+            "nato_stock_num": "7240-99-810-4781",
+            "part_num": "RRC8379"
+        },
+        {
+            "annotation": "RH locker",
+            "count": 1,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 34,
+            "name": "LABEL, FUEL STOWAGE",
+            "nato_stock_num": "7240-99-305-3592",
+            "part_num": "RRC8380"
+        },
+        {
+            "annotation": "16m length",
+            "count": 1,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 35,
+            "name": "PLASTICS STRIP, PRESSURE SENSITIVE ADHESIVE COATED",
+            "nato_stock_num": "9330-99-721-4452",
+            "part_num": "MRC8626"
+        },
+        {
+            "annotation": "Black 310ml",
+            "count": 1,
+            "dmc_army": "7GVW",
+            "included": false,
+            "key": 36,
+            "name": "SEALANT",
+            "nato_stock_num": "8030-99-611-3031",
+            "part_num": "STC2427"
+        }
+    ],
+    "table_path": "chapter_2-12/sub_chapter_2-12-29/Jerrycan stowage_3/table.png"
+}

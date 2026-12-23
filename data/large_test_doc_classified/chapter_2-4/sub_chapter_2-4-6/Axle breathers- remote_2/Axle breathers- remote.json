@@ -1,0 +1,148 @@
+{
+    "annotation_name": "Axle breathers- remote",
+    "diagram_path": "chapter_2-4/sub_chapter_2-4-6/Axle breathers- remote_2/diagram.png",
+    "table_data": [
+        {
+            "annotation": "110 and Ambulance Front axle",
+            "count": 1,
+            "dmc_army": "7Xb",
+            "included": true,
+            "key": 1,
+            "name": "TUBING ASSEMBLY, NONMETALLIC",
+            "nato_stock_num": "4720-99-301-8365",
+            "part_num": "FTC5395"
+        },
+        {
+            "count": 1,
+            "dmc_army": "7XD",
+            "included": false,
+            "key": 2,
+            "name": "WASHER, SEAL",
+            "nato_stock_num": "5310-99-386-7657",
+            "part_num": "STC3856"
+        },
+        {
+            "annotation": "Axle",
+            "count": 2,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 3,
+            "name": "STRAP, LINE SUPPORTING",
+            "nato_stock_num": "5340-99-829-4908",
+            "part_num": "594594"
+        },
+        {
+            "annotation": "Chassis",
+            "count": 2,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 4,
+            "name": "STRAP, LINE SUPPORTING",
+            "nato_stock_num": "5340-99-599-0136",
+            "part_num": "ESR3301"
+        },
+        {
+            "count": 4,
+            "dmc_army": "6MT1",
+            "included": true,
+            "key": 5,
+            "name": "CLIP, PIPE",
+            "nato_stock_num": "5340-99-730-9620",
+            "part_num": "NRC9246"
+        },
+        {
+            "count": 1,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 6,
+            "name": "CLAMP, LOOP",
+            "nato_stock_num": "5340-99-796-7486",
+            "part_num": "622324"
+        },
+        {
+            "count": 1,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 7,
+            "name": "PIPE CLIP, PLASTICS",
+            "nato_stock_num": "2910~99-825-6359",
+            "part_num": "79123"
+        },
+        {
+            "annotation": "110 and Ambulance Rear axle",
+            "count": 1,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 8,
+            "name": "TUBING ASSEMBLY, NONMETALLIC",
+            "nato_stock_num": "4720-99-549-1978",
+            "part_num": "FTC5394"
+        },
+        {
+            "count": 1,
+            "dmc_army": "7XD",
+            "included": false,
+            "key": 9,
+            "name": "WASHER, SEAL",
+            "nato_stock_num": "5310-99-386-7657",
+            "part_num": "STC3856"
+        },
+        {
+            "count": 1,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 10,
+            "name": "CLAMP, LOOP",
+            "nato_stock_num": "5340-99-126-3436",
+            "part_num": "ATU1017L"
+        },
+        {
+            "annotation": "Chassis",
+            "count": 2,
+            "dmc_army": "6MT1",
+            "included": true,
+            "key": 11,
+            "name": "STRAP, LINE SUPPORTING",
+            "nato_stock_num": "5340-99-195-5122",
+            "part_num": "568680"
+        },
+        {
+            "annotation": "Axle",
+            "count": 2,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 12,
+            "name": "STRAP, LINE SUPPORTING",
+            "nato_stock_num": "5340-99-829-4908",
+            "part_num": "594594"
+        },
+        {
+            "count": 3,
+            "dmc_army": "6MT1",
+            "included": true,
+            "key": 13,
+            "name": "CLIP, PIPE",
+            "nato_stock_num": "5340-99-730-9620",
+            "part_num": "NRC9246"
+        },
+        {
+            "count": 1,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 14,
+            "name": "SCREW, TAPPING, THREAD FORMING",
+            "nato_stock_num": "5305-99-142-7620",
+            "part_num": "79004"
+        },
+        {
+            "count": 3,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 15,
+            "name": "PIPE CLIP, PLASTICS",
+            "nato_stock_num": "2910-99-825-6359",
+            "part_num": "79123"
+        }
+    ],
+    "table_path": "chapter_2-4/sub_chapter_2-4-6/Axle breathers- remote_2/table.png"
+}

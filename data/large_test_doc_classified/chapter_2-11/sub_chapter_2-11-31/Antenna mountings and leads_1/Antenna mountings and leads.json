@@ -1,0 +1,71 @@
+{
+    "annotation_name": "Antenna mountings and leads",
+    "diagram_path": "chapter_2-11/sub_chapter_2-11-31/Antenna mountings and leads_1/diagram.png",
+    "table_data": [
+        {
+            "annotation": "GS vehicles",
+            "count": 8,
+            "dmc_army": "6MT1",
+            "included": true,
+            "key": 38,
+            "name": "GROMMET, RUBBER",
+            "nato_stock_num": "5325-99-808-3203",
+            "part_num": "555711"
+        },
+        {
+            "count": 4,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 39,
+            "name": "CLIP, SPRING TENSION",
+            "nato_stock_num": "5325-99-535-4419",
+            "part_num": "AFU1190"
+        },
+        {
+            "count": 16,
+            "dmc_army": "G1",
+            "included": true,
+            "key": 40,
+            "name": "RIVET, BLIND",
+            "nato_stock_num": "5320-99-376-2529",
+            "part_num": "RU608183L"
+        },
+        {
+            "count": 2,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 41,
+            "name": "BOX, ACCESSORIES STOWAGE",
+            "nato_stock_num": "2540-99-835-9260",
+            "part_num": "MRC4522"
+        },
+        {
+            "count": 8,
+            "dmc_army": "G1",
+            "included": true,
+            "key": 42,
+            "name": "RIVET, BLIND",
+            "nato_stock_num": "5320-99-970-3518",
+            "part_num": "78248"
+        },
+        {
+            "count": 12,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 43,
+            "name": "CLIP, SPRING TENSION",
+            "nato_stock_num": "5340-99-301-5892",
+            "part_num": "MRC9043"
+        },
+        {
+            "count": 24,
+            "dmc_army": "G1",
+            "included": true,
+            "key": 44,
+            "name": "RIVET, BLIND",
+            "nato_stock_num": "5320-99-376-2529",
+            "part_num": "RU608183L"
+        }
+    ],
+    "table_path": "chapter_2-11/sub_chapter_2-11-31/Antenna mountings and leads_1/table.png"
+}

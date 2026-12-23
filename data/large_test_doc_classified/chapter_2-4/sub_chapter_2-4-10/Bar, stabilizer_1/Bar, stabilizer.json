@@ -1,0 +1,134 @@
+{
+    "annotation_name": "Bar, stabilizer",
+    "diagram_path": "chapter_2-4/sub_chapter_2-4-10/Bar, stabilizer_1/diagram.png",
+    "table_data": [
+        {
+            "annotation": "110 and Ambulance",
+            "count": 1,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 1,
+            "name": "BAR, STABILIZER, FRONT",
+            "nato_stock_num": "2510-99-577-3837",
+            "part_num": "LR033037"
+        },
+        {
+            "count": 2,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 2,
+            "name": "BUSHING, NONMETALLIC",
+            "nato_stock_num": "5365-99-152-5237",
+            "part_num": "NTC6828"
+        },
+        {
+            "count": 2,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 3,
+            "name": "STRAP, RETAINING",
+            "nato_stock_num": "5340-99-885-1189",
+            "part_num": "NTC6776"
+        },
+        {
+            "count": 4,
+            "dmc_army": "G1",
+            "included": true,
+            "key": 4,
+            "name": "NUT, SELF-LOCKING, HEXAGON",
+            "nato_stock_num": "5310-99-122-5497",
+            "part_num": "NY110047L"
+        },
+        {
+            "count": 4,
+            "dmc_army": "G1A",
+            "included": true,
+            "key": 5,
+            "name": "BOL,T, MACHINE",
+            "nato_stock_num": "5306-99-122-8669",
+            "part_num": "SH110351L"
+        },
+        {
+            "count": 4,
+            "dmc_army": "G1",
+            "included": true,
+            "key": 6,
+            "name": "WASHER, FLAT",
+            "nato_stock_num": "5;310-99-122-6476",
+            "part_num": "WA110061L"
+        },
+        {
+            "count": 2,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 7,
+            "name": "BALL JOINT LINK ASSEMBLY",
+            "nato_stock_num": "2530-99-563-4954",
+            "part_num": "NTC1888"
+        },
+        {
+            "count": 2,
+            "dmc_army": "G1",
+            "included": true,
+            "key": 8,
+            "name": "NUT, SELF-LOCKING, HEXAGON",
+            "nato_stock_num": "5310-99-138-1498",
+            "part_num": "NV116041L"
+        },
+        {
+            "count": 4,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 9,
+            "name": "BUSHING, RUBBER",
+            "nato_stock_num": "5365-99-809-1703",
+            "part_num": "552819"
+        },
+        {
+            "count": 2,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 10,
+            "name": "WASHER, FLAT",
+            "nato_stock_num": "5310-99-849-9919",
+            "part_num": "RYF500160"
+        },
+        {
+            "count": 2,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 11,
+            "name": "BOLT, SHOULDER",
+            "nato_stock_num": "5306-99-535-6877",
+            "part_num": "RYG501480"
+        },
+        {
+            "count": 2,
+            "dmc_army": "G1",
+            "included": true,
+            "key": 12,
+            "name": "WASHER, FLAT",
+            "nato_stock_num": "5310-99-799-9702",
+            "part_num": "WC112081L"
+        },
+        {
+            "count": 2,
+            "dmc_army": "G1",
+            "included": true,
+            "key": 13,
+            "name": "NUT, PLAIN, SLOTTED, HEXAGON",
+            "nato_stock_num": "5310-99-135-9042",
+            "part_num": "NC112046"
+        },
+        {
+            "count": 2,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 14,
+            "name": "PIN, COTTER",
+            "nato_stock_num": "5315-99-663-5766",
+            "part_num": "UYT500030"
+        }
+    ],
+    "table_path": "chapter_2-4/sub_chapter_2-4-10/Bar, stabilizer_1/table.png"
+}

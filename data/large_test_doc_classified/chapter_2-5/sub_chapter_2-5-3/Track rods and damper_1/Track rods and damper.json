@@ -1,0 +1,106 @@
+{
+    "annotation_name": "Track rods and damper",
+    "diagram_path": "chapter_2-5/sub_chapter_2-5-3/Track rods and damper_1/diagram.png",
+    "table_data": [
+        {
+            "count": 2,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 27,
+            "name": "BUSHING, NONMETALLIC",
+            "nato_stock_num": "5340-99-807-3231",
+            "part_num": "568858"
+        },
+        {
+            "count": 2,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 28,
+            "name": "WASHER, SHOULDERED AND RECESSED",
+            "nato_stock_num": "5310-99-807-3230",
+            "part_num": "QYF500060"
+        },
+        {
+            "count": 2,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 29,
+            "name": "WASHER, FINISHING",
+            "nato_stock_num": "5310-99-721-3502",
+            "part_num": "90575597"
+        },
+        {
+            "count": 1,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 30,
+            "name": "WASHER, FLAT",
+            "nato_stock_num": "5310-99-500-6059",
+            "part_num": "WJ110007L"
+        },
+        {
+            "count": 2,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 31,
+            "name": "NUT, THIN, HEXAGON",
+            "nato_stock_num": "53-10-99-729-2353",
+            "part_num": "QYH500120"
+        },
+        {
+            "count": 1,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 32,
+            "name": "MOUNT, RESILIENT",
+            "nato_stock_num": "5340-99-776-9076",
+            "part_num": "QEM500020"
+        },
+        {
+            "count": 1,
+            "dmc_army": "G1",
+            "included": true,
+            "key": 33,
+            "name": "BOLT, MACHINE",
+            "nato_stock_num": "5306-99-122-2777",
+            "part_num": "BH110121L"
+        },
+        {
+            "count": 2,
+            "dmc_army": "G1",
+            "included": true,
+            "key": 34,
+            "name": "WASHER, FLAT",
+            "nato_stock_num": "5310-99-122-6476",
+            "part_num": "WA110061L"
+        },
+        {
+            "count": 1,
+            "dmc_army": "G1",
+            "included": true,
+            "key": 35,
+            "name": "NUT, SELF-LOCKING, HEXAGON",
+            "nato_stock_num": "5310-99-122-5497",
+            "part_num": "NY110047L"
+        },
+        {
+            "count": 1,
+            "dmc_army": "G1",
+            "included": true,
+            "key": 36,
+            "name": "WASHER, FLAT",
+            "nato_stock_num": "5310-99-799-9702",
+            "part_num": "WC112081L"
+        },
+        {
+            "count": 1,
+            "dmc_army": "G1",
+            "included": true,
+            "key": 37,
+            "name": "NUT, PLAIN, SLOTTED, HEXAGON",
+            "nato_stock_num": "5310-99-135-9042",
+            "part_num": "NC112046"
+        }
+    ],
+    "table_path": "chapter_2-5/sub_chapter_2-5-3/Track rods and damper_1/table.png"
+}

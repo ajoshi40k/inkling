@@ -1,0 +1,103 @@
+{
+    "annotation_name": "Lockers",
+    "diagram_path": "chapter_2-12/sub_chapter_2-12-34/Lockers_2/diagram.png",
+    "table_data": [
+        {
+            "annotation": "RH Locker",
+            "count": 1,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 1,
+            "name": "COVER, ACCESS",
+            "nato_stock_num": "5340-99-985-2008",
+            "part_num": "STC3549"
+        },
+        {
+            "annotation": "LH Locker",
+            "count": 1,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 2,
+            "name": "COVER, ACCESS",
+            "nato_stock_num": "5340-99-258-0515",
+            "part_num": "STC3649"
+        },
+        {
+            "count": 11,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 3,
+            "name": "STUD,TURNBUTION FASTENER",
+            "nato_stock_num": "5325-99-244-8282",
+            "part_num": "STC3650"
+        },
+        {
+            "count": 1,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 4,
+            "name": "FASTENER TAPE, HOOK",
+            "nato_stock_num": "8315-99-225-6327",
+            "part_num": "STC2493"
+        },
+        {
+            "annotation": "RH",
+            "count": 1,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 5,
+            "name": "BOX, ACCESSORIES STOWAGE",
+            "nato_stock_num": "2540-99-501-1653",
+            "part_num": "STC3551"
+        },
+        {
+            "count": 2,
+            "dmc_army": "6MT13",
+            "included": true,
+            "key": 6,
+            "name": "FASTENER, FRICTION",
+            "nato_stock_num": "5340-99-624-8072",
+            "part_num": "STC2471"
+        },
+        {
+            "annotation": "LH",
+            "count": 1,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 7,
+            "name": "BOX, ACCESSORIES STOWAGE",
+            "nato_stock_num": "2540-99-215-7479",
+            "part_num": "STC3552"
+        },
+        {
+            "count": 2,
+            "dmc_army": "6MT13",
+            "included": true,
+            "key": 8,
+            "name": "FASTENER, FRICTION",
+            "nato_stock_num": "5340-99-624-8072",
+            "part_num": "STC2471"
+        },
+        {
+            "annotation": "Rear",
+            "count": 2,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 9,
+            "name": "BOX, ACCESSORIES STOWAGE",
+            "nato_stock_num": "2540-99-553-2483",
+            "part_num": "STC2595"
+        },
+        {
+            "annotation": "Luton parcel shelf-684mm long I",
+            "count": 1,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 10,
+            "name": "NONMETALLIC SPECIAL SHAPED SECTION",
+            "nato_stock_num": "9390-99-215-8629",
+            "part_num": "STC3927"
+        }
+    ],
+    "table_path": "chapter_2-12/sub_chapter_2-12-34/Lockers_2/table.png"
+}

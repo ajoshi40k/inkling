@@ -1,0 +1,70 @@
+{
+    "annotation_name": "Stretcher frames and mechanisms",
+    "diagram_path": "chapter_2-12/sub_chapter_2-12-31/Stretcher frames and mechanisms_2/diagram.png",
+    "table_data": [
+        {
+            "count": 1,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 1,
+            "name": "STRUT ASSEMBLY",
+            "nato_stock_num": "2540-99-464-7121",
+            "part_num": "IPL100000"
+        },
+        {
+            "count": 1,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 2,
+            "name": "PIN, LOCK",
+            "nato_stock_num": "5315-99-875-7179",
+            "part_num": "IPM100000"
+        },
+        {
+            "count": 1,
+            "dmc_army": "G1",
+            "included": true,
+            "key": 3,
+            "name": "SCREW, CAP, HEXAGON HEAD",
+            "nato_stock_num": "5305-99-122-5355",
+            "part_num": "SH105101"
+        },
+        {
+            "count": 1,
+            "dmc_army": "G1",
+            "included": true,
+            "key": 4,
+            "name": "WASHER, LOCK",
+            "nato_stock_num": "5310-99-636-2987",
+            "part_num": "WF105001L"
+        },
+        {
+            "count": 1,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 5,
+            "name": "RECEPTACLE, POSITIVE LOCK",
+            "nato_stock_num": "5325-99-991-2445",
+            "part_num": "IPN100000"
+        },
+        {
+            "count": 4,
+            "dmc_army": "G1",
+            "included": true,
+            "key": 6,
+            "name": "SCREW, MACHINE",
+            "nato_stock_num": "5305-99-138-4827",
+            "part_num": "SH104102"
+        },
+        {
+            "count": 4,
+            "dmc_army": "7FW",
+            "included": true,
+            "key": 7,
+            "name": "WASHER, LOCK",
+            "nato_stock_num": "5310-99-414-6057",
+            "part_num": "WF104001L"
+        }
+    ],
+    "table_path": "chapter_2-12/sub_chapter_2-12-31/Stretcher frames and mechanisms_2/table.png"
+}

@@ -1,0 +1,79 @@
+{
+    "annotation_name": "Exhaust pipes _ front",
+    "diagram_path": "chapter_2-9/sub_chapter_2-9-1/Exhaust pipes _ front_1/diagram.png",
+    "table_data": [
+        {
+            "count": 1,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 1,
+            "name": "PIPE, EXHAUST - NON EGR",
+            "nato_stock_num": "2990-99-062-6224",
+            "part_num": "ESR2297"
+        },
+        {
+            "count": 1,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 2,
+            "name": "GASKET",
+            "nato_stock_num": "5330-99-392-9448",
+            "part_num": "ESR3260"
+        },
+        {
+            "count": 3,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 3,
+            "name": "NUT, SELF-LOCKING, HEXAGON",
+            "nato_stock_num": "5310-99-591-3206",
+            "part_num": "ESR2034"
+        },
+        {
+            "count": 1,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 4,
+            "name": "HANGER, ENGINE EXHAUST SYSTEM",
+            "nato_stock_num": "2990-99-974-7260",
+            "part_num": "ESR2945"
+        },
+        {
+            "count": 1,
+            "dmc_army": "G1",
+            "included": true,
+            "key": 5,
+            "name": "BOLT, MACHINE",
+            "nato_stock_num": "5306-99-124-3616",
+            "part_num": "BH110201L"
+        },
+        {
+            "count": 1,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 6,
+            "name": "MOUNT, RESILIENT",
+            "nato_stock_num": "5340-99-940-5918",
+            "part_num": "ESR3172"
+        },
+        {
+            "count": 1,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 7,
+            "name": "NUT, PLAIN, EXTENDED WASHER, HEXAGON",
+            "nato_stock_num": "5310-99-761-1086",
+            "part_num": "FN110046"
+        },
+        {
+            "count": 2,
+            "dmc_army": "G1",
+            "included": true,
+            "key": 8,
+            "name": "WASHER, FLAT",
+            "nato_stock_num": "5310-99-122-6476",
+            "part_num": "WA110061L"
+        }
+    ],
+    "table_path": "chapter_2-9/sub_chapter_2-9-1/Exhaust pipes _ front_1/table.png"
+}

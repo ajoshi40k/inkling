@@ -1,0 +1,101 @@
+{
+    "annotation_name": "Mountings",
+    "diagram_path": "chapter_2-12/sub_chapter_2-12-21/Mountings_7/diagram.png",
+    "table_data": [
+        {
+            "count": 3,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 1,
+            "name": "PANEL, BODY, VEHICULAR",
+            "nato_stock_num": "2510-99-769-9819",
+            "part_num": "ALR7072"
+        },
+        {
+            "count": 3,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 2,
+            "name": "PANEL, BODY, VEHICULAR",
+            "nato_stock_num": "2510-99-258-0181",
+            "part_num": "ALR7121"
+        },
+        {
+            "annotation": ")Floor plate",
+            "count": 24,
+            "dmc_army": "G1",
+            "included": true,
+            "key": 3,
+            "name": "RIVET, BLIND",
+            "nato_stock_num": "5320-99-970-3518",
+            "part_num": "78248"
+        },
+        {
+            "annotation": ") fixings",
+            "count": 1,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 4,
+            "name": "PIN-RIVET, GROOVED",
+            "nato_stock_num": "5320-99-139-3661",
+            "part_num": "AYT500030"
+        },
+        {
+            "annotation": "R)",
+            "count": 1,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 5,
+            "name": "COLLAR",
+            "nato_stock_num": "2590-99-225-6987",
+            "part_num": "AAU6774"
+        },
+        {
+            "annotation": "RH",
+            "count": 1,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 6,
+            "name": "BRACKET, VEHICULAR COMPONENTS",
+            "nato_stock_num": "2590-99-375-3535",
+            "part_num": "AFR710220"
+        },
+        {
+            "count": 2,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 7,
+            "name": "SCREW, MACHINE",
+            "nato_stock_num": "5305-99-796-7536",
+            "part_num": "RYG500650"
+        },
+        {
+            "count": 4,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 8,
+            "name": "WASHER, FLAT",
+            "nato_stock_num": "5310-99-215-9928",
+            "part_num": "WA106042"
+        },
+        {
+            "count": 2,
+            "dmc_army": "G1",
+            "included": true,
+            "key": 9,
+            "name": "WASHER, LOCK",
+            "nato_stock_num": "5310-99-208-6458",
+            "part_num": "WL106002"
+        },
+        {
+            "count": 2,
+            "dmc_army": "G1",
+            "included": true,
+            "key": 10,
+            "name": "NUT, PLAIN, HEXAGON",
+            "nato_stock_num": "5310-99-122-5295",
+            "part_num": "NH106041L"
+        }
+    ],
+    "table_path": "chapter_2-12/sub_chapter_2-12-21/Mountings_7/table.png"
+}

@@ -1,0 +1,200 @@
+{
+    "annotation_name": "Air intakes",
+    "diagram_path": "chapter_2-8/sub_chapter_2-8-7/Air intakes_1/diagram.png",
+    "table_data": [
+        {
+            "annotation": ")RH",
+            "count": 1,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 1,
+            "name": "GRILLE",
+            "nato_stock_num": "2940-99-930-7643",
+            "part_num": "ESR4570"
+        },
+        {
+            "annotation": ")",
+            "count": 1,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 2,
+            "name": "SEAL, NONMETALLIC SPECIAL SHAPED SECTION",
+            "nato_stock_num": "5330-99-996-0513",
+            "part_num": "ESR3282"
+        },
+        {
+            "annotation": ")",
+            "count": 1,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 3,
+            "name": "DUCT ASSEMBLY, AIR CONDITIONING-HEATING, VEHICULAR",
+            "nato_stock_num": "2540-99-052-0118",
+            "part_num": "ESR3173"
+        },
+        {
+            "annotation": ")",
+            "count": 1,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 4,
+            "name": "GASKET",
+            "nato_stock_num": "5330-99-203-8377",
+            "part_num": "ESR3284"
+        },
+        {
+            "annotation": ")",
+            "count": 1,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 5,
+            "name": "DUCT ASSEMBLY, AIR CONDITIONING-HEATING, VEHICULAR",
+            "nato_stock_num": "2540-99-874-3540",
+            "part_num": "ESR3175"
+        },
+        {
+            "annotation": ")",
+            "count": 1,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 6,
+            "name": "WATER DRAIN VALVE ASSEMBLY",
+            "nato_stock_num": "2940-99-052-0119",
+            "part_num": "ESR3162"
+        },
+        {
+            "annotation": ")LH",
+            "count": 1,
+            "dmc_army": "7XD",
+            "included": false,
+            "key": 7,
+            "name": "GRILLE",
+            "nato_stock_num": "2940-99-593-8653",
+            "part_num": "ESR4569"
+        },
+        {
+            "annotation": ")",
+            "count": 1,
+            "dmc_army": "7XD",
+            "included": false,
+            "key": 8,
+            "name": "SEAL, NONMETALLIC SPECIAL SHAPED SECTION",
+            "nato_stock_num": "5330-99-996-0513",
+            "part_num": "ESR3282"
+        },
+        {
+            "annotation": ")",
+            "count": 1,
+            "dmc_army": "7XD",
+            "included": false,
+            "key": 9,
+            "name": "DUCT ASSEMBLY, AIR CONDITIONING-HEATING, VEHICULAR",
+            "nato_stock_num": "2540-99-322-3334",
+            "part_num": "ESR2427"
+        },
+        {
+            "annotation": ")",
+            "count": 1,
+            "dmc_army": "7XD",
+            "included": false,
+            "key": 10,
+            "name": "GASKET",
+            "nato_stock_num": "5330-99-808-7654",
+            "part_num": "ESR3283"
+        },
+        {
+            "annotation": ")",
+            "count": 1,
+            "dmc_army": "7XD",
+            "included": false,
+            "key": 11,
+            "name": "DUCT ASSEMBLY, AIR CONDITIONING-HEATING, VEHICULAR",
+            "nato_stock_num": "2540-99-663-3842",
+            "part_num": "ESR2429"
+        },
+        {
+            "annotation": ")",
+            "count": 1,
+            "dmc_army": "7XD",
+            "included": false,
+            "key": 12,
+            "name": "DUMP VALVE AND BRACKET ASSEMBLY, LEFT HAND",
+            "nato_stock_num": "2940-99-422-9524",
+            "part_num": "ESR3163"
+        },
+        {
+            "count": 2,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 13,
+            "name": "PIPE, AIR INTAKE",
+            "nato_stock_num": "2940-99-702-1437",
+            "part_num": "ESR3028"
+        },
+        {
+            "count": 1,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 14,
+            "name": "RING, SEALING, TOROIDAL",
+            "nato_stock_num": "5330-99-664-9679",
+            "part_num": "ESR3285"
+        },
+        {
+            "count": 7,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 15,
+            "name": "NUT, PLAIN, BLIND RIVET",
+            "nato_stock_num": "5310-99-702-1808",
+            "part_num": "ASR1185"
+        },
+        {
+            "count": 7,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 16,
+            "name": "SCREW, MACHINE",
+            "nato_stock_num": "5305-99-641-7463",
+            "part_num": "SE105351L"
+        },
+        {
+            "count": 5,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 17,
+            "name": "WASHER, FLAT",
+            "nato_stock_num": "5310-99-551-2668",
+            "part_num": "ESR3857"
+        },
+        {
+            "count": 5,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 18,
+            "name": "SCREW, TAPPING, THREAD FORMING",
+            "nato_stock_num": "5305-99-829-4335",
+            "part_num": "AB608047L"
+        },
+        {
+            "count": 5,
+            "dmc_army": "G1",
+            "included": true,
+            "key": 19,
+            "name": "SHIELD, EXPANSION",
+            "nato_stock_num": "5340-99-977-2493",
+            "part_num": "AFU1926L"
+        },
+        {
+            "annotation": "50-70mm",
+            "count": 3,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 20,
+            "name": "CLAMP, HOSE",
+            "nato_stock_num": "4730-99-350-5693",
+            "part_num": "PYC102350"
+        }
+    ],
+    "table_path": "chapter_2-8/sub_chapter_2-8-7/Air intakes_1/table.png"
+}

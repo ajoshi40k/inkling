@@ -1,0 +1,59 @@
+{
+    "annotation_name": "diagram_4",
+    "diagram_path": "chapter_2-12/sub_chapter_2-12-41/diagram_4_4/diagram.png",
+    "table_data": [
+        {
+            "count": 1,
+            "included": true,
+            "key": 1,
+            "name": "ADAPTOR - SPARE WHEEL",
+            "nato_stock_num": "NP",
+            "part_num": "5300-428"
+        },
+        {
+            "count": 1,
+            "included": true,
+            "key": 2,
+            "name": "CLAMP PLATE",
+            "nato_stock_num": "NP",
+            "part_num": "5300-427"
+        },
+        {
+            "count": 2,
+            "included": true,
+            "key": 3,
+            "name": "HEX HEAD BOLT, M12 x 130, ZP",
+            "nato_stock_num": "NP"
+        },
+        {
+            "count": 2,
+            "included": true,
+            "key": 4,
+            "name": "SPRING WASHER, M12, ZP",
+            "nato_stock_num": "NP"
+        },
+        {
+            "count": 2,
+            "included": true,
+            "key": 5,
+            "name": "FORM A, FLAT WASHER, M12, ZP",
+            "nato_stock_num": "NP"
+        },
+        {
+            "count": 1,
+            "included": true,
+            "key": 6,
+            "name": "HEX HEAD BOLT,M18 x8C",
+            "nato_stock_num": "NP"
+        },
+        {
+            "count": 1,
+            "included": true,
+            "key": 7,
+            "name": "CIRCLIP, STAINLESS STEEL",
+            "nato_stock_num": "NP",
+            "part_num": "D1400-0180"
+        }
+    ],
+    "table_path": "chapter_2-12/sub_chapter_2-12-41/diagram_4_4/table.png"
+}

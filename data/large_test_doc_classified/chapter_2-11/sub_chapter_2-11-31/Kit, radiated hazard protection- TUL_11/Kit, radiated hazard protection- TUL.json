@@ -1,0 +1,81 @@
+{
+    "annotation_name": "Kit, radiated hazard protection- TUL",
+    "diagram_path": "chapter_2-11/sub_chapter_2-11-31/Kit, radiated hazard protection- TUL_11/diagram.png",
+    "table_data": [
+        {
+            "annotation": "truL See Mod Instruction 12 Comprising the following items",
+            "count": 1,
+            "dmc_army": "7XD",
+            "included": false,
+            "key": 1,
+            "name": "RADIATED HAZARD PROTECTION KIT",
+            "nato_stock_num": "2510-99-512-1276"
+        },
+        {
+            "count": 1,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 2,
+            "name": "CURTAIN, FRONT",
+            "nato_stock_num": "2510-99-593-1742"
+        },
+        {
+            "count": 1,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 3,
+            "name": "CURTAIN, REAR",
+            "nato_stock_num": "2510-99-976-6351"
+        },
+        {
+            "count": 2,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 4,
+            "name": "EYELET, PLASTIC",
+            "nato_stock_num": "2510-99-132-3065"
+        },
+        {
+            "count": 10,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 5,
+            "name": "SPACER",
+            "nato_stock_num": "2510-99-212-2005"
+        },
+        {
+            "count": 8,
+            "included": true,
+            "key": 6,
+            "name": "NUT, M10",
+            "nato_stock_num": "NP",
+            "part_num": "WF115"
+        },
+        {
+            "count": 12,
+            "included": true,
+            "key": 7,
+            "name": "RIVETS",
+            "nato_stock_num": "NP",
+            "part_num": "WF113"
+        },
+        {
+            "count": 4,
+            "included": true,
+            "key": 8,
+            "name": "STRAP, HEADER RETAINING",
+            "nato_stock_num": "NP",
+            "part_num": "F8671"
+        },
+        {
+            "annotation": "2,5 metre length, U1 030",
+            "count": 1,
+            "included": true,
+            "key": 9,
+            "name": ": VELCRO STRIP, DOOR UPPER AND REAR",
+            "nato_stock_num": "NP",
+            "part_num": "STC4039"
+        }
+    ],
+    "table_path": "chapter_2-11/sub_chapter_2-11-31/Kit, radiated hazard protection- TUL_11/table.png"
+}

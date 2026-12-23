@@ -1,0 +1,144 @@
+{
+    "annotation_name": "High_low gears",
+    "diagram_path": "chapter_2-3/sub_chapter_2-3-7/High_low gears_1/diagram.png",
+    "table_data": [
+        {
+            "annotation": "U1030",
+            "count": 1,
+            "included": true,
+            "key": 1,
+            "name": "GEAR OUTPUT, LOW",
+            "nato_stock_num": "NP",
+            "part_num": "FTC1084"
+        },
+        {
+            "annotation": "Prefix 22D, suffix F & G-up to681982, U1030",
+            "count": 1,
+            "included": true,
+            "key": 2,
+            "name": "HUB ASSEMBLY, HIGH/ LOW",
+            "nato_stock_num": "NP",
+            "part_num": "FTC382"
+        },
+        {
+            "annotation": "U1030",
+            "count": 1,
+            "included": true,
+            "key": 3,
+            "name": "GEAR OUTPUT, HIGH",
+            "nato_stock_num": "NP",
+            "part_num": "FTC1741"
+        },
+        {
+            "annotation": "Prefix 22D, suffix F & G",
+            "count": 1,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 4,
+            "name": "BEARING, SLEEVE",
+            "nato_stock_num": "3120-99-739-2774",
+            "part_num": "IEE100050"
+        },
+        {
+            "count": 1,
+            "dmc_army": "6MT7",
+            "included": true,
+            "key": 5,
+            "name": "BEARING, ROLLER, TAPERED",
+            "nato_stock_num": "3110-99-822-1456",
+            "part_num": "606474"
+        },
+        {
+            "count": 1,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 6,
+            "name": "NUT, PLAIN, ROUND",
+            "nato_stock_num": "5310-99-724-7225",
+            "part_num": "FRC7970"
+        },
+        {
+            "count": 1,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 7,
+            "name": "SHAFT, STRAIGHT",
+            "nato_stock_num": "3040-99-617-3708",
+            "part_num": "FTC3627"
+        },
+        {
+            "count": 1,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 8,
+            "name": "SHIFTER FORK",
+            "nato_stock_num": "2520-99-126-0747",
+            "part_num": "FTC2827"
+        },
+        {
+            "count": 2,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 9,
+            "name": "SETSCREW",
+            "nato_stock_num": "5305-99-907-6568",
+            "part_num": "UYP500110"
+        },
+        {
+            "count": 1,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 10,
+            "name": "SHIFTER FORK",
+            "nato_stock_num": "2520-99-739-2778",
+            "part_num": "FRC7929"
+        },
+        {
+            "count": 1,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 11,
+            "name": "CROSS SHAFT ASSEMBLY",
+            "nato_stock_num": "21:\\20-99-724-8521",
+            "part_num": "FRC8900"
+        },
+        {
+            "count": 1,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 12,
+            "name": "PLUG, SCREWED",
+            "nato_stock_num": "5365-99-774-4389",
+            "part_num": "FRC9549"
+        },
+        {
+            "annotation": "U1030",
+            "count": 1,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 13,
+            "name": "SPRING DETENTE",
+            "nato_stock_num": "5360-99-792-0899",
+            "part_num": "FRC5562"
+        },
+        {
+            "count": 1,
+            "dmc_army": "6MT7",
+            "included": true,
+            "key": 14,
+            "name": "BALL, BEARING",
+            "nato_stock_num": "3110-99-805-9065",
+            "part_num": "571146"
+        },
+        {
+            "count": 1,
+            "dmc_army": "6MT1",
+            "included": true,
+            "key": 15,
+            "name": "RING, SEALING, TOROIDAL",
+            "nato_stock_num": "5330-99-792-0870",
+            "part_num": "FRC5575"
+        }
+    ],
+    "table_path": "chapter_2-3/sub_chapter_2-3-7/High_low gears_1/table.png"
+}

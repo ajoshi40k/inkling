@@ -1,0 +1,134 @@
+{
+    "annotation_name": "Screen",
+    "diagram_path": "chapter_2-11/sub_chapter_2-11-32/Screen_4/diagram.png",
+    "table_data": [
+        {
+            "count": 1,
+            "dmc_army": "7XDW",
+            "included": true,
+            "key": 1,
+            "name": "RESE~OIR ASSEMBLY, WINDSHIELD WASHER",
+            "nato_stock_num": "2540-99-457-7646",
+            "part_num": "DMB500130"
+        },
+        {
+            "annotation": "55mm",
+            "count": 1,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 2,
+            "name": "CAP, FILLER OPENING",
+            "nato_stock_num": "5340-99-875-9992",
+            "part_num": "PMG10001L"
+        },
+        {
+            "count": 3,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 3,
+            "name": "WASHER, FLAT",
+            "nato_stock_num": "5310-99-788-7392",
+            "part_num": "AFU1069"
+        },
+        {
+            "count": 3,
+            "dmc_army": "G1",
+            "included": true,
+            "key": 4,
+            "name": "WASHER, LOCK",
+            "nato_stock_num": "5310-99-100-6945",
+            "part_num": "WF600041L"
+        },
+        {
+            "count": 3,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 5,
+            "name": "NUT, PLAIN, HEXAGON",
+            "nato_stock_num": "5310-99-950-3624",
+            "part_num": "NH106047L"
+        },
+        {
+            "count": 1,
+            "dmc_army": "7XDW",
+            "included": true,
+            "key": 6,
+            "name": "PUMP, WINDSHIELD WASHER, AUTOMOTIVE",
+            "nato_stock_num": "2540-99-573-6263",
+            "part_num": "DMC100590"
+        },
+        {
+            "count": 1,
+            "dmc_army": "7XDW",
+            "included": true,
+            "key": 7,
+            "name": "GROMMET, NONMETALLIC",
+            "nato_stock_num": "5325-99-720-4867",
+            "part_num": "AFU4506"
+        },
+        {
+            "count": 1,
+            "dmc_army": "7XDW",
+            "included": true,
+            "key": 8,
+            "name": "TUBING, NONMETALLIC",
+            "nato_stock_num": "4720-99-951-8183",
+            "part_num": "DNC101720"
+        },
+        {
+            "count": 1,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 9,
+            "name": "VALVE, CHECK",
+            "nato_stock_num": "4820-99-425-5018",
+            "part_num": "AMR6676"
+        },
+        {
+            "count": 1,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 10,
+            "name": "NOZZLE, WINDSHIELD WASHER ASSEMBLY",
+            "nato_stock_num": "2540-99-126-3397",
+            "part_num": "AMR3025"
+        },
+        {
+            "count": 1,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 11,
+            "name": "CLAMP, HOSE",
+            "nato_stock_num": "4730-99-748-0515",
+            "part_num": "AMR3012"
+        },
+        {
+            "count": 3,
+            "dmc_army": "Z1",
+            "included": true,
+            "key": 12,
+            "name": "STRAP, LINE SUPPORTING",
+            "nato_stock_num": "5340-99-112-6909",
+            "part_num": "UKC6684L"
+        },
+        {
+            "count": 1,
+            "dmc_army": "7XDW",
+            "included": true,
+            "key": 13,
+            "name": "GROMMET, NONMETALLIC",
+            "nato_stock_num": "5325-99-874-0056",
+            "part_num": "AMR3550"
+        },
+        {
+            "count": 1,
+            "dmc_army": "7XDW",
+            "included": true,
+            "key": 14,
+            "name": "STRAP, LINE SUPPORTING",
+            "nato_stock_num": "5340-99-573-6114",
+            "part_num": "YQR10016L"
+        }
+    ],
+    "table_path": "chapter_2-11/sub_chapter_2-11-32/Screen_4/table.png"
+}

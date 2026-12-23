@@ -1,0 +1,90 @@
+{
+    "annotation_name": "Seals, tailgate",
+    "diagram_path": "chapter_2-12/sub_chapter_2-12-22/Seals, tailgate_2/diagram.png",
+    "table_data": [
+        {
+            "count": 1,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 1,
+            "name": "RETAINER-SEAL/ MAT-TAILDOOR",
+            "nato_stock_num": "25.10-99-234-3644",
+            "part_num": "AFP710120"
+        },
+        {
+            "count": 7,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 2,
+            "name": "SCREW, TAPPING, THREAD FORMING",
+            "nato_stock_num": "5305-99-977-2586-~",
+            "part_num": "AB606056~"
+        },
+        {
+            "count": 1,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 3,
+            "name": "SEAL, NONMETALLIC SPECIAL SHAPED SECTION",
+            "nato_stock_num": "5330-99-660-7754",
+            "part_num": "ALR4770"
+        },
+        {
+            "annotation": "LH",
+            "count": 1,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 4,
+            "name": "WEATHER STRIP",
+            "nato_stock_num": "2510-99-757-5309",
+            "part_num": "LR024825"
+        },
+        {
+            "annotation": "RH",
+            "count": 1,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 5,
+            "name": "WEATHER STRIP",
+            "nato_stock_num": "2510-99-166-5463",
+            "part_num": "CKE10.1101"
+        },
+        {
+            "count": 2,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 6,
+            "name": "BUMPER, RUBBER",
+            "nato_stock_num": "5340-99-805-4577",
+            "part_num": "332146"
+        },
+        {
+            "count": 2,
+            "dmc_army": "G1",
+            "included": true,
+            "key": 7,
+            "name": "SCREW, MACHINE",
+            "nato_stock_num": "5305-99-135-0423",
+            "part_num": "SE104121L"
+        },
+        {
+            "count": 2,
+            "dmc_army": "G1",
+            "included": true,
+            "key": 8,
+            "name": "WASHER, FLAT",
+            "nato_stock_num": "5310-99-759-2084",
+            "part_num": "WC104001L"
+        },
+        {
+            "count": 2,
+            "dmc_army": "G1",
+            "included": true,
+            "key": 9,
+            "name": "NUT, SELF-LOCKING, HEXAGON",
+            "nato_stock_num": "5310-99-119-3324",
+            "part_num": "NY104041L"
+        }
+    ],
+    "table_path": "chapter_2-12/sub_chapter_2-12-22/Seals, tailgate_2/table.png"
+}

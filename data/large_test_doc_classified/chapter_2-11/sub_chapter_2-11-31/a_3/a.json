@@ -1,0 +1,196 @@
+{
+    "annotation_name": "a",
+    "diagram_path": "chapter_2-11/sub_chapter_2-11-31/a_3/diagram.png",
+    "table_data": [
+        {
+            "count": 1,
+            "dmc_army": "7XDW",
+            "included": true,
+            "key": 1,
+            "name": "TABLE ASSEMBLY, RADIO",
+            "nato_stock_num": "2590-99-573-6316",
+            "part_num": "IPG100000"
+        },
+        {
+            "count": 1,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 2,
+            "name": "DESK, RADIO EQUIPMENT",
+            "nato_stock_num": "5820-99-949-0398",
+            "part_num": "MRC5854"
+        },
+        {
+            "count": 8,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 3,
+            "name": "SCREW, MACHINE",
+            "nato_stock_num": "5305-99-170-5054",
+            "part_num": "SP105301L"
+        },
+        {
+            "count": 4,
+            "dmc_army": "7XD",
+            "included": false,
+            "key": 4,
+            "name": "SCREW, MACHINE",
+            "nato_stock_num": "5305-99-547-5209",
+            "part_num": "SP105351L"
+        },
+        {
+            "count": 12,
+            "dmc_army": "G1",
+            "included": true,
+            "key": 5,
+            "name": "WASHER, FLAT",
+            "nato_stock_num": "5310-99-139-0309",
+            "part_num": "WC105001L"
+        },
+        {
+            "count": 12,
+            "dmc_army": "G1",
+            "included": true,
+            "key": 6,
+            "name": "WASHER, LOCK",
+            "nato_stock_num": "5310-99-977-1102",
+            "part_num": "WL105001L"
+        },
+        {
+            "count": 12,
+            "dmc_army": "G1",
+            "included": true,
+            "key": 7,
+            "name": "NUT, PLAIN, HEXAGON",
+            "nato_stock_num": "5310-99-122-5294",
+            "part_num": "NH105041L"
+        },
+        {
+            "count": 1,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 8,
+            "name": "FRAME, RADIO TABLE",
+            "nato_stock_num": "2590-99-904-4146",
+            "part_num": "RRC2662"
+        },
+        {
+            "count": 6,
+            "dmc_army": "G1",
+            "included": true,
+            "key": 9,
+            "name": "SCREW, CAP, HEXAGON HEAD",
+            "nato_stock_num": "5305-99-204-5084",
+            "part_num": "SH106451"
+        },
+        {
+            "count": 6,
+            "dmc_army": "G1",
+            "included": true,
+            "key": 10,
+            "name": "WASHER, FLAT",
+            "nato_stock_num": "5310-99-139-0070",
+            "part_num": "WC106041L"
+        },
+        {
+            "count": 6,
+            "dmc_army": "G1",
+            "included": true,
+            "key": 11,
+            "name": "WASHER, LOCK",
+            "nato_stock_num": "5310-99-208-6458",
+            "part_num": "WL106002"
+        },
+        {
+            "count": 8,
+            "dmc_army": "G1",
+            "included": true,
+            "key": 12,
+            "name": "NUT, PLAIN, HEXAGON",
+            "nato_stock_num": "5310-99-122-5295",
+            "part_num": "NH106041L"
+        },
+        {
+            "count": 4,
+            "dmc_army": "G1",
+            "included": true,
+            "key": 13,
+            "name": "NUT, PLAIN, WING",
+            "nato_stock_num": "5310-99-941-6432",
+            "part_num": "NA106011"
+        },
+        {
+            "count": 5,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 14,
+            "name": "WASHER, LOCK",
+            "nato_stock_num": "5310-99-417-8252",
+            "part_num": "WE106001L"
+        },
+        {
+            "count": 10,
+            "dmc_army": "7ML",
+            "included": true,
+            "key": 15,
+            "name": "WASHER, FLAT",
+            "nato_stock_num": "5310-99-020-7283",
+            "part_num": "WJ106001L"
+        },
+        {
+            "count": 5,
+            "dmc_army": "G1",
+            "included": true,
+            "key": 16,
+            "name": "WASHER, LOCK",
+            "nato_stock_num": "5310-99-208-6458",
+            "part_num": "WL106002"
+        },
+        {
+            "annotation": "U1030",
+            "count": 1,
+            "included": true,
+            "key": 17,
+            "name": "BOX RADIO BATTERY",
+            "nato_stock_num": "NP",
+            "part_num": "RRC8699"
+        },
+        {
+            "count": 2,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 18,
+            "name": "STRIP, ANTI FRICTION",
+            "nato_stock_num": "2540-99-936-3532",
+            "part_num": "RRC2187"
+        },
+        {
+            "count": 6,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 19,
+            "name": "STRIP, ANTI FRICTION",
+            "nato_stock_num": "2540-99-442-4428",
+            "part_num": "RRC1986"
+        },
+        {
+            "count": 48,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 20,
+            "name": "RIVET, BLIND",
+            "nato_stock_num": "5320-99-250-8191",
+            "part_num": "RA612183"
+        },
+        {
+            "count": 1,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 21,
+            "name": "PANEL, BLANK",
+            "nato_stock_num": "5340-99-679-7651",
+            "part_num": "RRC8695"
+        }
+    ],
+    "table_path": "chapter_2-11/sub_chapter_2-11-31/a_3/table.png"
+}

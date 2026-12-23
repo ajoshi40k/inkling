@@ -1,0 +1,178 @@
+{
+    "annotation_name": "Door locks, anti-burst",
+    "diagram_path": "chapter_2-12/sub_chapter_2-12-17/Door locks, anti-burst_1/diagram.png",
+    "table_data": [
+        {
+            "annotation": "RH and rear",
+            "count": 2,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 1,
+            "name": "LATCH, DOOR, VEHICULAR",
+            "nato_stock_num": "2540-99-808-7495",
+            "part_num": "FQJ103860"
+        },
+        {
+            "annotation": "LH",
+            "count": 1,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 2,
+            "name": "LATCH, DOOR, VEHICULAR",
+            "nato_stock_num": "2540-99-611-5316",
+            "part_num": "FQJ103870"
+        },
+        {
+            "annotation": "See Ch2-12-17 PAGE 9",
+            "count": 3,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 3,
+            "name": "BARREL LOCK",
+            "nato_stock_num": "2540-99-793-4088",
+            "part_num": "RTC3022EKC000030PI\\I1A"
+        },
+        {
+            "count": 2,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 4,
+            "name": " SEAL, DOOR LOCK, PLASTIC",
+            "nato_stock_num": "2540-99-825-4661",
+            "part_num": "EKC000030PI\\I1A"
+        },
+        {
+            "annotation": "LH",
+            "count": 12,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 5,
+            "name": "WEDGE, DOOR DOVETAIL",
+            "nato_stock_num": "2540-99-663-3815",
+            "part_num": "FQB000070"
+        },
+        {
+            "count": 6,
+            "dmc_army": "G1",
+            "included": true,
+            "key": 6,
+            "name": "SCREW, MACHINE",
+            "nato_stock_num": "5305-99-122-6643",
+            "part_num": "SE106161L"
+        },
+        {
+            "count": 6,
+            "dmc_army": "G1",
+            "included": true,
+            "key": 7,
+            "name": "WASHER, LOCK",
+            "nato_stock_num": "5310-99-208-6458",
+            "part_num": "WL106002"
+        },
+        {
+            "annotation": "Up to VA132280",
+            "count": 3,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 8,
+            "name": "RETAINER, NUT ASSEMBLY",
+            "nato_stock_num": "2540-99-778-0181",
+            "part_num": "MRC9417"
+        },
+        {
+            "count": 6,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 9,
+            "name": "NUT, SELF-LOCKING, HEXAGON",
+            "nato_stock_num": "5310-99-499-8033",
+            "part_num": "FY106046"
+        },
+        {
+            "count": 6,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 10,
+            "name": "WASHER, FLAT",
+            "nato_stock_num": "5310-99-215-9928",
+            "part_num": "WA106042"
+        },
+        {
+            "annotation": "Up to VA132280",
+            "count": 3,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 11,
+            "name": "PLATE, SCREW RETAINER",
+            "nato_stock_num": "2540-99-721-4472",
+            "part_num": "MTC5536"
+        },
+        {
+            "count": 6,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 12,
+            "name": "SCREW, CAP, HEXAGON HEAD",
+            "nato_stock_num": "5305-99-737-6170",
+            "part_num": "FS106206"
+        },
+        {
+            "count": 6,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 13,
+            "name": "WASHER, PLAIN",
+            "nato_stock_num": "5310-99-738-3661",
+            "part_num": "AFU1259"
+        },
+        {
+            "count": 6,
+            "dmc_army": "G1",
+            "included": true,
+            "key": 14,
+            "name": "WASHER, LOCK",
+            "nato_stock_num": "5310-99-208-6458",
+            "part_num": "WL106002"
+        },
+        {
+            "count": 3,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 15,
+            "name": "PLATE, RETAINING NUT",
+            "nato_stock_num": "2540-99-797-4647",
+            "part_num": "AHR710260"
+        },
+        {
+            "annotation": "Lock to door",
+            "count": 3,
+            "dmc_army": "7XD",
+            "included": false,
+            "key": 16,
+            "name": "SEAL HERMES REAR DOOR CONVERSION (SERVICE REPLACEMENT}",
+            "nato_stock_num": "5330-99-742-2423",
+            "part_num": "MXC9455"
+        },
+        {
+            "annotation": ")Hermes",
+            "count": 1,
+            "dmc_army": "7XD",
+            "included": false,
+            "key": 17,
+            "name": "LATCH, DOOR VEHICULAR",
+            "nato_stock_num": "2540-99-748-3762",
+            "part_num": "FQJ500340"
+        },
+        {
+            "annotation": ")rear door",
+            "count": 1,
+            "dmc_army": "7XD",
+            "included": false,
+            "key": 18,
+            "name": "LOCK SET, BARREL AND KEYS",
+            "nato_stock_num": "2540-99-934-5343",
+            "part_num": "CWC500190"
+        }
+    ],
+    "table_path": "chapter_2-12/sub_chapter_2-12-17/Door locks, anti-burst_1/table.png"
+}

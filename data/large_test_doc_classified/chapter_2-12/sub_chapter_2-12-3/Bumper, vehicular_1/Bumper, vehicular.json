@@ -1,0 +1,89 @@
+{
+    "annotation_name": "Bumper, vehicular",
+    "diagram_path": "chapter_2-12/sub_chapter_2-12-3/Bumper, vehicular_1/diagram.png",
+    "table_data": [
+        {
+            "annotation": "Front",
+            "count": 1,
+            "dmc_army": "7XDW",
+            "included": true,
+            "key": 1,
+            "name": "BUMPER, VEHICULAR",
+            "nato_stock_num": "2540-99-573-6266",
+            "part_num": "DPB001270PAT"
+        },
+        {
+            "count": 1,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 2,
+            "name": "PIN, PINTLE",
+            "nato_stock_num": "2540-99-902-2156",
+            "part_num": "RRC6681"
+        },
+        {
+            "count": 1,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 3,
+            "name": "SPRING, TOW PIN",
+            "nato_stock_num": "5360-99-907-1301",
+            "part_num": "KNR500010"
+        },
+        {
+            "count": 24,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 4,
+            "name": "BLOCK ASSEMBLY, BUMPER",
+            "nato_stock_num": "2540-99-726-8568",
+            "part_num": "NRC6994"
+        },
+        {
+            "count": 4,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 5,
+            "name": "SETSCREW",
+            "nato_stock_num": "5305-99-902-3281",
+            "part_num": "NTC5401"
+        },
+        {
+            "count": 4,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 6,
+            "name": "WASHER, FLAT",
+            "nato_stock_num": "5310-99-569-7642",
+            "part_num": "WA110068L"
+        },
+        {
+            "count": 1,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 7,
+            "name": "BRACKET, MOUNTING",
+            "nato_stock_num": "5340-99-024-7015",
+            "part_num": "RRC6683"
+        },
+        {
+            "count": 1,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 8,
+            "name": "SCREW, CAP, HEXAGON HEAD",
+            "nato_stock_num": "5305-99-096-4551",
+            "part_num": "FS106167L"
+        },
+        {
+            "count": 1,
+            "dmc_army": "G1",
+            "included": true,
+            "key": 9,
+            "name": "WASHER, FLAT",
+            "nato_stock_num": "5310-99-122-6474",
+            "part_num": "WA106001L"
+        }
+    ],
+    "table_path": "chapter_2-12/sub_chapter_2-12-3/Bumper, vehicular_1/table.png"
+}

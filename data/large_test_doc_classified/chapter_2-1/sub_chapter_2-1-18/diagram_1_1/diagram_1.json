@@ -1,0 +1,33 @@
+{
+    "annotation_name": "diagram_1",
+    "diagram_path": "chapter_2-1/sub_chapter_2-1-18/diagram_1_1/diagram.png",
+    "table_data": [
+        {
+            "annotation": "Decarbonise",
+            "count": 1,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 1,
+            "name": "GASKET AND SEAL SET",
+            "nato_stock_num": "5330-99-593-2688",
+            "part_num": "STC2802"
+        },
+        {
+            "annotation": "Overhaul",
+            "count": 1,
+            "dmc_army": "7XDI",
+            "included": true,
+            "key": 2,
+            "name": "GASKET AND SEAL SET",
+            "nato_stock_num": "5330-99-808-7294",
+            "part_num": "STC2801"
+        },
+        {
+            "count": 1,
+            "included": false,
+            "key": 0,
+            "name": ""
+        }
+    ],
+    "table_path": "chapter_2-1/sub_chapter_2-1-18/diagram_1_1/table.png"
+}

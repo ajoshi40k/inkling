@@ -1,0 +1,64 @@
+{
+    "annotation_name": "Harness, EGR",
+    "diagram_path": "chapter_2-11/sub_chapter_2-11-17/Harness, EGR_2/diagram.png",
+    "table_data": [
+        {
+            "count": 12,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 1,
+            "name": "WIRING HARNESS, BRANCHED",
+            "nato_stock_num": "6510-99-932-7236",
+            "part_num": "RRC8820"
+        },
+        {
+            "annotation": "Panel fixing",
+            "count": 2,
+            "dmc_army": "46MT1",
+            "included": true,
+            "key": 2,
+            "name": "STRAP, LINE SUPPORTING",
+            "nato_stock_num": "5975-99-724-3170",
+            "part_num": "C43640"
+        },
+        {
+            "annotation": "Panel fixing",
+            "count": 1,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 3,
+            "name": "STRAP, TIE DOWN",
+            "nato_stock_num": "5975-99-787-7254",
+            "part_num": "AAU3686"
+        },
+        {
+            "count": 1,
+            "dmc_army": "6MT1",
+            "included": true,
+            "key": 4,
+            "name": "CLAMP, LOOP",
+            "nato_stock_num": "5340-99-655-2993",
+            "part_num": "56666"
+        },
+        {
+            "count": 1,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 5,
+            "name": "NUT, PLAIN, EXTENDED WASHER, HEXAGON",
+            "nato_stock_num": "5310-99-601-8073",
+            "part_num": "FN106047L"
+        },
+        {
+            "annotation": "105mm length",
+            "count": 1,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 6,
+            "name": "TUBING, PLASTIC, SPIRAL WRAP -",
+            "nato_stock_num": "9330-99-579-1630",
+            "part_num": "PRC5007"
+        }
+    ],
+    "table_path": "chapter_2-11/sub_chapter_2-11-17/Harness, EGR_2/table.png"
+}

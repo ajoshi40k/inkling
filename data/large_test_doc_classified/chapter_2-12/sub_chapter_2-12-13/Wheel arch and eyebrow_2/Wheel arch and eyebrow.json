@@ -1,0 +1,146 @@
+{
+    "annotation_name": "Wheel arch and eyebrow",
+    "diagram_path": "chapter_2-12/sub_chapter_2-12-13/Wheel arch and eyebrow_2/diagram.png",
+    "table_data": [
+        {
+            "annotation": "RH",
+            "count": 1,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 1,
+            "name": "BRACE, FENDER",
+            "nato_stock_num": "2510-99-809-0407",
+            "part_num": "AWJ710430"
+        },
+        {
+            "count": 8,
+            "dmc_army": "G1",
+            "included": true,
+            "key": 2,
+            "name": "SCREW, TAPPING, THREAD FORMING",
+            "nato_stock_num": "5305-99-679-7653",
+            "part_num": "AB614065L"
+        },
+        {
+            "count": 4,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 3,
+            "name": "WASHER, FLAT",
+            "nato_stock_num": "5310-99-788-7392",
+            "part_num": "AFU1069"
+        },
+        {
+            "count": 4,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 4,
+            "name": "LOKUT NUT",
+            "nato_stock_num": "2590-99-321-5616",
+            "part_num": "CZA4705L"
+        },
+        {
+            "annotation": "RH Stg",
+            "count": 1,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 5,
+            "name": "STAY, WING TOP TO WHEELARCH",
+            "nato_stock_num": "2510-99-788-8137",
+            "part_num": "ASU710110"
+        },
+        {
+            "count": 4,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 6,
+            "name": "SCREW, CAP, HEXAGON HEAD",
+            "nato_stock_num": "5305-99-737-6170",
+            "part_num": "FS106206"
+        },
+        {
+            "count": 4,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 7,
+            "name": "WASHER, FLAT",
+            "nato_stock_num": "5310-99-441-3048",
+            "part_num": "WA106047L"
+        },
+        {
+            "count": 4,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 8,
+            "name": "WASHER, LOCK",
+            "nato_stock_num": "5310-99-700-7215",
+            "part_num": "WL106007L"
+        },
+        {
+            "count": 2,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 9,
+            "name": "NUTSERT",
+            "nato_stock_num": "5310-99-980-8537",
+            "part_num": "ALR4915"
+        },
+        {
+            "count": 2,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 10,
+            "name": "COVER, ACCESS",
+            "nato_stock_num": "5340-99-702-1700",
+            "part_num": "ALR5342"
+        },
+        {
+            "annotation": "1/4in long",
+            "count": 11,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 11,
+            "name": "SCREW, TAPPING, THREAD FORMING",
+            "nato_stock_num": "5305-99-788-7560",
+            "part_num": "AR608021L"
+        },
+        {
+            "annotation": "25mm long",
+            "count": 8,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 12,
+            "name": "SCREW, CAP, HEXAGON HEAD",
+            "nato_stock_num": "5305-99-454-3492",
+            "part_num": "FS108256"
+        },
+        {
+            "count": 8,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 13,
+            "name": "PLAIN WASHER",
+            "nato_stock_num": "2520-99-796-5406",
+            "part_num": "VYF500090"
+        },
+        {
+            "count": 12,
+            "dmc_army": "G1",
+            "included": true,
+            "key": 14,
+            "name": "WASHER, FLAT",
+            "nato_stock_num": "5310-99-138-7965",
+            "part_num": "WC108051L"
+        },
+        {
+            "count": 12,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 15,
+            "name": "NUT, PLAIN, EXTENDED WASHER, HEXAGON",
+            "nato_stock_num": "5310-99-499-8033",
+            "part_num": "FN108046"
+        }
+    ],
+    "table_path": "chapter_2-12/sub_chapter_2-12-13/Wheel arch and eyebrow_2/table.png"
+}

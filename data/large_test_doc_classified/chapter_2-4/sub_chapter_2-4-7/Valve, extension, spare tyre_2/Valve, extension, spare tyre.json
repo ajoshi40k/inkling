@@ -1,0 +1,23 @@
+{
+    "annotation_name": "Valve, extension, spare tyre",
+    "diagram_path": "chapter_2-4/sub_chapter_2-4-7/Valve, extension, spare tyre_2/diagram.png",
+    "table_data": [
+        {
+            "count": 1,
+            "dmc_army": "6MT14",
+            "included": true,
+            "key": 1,
+            "name": "BRACKET",
+            "nato_stock_num": "2640-99-450-0084"
+        },
+        {
+            "count": 1,
+            "dmc_army": "6MT14",
+            "included": true,
+            "key": 2,
+            "name": "VALVE, EXTENSION",
+            "nato_stock_num": "2640-99-974-3352"
+        }
+    ],
+    "table_path": "chapter_2-4/sub_chapter_2-4-7/Valve, extension, spare tyre_2/table.png"
+}

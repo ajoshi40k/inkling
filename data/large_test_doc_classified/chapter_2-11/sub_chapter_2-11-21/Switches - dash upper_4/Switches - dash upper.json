@@ -1,0 +1,134 @@
+{
+    "annotation_name": "Switches - dash upper",
+    "diagram_path": "chapter_2-11/sub_chapter_2-11-21/Switches - dash upper_4/diagram.png",
+    "table_data": [
+        {
+            "annotation": "Ambulance, )Six way )lighting",
+            "count": 1,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 1,
+            "name": "CABLE ASSEMBLY, SPECIAL PURPOSE, ELECTRICAL, BRANCHED",
+            "nato_stock_num": "6150-99-500-5023",
+            "part_num": "AMR2569"
+        },
+        {
+            "annotation": ")",
+            "count": 3,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 2,
+            "name": "SCREW",
+            "nato_stock_num": "5305-99-513-2244",
+            "part_num": "70667"
+        },
+        {
+            "annotation": ")",
+            "count": 3,
+            "dmc_army": "G1",
+            "included": true,
+            "key": 3,
+            "name": "WASHER, FLAT",
+            "nato_stock_num": "5310-99-139-0309",
+            "part_num": "WC105001L"
+        },
+        {
+            "annotation": ")",
+            "count": 1,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 4,
+            "name": "NAMEPLATE, SWITCH",
+            "nato_stock_num": "9905-99-828-4748",
+            "part_num": "348797"
+        },
+        {
+            "annotation": "Map reading",
+            "count": 1,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 5,
+            "name": "SWITCH, TOGGLE",
+            "nato_stock_num": "5930-99-670-4581",
+            "part_num": "AMR4911"
+        },
+        {
+            "annotation": "Two-tone horn",
+            "count": 1,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 6,
+            "name": "SWITCH, PUSH",
+            "nato_stock_num": "5930-99-301-8338",
+            "part_num": "STC3668"
+        },
+        {
+            "count": 1,
+            "dmc_army": "X5",
+            "included": false,
+            "key": 7,
+            "name": "LAMP, FILAMENT",
+            "nato_stock_num": "6240-99-737-7104",
+            "part_num": "STC3461"
+        },
+        {
+            "annotation": "Rotating beacon",
+            "count": 1,
+            "dmc_army": "6MT4",
+            "included": true,
+            "key": 8,
+            "name": "SWITCH, PUSH",
+            "nato_stock_num": "5930-99-125-8823",
+            "part_num": "STC2478"
+        },
+        {
+            "count": 1,
+            "dmc_army": "X5",
+            "included": false,
+            "key": 9,
+            "name": "LAMP, FILAMENT",
+            "nato_stock_num": "6240-99-737-7104",
+            "part_num": "STC3461"
+        },
+        {
+            "annotation": "Interior lamp-cab light",
+            "count": 1,
+            "dmc_army": "6MT4",
+            "included": true,
+            "key": 10,
+            "name": "SWITCH, ROCKER",
+            "nato_stock_num": "5930-99-004-0383",
+            "part_num": "C38637L"
+        },
+        {
+            "annotation": "Heated screen-winterised vehicles",
+            "count": 1,
+            "dmc_army": "7XDW",
+            "included": true,
+            "key": 11,
+            "name": "SWITCH, TOGGLE",
+            "nato_stock_num": "5930-99-142-9347",
+            "part_num": "YUF101600"
+        },
+        {
+            "annotation": "Switch, aperture blanking plugs",
+            "count": 1,
+            "dmc_army": "6MT4",
+            "included": true,
+            "key": 12,
+            "name": "PLUG, SWITCH APERTURE",
+            "nato_stock_num": "2540-99-052-3876",
+            "part_num": "AAM222L"
+        },
+        {
+            "count": 1,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 13,
+            "name": "GROMMET BLANK, NONMETALLIC",
+            "nato_stock_num": "5325-99-131-1561",
+            "part_num": "MXC8157"
+        }
+    ],
+    "table_path": "chapter_2-11/sub_chapter_2-11-21/Switches - dash upper_4/table.png"
+}

@@ -1,0 +1,65 @@
+{
+    "annotation_name": "diagram_1",
+    "diagram_path": "chapter_2-8/sub_chapter_2-8-6/diagram_1_1/diagram.png",
+    "table_data": [
+        {
+            "annotation": "90",
+            "count": 1,
+            "dmc_army": "7XDW",
+            "included": true,
+            "key": 1,
+            "name": "TUBING ASSEMBLY, NONMETALLIC",
+            "nato_stock_num": "4720-99-573-6455",
+            "part_num": "WFP102120"
+        },
+        {
+            "count": 1,
+            "dmc_army": "7XDW",
+            "included": true,
+            "key": 2,
+            "name": "HOSE, PREFORMED",
+            "nato_stock_num": "4720-99-967-9036",
+            "part_num": "STC4308"
+        },
+        {
+            "count": 2,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 3,
+            "name": "CLAMP, HOSE",
+            "nato_stock_num": "4730-99-798-0795",
+            "part_num": "UKC3803L"
+        },
+        {
+            "annotation": "14-20mm",
+            "count": 1,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 4,
+            "name": "TEE, HOSE",
+            "nato_stock_num": "4730-99-721-3593",
+            "part_num": "NRC2652"
+        },
+        {
+            "annotation": "14-20mm",
+            "count": 2,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 5,
+            "name": "CLAMP, HOSE",
+            "nato_stock_num": "4730-99-152-4901",
+            "part_num": "CN100208LK"
+        },
+        {
+            "annotation": "90/110",
+            "count": 6,
+            "dmc_army": "7XDW",
+            "included": true,
+            "key": 6,
+            "name": "CLIP, SPRING TENSION",
+            "nato_stock_num": "5340-99-980-8122",
+            "part_num": "AFU1077L"
+        }
+    ],
+    "table_path": "chapter_2-8/sub_chapter_2-8-6/diagram_1_1/table.png"
+}

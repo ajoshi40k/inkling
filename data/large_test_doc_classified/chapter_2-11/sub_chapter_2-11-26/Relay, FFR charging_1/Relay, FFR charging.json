@@ -1,0 +1,34 @@
+{
+    "annotation_name": "Relay, FFR charging",
+    "diagram_path": "chapter_2-11/sub_chapter_2-11-26/Relay, FFR charging_1/diagram.png",
+    "table_data": [
+        {
+            "count": 1,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 1,
+            "name": "RELAY, ELECTROMAGNETIC",
+            "nato_stock_num": "5945-99-867-8147",
+            "part_num": "RRC8600"
+        },
+        {
+            "count": 1,
+            "dmc_army": "G1",
+            "included": true,
+            "key": 2,
+            "name": "SCREW, TAPPING, THREAD FORMING",
+            "nato_stock_num": "5305-99-120-5486",
+            "part_num": "AB610061L"
+        },
+        {
+            "count": 1,
+            "dmc_army": "G1",
+            "included": true,
+            "key": 3,
+            "name": "WASHER, FLAT",
+            "nato_stock_num": "5310-99-122-3032",
+            "part_num": "WA105001L"
+        }
+    ],
+    "table_path": "chapter_2-11/sub_chapter_2-11-26/Relay, FFR charging_1/table.png"
+}

@@ -1,0 +1,128 @@
+{
+    "annotation_name": "diagram_1",
+    "diagram_path": "chapter_2-13/sub_chapter_2-13-2/diagram_1_1/diagram.png",
+    "table_data": [
+        {
+            "annotation": "RH",
+            "count": 1,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 1,
+            "name": "PANEL, INTERIOR, VEHICULAR DOOR",
+            "nato_stock_num": "2510-99-810-4732",
+            "part_num": "RRC8056PMA"
+        },
+        {
+            "count": 24,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 2,
+            "name": "FASTENER, TRIM, RIBBED",
+            "nato_stock_num": "5325-99-916-9937",
+            "part_num": "BNP4107PMAL"
+        },
+        {
+            "annotation": "RH",
+            "count": 1,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 3,
+            "name": "BIN, STOWAGE",
+            "nato_stock_num": "2540-99-535-6827",
+            "part_num": "RRC8361PMA"
+        },
+        {
+            "count": 8,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 4,
+            "name": "SCREW, TAPPING, THREAD FORMING",
+            "nato_stock_num": "5305-99-731-8279",
+            "part_num": "AB604051L"
+        },
+        {
+            "count": 8,
+            "dmc_army": "G1",
+            "included": true,
+            "key": 5,
+            "name": "WASHER, FLAT",
+            "nato_stock_num": "5310-99-122-3030",
+            "part_num": "WA103001"
+        },
+        {
+            "count": 2,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 6,
+            "name": "HANDLE",
+            "nato_stock_num": "5340-99-337-1087",
+            "part_num": "Y00451PMA"
+        },
+        {
+            "count": 4,
+            "dmc_army": "G1",
+            "included": true,
+            "key": 7,
+            "name": "SCREW, TAPPING, THREAD FORMING",
+            "nato_stock_num": "5305-99-977-3257",
+            "part_num": "AB608061L"
+        },
+        {
+            "count": 4,
+            "dmc_army": "G1",
+            "included": true,
+            "key": 8,
+            "name": "SHIELD, EXPANSION",
+            "nato_stock_num": "5340-99-977-2493",
+            "part_num": "AFU1926L"
+        },
+        {
+            "annotation": "RH Waterproof",
+            "count": 1,
+            "dmc_army": "7XDW",
+            "included": true,
+            "key": 9,
+            "name": "COVER, LOCK, VEHICULAR DOOR",
+            "nato_stock_num": "2540-99-573-6274",
+            "part_num": "EJG100090PMA"
+        },
+        {
+            "count": 2,
+            "dmc_army": "7XDW",
+            "included": true,
+            "key": 10,
+            "name": "SCREW, TAPPING, THREAD FORMING",
+            "nato_stock_num": "5305-99-225-3855",
+            "part_num": "DA610055"
+        },
+        {
+            "count": 6,
+            "dmc_army": "G1",
+            "included": true,
+            "key": 11,
+            "name": "SCREW, TAPPING, THREAD FORMING",
+            "nato_stock_num": "5305-99-788-7256",
+            "part_num": "AB606044L"
+        },
+        {
+            "count": 6,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 12,
+            "name": "NUT, SHEET SPRING",
+            "nato_stock_num": "5310-99-788-7558",
+            "part_num": "AK606011L"
+        },
+        {
+            "annotation": "RH Winterised",
+            "count": 1,
+            "dmc_army": "7XDW",
+            "included": true,
+            "key": 13,
+            "name": "PANEL, INTERIOR, VEHICULAR DOOR",
+            "nato_stock_num": "2510-99-573-6278",
+            "part_num": "EKG103360PMA"
+        }
+    ],
+    "table_path": "chapter_2-13/sub_chapter_2-13-2/diagram_1_1/table.png"
+}

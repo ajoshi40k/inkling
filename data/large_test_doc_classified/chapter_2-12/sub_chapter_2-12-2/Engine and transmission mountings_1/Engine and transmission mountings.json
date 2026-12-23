@@ -1,0 +1,55 @@
+{
+    "annotation_name": "Engine and transmission mountings",
+    "diagram_path": "chapter_2-12/sub_chapter_2-12-2/Engine and transmission mountings_1/diagram.png",
+    "table_data": [
+        {
+            "annotation": "LH- Front",
+            "count": 1,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 1,
+            "name": "BRACKET, ENGINE MOUNT",
+            "nato_stock_num": "2510-99-863-7641",
+            "part_num": "ANR3547"
+        },
+        {
+            "annotation": "RH- Front",
+            "count": 1,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 2,
+            "name": "BRACKET, ENGINE MOUNT",
+            "nato_stock_num": "2510-99-021-5880",
+            "part_num": "ANR3548"
+        },
+        {
+            "annotation": "-~",
+            "count": 8,
+            "dmc_army": "G1",
+            "included": true,
+            "key": 3,
+            "name": "BOLT, MACHINE",
+            "nato_stock_num": "5306-99-122-8674-~-",
+            "part_num": "SH112201"
+        },
+        {
+            "count": 2,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 4,
+            "name": "MOUNT, RESILIENT",
+            "nato_stock_num": "5340-99-356-4592",
+            "part_num": "NTC9416"
+        },
+        {
+            "count": 6,
+            "dmc_army": "7FW",
+            "included": true,
+            "key": 5,
+            "name": "NUT, SELF-LOCKING, EXTENDED WASHER, HEXAGON",
+            "nato_stock_num": "5310-99-125-9042",
+            "part_num": "FX112041L"
+        }
+    ],
+    "table_path": "chapter_2-12/sub_chapter_2-12-2/Engine and transmission mountings_1/table.png"
+}

@@ -1,0 +1,34 @@
+{
+    "annotation_name": "diagram_8",
+    "diagram_path": "chapter_2-4/sub_chapter_2-4-3/diagram_8_8/diagram.png",
+    "table_data": [
+        {
+            "count": 2,
+            "dmc_army": "6MT1",
+            "included": true,
+            "key": 13,
+            "name": "RING, RETAINING",
+            "nato_stock_num": "5320-99-809-6586",
+            "part_num": "549473"
+        },
+        {
+            "count": 2,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 14,
+            "name": "CAP, GREASE",
+            "nato_stock_num": "2530-99-300-8711",
+            "part_num": "FTC5414"
+        },
+        {
+            "count": 2,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 15,
+            "name": "DEFLECTOR, DIRT AND LIQUID",
+            "nato_stock_num": "2530-99-797-7052",
+            "part_num": "FRC2310"
+        }
+    ],
+    "table_path": "chapter_2-4/sub_chapter_2-4-3/diagram_8_8/table.png"
+}

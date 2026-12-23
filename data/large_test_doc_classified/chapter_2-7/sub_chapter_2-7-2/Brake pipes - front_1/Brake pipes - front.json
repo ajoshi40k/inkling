@@ -1,0 +1,195 @@
+{
+    "annotation_name": "Brake pipes - front",
+    "diagram_path": "chapter_2-7/sub_chapter_2-7-2/Brake pipes - front_1/diagram.png",
+    "table_data": [
+        {
+            "annotation": "90- RH Stg M/cyl to valve rear",
+            "count": 1,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 1,
+            "name": "TUBE ASSEMBLY, METAL",
+            "nato_stock_num": "4710~99-219-2700",
+            "part_num": "NTC7961"
+        },
+        {
+            "annotation": "90- RH Stg M/cyl to front LH hose",
+            "count": 1,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 2,
+            "name": "TUBE ASSEMBLY, METAL",
+            "nato_stock_num": "4710-99-304-1643",
+            "part_num": "NTC7968"
+        },
+        {
+            "annotation": "90- RH Stg M/cyl to valve front",
+            "count": 1,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 3,
+            "name": "TUBE ASSEMBLY, METAL",
+            "nato_stock_num": "4710-99-300-8722",
+            "part_num": "NTC9726"
+        },
+        {
+            "annotation": "90- RH & LH Valve to front RH hose",
+            "count": 1,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 4,
+            "name": "PIPE, METALLIC",
+            "nato_stock_num": "4710-99-350-3241",
+            "part_num": "ANR2503"
+        },
+        {
+            "count": 2,
+            "dmc_army": "6MT9",
+            "included": true,
+            "key": 5,
+            "name": "HOSE ASSEMBLY, RUBBER",
+            "nato_stock_num": "2530-99-786-7626",
+            "part_num": "NRC7874"
+        },
+        {
+            "count": 4,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 6,
+            "name": "WASHER, LOCK",
+            "nato_stock_num": "5310-99-600-3798",
+            "part_num": "WF110001L"
+        },
+        {
+            "count": 4,
+            "dmc_army": "G1",
+            "included": true,
+            "key": 7,
+            "name": "NUT, PLAIN, HEXAGON",
+            "nato_stock_num": "5310-99-830-2718",
+            "part_num": "CRC1487"
+        },
+        {
+            "count": 1,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 8,
+            "name": "PIPE, BENT, METALLIC",
+            "nato_stock_num": "4710-99-254-7554",
+            "part_num": "ANR2946"
+        },
+        {
+            "count": 1,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 9,
+            "name": "PIPE, BENT, METALLIC",
+            "nato_stock_num": "4710-99-339-4373",
+            "part_num": "ANR2947"
+        },
+        {
+            "count": 1,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 10,
+            "name": "VALVE",
+            "nato_stock_num": "2530-99-902-2278",
+            "part_num": "NTC8836"
+        },
+        {
+            "count": 1,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 11,
+            "name": "BOLT, MACHINE",
+            "nato_stock_num": "5306-99-777-0763",
+            "part_num": "FB108111L"
+        },
+        {
+            "count": 1,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 12,
+            "name": "WASHER, FLAT",
+            "nato_stock_num": "5310-99-856-4224",
+            "part_num": "WA108056"
+        },
+        {
+            "count": 1,
+            "dmc_army": "G1",
+            "included": true,
+            "key": 13,
+            "name": "NUT, SELF-LOCKING, HEXAGON",
+            "nato_stock_num": "5310-99-122-5496",
+            "part_num": "NY108041L"
+        },
+        {
+            "count": 1,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 14,
+            "name": "CLIP, BRAKE PIPE",
+            "nato_stock_num": "2530-99-830-2724",
+            "part_num": "CRC1250L"
+        },
+        {
+            "count": 1,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 15,
+            "name": "CLIP, SPRING TENSION",
+            "nato_stock_num": "5340-99-244-7878",
+            "part_num": "NTC1176"
+        },
+        {
+            "annotation": "RH Stg",
+            "count": 1,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 16,
+            "name": "CLIP, SPRING TENSION",
+            "nato_stock_num": "5340-99-814-3432",
+            "part_num": "SGK100990"
+        },
+        {
+            "count": 2,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 17,
+            "name": "CLIP, PIPE",
+            "nato_stock_num": "2530-99-758-3378",
+            "part_num": "SGK100990"
+        },
+        {
+            "annotation": "RH Stg",
+            "count": 1,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 18,
+            "name": "CLIP, SPRING TENSION",
+            "nato_stock_num": "5340-99-702-1420",
+            "part_num": "NTC1175"
+        },
+        {
+            "annotation": "LH Stg",
+            "count": 3,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 19,
+            "name": "PIPE CLIP, PLASTICS",
+            "nato_stock_num": "2530-99-825-6920",
+            "part_num": "79127"
+        },
+        {
+            "annotation": "LH Stg",
+            "count": 1,
+            "dmc_army": "7XD",
+            "included": false,
+            "key": 20,
+            "name": "CLIP, SPRING TENSION",
+            "nato_stock_num": "5340-99-314-5986",
+            "part_num": "ADU6486L"
+        }
+    ],
+    "table_path": "chapter_2-7/sub_chapter_2-7-2/Brake pipes - front_1/table.png"
+}

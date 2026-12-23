@@ -1,0 +1,89 @@
+{
+    "annotation_name": "Protection bar",
+    "diagram_path": "chapter_2-12/sub_chapter_2-12-4/Protection bar_2/diagram.png",
+    "table_data": [
+        {
+            "count": 1,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 1,
+            "name": "BUMPER, VEHICULAR",
+            "nato_stock_num": "2540-99-254-7503",
+            "part_num": "NRC7009"
+        },
+        {
+            "count": 2,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 2,
+            "name": "PLUG, PROTECTIVE, DUST AND MOISTURE SEAL",
+            "nato_stock_num": "5340-99-254-7492",
+            "part_num": "NRC5886"
+        },
+        {
+            "annotation": "Also retafris . front lifting/ lashing ring",
+            "count": 2,
+            "dmc_army": "G1",
+            "included": true,
+            "key": 3,
+            "name": "BOLT, MAeHINE",
+            "nato_stock_num": "5306~99-122-4918",
+            "part_num": "BH110286"
+        },
+        {
+            "count": 4,
+            "dmc_army": "G1",
+            "included": true,
+            "key": 4,
+            "name": "WASHER, FLAT",
+            "nato_stock_num": "5310-99-122-6476",
+            "part_num": "WA110061L"
+        },
+        {
+            "count": 2,
+            "dmc_army": "G1",
+            "included": true,
+            "key": 5,
+            "name": "NUT, SELF-LOCKING, HEXAGON",
+            "nato_stock_num": "5310-99-122-5497",
+            "part_num": "NY110047L"
+        },
+        {
+            "count": 2,
+            "dmc_army": "G1",
+            "included": true,
+            "key": 6,
+            "name": "BOLT, MACHINE",
+            "nato_stock_num": "5306-99-941-1675",
+            "part_num": "253948"
+        },
+        {
+            "count": 2,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 7,
+            "name": "SPACER, SLEEVE",
+            "nato_stock_num": "5365-99-254-7489",
+            "part_num": "NRC5627"
+        },
+        {
+            "count": 2,
+            "dmc_army": "G1",
+            "included": true,
+            "key": 8,
+            "name": "WASHER, FLAT",
+            "nato_stock_num": "5310-99-799-9702",
+            "part_num": "WC112081L"
+        },
+        {
+            "count": 2,
+            "dmc_army": "G1",
+            "included": true,
+            "key": 9,
+            "name": "NUT, SELF-LOCKING, HEXAGON",
+            "nato_stock_num": "5310-99-943-4300",
+            "part_num": "NY608042"
+        }
+    ],
+    "table_path": "chapter_2-12/sub_chapter_2-12-4/Protection bar_2/table.png"
+}

@@ -1,0 +1,128 @@
+{
+    "annotation_name": "Floor body, vehicular",
+    "diagram_path": "chapter_2-12/sub_chapter_2-12-8/Floor body, vehicular_1/diagram.png",
+    "table_data": [
+        {
+            "annotation": "RH",
+            "count": 11,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 1,
+            "name": "FLOOR, BODY, VEHICULAR",
+            "nato_stock_num": "2510-99-447-2011",
+            "part_num": "ALR1742"
+        },
+        {
+            "annotation": "LH",
+            "count": 1,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 2,
+            "name": "FLOOR, BODY, VEHICULAR",
+            "nato_stock_num": "2510-99-817-4364",
+            "part_num": "ALR1743"
+        },
+        {
+            "count": 5,
+            "dmc_army": "G1",
+            "included": true,
+            "key": 3,
+            "name": "SCREW, TAPPING, THREAD FORMING",
+            "nato_stock_num": "5305-99-137-2811",
+            "part_num": "AB614061L"
+        },
+        {
+            "annotation": "-",
+            "count": 5,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 4,
+            "name": "WASHER, FLAT",
+            "nato_stock_num": "5310-99-977-1694",
+            "part_num": "MRC5527"
+        },
+        {
+            "count": 5,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 5,
+            "name": "LOKUT NUT",
+            "nato_stock_num": "2590-99-321-5616",
+            "part_num": "CZA4705L"
+        },
+        {
+            "count": 4,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 6,
+            "name": "SCREW, MACHINE",
+            "nato_stock_num": "5305-99-796-7536",
+            "part_num": "SE106201L"
+        },
+        {
+            "count": 4,
+            "dmc_army": "G1",
+            "included": true,
+            "key": 7,
+            "name": "WASHER, FLAT",
+            "nato_stock_num": "5310-99-139-0070",
+            "part_num": "WC106041L"
+        },
+        {
+            "count": 4,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 8,
+            "name": "WASHER, FLAT",
+            "nato_stock_num": "5310-99-215-9928",
+            "part_num": "WA106042"
+        },
+        {
+            "count": 4,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 9,
+            "name": "NUT, SELF-LOCKING, HEXAGON",
+            "nato_stock_num": "5310-99-499-8033",
+            "part_num": "FY106046"
+        },
+        {
+            "count": 5,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 10,
+            "name": "SCREW, PANEL FASTENER",
+            "nato_stock_num": "5305-99-123-7828",
+            "part_num": "320045"
+        },
+        {
+            "count": 5,
+            "dmc_army": "G1",
+            "included": true,
+            "key": 11,
+            "name": "WASHER, FLAT",
+            "nato_stock_num": "5310-99-139-0070",
+            "part_num": "WC106041L"
+        },
+        {
+            "count": 5,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 12,
+            "name": "NUT, SHEET SPRING",
+            "nato_stock_num": "5310-99-215-6323",
+            "part_num": "AL614011"
+        },
+        {
+            "annotation": "16m length",
+            "count": 1,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 13,
+            "name": "PLASTICS STRIP, PRESSURE SENSITIVE ADHESIVE COATED",
+            "nato_stock_num": "9330-99-721-4452",
+            "part_num": "MRC8626"
+        }
+    ],
+    "table_path": "chapter_2-12/sub_chapter_2-12-8/Floor body, vehicular_1/table.png"
+}

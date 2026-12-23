@@ -1,0 +1,25 @@
+{
+    "annotation_name": "Belt, vehicular safety",
+    "diagram_path": "chapter_2-14/sub_chapter_2-14-3/Belt, vehicular safety_2/diagram.png",
+    "table_data": [
+        {
+            "annotation": "Rear seats",
+            "count": 4,
+            "dmc_army": "6MT13",
+            "included": true,
+            "key": 1,
+            "name": "BELT, VEHICULAR SAFETY",
+            "nato_stock_num": "2540-99-849-9971",
+            "part_num": "37389-136"
+        },
+        {
+            "annotation": "U1030",
+            "count": 1,
+            "included": true,
+            "key": 12,
+            "name": "EXTENSION, SEAT BELT,",
+            "nato_stock_num": "NP"
+        }
+    ],
+    "table_path": "chapter_2-14/sub_chapter_2-14-3/Belt, vehicular safety_2/table.png"
+}

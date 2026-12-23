@@ -1,0 +1,109 @@
+{
+    "annotation_name": "Air cleaner vent harness -waterproof",
+    "diagram_path": "chapter_2-8/sub_chapter_2-8-9/Air cleaner vent harness -waterproof_1/diagram.png",
+    "table_data": [
+        {
+            "count": 1,
+            "dmc_army": "7XDW",
+            "included": true,
+            "key": 1,
+            "name": "MANIFOLD, BREATHER",
+            "nato_stock_num": "2940-99-573-6425",
+            "part_num": "PJ0100030"
+        },
+        {
+            "count": 1,
+            "dmc_army": "7XDW",
+            "included": true,
+            "key": 2,
+            "name": "PARTS KIT, BREATHER MANIFOLD",
+            "nato_stock_num": "2940-99-573-6424",
+            "part_num": "PJA100010"
+        },
+        {
+            "count": 1,
+            "dmc_army": "7XDW",
+            "included": true,
+            "key": 3,
+            "name": "HOSE, AIR DUCT",
+            "nato_stock_num": "4720-99-573-6421",
+            "part_num": "PHH100330"
+        },
+        {
+            "count": 1,
+            "dmc_army": "7XDW",
+            "included": true,
+            "key": 4,
+            "name": "HOSE, PREFORMED",
+            "nato_stock_num": "4720-99-573-6378",
+            "part_num": "IRN100000"
+        },
+        {
+            "annotation": "Metal elbow",
+            "count": 1,
+            "dmc_army": "7XDW",
+            "included": true,
+            "key": 5,
+            "name": "TUBING ASSEMBLY, NONMETALLIC",
+            "nato_stock_num": "4720-99-573-6457",
+            "part_num": "WFP102170"
+        },
+        {
+            "count": 1,
+            "dmc_army": "7XDW",
+            "included": true,
+            "key": 6,
+            "name": "TUBING ASSEMBLY, NONMETALLIC",
+            "nato_stock_num": "4720-99-573-6427",
+            "part_num": "PKH100000"
+        },
+        {
+            "annotation": "Power stg reservoir",
+            "count": 1,
+            "dmc_army": "7XDW",
+            "included": true,
+            "key": 7,
+            "name": "TUBING ASSEMBLY, NONMETALLIC",
+            "nato_stock_num": "4720-99-573-6428",
+            "part_num": "PKH100010"
+        },
+        {
+            "annotation": "90 - Fuel tank vent",
+            "count": 1,
+            "dmc_army": "7XDW",
+            "included": true,
+            "key": 8,
+            "name": "TUBING ASSEMBLY, NONMETALLIC",
+            "nato_stock_num": "4720-99-573-6455",
+            "part_num": "WFP102120"
+        },
+        {
+            "count": 6,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 9,
+            "name": "CLAMP, HOSE",
+            "nato_stock_num": "4730-99-798-0795",
+            "part_num": "UKC3803L"
+        },
+        {
+            "count": 4,
+            "dmc_army": "6MT1",
+            "included": true,
+            "key": 10,
+            "name": "CLAMP, HOSE",
+            "nato_stock_num": "4730-99-533-2960",
+            "part_num": "CN100258L"
+        },
+        {
+            "count": 2,
+            "dmc_army": "7XDW",
+            "included": true,
+            "key": 11,
+            "name": "CLIP, SPRING TENSION",
+            "nato_stock_num": "5340-99-547-5103",
+            "part_num": "PRC5681"
+        }
+    ],
+    "table_path": "chapter_2-8/sub_chapter_2-8-9/Air cleaner vent harness -waterproof_1/table.png"
+}

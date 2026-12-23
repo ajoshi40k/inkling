@@ -1,0 +1,153 @@
+{
+    "annotation_name": "diagram_1",
+    "diagram_path": "chapter_2-1/sub_chapter_2-1-25/diagram_1_1/diagram.png",
+    "table_data": [
+        {
+            "count": 1,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 1,
+            "name": "HOUSING - CLUTCH",
+            "nato_stock_num": "2815-99-833-0012",
+            "part_num": "ERR4722"
+        },
+        {
+            "annotation": "Starter fixing",
+            "count": 1,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 2,
+            "name": "STUD, PLAIN",
+            "nato_stock_num": "5307-99-594-5595",
+            "part_num": "TE110051L"
+        },
+        {
+            "annotation": "Bell housing",
+            "count": 9,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 3,
+            "name": "STUD, PLAIN",
+            "nato_stock_num": "5307-99-821-7326",
+            "part_num": "TE110061L"
+        },
+        {
+            "count": 1,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 4,
+            "name": "PLUG, SCREWED",
+            "nato_stock_num": "5365-99-732-7008",
+            "part_num": "UYP500090"
+        },
+        {
+            "count": 6,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 5,
+            "name": "BOLT, MACHINE",
+            "nato_stock_num": "5306-99-889-0488",
+            "part_num": "FS110306"
+        },
+        {
+            "count": 6,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 6,
+            "name": "SCREW, CAP, HEXAGON HEAD",
+            "nato_stock_num": "5305-99-896-0088",
+            "part_num": "FB110071L"
+        },
+        {
+            "count": 2,
+            "dmc_army": "G1",
+            "included": true,
+            "key": 7,
+            "name": "WASHER, FLAT",
+            "nato_stock_num": "5310-99-122-6476",
+            "part_num": "WA110061L"
+        },
+        {
+            "count": 2,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 8,
+            "name": "PLATE, CLIP RETAINER",
+            "nato_stock_num": "5340-99-788-7729",
+            "part_num": "ERC9404"
+        },
+        {
+            "count": 1,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 9,
+            "name": "FLYWHEEL, ENGINE",
+            "nato_stock_num": "2815-99-873-4685",
+            "part_num": "ERR719"
+        },
+        {
+            "count": 1,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 10,
+            "name": "RING, STARTER, FLYWHEEL",
+            "nato_stock_num": "2815-99-810-9594",
+            "part_num": "568431"
+        },
+        {
+            "count": 3,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 11,
+            "name": "PIN, SHOULDER, HEADLESS",
+            "nato_stock_num": "5315-99-849-9366",
+            "part_num": "502116"
+        },
+        {
+            "count": 8,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 12,
+            "name": "BOLT, MACHINE",
+            "nato_stock_num": "5306-99-152-4942",
+            "part_num": "ERR4574"
+        },
+        {
+            "count": 1,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 13,
+            "name": "PRESSURE PLATE ASSEMBLY, CLUTCH",
+            "nato_stock_num": "2520-99-256-1118",
+            "part_num": "URB100760"
+        },
+        {
+            "count": 1,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 14,
+            "name": "DISC, CLUTCH",
+            "nato_stock_num": "2520-99-132-9895",
+            "part_num": "UQB000130"
+        },
+        {
+            "count": 6,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 15,
+            "name": "SCREW, CAP, HEXAGON HEAD",
+            "nato_stock_num": "5305-99-736-2710",
+            "part_num": "SX108201L"
+        },
+        {
+            "count": 6,
+            "dmc_army": "G1",
+            "included": true,
+            "key": 16,
+            "name": "WASHER, LOCK",
+            "nato_stock_num": "5310-99-137-9231",
+            "part_num": "WL108002"
+        }
+    ],
+    "table_path": "chapter_2-1/sub_chapter_2-1-25/diagram_1_1/table.png"
+}

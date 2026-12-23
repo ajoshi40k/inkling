@@ -1,0 +1,151 @@
+{
+    "annotation_name": "Housing and selector shaft overhaul components",
+    "diagram_path": "chapter_2-5/sub_chapter_2-5-2/Housing and selector shaft overhaul components_2/diagram.png",
+    "table_data": [
+        {
+            "annotation": "RH Stg, U1030",
+            "count": 1,
+            "included": false,
+            "key": 1,
+            "name": "SECTOR SHAFT AND NUT",
+            "nato_stock_num": "NP",
+            "part_num": "RTC4398"
+        },
+        {
+            "annotation": "LH Stg, U1030",
+            "count": 1,
+            "included": false,
+            "key": 2,
+            "name": "SECTOR SHAFT AND NUT",
+            "nato_stock_num": "NP",
+            "part_num": "RTC4399"
+        },
+        {
+            "count": 1,
+            "dmc_army": "6MT9",
+            "included": true,
+            "key": 3,
+            "name": "NUT, SEALING-LOCKING",
+            "nato_stock_num": "5310-99-722-1728",
+            "part_num": "RTC4394"
+        },
+        {
+            "annotation": "NSS- U1030",
+            "count": 1,
+            "included": true,
+            "key": 4,
+            "name": "SECTOR SHAFT",
+            "nato_stock_num": "NP"
+        },
+        {
+            "count": 1,
+            "dmc_army": "6MT9",
+            "included": true,
+            "key": 5,
+            "name": "BLEEDER VALVE, HYDRAULIC SYSTEM",
+            "nato_stock_num": "2530-99-722-1729",
+            "part_num": "RTC4395"
+        },
+        {
+            "count": 4,
+            "dmc_army": "6MT9",
+            "included": true,
+            "key": 6,
+            "name": "SCREW, SELF LOCKING",
+            "nato_stock_num": "2530-99-722-1727",
+            "part_num": "RTC4393"
+        },
+        {
+            "annotation": "RH Stg",
+            "count": 1,
+            "dmc_army": "6MT9",
+            "included": true,
+            "key": 7,
+            "name": "PIPE, STEEL",
+            "nato_stock_num": "2530-99-722-1730",
+            "part_num": "RTC4400"
+        },
+        {
+            "annotation": "LH Stg",
+            "count": 1,
+            "dmc_army": "6MT9",
+            "included": false,
+            "key": 8,
+            "name": "PIPE, STEEL",
+            "nato_stock_num": "2530-99-722-1731",
+            "part_num": "RTC4401"
+        },
+        {
+            "annotation": "c/o items 3, 10,11,13& 16 (See also PAGE 7, item 1 )",
+            "count": 1,
+            "dmc_army": "7XD",
+            "included": false,
+            "key": 9,
+            "name": "PARTS KIT, STEERING GEAR",
+            "nato_stock_num": "2530-99-663-3781",
+            "part_num": "STC2847"
+        },
+        {
+            "annotation": "NSS- U1030",
+            "count": 1,
+            "included": false,
+            "key": 10,
+            "name": "  SEAL",
+            "nato_stock_num": "NP"
+        },
+        {
+            "annotation": "NSS- U1030",
+            "count": 1,
+            "included": true,
+            "key": 11,
+            "name": "SEAL KIT",
+            "nato_stock_num": "NP"
+        },
+        {
+            "count": 1,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 12,
+            "name": "PARTS KIT, STEERING GEAR",
+            "nato_stock_num": "2530-99-915-4219",
+            "part_num": "STC2848"
+        },
+        {
+            "count": 1,
+            "dmc_army": "6MT9",
+            "included": true,
+            "key": 13,
+            "name": "SCREW, GRUB",
+            "nato_stock_num": "5305-99-722-5562",
+            "part_num": "11011L"
+        },
+        {
+            "annotation": "c/o items 13& 15",
+            "count": 1,
+            "dmc_army": "6MT9",
+            "included": false,
+            "key": 14,
+            "name": "PARTS KIT, STEERING GEAR",
+            "nato_stock_num": "2530-99-317-5161",
+            "part_num": "STC4385"
+        },
+        {
+            "annotation": "NSS- U1030",
+            "count": 1,
+            "included": true,
+            "key": 15,
+            "name": "SEALS",
+            "nato_stock_num": "NP"
+        },
+        {
+            "count": 1,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 16,
+            "name": "SEAL",
+            "nato_stock_num": "5330-99-004-1015",
+            "part_num": "608065"
+        }
+    ],
+    "table_path": "chapter_2-5/sub_chapter_2-5-2/Housing and selector shaft overhaul components_2/table.png"
+}

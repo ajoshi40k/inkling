@@ -1,0 +1,27 @@
+{
+    "annotation_name": "Transmission, mechanical",
+    "diagram_path": "chapter_2-2/chapter_data_block/Transmission, mechanical_1/diagram.png",
+    "table_data": [
+        {
+            "annotation": "Prefix - 58A, suffix- J",
+            "count": 1,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 1,
+            "name": "TRANSMISSION, MECHANICAL, VEHICULAR",
+            "nato_stock_num": "2520-99-326-7958",
+            "part_num": "TRC103180"
+        },
+        {
+            "annotation": "300m I",
+            "count": 1,
+            "dmc_army": "7XDW",
+            "included": false,
+            "key": 2,
+            "name": "SEALING COMPOUND NOTE: TRANSMISSION ASSEMBLIES ARE INTERCHANGEABLE AT THIS LEVEL WHEN REPAIRING OR REBUILDING THE TRANSMISSION ASSEMBLY, THE PARTS WHICH ARE APPLICABLE TO THE RELEVANT PREFIX AND SUFFIX NUMBERS MUST BE ORDERED",
+            "nato_stock_num": "8030-99-720-4947",
+            "part_num": "STC4404"
+        }
+    ],
+    "table_path": "chapter_2-2/chapter_data_block/Transmission, mechanical_1/table.png"
+}

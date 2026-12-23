@@ -1,0 +1,88 @@
+{
+    "annotation_name": "diagram_1",
+    "diagram_path": "chapter_2-12/sub_chapter_2-12-36/diagram_1_1/diagram.png",
+    "table_data": [
+        {
+            "count": 2,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 1,
+            "name": "GUARD, LAMP",
+            "nato_stock_num": "6220-99-932-7186",
+            "part_num": "RRC8371"
+        },
+        {
+            "count": 4,
+            "dmc_army": "G1",
+            "included": true,
+            "key": 2,
+            "name": "SCREW, TAPPING, THREAD FORMING",
+            "nato_stock_num": "5305-99-977-3257",
+            "part_num": "AB608061L"
+        },
+        {
+            "count": 4,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 3,
+            "name": "PUSH ON-NUT",
+            "nato_stock_num": "5310-99-842-2517",
+            "part_num": "RRC3980"
+        },
+        {
+            "count": 4,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 4,
+            "name": "STUD, TURNLOCK FASTENER",
+            "nato_stock_num": "5325-99-867-8144",
+            "part_num": "RRC3983"
+        },
+        {
+            "count": 4,
+            "dmc_army": "G1",
+            "included": true,
+            "key": 5,
+            "name": "SHIELD, EXPANSION",
+            "nato_stock_num": "5340-99-977-2493",
+            "part_num": "AFU1926L"
+        },
+        {
+            "count": 4,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 6,
+            "name": "CLAMP, LOOP",
+            "nato_stock_num": "5340-99-391-0891",
+            "part_num": "RRC8772"
+        },
+        {
+            "count": 4,
+            "dmc_army": "G1",
+            "included": true,
+            "key": 7,
+            "name": "WASHER, FLAT",
+            "nato_stock_num": "5310-99-139-0309",
+            "part_num": "WC105001L"
+        },
+        {
+            "count": 4,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 8,
+            "name": "RECEPTACLE,TURNLOCK FASTENER",
+            "nato_stock_num": "5325-99-430-9918",
+            "part_num": "RRC3979"
+        },
+        {
+            "count": 8,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 9,
+            "name": "RIVET, BLIND",
+            "nato_stock_num": "5320-99-126-6734",
+            "part_num": "RU608253L"
+        }
+    ],
+    "table_path": "chapter_2-12/sub_chapter_2-12-36/diagram_1_1/table.png"
+}

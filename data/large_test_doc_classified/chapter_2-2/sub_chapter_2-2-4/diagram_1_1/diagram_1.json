@@ -1,0 +1,116 @@
+{
+    "annotation_name": "diagram_1",
+    "diagram_path": "chapter_2-2/sub_chapter_2-2-4/diagram_1_1/diagram.png",
+    "table_data": [
+        {
+            "annotation": "Suffix J, U1030",
+            "count": 1,
+            "included": true,
+            "key": 1,
+            "name": "LAYSHAFT",
+            "nato_stock_num": "NP",
+            "part_num": "FTC4982"
+        },
+        {
+            "annotation": "Suffix J",
+            "count": 1,
+            "dmc_army": "6MT7",
+            "included": true,
+            "key": 2,
+            "name": "BEARING, TAPERED, ROLLER",
+            "nato_stock_num": "3110-99-951-5843",
+            "part_num": "FTC317"
+        },
+        {
+            "count": 1,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 3,
+            "name": "BEARING, TAPERED, ROLLER",
+            "nato_stock_num": "3110-99-348-9319",
+            "part_num": "FTC248"
+        },
+        {
+            "annotation": "U1030",
+            "count": 1,
+            "included": true,
+            "key": 4,
+            "name": "GEAR, 5TH SPEED",
+            "nato_stock_num": "NP",
+            "part_num": "FTC4978"
+        },
+        {
+            "annotation": "U1030",
+            "count": 1,
+            "included": true,
+            "key": 5,
+            "name": "NUT",
+            "nato_stock_num": "NP",
+            "part_num": "EJP7738L"
+        },
+        {
+            "count": 1,
+            "dmc_army": "7ML",
+            "included": true,
+            "key": 6,
+            "name": "COLLAR, DRIVESHAFT",
+            "nato_stock_num": "2530-99-781-5516",
+            "part_num": "FAM9270"
+        },
+        {
+            "annotation": "U1030",
+            "count": 1,
+            "included": true,
+            "key": 7,
+            "name": "BEARING LAYSHAFT REAR",
+            "nato_stock_num": "NP",
+            "part_num": "FTC2385"
+        },
+        {
+            "annotation": "U1030",
+            "count": 1,
+            "included": true,
+            "key": 8,
+            "name": "GEAR, IDLER",
+            "nato_stock_num": "NP",
+            "part_num": "TUB102000"
+        },
+        {
+            "annotation": "U1030",
+            "count": 1,
+            "included": true,
+            "key": 9,
+            "name": "SPACER, REVERSE IDLER",
+            "nato_stock_num": "NP",
+            "part_num": "TUZ100000"
+        },
+        {
+            "annotation": "U1030",
+            "count": 1,
+            "included": true,
+            "key": 10,
+            "name": "SHAFT, REVERSE GEAR",
+            "nato_stock_num": "NP",
+            "part_num": "FTC3850"
+        },
+        {
+            "annotation": "U1030",
+            "count": 1,
+            "included": true,
+            "key": 11,
+            "name": "BEARING, NEEDLE",
+            "nato_stock_num": "NP",
+            "part_num": "FTC2582"
+        },
+        {
+            "annotation": "Suffix J, U1030",
+            "count": 1,
+            "included": true,
+            "key": 12,
+            "name": "GEAR, REVERSE",
+            "nato_stock_num": "NP",
+            "part_num": "FTC3391"
+        }
+    ],
+    "table_path": "chapter_2-2/sub_chapter_2-2-4/diagram_1_1/table.png"
+}

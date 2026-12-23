@@ -1,0 +1,26 @@
+{
+    "annotation_name": "diagram_1",
+    "diagram_path": "chapter_2-11/sub_chapter_2-11-14/diagram_1_1/diagram.png",
+    "table_data": [
+        {
+            "annotation": "Standard vehicles-supplied without lamp",
+            "count": 1,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 1,
+            "name": "CABLE ASSEMBLY, SPECIAL PURPOSE, ELECTRICAL",
+            "nato_stock_num": "6150-99-987-8770",
+            "part_num": "RRC8618"
+        },
+        {
+            "count": 2,
+            "dmc_army": "7XDW",
+            "included": true,
+            "key": 2,
+            "name": "STRAP, LINE SUPPORTING",
+            "nato_stock_num": "5340-99-573-6114",
+            "part_num": "YQR10016L"
+        }
+    ],
+    "table_path": "chapter_2-11/sub_chapter_2-11-14/diagram_1_1/table.png"
+}

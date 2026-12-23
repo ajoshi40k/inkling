@@ -1,0 +1,171 @@
+{
+    "annotation_name": "diagram_1",
+    "diagram_path": "chapter_2-11/sub_chapter_2-11-24/diagram_1_1/diagram.png",
+    "table_data": [
+        {
+            "annotation": "Lighting",
+            "count": 1,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 1,
+            "name": "SWITCH, ROTARY",
+            "nato_stock_num": "5930-99-096-4550",
+            "part_num": "STC3474"
+        },
+        {
+            "count": 1,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 2,
+            "name": "PLATE KIT, ESCUTCHEON",
+            "nato_stock_num": "5930-99-517-3490--------",
+            "part_num": "STC3475"
+        },
+        {
+            "annotation": "Ventilator blower",
+            "count": 1,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 3,
+            "name": "SWITCH, ROTARY",
+            "nato_stock_num": "5930-99-322-3369",
+            "part_num": "STC3482"
+        },
+        {
+            "annotation": "Light socket",
+            "count": 1,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 4,
+            "name": "SWITCH, PUSH",
+            "nato_stock_num": "5930-99-517-3491",
+            "part_num": "STC3483"
+        },
+        {
+            "annotation": "Heater",
+            "count": 1,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 5,
+            "name": "SWITCH, ROTARY",
+            "nato_stock_num": "5930-12-332-9596",
+            "part_num": "STC3479"
+        },
+        {
+            "count": 1,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 6,
+            "name": "SENSOR, TEMPERATURE",
+            "nato_stock_num": "5905-99-371-0432",
+            "part_num": "STC3643"
+        },
+        {
+            "annotation": "Includes item 8",
+            "count": 1,
+            "dmc_army": "Z32",
+            "included": true,
+            "key": 7,
+            "name": "CONNECTOR, FIXED, ELECTRICAL 7 PIN",
+            "nato_stock_num": "5935-99-626-5472",
+            "part_num": "STC3480"
+        },
+        {
+            "count": 1,
+            "included": true,
+            "key": 8,
+            "name": "COVER, ELECTRICAL CONNECTOR",
+            "nato_stock_num": "NP",
+            "part_num": "STC3489"
+        },
+        {
+            "annotation": "2 pin",
+            "count": 1,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 9,
+            "name": "CONNECTOR, RECEPTACLE, ELECTRICAL",
+            "nato_stock_num": "5935-99-500-6034",
+            "part_num": "STC3481"
+        },
+        {
+            "count": 1,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 10,
+            "name": "COVER, ELECTRICAL CONNECTOR",
+            "nato_stock_num": "5935-99-403-7008",
+            "part_num": "STC3490"
+        },
+        {
+            "annotation": "DIN 12v",
+            "count": 1,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 11,
+            "name": "CONNECTOR, RECEPTACLE, ELECTRICAL",
+            "nato_stock_num": "5935-99-333-7913",
+            "part_num": "STC3471"
+        },
+        {
+            "annotation": "Earth",
+            "count": 1,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 12,
+            "name": "COVER, ELECTRICAL CONNECTOR",
+            "nato_stock_num": "5935-99-591-3528",
+            "part_num": "STC3472"
+        },
+        {
+            "annotation": "5A",
+            "count": 1,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 13,
+            "name": "CIRCUIT BREAKER",
+            "nato_stock_num": "5925-99-052-0768",
+            "part_num": "STC3487"
+        },
+        {
+            "count": 1,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 14,
+            "name": "BUS, CONDUCTOR",
+            "nato_stock_num": "6150-99-425-5004",
+            "part_num": "STC3488"
+        },
+        {
+            "annotation": "Label",
+            "count": 1,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 15,
+            "name": "PLATE, CONSTRUCTION",
+            "nato_stock_num": "9905-99-702-2537",
+            "part_num": "STC3469"
+        },
+        {
+            "annotation": "A",
+            "count": 1,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 16,
+            "name": "TERMINAL BLOCK; ELECTRICAL",
+            "nato_stock_num": "5940-99-522-4610",
+            "part_num": "STC2597"
+        },
+        {
+            "annotation": "B",
+            "count": 1,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 17,
+            "name": "TERMINAL BLOCK, ELECTRICAL",
+            "nato_stock_num": "5940-99-551-1864",
+            "part_num": "STC2596"
+        }
+    ],
+    "table_path": "chapter_2-11/sub_chapter_2-11-24/diagram_1_1/table.png"
+}

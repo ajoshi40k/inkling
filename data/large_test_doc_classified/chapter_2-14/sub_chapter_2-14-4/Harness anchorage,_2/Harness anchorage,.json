@@ -1,0 +1,45 @@
+{
+    "annotation_name": "Harness anchorage,",
+    "diagram_path": "chapter_2-14/sub_chapter_2-14-4/Harness anchorage,_2/diagram.png",
+    "table_data": [
+        {
+            "annotation": "90- RH",
+            "count": 1,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 1,
+            "name": "BRACKET, MOUNTING",
+            "nato_stock_num": "5340-99-616-7769",
+            "part_num": "ASR2404"
+        },
+        {
+            "annotation": "90- LH",
+            "count": 1,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 2,
+            "name": "BRACKET, MOUNTING",
+            "nato_stock_num": "5340-99-957-4780",
+            "part_num": "ASR2405"
+        },
+        {
+            "count": 2,
+            "dmc_army": "G1",
+            "included": false,
+            "key": 3,
+            "name": "SCREW, CAP, HEXAGON HEAD",
+            "nato_stock_num": "5306-99-400-7301",
+            "part_num": "FS108256"
+        },
+        {
+            "count": 2,
+            "dmc_army": "7XD",
+            "included": false,
+            "key": 4,
+            "name": "WASHER, FLAT",
+            "nato_stock_num": "5310-99-856-4224",
+            "part_num": "WA108056"
+        }
+    ],
+    "table_path": "chapter_2-14/sub_chapter_2-14-4/Harness anchorage,_2/table.png"
+}

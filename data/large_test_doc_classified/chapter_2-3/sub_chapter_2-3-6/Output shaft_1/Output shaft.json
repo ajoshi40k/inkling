@@ -1,0 +1,169 @@
+{
+    "annotation_name": "Output shaft",
+    "diagram_path": "chapter_2-3/sub_chapter_2-3-6/Output shaft_1/diagram.png",
+    "table_data": [
+        {
+            "annotation": "U1030",
+            "count": 1,
+            "included": true,
+            "key": 7,
+            "name": "SPRING",
+            "nato_stock_num": "NP",
+            "part_num": "FRC5468"
+        },
+        {
+            "count": 1,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 8,
+            "name": "SEAT, HELICAL COMPRESSION SPRING",
+            "nato_stock_num": "2520-99-792-0893",
+            "part_num": "LR0177862"
+        },
+        {
+            "count": 1,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 9,
+            "name": "HOUSING ASSEMBLY, SELECTOR",
+            "nato_stock_num": "2520-99-739-2781",
+            "part_num": "FRC76861"
+        },
+        {
+            "count": 1,
+            "dmc_army": "6MT1",
+            "included": true,
+            "key": 10,
+            "name": "RING, SEALING, TOROIDAL",
+            "nato_stock_num": "5330-99-792-0896",
+            "part_num": "FRC5576"
+        },
+        {
+            "count": 1,
+            "dmc_army": "G1",
+            "included": true,
+            "key": 11,
+            "name": "NUT, SELF-LOCKING, HEXAGON",
+            "nato_stock_num": "5310-99-122-5496",
+            "part_num": "NY108041L1"
+        },
+        {
+            "count": 1,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 12,
+            "name": "WASHER, FLAT",
+            "nato_stock_num": "5310-99-856-4224",
+            "part_num": "WA108056"
+        },
+        {
+            "count": 1,
+            "dmc_army": "46MT1",
+            "included": true,
+            "key": 13,
+            "name": "RING, SEALING, TOROIDAL",
+            "nato_stock_num": "5330-99-781-9385",
+            "part_num": "FRC5473"
+        },
+        {
+            "count": 3,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 14,
+            "name": "SCREW, CAP, HEXAGON HEAD",
+            "nato_stock_num": "5305-99-230-0092",
+            "part_num": "FS108251ML"
+        },
+        {
+            "count": 1,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 15,
+            "name": "LINK, CONNECTING",
+            "nato_stock_num": "2520-99-016-8707",
+            "part_num": "FTC3698"
+        },
+        {
+            "count": 2,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 16,
+            "name": "WASHER, FLAT",
+            "nato_stock_num": "5310-99-215-9928",
+            "part_num": "WA106042"
+        },
+        {
+            "count": 2,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 17,
+            "name": "CLIP, SPRING TENSION",
+            "nato_stock_num": "5340-99-005-0665",
+            "part_num": "FTC3674"
+        },
+        {
+            "count": 11,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 18,
+            "name": "SCREW, GRUB",
+            "nato_stock_num": "5305-99-873-2384",
+            "part_num": "VYP500110"
+        },
+        {
+            "count": 1,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 19,
+            "name": "SPRING, HELICAL, COMPRESSION",
+            "nato_stock_num": "5360-99-792-0899",
+            "part_num": "FRC55621"
+        },
+        {
+            "count": 1,
+            "dmc_army": "6MT7",
+            "included": true,
+            "key": 20,
+            "name": "BALL, BEARING",
+            "nato_stock_num": "3110-99-805-9065",
+            "part_num": "571146"
+        },
+        {
+            "count": 1,
+            "dmc_army": "6MT4",
+            "included": true,
+            "key": 21,
+            "name": "SWITCH, PUSH",
+            "nato_stock_num": "5930-99-797-8635",
+            "part_num": "PRC2911"
+        },
+        {
+            "count": 1,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 22,
+            "name": "NUT, PLAIN, HEXAGON",
+            "nato_stock_num": "5310-99-380-6456",
+            "part_num": "UYF100160"
+        },
+        {
+            "count": 1,
+            "dmc_army": "6MT1",
+            "included": true,
+            "key": 23,
+            "name": "PLUG, EXPANSION",
+            "nato_stock_num": "5340-99-792-0894",
+            "part_num": "FRC6110"
+        },
+        {
+            "annotation": "U1030",
+            "count": 1,
+            "included": true,
+            "key": 24,
+            "name": "PIVOT SHAFT AND ARM",
+            "nato_stock_num": "NP",
+            "part_num": "FRC7098"
+        }
+    ],
+    "table_path": "chapter_2-3/sub_chapter_2-3-6/Output shaft_1/table.png"
+}

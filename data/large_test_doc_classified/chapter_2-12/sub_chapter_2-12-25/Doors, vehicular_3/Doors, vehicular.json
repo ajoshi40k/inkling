@@ -1,0 +1,109 @@
+{
+    "annotation_name": "Doors, vehicular",
+    "diagram_path": "chapter_2-12/sub_chapter_2-12-25/Doors, vehicular_3/diagram.png",
+    "table_data": [
+        {
+            "annotation": "Bulkheaq",
+            "count": 1,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 1,
+            "name": "DOOR, VEHICULAR",
+            "nato_stock_num": "2510-99-500-6044",
+            "part_num": "STC2526"
+        },
+        {
+            "count": 1,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 2,
+            "name": "WINDOW, VEHICULAR",
+            "nato_stock_num": "2510-99-421-2365",
+            "part_num": "STC3494"
+        },
+        {
+            "count": 2,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 3,
+            "name": "HINGE, BUTT",
+            "nato_stock_num": "5340-99-258-0498",
+            "part_num": "STC2715"
+        },
+        {
+            "count": 1,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 4,
+            "name": "RIVET, BLIND",
+            "nato_stock_num": "5320-99-700-3229",
+            "part_num": "STC2452"
+        },
+        {
+            "count": 1,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 5,
+            "name": "LATCH, RIM",
+            "nato_stock_num": "5340-99-780-6203",
+            "part_num": "STC2482"
+        },
+        {
+            "count": 1,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 6,
+            "name": "HANDLE, DOOR, VEHICULAR",
+            "nato_stock_num": "2540-99-301-8355",
+            "part_num": "STC2483"
+        },
+        {
+            "count": 1,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 7,
+            "name": "RUBBER STRIP",
+            "nato_stock_num": "5330-99-430-9523",
+            "part_num": "STC2485"
+        },
+        {
+            "count": 1,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 8,
+            "name": "SEAL, BRUSH TYPE",
+            "nato_stock_num": "5330-99-957-4772",
+            "part_num": "STC2481"
+        },
+        {
+            "count": 1,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 9,
+            "name": "STRIKER",
+            "nato_stock_num": "2540-99-382-6916",
+            "part_num": "STC2535"
+        },
+        {
+            "annotation": "320m I",
+            "count": 1,
+            "dmc_army": "33H",
+            "included": false,
+            "key": 10,
+            "name": "ADHESIVE",
+            "nato_stock_num": "8040-99-731-5568",
+            "part_num": "STC2439"
+        },
+        {
+            "annotation": "White 310ml",
+            "count": 1,
+            "dmc_army": "7GVW",
+            "included": false,
+            "key": 11,
+            "name": "ADHESIVE",
+            "nato_stock_num": "8040-99-256-4172",
+            "part_num": "STC2428"
+        }
+    ],
+    "table_path": "chapter_2-12/sub_chapter_2-12-25/Doors, vehicular_3/table.png"
+}

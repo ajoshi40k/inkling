@@ -1,0 +1,25 @@
+{
+    "annotation_name": "Wheelarch eyebrows",
+    "diagram_path": "chapter_2-12/sub_chapter_2-12-22/Wheelarch eyebrows_5/diagram.png",
+    "table_data": [
+        {
+            "count": 2,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 1,
+            "name": "FENDER, VEHICULAR",
+            "nato_stock_num": "2510-99-797-6084",
+            "part_num": "AL0710010"
+        },
+        {
+            "count": 24,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 2,
+            "name": "RIVET, PLASTIC",
+            "nato_stock_num": "5320-99-740-0798",
+            "part_num": "AFU1075"
+        }
+    ],
+    "table_path": "chapter_2-12/sub_chapter_2-12-22/Wheelarch eyebrows_5/table.png"
+}

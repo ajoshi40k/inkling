@@ -1,0 +1,191 @@
+{
+    "annotation_name": "Exhaust manifold and turbo assembly",
+    "diagram_path": "chapter_2-1/sub_chapter_2-1-17/Exhaust manifold and turbo assembly_1/diagram.png",
+    "table_data": [
+        {
+            "count": 1,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 1,
+            "name": "EXHAUST MANIFOLD AND TURBOASSY",
+            "nato_stock_num": "2950-99-500-3534",
+            "part_num": "ERR4802"
+        },
+        {
+            "count": 3,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 2,
+            "name": "STUD, PLAIN",
+            "nato_stock_num": "5307-99-270-5430",
+            "part_num": "STC3159"
+        },
+        {
+            "count": 1,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 3,
+            "name": "ACTUATOR",
+            "nato_stock_num": "2950-99-730-8802",
+            "part_num": "STC3084"
+        },
+        {
+            "count": 1,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 4,
+            "name": "CLIP, SPRING TENSION",
+            "nato_stock_num": "5340-99-641-7823",
+            "part_num": "STC3592"
+        },
+        {
+            "annotation": "Waterproof",
+            "count": 1,
+            "dmc_army": "7XDW",
+            "included": false,
+            "key": 5,
+            "name": "EXHAUST MANIFOLD AND TURBOCHARGER ASSY",
+            "nato_stock_num": "2590-99-304-5048",
+            "part_num": "LKC102590"
+        },
+        {
+            "count": 3,
+            "dmc_army": "7XD",
+            "included": false,
+            "key": 6,
+            "name": "STUD, PLAIN",
+            "nato_stock_num": "5307-99-270-5430",
+            "part_num": "STC3159"
+        },
+        {
+            "count": 1,
+            "dmc_army": "7XD",
+            "included": false,
+            "key": 7,
+            "name": "ACTUATOR",
+            "nato_stock_num": "2510-99-239-2325",
+            "part_num": "PNY500010"
+        },
+        {
+            "count": 1,
+            "dmc_army": "7XD",
+            "included": false,
+            "key": 8,
+            "name": "CLIP, SPRING TENSION",
+            "nato_stock_num": "5340-99-641-7823",
+            "part_num": "STC3592"
+        },
+        {
+            "count": 1,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 9,
+            "name": "SOL T, FLUID PASSAGE",
+            "nato_stock_num": "4730-99-084-4733",
+            "part_num": "ERR1125"
+        },
+        {
+            "count": 2,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 10,
+            "name": "GASKET, MAGNETIC PLUG",
+            "nato_stock_num": "5330-99-792-0835",
+            "part_num": "FRC4808"
+        },
+        {
+            "count": 1,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 11,
+            "name": "HOSE ASSEMBLY, NONMETALLIC",
+            "nato_stock_num": "4720-99-535-6659",
+            "part_num": "ERR4894"
+        },
+        {
+            "count": 1,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 12,
+            "name": "HOSE ASSEMBLY, NONMETALLIC",
+            "nato_stock_num": "4720-99-429-1903",
+            "part_num": "ERR4895"
+        },
+        {
+            "count": 1,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 13,
+            "name": "GASKET",
+            "nato_stock_num": "5330-99-517-2878",
+            "part_num": "ERR2109"
+        },
+        {
+            "count": 1,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 14,
+            "name": "ADAPTER, STRAIGHT, HOSE TO BOSS",
+            "nato_stock_num": "4730-99-806-2880",
+            "part_num": "ERR335"
+        },
+        {
+            "count": 2,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 15,
+            "name": "SOL T, MACHINE",
+            "nato_stock_num": "5306-99-702-1830",
+            "part_num": "FS108207L"
+        },
+        {
+            "count": 1,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 16,
+            "name": "ADAPTER, STRAIGHT, HOSE TO BOSS",
+            "nato_stock_num": "4730-99-299-8082",
+            "part_num": "ETC8820"
+        },
+        {
+            "count": 1,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 17,
+            "name": "COVER, ACCESS",
+            "nato_stock_num": "5340-99-748-1493",
+            "part_num": "ERR4698"
+        },
+        {
+            "annotation": ") Order items )18 and",
+            "count": 1,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 18,
+            "name": "GASKET",
+            "nato_stock_num": "5330-99-957-4779",
+            "part_num": "WAL500001OL"
+        },
+        {
+            "annotation": ")19 together",
+            "count": 2,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 19,
+            "name": "SCREW, CAP, SOCKET HEAD",
+            "nato_stock_num": "5305-99-362-7239",
+            "part_num": "LYP000050L"
+        },
+        {
+            "annotation": "Waterproof",
+            "count": 1,
+            "dmc_army": "7XDW",
+            "included": true,
+            "key": 20,
+            "name": "HOSEASSY, NONMETALLIC",
+            "nato_stock_num": "4720-99-573-6431",
+            "part_num": "PMM100080"
+        }
+    ],
+    "table_path": "chapter_2-1/sub_chapter_2-1-17/Exhaust manifold and turbo assembly_1/table.png"
+}

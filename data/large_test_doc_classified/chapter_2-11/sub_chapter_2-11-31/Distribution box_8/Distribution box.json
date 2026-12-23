@@ -1,0 +1,227 @@
+{
+    "annotation_name": "Distribution box",
+    "diagram_path": "chapter_2-11/sub_chapter_2-11-31/Distribution box_8/diagram.png",
+    "table_data": [
+        {
+            "annotation": "Waterproof",
+            "count": 1,
+            "dmc_army": "7XDW",
+            "included": true,
+            "key": 1,
+            "name": "DISTRIBUTION BOX",
+            "nato_stock_num": "6110-99-471-1435",
+            "part_num": "IPC100030"
+        },
+        {
+            "annotation": "U1030",
+            "count": 1,
+            "included": true,
+            "key": 2,
+            "name": "BOX TERMINAL",
+            "nato_stock_num": "NP",
+            "part_num": "IPC100040"
+        },
+        {
+            "annotation": "NSS supplied with box",
+            "count": 4,
+            "included": true,
+            "key": 3,
+            "name": "SCREW BOX COVER",
+            "nato_stock_num": "NP"
+        },
+        {
+            "count": 1,
+            "dmc_army": "7XDW",
+            "included": true,
+            "key": 4,
+            "name": "GASKET AND PREFORMED PACKING SET",
+            "nato_stock_num": "5330-99-606-0187",
+            "part_num": "STC4368"
+        },
+        {
+            "count": 2,
+            "dmc_army": "6MT4",
+            "included": true,
+            "key": 5,
+            "name": "POST, BINDING, ELECTRICAL",
+            "nato_stock_num": "5940-99-108-5445",
+            "part_num": "YPF500010"
+        },
+        {
+            "count": 2,
+            "dmc_army": "6MT4",
+            "included": true,
+            "key": 6,
+            "name": "POST, BINDING, ELECTRICAL",
+            "nato_stock_num": "5940-99-970-2894",
+            "part_num": "YPF500020"
+        },
+        {
+            "count": 2,
+            "dmc_army": "7XDW",
+            "included": true,
+            "key": 7,
+            "name": "GUARD, ELECTRICAL CONNECTOR",
+            "nato_stock_num": "5935-99-196-8146",
+            "part_num": "IR0100000"
+        },
+        {
+            "count": 2,
+            "dmc_army": "G1",
+            "included": true,
+            "key": 8,
+            "name": "NUT, PLAIN, WING",
+            "nato_stock_num": "5310-99-941-6432",
+            "part_num": "NA106011"
+        },
+        {
+            "count": 2,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 9,
+            "name": "WASHER, FLAT",
+            "nato_stock_num": "5310-99-215-9928",
+            "part_num": "WA106042"
+        },
+        {
+            "annotation": "+veto +ve",
+            "count": 1,
+            "dmc_army": "7XDW",
+            "included": true,
+            "key": 10,
+            "name": "LEAD, ELECTRICAL",
+            "nato_stock_num": "6150-99-839-4224",
+            "part_num": "IQG100070"
+        },
+        {
+            "annotation": "-veto -ve",
+            "count": 1,
+            "dmc_army": "7XDW",
+            "included": true,
+            "key": 11,
+            "name": "LEAD, ELECTRICAL",
+            "nato_stock_num": "6150-99-333-0008",
+            "part_num": "IQG100080"
+        },
+        {
+            "annotation": "Ammeter to terminal",
+            "count": 1,
+            "dmc_army": "7XDW",
+            "included": true,
+            "key": 12,
+            "name": "LEAD, ELECTRICAL",
+            "nato_stock_num": "6150-99-573-6357",
+            "part_num": "IQG100040"
+        },
+        {
+            "annotation": "Ammeter to fuse",
+            "count": 1,
+            "dmc_army": "7XDW",
+            "included": true,
+            "key": 13,
+            "name": "LEAD, ELECTRICAL",
+            "nato_stock_num": "6150-99-573-6358",
+            "part_num": "IQG100050"
+        },
+        {
+            "annotation": "-veto earth",
+            "count": 1,
+            "dmc_army": "7XDW",
+            "included": true,
+            "key": 14,
+            "name": "LEAD, ELECTRICAL",
+            "nato_stock_num": "6150-99-573-6359",
+            "part_num": "JQG100060"
+        },
+        {
+            "annotation": "Vehicle conn",
+            "count": 1,
+            "dmc_army": "7XDW",
+            "included": true,
+            "key": 15,
+            "name": "LEAD ASSEMBLY, ELECTRICAL",
+            "nato_stock_num": "6150-99-573-6356",
+            "part_num": "IQG100030"
+        },
+        {
+            "annotation": "NSS- U1030",
+            "count": 1,
+            "included": true,
+            "key": 16,
+            "name": "RESISTOR",
+            "nato_stock_num": "NP"
+        },
+        {
+            "count": 1,
+            "dmc_army": "7XDW",
+            "included": true,
+            "key": 17,
+            "name": "LEAD ASSEMBLY, ELECTRICAL",
+            "nato_stock_num": "6150-99-705-6003",
+            "part_num": "IQG100090"
+        },
+        {
+            "count": 1,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 18,
+            "name": "COVER, ELECTRICAL CONNECTOR",
+            "nato_stock_num": "5935-99-605-6444",
+            "part_num": "IYP100010"
+        },
+        {
+            "annotation": "150A",
+            "count": 1,
+            "included": true,
+            "key": 19,
+            "name": "MAIN FUSE",
+            "nato_stock_num": "NP",
+            "part_num": "YQG100090"
+        },
+        {
+            "count": 1,
+            "dmc_army": "7XDW",
+            "included": false,
+            "key": 20,
+            "name": "FUSEHOLDER",
+            "nato_stock_num": "5920-99-554-2239",
+            "part_num": "YQE103540"
+        },
+        {
+            "count": 8,
+            "dmc_army": "7XDW",
+            "included": true,
+            "key": 21,
+            "name": "SCREW, MACHINE",
+            "nato_stock_num": "5305-99-690-6665",
+            "part_num": "SE103161L"
+        },
+        {
+            "count": 8,
+            "dmc_army": "G1",
+            "included": true,
+            "key": 22,
+            "name": "WASHER, FLAT",
+            "nato_stock_num": "5310-99-122-3031",
+            "part_num": "WA103006"
+        },
+        {
+            "count": 2,
+            "dmc_army": "7XDW",
+            "included": false,
+            "key": 23,
+            "name": "PLATE, RETAINING",
+            "nato_stock_num": "2540-99-975-6238",
+            "part_num": "ALQ710010"
+        },
+        {
+            "annotation": "See Chap 2-11-30, Fig 3, PAGE 7 U1030",
+            "count": 1,
+            "included": true,
+            "key": 24,
+            "name": "AMMETER (100-0-100)",
+            "nato_stock_num": "NP"
+        }
+    ],
+    "table_path": "chapter_2-11/sub_chapter_2-11-31/Distribution box_8/table.png"
+}

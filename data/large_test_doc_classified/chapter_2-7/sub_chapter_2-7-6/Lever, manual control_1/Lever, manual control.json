@@ -1,0 +1,117 @@
+{
+    "annotation_name": "Lever, manual control",
+    "diagram_path": "chapter_2-7/sub_chapter_2-7-6/Lever, manual control_1/diagram.png",
+    "table_data": [
+        {
+            "annotation": "RH Stg",
+            "count": 1,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 1,
+            "name": "LEVER, MANUAL CONTROL",
+            "nato_stock_num": "3040-99-075-7845",
+            "part_num": "SNC500060"
+        },
+        {
+            "count": 1,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 2,
+            "name": "GRIP, HANDBRAKE LEVER",
+            "nato_stock_num": "5340-99-721-3546",
+            "part_num": "NRC2744"
+        },
+        {
+            "count": 1,
+            "dmc_army": "G1",
+            "included": true,
+            "key": 3,
+            "name": "PIN, COTTER, SPLIT",
+            "nato_stock_num": "5315-99-138-2203",
+            "part_num": "PS104161"
+        },
+        {
+            "count": 1,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 4,
+            "name": "WASHER, FLAT",
+            "nato_stock_num": "5310-99-856-4224",
+            "part_num": "WA108056"
+        },
+        {
+            "count": 1,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 5,
+            "name": "PIN, STRAIGHT, HEADED",
+            "nato_stock_num": "5315-99-796-7513",
+            "part_num": "PC108291L"
+        },
+        {
+            "count": 2,
+            "dmc_army": "G1",
+            "included": true,
+            "key": 6,
+            "name": "SCREW, CAP, HEXAGON HEAD",
+            "nato_stock_num": "5306-99-400-7301",
+            "part_num": "FS108256"
+        },
+        {
+            "count": 2,
+            "dmc_army": "G1",
+            "included": true,
+            "key": 7,
+            "name": "WASHER, FLAT",
+            "nato_stock_num": "5310-99-138-7965",
+            "part_num": "WC108051L"
+        },
+        {
+            "count": 2,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 8,
+            "name": "WASHER, FLAT",
+            "nato_stock_num": "5310-99-856-4224",
+            "part_num": "WL108051L"
+        },
+        {
+            "count": 2,
+            "dmc_army": "G1",
+            "included": true,
+            "key": 9,
+            "name": "NUT, PLAIN, HEXAGON",
+            "nato_stock_num": "5310-99-122-5296",
+            "part_num": "NH108041L"
+        },
+        {
+            "annotation": "RH Stg",
+            "count": 1,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 10,
+            "name": "BOOT, DUST AND MOISTURE SEAL",
+            "nato_stock_num": "2530-99-720-8147",
+            "part_num": "MRC9570"
+        },
+        {
+            "count": 3,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 11,
+            "name": "FASTENER, DRIVE",
+            "nato_stock_num": "5325-99-442-4547",
+            "part_num": "AFU1897LDE"
+        },
+        {
+            "count": 1,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 12,
+            "name": "RECEPTACLE, FRICTION CATCH STUD",
+            "nato_stock_num": "5340-99-915-3871",
+            "part_num": "MWC3136"
+        }
+    ],
+    "table_path": "chapter_2-7/sub_chapter_2-7-6/Lever, manual control_1/table.png"
+}

@@ -1,0 +1,152 @@
+{
+    "annotation_name": "Engine and transmission mountings",
+    "diagram_path": "chapter_2-12/sub_chapter_2-12-2/Engine and transmission mountings_2/diagram.png",
+    "table_data": [
+        {
+            "annotation": "RH- Rear",
+            "count": 1,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 1,
+            "name": "BRACKET, ENGINE MOUNT",
+            "nato_stock_num": "2510-99-301-7150",
+            "part_num": "ANR2818"
+        },
+        {
+            "count": 3,
+            "dmc_army": "G1",
+            "included": true,
+            "key": 2,
+            "name": "SCREW, CAP, HEXAGON HEAD",
+            "nato_stock_num": "5305-99-122-5263",
+            "part_num": "XYG500140"
+        },
+        {
+            "count": 6,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 3,
+            "name": "WASHER, FLAT",
+            "nato_stock_num": "5310-99-856-4224",
+            "part_num": "WA108056"
+        },
+        {
+            "count": 3,
+            "dmc_army": "G1",
+            "included": true,
+            "key": 4,
+            "name": "NUT, SELF-LOCKING, HEXAGON",
+            "nato_stock_num": "5310-99-122-5496",
+            "part_num": "NY108041L"
+        },
+        {
+            "annotation": "LH",
+            "count": 1,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 5,
+            "name": "BRACKET, MOUNTING",
+            "nato_stock_num": "5340-99-147-2948",
+            "part_num": "ANij4615"
+        },
+        {
+            "count": 4,
+            "dmc_army": "G1",
+            "included": true,
+            "key": 6,
+            "name": "BOLT, MACHINE",
+            "nato_stock_num": "5306-99-122-4912",
+            "part_num": "SH112251L"
+        },
+        {
+            "annotation": "RH",
+            "count": 1,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 7,
+            "name": "PLATE, MOUNTING",
+            "nato_stock_num": "5340-99-549-0708",
+            "part_num": "ANR2819"
+        },
+        {
+            "count": 4,
+            "dmc_army": "G1",
+            "included": true,
+            "key": 8,
+            "name": "BOLT, MACHINE",
+            "nato_stock_num": "5306-99-122-4912",
+            "part_num": "SH112251L"
+        },
+        {
+            "count": 8,
+            "dmc_army": "G1",
+            "included": true,
+            "key": 9,
+            "name": "WASHER, LOCK",
+            "nato_stock_num": "5310-99-138-9229",
+            "part_num": "WL112001L"
+        },
+        {
+            "annotation": "LH- Rear",
+            "count": 1,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 10,
+            "name": "BRACKET, MOUNTING",
+            "nato_stock_num": "5340-99-664-9696",
+            "part_num": "ANR2820"
+        },
+        {
+            "count": 3,
+            "dmc_army": "G1",
+            "included": true,
+            "key": 11,
+            "name": "SCREW, CAP, HEXAGON HEAD",
+            "nato_stock_num": "5305-99-122-5263",
+            "part_num": "XYG500140"
+        },
+        {
+            "count": 6,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 12,
+            "name": "WASHER, FLAT",
+            "nato_stock_num": "5310-99-856~4224",
+            "part_num": "WA108056"
+        },
+        {
+            "count": 3,
+            "dmc_army": "G1",
+            "included": true,
+            "key": 13,
+            "name": "NUT, SELF-LOCKING, HEXAGON",
+            "nato_stock_num": "5310-99-122-5496",
+            "part_num": "NY108041L"
+        },
+        {
+            "count": 2,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 14,
+            "name": "MOUNT, RESILIENT",
+            "nato_stock_num": "5340-99-392-9501",
+            "part_num": "ANR2805"
+        },
+        {
+            "count": 4,
+            "dmc_army": "7FW",
+            "included": true,
+            "key": 15,
+            "name": "NUT, SELF-LOCKING, EXTENDED WASHER, HEXAGON",
+            "nato_stock_num": "5310-99-125-9042",
+            "part_num": "FX112041L"
+        },
+        {
+            "count": 1,
+            "included": false,
+            "key": 0,
+            "name": ""
+        }
+    ],
+    "table_path": "chapter_2-12/sub_chapter_2-12-2/Engine and transmission mountings_2/table.png"
+}

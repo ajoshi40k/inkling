@@ -1,0 +1,116 @@
+{
+    "annotation_name": "Transml",
+    "diagram_path": "chapter_2-3/sub_chapter_2-3-10/Transml_1/diagram.png",
+    "table_data": [
+        {
+            "count": 1,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 1,
+            "name": "PLATE, BACKING, BRAKE",
+            "nato_stock_num": "2530-99-052-0349",
+            "part_num": "STC1533"
+        },
+        {
+            "count": 1,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 2,
+            "name": "BRAKE SHOE HOLD-DOWN KIT",
+            "nato_stock_num": "2530-99-234-4335",
+            "part_num": "ICW100050"
+        },
+        {
+            "count": 1,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 3,
+            "name": "PARTS KIT, BRAKE ADJUSTER",
+            "nato_stock_num": "2530-99-301-6659",
+            "part_num": "ICW500020"
+        },
+        {
+            "annotation": "U1030",
+            "count": 1,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 4,
+            "name": "PIN & MANUAL LEVER KIT",
+            "nato_stock_num": "5340-99-535-6876",
+            "part_num": "ICW100010"
+        },
+        {
+            "count": 1,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 5,
+            "name": "BRAKE SHOE SET, INTERNALLY ACTUATED",
+            "nato_stock_num": "2530-99-517-2879",
+            "part_num": "ICW500010"
+        },
+        {
+            "count": 1,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 6,
+            "name": "CROSS SHAFT",
+            "nato_stock_num": "2530-99-663-5053",
+            "part_num": "ICF100010"
+        },
+        {
+            "annotation": "Part of item 4, U1030",
+            "count": 1,
+            "included": true,
+            "key": 7,
+            "name": "LEVER, MANUAL CONTROL",
+            "nato_stock_num": "NP",
+            "part_num": "NSS"
+        },
+        {
+            "count": 4,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 8,
+            "name": "BOLT",
+            "nato_stock_num": "5306-99-730-3102",
+            "part_num": "AFU1400"
+        },
+        {
+            "count": 1,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 9,
+            "name": "BRAKE DRUM",
+            "nato_stock_num": "2530-99-798-0216",
+            "part_num": "FRC25177"
+        },
+        {
+            "count": 1,
+            "dmc_army": "G1",
+            "included": true,
+            "key": 10,
+            "name": "SCREW, MACHINE",
+            "nato_stock_num": "5305-99-135-0269",
+            "part_num": "SA108201L"
+        },
+        {
+            "count": 1,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 11,
+            "name": "PIN & MANUAL LEVER KIT",
+            "nato_stock_num": "5340-99-535-6876",
+            "part_num": "ICW100010"
+        },
+        {
+            "count": 1,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 12,
+            "name": "KIT TRANSMISSION BRAKE SHOE RETENTION",
+            "nato_stock_num": "2530-99-388-6056",
+            "part_num": "ICW100000"
+        }
+    ],
+    "table_path": "chapter_2-3/sub_chapter_2-3-10/Transml_1/table.png"
+}

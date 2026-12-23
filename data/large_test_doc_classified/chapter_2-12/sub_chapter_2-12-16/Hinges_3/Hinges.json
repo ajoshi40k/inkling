@@ -1,0 +1,236 @@
+{
+    "annotation_name": "Hinges",
+    "diagram_path": "chapter_2-12/sub_chapter_2-12-16/Hinges_3/diagram.png",
+    "table_data": [
+        {
+            "count": 3,
+            "dmc_army": "7XD",
+            "included": false,
+            "key": 22,
+            "name": "SPRING, HINGE, FRONT DOOR",
+            "nato_stock_num": "2510-99-850-1443",
+            "part_num": "330955"
+        },
+        {
+            "count": 3,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 123,
+            "name": "WASHER, KEY",
+            "nato_stock_num": "2510-99-850-1444",
+            "part_num": "330956"
+        },
+        {
+            "count": 3,
+            "dmc_army": "7XD",
+            "included": false,
+            "key": 24,
+            "name": "NUT, PLAIN, HEXAGON",
+            "nato_stock_num": "5310-99-748-8052",
+            "part_num": "BYH100130"
+        },
+        {
+            "annotation": "Lower, Up to-VA138479",
+            "count": 1,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 25,
+            "name": "HINGE, DOOR, VEHICULAR",
+            "nato_stock_num": "2540-99-812-5089",
+            "part_num": "BHB710100"
+        },
+        {
+            "count": 3,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 26,
+            "name": "SCREW, MACHINE",
+            "nato_stock_num": "5305-99-850-1441",
+            "part_num": "BYG100190"
+        },
+        {
+            "count": 3,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 27,
+            "name": "SEATING, BALL,HINGE, FRONT DOOR",
+            "nato_stock_num": "2510-99-850-1442",
+            "part_num": "330954"
+        },
+        {
+            "count": 3,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 28,
+            "name": "SPRING, HINGE, FRONT DOOR",
+            "nato_stock_num": "2510-99-850-1443",
+            "part_num": "330955"
+        },
+        {
+            "count": 3,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 29,
+            "name": "WASHER, KEY",
+            "nato_stock_num": "2510-99-850-1444",
+            "part_num": "330956"
+        },
+        {
+            "count": 3,
+            "dmc_army": "G1",
+            "included": true,
+            "key": 30,
+            "name": "NUT, PLAIN, HEXAGON",
+            "nato_stock_num": "5310-99-804-7941",
+            "part_num": "NH604041L"
+        },
+        {
+            "annotation": "Lower, From WA138480",
+            "count": 1,
+            "dmc_army": "7XD",
+            "included": false,
+            "key": 31,
+            "name": "HINGE, DOOR, VEHICULAR",
+            "nato_stock_num": "2510-99-794-2040",
+            "part_num": "BHB710100"
+        },
+        {
+            "count": 3,
+            "dmc_army": "7XD",
+            "included": false,
+            "key": 32,
+            "name": "PIN, HINGE",
+            "nato_stock_num": "2510-99-164-8995",
+            "part_num": "BYG100190"
+        },
+        {
+            "count": 3,
+            "dmc_army": "7XD",
+            "included": false,
+            "key": 33,
+            "name": "SEATING; BALL,HINGE, FRONT DOOR",
+            "nato_stock_num": "2510-99-850-1442",
+            "part_num": "330954"
+        },
+        {
+            "count": 3,
+            "dmc_army": "7XD",
+            "included": false,
+            "key": 34,
+            "name": "SPRING, HINGE, FRONT DOOR",
+            "nato_stock_num": "2510-99-850-1443",
+            "part_num": "330955"
+        },
+        {
+            "count": 3,
+            "dmc_army": "7XD",
+            "included": false,
+            "key": 35,
+            "name": "WASHER, KEY",
+            "nato_stock_num": "2510-99-850-1444",
+            "part_num": "330956"
+        },
+        {
+            "count": 3,
+            "dmc_army": "7XD",
+            "included": false,
+            "key": 36,
+            "name": "NUT, PLAIN, HEXAGON",
+            "nato_stock_num": "5310-99-748-8052",
+            "part_num": "BYH100130"
+        },
+        {
+            "count": 6,
+            "dmc_army": "G1",
+            "included": true,
+            "key": 37,
+            "name": "SCREW, MACHINE",
+            "nato_stock_num": "5305-99-135-0457",
+            "part_num": "SE108501"
+        },
+        {
+            "count": 6,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 38,
+            "name": "WASHER, NYLON",
+            "nato_stock_num": "2510-99-829-7487",
+            "part_num": "MRC1980"
+        },
+        {
+            "count": 6,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 39,
+            "name": "NUT, PLAIN, EXTENDED WASHER, HEXAGON",
+            "nato_stock_num": "5310-99-499-8033",
+            "part_num": "FN108046"
+        },
+        {
+            "count": 6,
+            "dmc_army": "X2",
+            "included": true,
+            "key": 40,
+            "name": "SCREW, MACHINE",
+            "nato_stock_num": "5305-99-135-0452",
+            "part_num": "SE108251"
+        },
+        {
+            "count": 4,
+            "dmc_army": "G1",
+            "included": true,
+            "key": 41,
+            "name": "WASHER, FLAT",
+            "nato_stock_num": "5310-99-138-7965",
+            "part_num": "WC108051L"
+        },
+        {
+            "count": 4,
+            "dmc_army": "G1",
+            "included": true,
+            "key": 42,
+            "name": "WASHER, LOCK",
+            "nato_stock_num": "5310-99-137-9231",
+            "part_num": "WL108002"
+        },
+        {
+            "count": 2,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 43,
+            "name": "NUT, PLAIN, EXTENDED WASHER, HEXAGON",
+            "nato_stock_num": "5310-99-499-8033",
+            "part_num": "FN108046"
+        },
+        {
+            "annotation": "Centre hinge",
+            "count": 1,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 44,
+            "name": "PLATE, CHANNEL EXTENSION",
+            "nato_stock_num": "2510-99-776-9691",
+            "part_num": "MTC1042"
+        },
+        {
+            "annotation": "Lower hinge",
+            "count": 1,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 45,
+            "name": "NUT-PLATE ASSEMBLY",
+            "nato_stock_num": "2540-99-062-2231",
+            "part_num": "ASR2204"
+        },
+        {
+            "annotation": "All positions, U1030",
+            "count": 3,
+            "included": false,
+            "key": 46,
+            "name": "HINGE, REAR DOOR, SERVICE REPLACEMENT",
+            "nato_stock_num": "2540-99-812-5089",
+            "part_num": "BH8710100"
+        }
+    ],
+    "table_path": "chapter_2-12/sub_chapter_2-12-16/Hinges_3/table.png"
+}

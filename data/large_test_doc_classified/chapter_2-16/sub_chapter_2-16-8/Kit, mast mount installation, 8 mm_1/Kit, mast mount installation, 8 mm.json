@@ -1,0 +1,174 @@
+{
+    "annotation_name": "Kit, mast mount installation, 8 mm",
+    "diagram_path": "chapter_2-16/sub_chapter_2-16-8/Kit, mast mount installation, 8 mm_1/diagram.png",
+    "table_data": [
+        {
+            "annotation": "Comprising items 2 to 23",
+            "count": 12,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 11,
+            "name": "MAST MOUNT INSTALLATION KIT, 8 MM",
+            "nato_stock_num": "5820-99-463-1202"
+        },
+        {
+            "count": 2,
+            "included": true,
+            "key": 2,
+            "name": "NUT,NYLOC,HEXAGON HEAD, M10",
+            "nato_stock_num": "NP"
+        },
+        {
+            "count": 22,
+            "included": true,
+            "key": 3,
+            "name": "WASHER, SPRING, M1 0",
+            "nato_stock_num": "NP"
+        },
+        {
+            "count": 2,
+            "included": true,
+            "key": 4,
+            "name": "SPACER, LARGE",
+            "nato_stock_num": "NP",
+            "part_num": "VM10017-14"
+        },
+        {
+            "count": 2,
+            "included": true,
+            "key": 5,
+            "name": "SPACER SMALL",
+            "nato_stock_num": "NP",
+            "part_num": "VM10017-15"
+        },
+        {
+            "count": 11,
+            "included": true,
+            "key": 6,
+            "name": "GASKET, RUBBER",
+            "nato_stock_num": "NP",
+            "part_num": "VM10017-13"
+        },
+        {
+            "count": 11,
+            "included": true,
+            "key": 7,
+            "name": "BRACKET, TOP",
+            "nato_stock_num": "NP",
+            "part_num": "VM10017-12"
+        },
+        {
+            "count": 1,
+            "included": true,
+            "key": 8,
+            "name": "CAPSCREW, SOCKET HEAD, M10 X 70",
+            "nato_stock_num": "NP"
+        },
+        {
+            "count": 1,
+            "included": true,
+            "key": 9,
+            "name": "CAPSCREW, SOCKET HEAD, M10 X 60",
+            "nato_stock_num": "NP"
+        },
+        {
+            "count": 11,
+            "included": true,
+            "key": 10,
+            "name": "RETAINING PIN AND CORD",
+            "nato_stock_num": "NP",
+            "part_num": "VM10017-19"
+        },
+        {
+            "count": 1,
+            "included": true,
+            "key": 12,
+            "name": "WASHER, SPRING, M3",
+            "nato_stock_num": "NP"
+        },
+        {
+            "count": 1,
+            "included": true,
+            "key": 13,
+            "name": "NUT,NYLOC,HEXAGON HEAD,M3",
+            "nato_stock_num": "NP"
+        },
+        {
+            "annotation": "I",
+            "count": 6,
+            "included": true,
+            "key": 14,
+            "name": "WASHER, SPRING, M8",
+            "nato_stock_num": "NP"
+        },
+        {
+            "count": 2,
+            "included": true,
+            "key": 15,
+            "name": "NUT,NYLOC,HEXAGON HEAD,M8",
+            "nato_stock_num": "NP"
+        },
+        {
+            "count": 1,
+            "included": true,
+            "key": 16,
+            "name": "CLAMP ASSY, TOP",
+            "nato_stock_num": "NP",
+            "part_num": "VM10017-18"
+        },
+        {
+            "count": 1,
+            "included": true,
+            "key": 17,
+            "name": "LABEL",
+            "nato_stock_num": "NP",
+            "part_num": "VM10017-4"
+        },
+        {
+            "count": 1,
+            "included": true,
+            "key": 18,
+            "name": "LABEL,",
+            "nato_stock_num": "NP",
+            "part_num": "VM10017-5"
+        },
+        {
+            "count": 2,
+            "included": true,
+            "key": 19,
+            "name": "CAPSCREW, SOCKET HEAD, M8 X45",
+            "nato_stock_num": "NP"
+        },
+        {
+            "count": 4,
+            "included": true,
+            "key": 20,
+            "name": "CAPSCREW, SOCKET HEAD, M8 X 25",
+            "nato_stock_num": "NP"
+        },
+        {
+            "count": 1,
+            "included": true,
+            "key": 21,
+            "name": "I!IRACKET, BOTTOM",
+            "nato_stock_num": "NP",
+            "part_num": "VM10017-3"
+        },
+        {
+            "count": 4,
+            "included": true,
+            "key": 22,
+            "name": "NUTSERT, THIN WALL, M8",
+            "nato_stock_num": "NP"
+        },
+        {
+            "count": 1,
+            "included": true,
+            "key": 23,
+            "name": "SHIM",
+            "nato_stock_num": "NP",
+            "part_num": "VM10017-16"
+        }
+    ],
+    "table_path": "chapter_2-16/sub_chapter_2-16-8/Kit, mast mount installation, 8 mm_1/table.png"
+}

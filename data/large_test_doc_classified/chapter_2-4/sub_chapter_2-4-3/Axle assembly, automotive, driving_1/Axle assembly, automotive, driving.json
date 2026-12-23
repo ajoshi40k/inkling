@@ -1,0 +1,27 @@
+{
+    "annotation_name": "Axle assembly, automotive, driving",
+    "diagram_path": "chapter_2-4/sub_chapter_2-4-3/Axle assembly, automotive, driving_1/diagram.png",
+    "table_data": [
+        {
+            "annotation": "LH Stg-Prefix - 66L, suffiX- A",
+            "count": 1,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 1,
+            "name": "AXLE ASSEMBLY, AUTOMOTIVE, DRIVING",
+            "nato_stock_num": "2520-99-149-8459",
+            "part_num": "FTC4656"
+        },
+        {
+            "annotation": "RH Stg-Prefix- 65L,",
+            "count": 1,
+            "dmc_army": "7XD",
+            "included": false,
+            "key": 2,
+            "name": "AXLE ASSEMBLY, AUTOMOTIVE, DRIVING",
+            "nato_stock_num": "2520-99-608-3371",
+            "part_num": "FTC4655"
+        }
+    ],
+    "table_path": "chapter_2-4/sub_chapter_2-4-3/Axle assembly, automotive, driving_1/table.png"
+}

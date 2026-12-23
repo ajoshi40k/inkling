@@ -1,0 +1,135 @@
+{
+    "annotation_name": "Rear",
+    "diagram_path": "chapter_2-4/sub_chapter_2-4-11/Rear_1/diagram.png",
+    "table_data": [
+        {
+            "annotation": "Bottom",
+            "count": 2,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 1,
+            "name": "ROD, ALIGNING, VEHICULAR AXLE",
+            "nato_stock_num": "2530-99-126-3017",
+            "part_num": "ANR4192"
+        },
+        {
+            "count": 2,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 2,
+            "name": "MOUNT, RESILIENT",
+            "nato_stock_num": "5340-99-867-8126",
+            "part_num": "ANR4153"
+        },
+        {
+            "count": 2,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 3,
+            "name": "SCREW MACHINE",
+            "nato_stock_num": "5306-99-309-2252",
+            "part_num": "BX116201L"
+        },
+        {
+            "count": 2,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 4,
+            "name": "NUT, SELF-LOCKING, HEXAGON",
+            "nato_stock_num": "5310-99-300-8721",
+            "part_num": "NY116051L"
+        },
+        {
+            "count": 2,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 5,
+            "name": "MOUNT, RESILIENT",
+            "nato_stock_num": "5340-99-838-1573",
+            "part_num": "ANR4158"
+        },
+        {
+            "count": 2,
+            "dmc_army": "G1",
+            "included": true,
+            "key": 6,
+            "name": "WASHER, FLAT",
+            "nato_stock_num": "5310-99-124-3656",
+            "part_num": "WA120006"
+        },
+        {
+            "count": 2,
+            "dmc_army": "G1",
+            "included": true,
+            "key": 7,
+            "name": "NUT, SELF-LOCKING, HEXAGON",
+            "nato_stock_num": "5310-99-122-5504",
+            "part_num": "NY120046"
+        },
+        {
+            "count": 6,
+            "dmc_army": "G1",
+            "included": true,
+            "key": 8,
+            "name": "SCREW, MACHINE",
+            "nato_stock_num": "5306-99-977-4405",
+            "part_num": "SX110301"
+        },
+        {
+            "count": 6,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 9,
+            "name": "NUT, SELF-LOCKING, HEXAGON",
+            "nato_stock_num": "5310-99-215-8581",
+            "part_num": "FY110056"
+        },
+        {
+            "count": 2,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 10,
+            "name": "BUMPER, NONMETALLIC",
+            "nato_stock_num": "5340-99-264-0075",
+            "part_num": "KHW100010"
+        },
+        {
+            "count": 4,
+            "dmc_army": "G1",
+            "included": true,
+            "key": 11,
+            "name": "SCREW, CAP, HEXAGON HEAD",
+            "nato_stock_num": "5305-99-122-5366",
+            "part_num": "FS108207L"
+        },
+        {
+            "count": 4,
+            "dmc_army": "G1",
+            "included": true,
+            "key": 12,
+            "name": "WASHER, LOCK",
+            "nato_stock_num": "5310-99-137-9231",
+            "part_num": "WL108002"
+        },
+        {
+            "count": 4,
+            "dmc_army": "G1",
+            "included": true,
+            "key": 13,
+            "name": "NUT, SELF-LOCKING, HEXAGON",
+            "nato_stock_num": "5310-99-122-5496",
+            "part_num": "NY108041L"
+        },
+        {
+            "annotation": "Comprises items 6 to 11 inclusive",
+            "count": 1,
+            "dmc_army": "7/<D",
+            "included": true,
+            "key": 114,
+            "name": "BALL JOINT TO BRACKET ASSY",
+            "nato_stock_num": "3040-99-724-9647",
+            "part_num": "ANR4484"
+        }
+    ],
+    "table_path": "chapter_2-4/sub_chapter_2-4-11/Rear_1/table.png"
+}

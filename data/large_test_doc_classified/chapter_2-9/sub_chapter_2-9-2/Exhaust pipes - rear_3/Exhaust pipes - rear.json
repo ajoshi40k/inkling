@@ -1,0 +1,107 @@
+{
+    "annotation_name": "Exhaust pipes - rear",
+    "diagram_path": "chapter_2-9/sub_chapter_2-9-2/Exhaust pipes - rear_3/diagram.png",
+    "table_data": [
+        {
+            "annotation": "Ambulance",
+            "count": 1,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 1,
+            "name": "MUFFLER, EXHAUST",
+            "nato_stock_num": "2990-99-215-7378",
+            "part_num": "ESR2385"
+        },
+        {
+            "count": 1,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 2,
+            "name": "MUFFLER, EXHAUST",
+            "nato_stock_num": "2990-99-894-1255",
+            "part_num": "ESR3462"
+        },
+        {
+            "count": 1,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 3,
+            "name": "PIPE, EXHAUST",
+            "nato_stock_num": "2990-99-310-0849",
+            "part_num": "ESR2386"
+        },
+        {
+            "count": 1,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 4,
+            "name": "HANGER, ENGINE EXHAUST SYSTEM",
+            "nato_stock_num": "2990-99-851-8453",
+            "part_num": "NTC5648"
+        },
+        {
+            "count": 1,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 5,
+            "name": "BRACKET, MOUNTING",
+            "nato_stock_num": "5340-99-535-6959",
+            "part_num": "ESR3293"
+        },
+        {
+            "count": 1,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 6,
+            "name": "BRACKET, MOUNTING",
+            "nato_stock_num": "5340-99-808-7971",
+            "part_num": "ESR3294"
+        },
+        {
+            "count": 3,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 7,
+            "name": "MOUNT, RESILIENT",
+            "nato_stock_num": "5340-99-940-5918",
+            "part_num": "ESR3172"
+        },
+        {
+            "count": 6,
+            "dmc_army": "G1",
+            "included": true,
+            "key": 8,
+            "name": "NUT, SELF-LOCKiNG, HEXAGON",
+            "nato_stock_num": "5310-99-139-5314",
+            "part_num": "NV108041L"
+        },
+        {
+            "count": 2,
+            "dmc_army": "G1",
+            "included": true,
+            "key": 9,
+            "name": "SCREW, CAP, HEXAGON HEAD",
+            "nato_stock_num": "5306-99-400-7301",
+            "part_num": "FS108256"
+        },
+        {
+            "count": 4,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 10,
+            "name": "WASHER, FLAT",
+            "nato_stock_num": "5310-99-136-5496",
+            "part_num": "WP185L"
+        },
+        {
+            "count": 2,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 11,
+            "name": "NUT; PLAIN, HEXAGON -",
+            "nato_stock_num": "5310-99-774-7188",
+            "part_num": "ESR2033"
+        }
+    ],
+    "table_path": "chapter_2-9/sub_chapter_2-9-2/Exhaust pipes - rear_3/table.png"
+}

@@ -1,0 +1,16 @@
+{
+    "annotation_name": "Gears",
+    "diagram_path": "chapter_2-2/sub_chapter_2-2-3/Gears_4/diagram.png",
+    "table_data": [
+        {
+            "annotation": "U1030",
+            "count": 1,
+            "included": true,
+            "key": 15,
+            "name": "SPACER- 2475/2450",
+            "nato_stock_num": "NP",
+            "part_num": "FTC3951"
+        }
+    ],
+    "table_path": "chapter_2-2/sub_chapter_2-2-3/Gears_4/table.png"
+}

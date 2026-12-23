@@ -1,0 +1,67 @@
+{
+    "annotation_name": "Pump assembly, power steering, vehicular",
+    "diagram_path": "chapter_2-1/sub_chapter_2-1-20/Pump assembly, power steering, vehicular_1/diagram.png",
+    "table_data": [
+        {
+            "count": 1,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 1,
+            "name": "PUMP ASSEMBLY, POWER STEERING, VEHICULAR",
+            "nato_stock_num": "2530-99-811-8177",
+            "part_num": "ANR2157"
+        },
+        {
+            "count": 1,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 2,
+            "name": "BRACKET, MOUNTING",
+            "nato_stock_num": "5340-99-337-1072",
+            "part_num": "ERR2228"
+        },
+        {
+            "count": 3,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 3,
+            "name": "SCREW, CAP, HEXAGON HEAD",
+            "nato_stock_num": "5305-99-500-5203",
+            "part_num": "FS108161L"
+        },
+        {
+            "count": 4,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 4,
+            "name": "BOLT, MACHINE",
+            "nato_stock_num": "5306-99-702-1830",
+            "part_num": "FS108207L"
+        },
+        {
+            "count": 1,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 5,
+            "name": "PULLEY, FLAT",
+            "nato_stock_num": "3020-99-301-6657",
+            "part_num": "ERR3733"
+        },
+        {
+            "count": 3,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 6,
+            "name": "BOLT, MACHINE",
+            "nato_stock_num": "5306-99-663-3020",
+            "part_num": "FS108127"
+        },
+        {
+            "count": 1,
+            "included": false,
+            "key": 0,
+            "name": ""
+        }
+    ],
+    "table_path": "chapter_2-1/sub_chapter_2-1-20/Pump assembly, power steering, vehicular_1/table.png"
+}

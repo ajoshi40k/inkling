@@ -1,0 +1,55 @@
+{
+    "annotation_name": "Roof assembly and fixings",
+    "diagram_path": "chapter_2-12/sub_chapter_2-12-30/Roof assembly and fixings_1/diagram.png",
+    "table_data": [
+        {
+            "annotation": "Refer to Mod Instruction No8 Comprising the following items  Soft top only",
+            "count": 2228222,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 16,
+            "name": "INPUT/ OUTPUT FACIUTY SET   SLEEVE  COVER, SLEEVE  WASHER, FOAM  RING, RETAINING  COUPLING, SLEEVE ASSEMBLY  STRAP, SUPPORT",
+            "nato_stock_num": "2510-99-148-1296",
+            "part_num": "F8645"
+        },
+        {
+            "count": 1,
+            "dmc_army": "H1ATS",
+            "included": false,
+            "key": 17,
+            "name": "WATER RESISTANT FABRIC TAPE",
+            "nato_stock_num": "7510-99-220-1153"
+        },
+        {
+            "annotation": "Bowman Refer to Mod Instruction No 29 Includes fixings comprising the following items",
+            "count": 1,
+            "dmc_army": "7XD",
+            "included": false,
+            "key": 18,
+            "name": "HARDTOP BLANKING KIT",
+            "nato_stock_num": "2540-99-149-9435"
+        },
+        {
+            "count": 1,
+            "included": false,
+            "key": 19,
+            "name": "BLANKING PLATE",
+            "nato_stock_num": "NP"
+        },
+        {
+            "count": 2,
+            "included": false,
+            "key": 20,
+            "name": "U SHAPED SPRING CLIPS",
+            "nato_stock_num": "NP"
+        },
+        {
+            "count": 1,
+            "included": false,
+            "key": 21,
+            "name": "SCREW, SELF TAPPING, No 10",
+            "nato_stock_num": "NP"
+        }
+    ],
+    "table_path": "chapter_2-12/sub_chapter_2-12-30/Roof assembly and fixings_1/table.png"
+}

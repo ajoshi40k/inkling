@@ -1,0 +1,64 @@
+{
+    "annotation_name": "Rear door blackout blind",
+    "diagram_path": "chapter_2-13/sub_chapter_2-13-3/Rear door blackout blind_2/diagram.png",
+    "table_data": [
+        {
+            "count": 1,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 1,
+            "name": "DOOR BLIND- OLD STYLE DOOR",
+            "nato_stock_num": "2540-99-424-0861"
+        },
+        {
+            "count": 1,
+            "included": true,
+            "key": 2,
+            "name": "BLACKOUT BLIND",
+            "nato_stock_num": "NP"
+        },
+        {
+            "count": 4,
+            "included": true,
+            "key": 3,
+            "name": "POP RIVETS",
+            "nato_stock_num": "NP"
+        },
+        {
+            "count": 4,
+            "included": true,
+            "key": 4,
+            "name": "WASHERS",
+            "nato_stock_num": "NP"
+        },
+        {
+            "annotation": "Cut as required",
+            "count": 1,
+            "included": true,
+            "key": 5,
+            "name": "VELCRO",
+            "nato_stock_num": "NP"
+        },
+        {
+            "count": 4,
+            "included": true,
+            "key": 6,
+            "name": "STUDS",
+            "nato_stock_num": "NP"
+        },
+        {
+            "count": 4,
+            "included": true,
+            "key": 7,
+            "name": "SELF-TAPPING SCREWS",
+            "nato_stock_num": "NP"
+        },
+        {
+            "count": 1,
+            "included": false,
+            "key": 0,
+            "name": ""
+        }
+    ],
+    "table_path": "chapter_2-13/sub_chapter_2-13-3/Rear door blackout blind_2/table.png"
+}

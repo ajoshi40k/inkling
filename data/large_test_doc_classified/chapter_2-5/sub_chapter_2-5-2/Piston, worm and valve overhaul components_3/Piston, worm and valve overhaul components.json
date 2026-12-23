@@ -1,0 +1,99 @@
+{
+    "annotation_name": "Piston, worm and valve overhaul components",
+    "diagram_path": "chapter_2-5/sub_chapter_2-5-2/Piston, worm and valve overhaul components_3/diagram.png",
+    "table_data": [
+        {
+            "annotation": "c/o item 6 (See also PAGE 5, item 9)",
+            "count": 1,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 1,
+            "name": "PARTS KIT, STEERING GEAR",
+            "nato_stock_num": "2530-99-663-3781",
+            "part_num": "STC2847"
+        },
+        {
+            "annotation": "c/o item 6",
+            "count": 1,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 2,
+            "name": ".  PARTS KIT, STEERING GEAR",
+            "nato_stock_num": "2530-99-517-3133",
+            "part_num": "STC889"
+        },
+        {
+            "annotation": "U1030",
+            "count": 1,
+            "included": true,
+            "key": 3,
+            "name": "RING RETAINING",
+            "nato_stock_num": "NP",
+            "part_num": "RTC4404"
+        },
+        {
+            "annotation": "U1030",
+            "count": 1,
+            "included": true,
+            "key": 4,
+            "name": "SHIM SET",
+            "nato_stock_num": "NP",
+            "part_num": "RTC4410"
+        },
+        {
+            "annotation": "U1030",
+            "count": 2,
+            "included": true,
+            "key": 5,
+            "name": "BEARING RACE",
+            "nato_stock_num": "NP",
+            "part_num": "RTC4409"
+        },
+        {
+            "annotation": "U1030",
+            "count": 2,
+            "included": true,
+            "key": 6,
+            "name": "TEFLON RING",
+            "nato_stock_num": "NP",
+            "part_num": "608000"
+        },
+        {
+            "annotation": "RH Stg, U1030",
+            "count": 1,
+            "included": true,
+            "key": 7,
+            "name": "WORM AND VALVE",
+            "nato_stock_num": "NP",
+            "part_num": "RTC4405"
+        },
+        {
+            "annotation": "LH Stg, U1030",
+            "count": 1,
+            "included": false,
+            "key": 8,
+            "name": "WORM AND VALVE",
+            "nato_stock_num": "NP",
+            "part_num": "RTC4406"
+        },
+        {
+            "annotation": "U1030",
+            "count": 1,
+            "included": true,
+            "key": 9,
+            "name": "SCREW ADJUSTING",
+            "nato_stock_num": "NP",
+            "part_num": "RTC4407"
+        },
+        {
+            "annotation": "U1030",
+            "count": 1,
+            "included": true,
+            "key": 10,
+            "name": "NUT LOCK",
+            "nato_stock_num": "NP",
+            "part_num": "RTC4408,,\"\""
+        }
+    ],
+    "table_path": "chapter_2-5/sub_chapter_2-5-2/Piston, worm and valve overhaul components_3/table.png"
+}

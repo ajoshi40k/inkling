@@ -1,0 +1,25 @@
+{
+    "annotation_name": "diagram_2",
+    "diagram_path": "chapter_2-15/sub_chapter_2-15-1/diagram_2_2/diagram.png",
+    "table_data": [
+        {
+            "count": 3,
+            "dmc_army": "46MT1",
+            "included": true,
+            "key": 1,
+            "name": "BARREL, CLIP, ASSEMBLY",
+            "nato_stock_num": "2540-99-740-7338",
+            "part_num": "RRC5813"
+        },
+        {
+            "count": 3,
+            "dmc_army": "46MT1",
+            "included": true,
+            "key": 2,
+            "name": "BUTICLIP",
+            "nato_stock_num": "2540-99-724-5832",
+            "part_num": "RRC5814"
+        }
+    ],
+    "table_path": "chapter_2-15/sub_chapter_2-15-1/diagram_2_2/table.png"
+}

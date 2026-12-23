@@ -1,0 +1,187 @@
+{
+    "annotation_name": "Frame, structural, vehicular",
+    "diagram_path": "chapter_2-12/sub_chapter_2-12-1/Frame, structural, vehicular_3/diagram.png",
+    "table_data": [
+        {
+            "annotation": "RH- U1030",
+            "count": 1,
+            "included": true,
+            "key": 1,
+            "name": "CHASSIS FRONT QUARTER",
+            "nato_stock_num": "NP",
+            "part_num": "KVD100660"
+        },
+        {
+            "annotation": "U1030",
+            "count": 1,
+            "included": true,
+            "key": 2,
+            "name": "MOUNTING BUMPER FRONT",
+            "nato_stock_num": "NP",
+            "part_num": "KVF100160"
+        },
+        {
+            "annotation": "U1030",
+            "count": 1,
+            "included": true,
+            "key": 3,
+            "name": "CROSSMEMBER FRONT",
+            "nato_stock_num": "NP",
+            "part_num": "KVB100420"
+        },
+        {
+            "annotation": "LH- U1030",
+            "count": 1,
+            "included": false,
+            "key": 4,
+            "name": "CHASSIS FRONT QUARTER",
+            "nato_stock_num": "NP",
+            "part_num": "KVD100670"
+        },
+        {
+            "annotation": "U1030",
+            "count": 1,
+            "included": false,
+            "key": 5,
+            "name": "MOUNTING BUMPER FRONT",
+            "nato_stock_num": "NP",
+            "part_num": "KVF100170"
+        },
+        {
+            "annotation": "U1030",
+            "count": 1,
+            "included": false,
+            "key": 6,
+            "name": "CROSSMEMBER FRONT",
+            "nato_stock_num": "NP",
+            "part_num": "KVB100420"
+        },
+        {
+            "annotation": "No1 RH, U1030",
+            "count": 1,
+            "included": true,
+            "key": 7,
+            "name": "OUTRIGGER",
+            "nato_stock_num": "NP",
+            "part_num": "KVU101460"
+        },
+        {
+            "annotation": "No1 LH, U1030",
+            "count": 11,
+            "included": false,
+            "key": 0,
+            "name": "OUTRIGGER",
+            "nato_stock_num": "NP",
+            "part_num": "KVU101470"
+        },
+        {
+            "annotation": "90- No2 RH, U1030",
+            "count": 1,
+            "included": true,
+            "key": 9,
+            "name": "OUTRIGGER",
+            "nato_stock_num": "NP",
+            "part_num": "KVU101480"
+        },
+        {
+            "annotation": "90- No2 LH, U1030",
+            "count": 1,
+            "included": false,
+            "key": 10,
+            "name": "OUTRIGGER",
+            "nato_stock_num": "NP",
+            "part_num": "KVU101490"
+        },
+        {
+            "annotation": "110/130-No2, U1030",
+            "count": 2,
+            "included": false,
+            "key": 11,
+            "name": "OUTRIGGER",
+            "nato_stock_num": "NP",
+            "part_num": "KVU101450"
+        },
+        {
+            "annotation": "90- U1030",
+            "count": 1,
+            "included": true,
+            "key": 12,
+            "name": "CROSSMEMBER ASSEMBLY, REAR",
+            "nato_stock_num": "NP",
+            "part_num": "KVB100460"
+        },
+        {
+            "annotation": "U1030",
+            "count": 1,
+            "included": true,
+            "key": 13,
+            "name": "CROSSMEMBER CENTRE",
+            "nato_stock_num": "NP",
+            "part_num": "KVB100410"
+        },
+        {
+            "annotation": "RH- U1030",
+            "count": 1,
+            "included": true,
+            "key": 14,
+            "name": "OUTRIGGER REAR",
+            "nato_stock_num": "NP",
+            "part_num": "KVU101360"
+        },
+        {
+            "annotation": "LH- U1030",
+            "count": 1,
+            "included": true,
+            "key": 115,
+            "name": "OUTRIGGER REAR",
+            "nato_stock_num": "NP",
+            "part_num": "KVU101370"
+        },
+        {
+            "annotation": "110- U1030",
+            "count": 1,
+            "included": false,
+            "key": 16,
+            "name": "CROSSMEMBER ASSEMBLY, REAR",
+            "nato_stock_num": "NP",
+            "part_num": "KVB100470"
+        },
+        {
+            "annotation": "U1030",
+            "count": 1,
+            "included": false,
+            "key": 17,
+            "name": "CROSSMEMBER CENTRE",
+            "nato_stock_num": "NP",
+            "part_num": "KVB100410"
+        },
+        {
+            "annotation": "RH- U1030",
+            "count": 1,
+            "included": false,
+            "key": 18,
+            "name": "OUTRIGGER REAR",
+            "nato_stock_num": "NP",
+            "part_num": "KVU101360"
+        },
+        {
+            "annotation": "LH- U1030",
+            "count": 1,
+            "included": false,
+            "key": 19,
+            "name": "OUTRIGGER REAR",
+            "nato_stock_num": "NP",
+            "part_num": "KVU101370"
+        },
+        {
+            "annotation": "130- U1030",
+            "count": 1,
+            "included": true,
+            "key": 120,
+            "name": "CROSSMEMBER ASSEMBLY, REAR",
+            "nato_stock_num": "NP",
+            "part_num": "KVB100480"
+        }
+    ],
+    "table_path": "chapter_2-12/sub_chapter_2-12-1/Frame, structural, vehicular_3/table.png"
+}

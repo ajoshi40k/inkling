@@ -1,0 +1,195 @@
+{
+    "annotation_name": "Clu c",
+    "diagram_path": "chapter_2-6/sub_chapter_2-6-2/Clu c_1/diagram.png",
+    "table_data": [
+        {
+            "annotation": "U1030",
+            "count": 1,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 1,
+            "name": "PEDAL BOX ASSEMBLY, CLUTCH",
+            "nato_stock_num": "2540-99-348-5101",
+            "part_num": "SKB500280"
+        },
+        {
+            "annotation": "Up to TA995737",
+            "count": 1,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 2,
+            "name": "GASKET",
+            "nato_stock_num": "5330-99-702-1418",
+            "part_num": "MUC7505"
+        },
+        {
+            "count": 1,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 3,
+            "name": "SPRING, HELICAL, TORSION",
+            "nato_stock_num": "5360-99-702-1419",
+            "part_num": "EDP7510L"
+        },
+        {
+            "count": 1,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 4,
+            "name": "BEARING",
+            "nato_stock_num": "3120-99-822-5516",
+            "part_num": "CLP3180"
+        },
+        {
+            "count": 2,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 5,
+            "name": "BUSHING, NONMETALLIC",
+            "nato_stock_num": "5365-99-957-4265",
+            "part_num": "DCP3212L"
+        },
+        {
+            "count": 2,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 6,
+            "name": "BEARING, SLEEVE",
+            "nato_stock_num": "3120-99-849-9647",
+            "part_num": "272714"
+        },
+        {
+            "count": 1,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 7,
+            "name": "SPACER, SLEEVE",
+            "nato_stock_num": "5365-99-849-9642",
+            "part_num": "269783"
+        },
+        {
+            "count": 1,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 8,
+            "name": "PIN, STRAIGHT, HEADLESS",
+            "nato_stock_num": "5315-99-808-4986",
+            "part_num": "568883"
+        },
+        {
+            "count": 1,
+            "dmc_army": "G1",
+            "included": true,
+            "key": 9,
+            "name": "PIN, GROOVED, HEADLESS",
+            "nato_stock_num": "5315-99-942-3567,",
+            "part_num": "50446"
+        },
+        {
+            "count": 1,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 10,
+            "name": "SHAFT, STRAIGHT",
+            "nato_stock_num": "2530-99-849-9645",
+            "part_num": "272712"
+        },
+        {
+            "count": 1,
+            "dmc_army": "7FW",
+            "included": true,
+            "key": 11,
+            "name": "COVER, FOOT PEDAL",
+            "nato_stock_num": "2520-99-874-1494",
+            "part_num": "SKE500060"
+        },
+        {
+            "count": 1,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 12,
+            "name": "COVER PLATE, ACCESS",
+            "nato_stock_num": "2530-99-849-9646",
+            "part_num": "272713"
+        },
+        {
+            "count": 1,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 13,
+            "name": "GASKET",
+            "nato_stock_num": "5330-99-849-9651",
+            "part_num": "272819"
+        },
+        {
+            "count": 6,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 14,
+            "name": "WASHER, FLAT",
+            "nato_stock_num": "5310-99-856-4224",
+            "part_num": "WA108056"
+        },
+        {
+            "count": 6,
+            "dmc_army": "G1",
+            "included": true,
+            "key": 15,
+            "name": "SCREW, CAP, HEXAGON HEAD",
+            "nato_stock_num": "5305-99-941-0280",
+            "part_num": "SH604081L"
+        },
+        {
+            "count": 1,
+            "dmc_army": "G1",
+            "included": true,
+            "key": 16,
+            "name": "SCREW, CAP, HEXAGON HEAD",
+            "nato_stock_num": "5305-99-122-5253",
+            "part_num": "1372612"
+        },
+        {
+            "count": 1,
+            "dmc_army": "G1",
+            "included": true,
+            "key": 17,
+            "name": "NUT, PLAIN, HEXAGON",
+            "nato_stock_num": "5310-99-804-7941",
+            "part_num": "NH604041L"
+        },
+        {
+            "count": 6,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 18,
+            "name": "SCREW, TAPPING, THREAD FORMING",
+            "nato_stock_num": "5430-99-573-7556",
+            "part_num": "SL510032"
+        },
+        {
+            "annotation": "U1030",
+            "count": 1,
+            "included": false,
+            "key": 19,
+            "name": "SPRING, CLUTCH RETURN",
+            "nato_stock_num": "NP",
+            "part_num": "569701"
+        },
+        {
+            "annotation": "U1030",
+            "count": 1,
+            "included": false,
+            "key": 20,
+            "name": "PLATE, SPRING RETAINING",
+            "nato_stock_num": "NP",
+            "part_num": "240708"
+        },
+        {
+            "count": 1,
+            "included": false,
+            "key": 0,
+            "name": ""
+        }
+    ],
+    "table_path": "chapter_2-6/sub_chapter_2-6-2/Clu c_1/table.png"
+}

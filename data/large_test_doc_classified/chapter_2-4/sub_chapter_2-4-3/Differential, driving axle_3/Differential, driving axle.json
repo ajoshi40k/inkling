@@ -1,0 +1,64 @@
+{
+    "annotation_name": "Differential, driving axle",
+    "diagram_path": "chapter_2-4/sub_chapter_2-4-3/Differential, driving axle_3/diagram.png",
+    "table_data": [
+        {
+            "annotation": "From axle 65L02208A & 66L00478A",
+            "count": 1,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 14,
+            "name": "SOL T, MACHINE",
+            "nato_stock_num": "5306-99-126-7302",
+            "part_num": "FS112301P"
+        },
+        {
+            "count": 1,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 15,
+            "name": "WASHER, FLAT",
+            "nato_stock_num": "5310-99-551-2985",
+            "part_num": "FTC5413"
+        },
+        {
+            "count": 1,
+            "dmc_army": "7XD.",
+            "included": true,
+            "key": 16,
+            "name": "BRACKET",
+            "nato_stock_num": "2590-99-589-2095",
+            "part_num": "QEU101060"
+        },
+        {
+            "count": 2,
+            "dmc_army": "G1",
+            "included": true,
+            "key": 17,
+            "name": "SOL T, MACHINE",
+            "nato_stock_num": "5306-99-121-0166",
+            "part_num": "SH406062"
+        },
+        {
+            "annotation": "Up to axle 65L02207A & 66L00477A",
+            "count": 2,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 18,
+            "name": "WASHER, FLAT",
+            "nato_stock_num": "5310-99-500-6059",
+            "part_num": "WJ110007L"
+        },
+        {
+            "annotation": "From axle 65L03028A & 66L01013A",
+            "count": 2,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 19,
+            "name": "WASHER, LOCK",
+            "nato_stock_num": "5310-99-941-6656",
+            "part_num": "WM60061"
+        }
+    ],
+    "table_path": "chapter_2-4/sub_chapter_2-4-3/Differential, driving axle_3/table.png"
+}

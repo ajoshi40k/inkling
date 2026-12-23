@@ -1,0 +1,144 @@
+{
+    "annotation_name": "Steering gear",
+    "diagram_path": "chapter_2-5/sub_chapter_2-5-2/Steering gear_1/diagram.png",
+    "table_data": [
+        {
+            "annotation": "RH Stg Steering box is supplied less drop arm",
+            "count": 1,
+            "dmc_army": "6MT9",
+            "included": true,
+            "key": 1,
+            "name": "STEERING GEAR",
+            "nato_stock_num": "2530-99-449-3388",
+            "part_num": "QAF500110"
+        },
+        {
+            "annotation": "RH Stg",
+            "count": 1,
+            "dmc_army": "6MT9",
+            "included": true,
+            "key": 2,
+            "name": "DROP ARM, STEERING",
+            "nato_stock_num": "2530-99-011-2485",
+            "part_num": "QFW000020"
+        },
+        {
+            "count": 1,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 3,
+            "name": "WASHER",
+            "nato_stock_num": "5310-99-137-8241",
+            "part_num": "600265"
+        },
+        {
+            "count": 1,
+            "dmc_army": "G1",
+            "included": true,
+            "key": 4,
+            "name": "NUT, PLAIN, HEXAGON",
+            "nato_stock_num": "5310-99-136-1522",
+            "part_num": "NT614041L"
+        },
+        {
+            "count": 1,
+            "dmc_army": "6MT9",
+            "included": true,
+            "key": 5,
+            "name": "PARTS KIT, BALL JOINT",
+            "nato_stock_num": "2530-99-729-2349",
+            "part_num": "RBG000010"
+        },
+        {
+            "count": 4,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 6,
+            "name": "BOLT, MACHINE",
+            "nato_stock_num": "5306-99-547-8287",
+            "part_num": "QYG500140"
+        },
+        {
+            "count": 2,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 7,
+            "name": "SPACER, PLATE",
+            "nato_stock_num": "5365-99-138-0263",
+            "part_num": "572077"
+        },
+        {
+            "count": 4,
+            "dmc_army": "G1",
+            "included": true,
+            "key": 8,
+            "name": "WASHER, FLAT",
+            "nato_stock_num": "5310-99-122-6477",
+            "part_num": "WA112081L"
+        },
+        {
+            "count": 1,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 9,
+            "name": "DRAG LINK, STEERING",
+            "nato_stock_num": "2530-99-832-2550",
+            "part_num": "ANR2994"
+        },
+        {
+            "count": 1,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 10,
+            "name": "WASHER, FLAT",
+            "nato_stock_num": "5310-99-138-0364",
+            "part_num": "4905"
+        },
+        {
+            "count": 1,
+            "dmc_army": "G1",
+            "included": true,
+            "key": 11,
+            "name": "NUT, SELF-LOCKING, HEXAGON",
+            "nato_stock_num": "5310-99-943-4300",
+            "part_num": "NY608041"
+        },
+        {
+            "count": 2,
+            "dmc_army": "G1",
+            "included": true,
+            "key": 12,
+            "name": "BOLT, MACHINE",
+            "nato_stock_num": "5306-99-122-2790",
+            "part_num": "BH112121L"
+        },
+        {
+            "count": 2,
+            "dmc_army": "G1",
+            "included": true,
+            "key": 13,
+            "name": "WASHER, FLAT",
+            "nato_stock_num": "5310-99-122-6477",
+            "part_num": "WA112081L"
+        },
+        {
+            "count": 2,
+            "dmc_army": "G1",
+            "included": true,
+            "key": 14,
+            "name": "WASHER, FLAT",
+            "nato_stock_num": "5310-99-122-6477",
+            "part_num": "WA112081L"
+        },
+        {
+            "count": 2,
+            "dmc_army": "G1",
+            "included": true,
+            "key": 15,
+            "name": "NUT, SELF-LOCKING, HEXAGON",
+            "nato_stock_num": "5310-99-122-5498",
+            "part_num": "NY112041L"
+        }
+    ],
+    "table_path": "chapter_2-5/sub_chapter_2-5-2/Steering gear_1/table.png"
+}

@@ -1,0 +1,97 @@
+{
+    "annotation_name": "Power steering pipes",
+    "diagram_path": "chapter_2-5/sub_chapter_2-5-5/Power steering pipes_2/diagram.png",
+    "table_data": [
+        {
+            "count": 1,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 1,
+            "name": "HOSE, PREFORMED",
+            "nato_stock_num": "4720-99-203-8032",
+            "part_num": "ANR2485"
+        },
+        {
+            "count": 1,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 2,
+            "name": "HOSE ASSEMBLY, NONMETALLIC",
+            "nato_stock_num": "4720-99-258-0501",
+            "part_num": "ANR6656"
+        },
+        {
+            "count": 1,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 3,
+            "name": "HOSE ASSEMBLY, NONMETALLIC",
+            "nato_stock_num": "4720-99-811-0255",
+            "part_num": "QEH102390"
+        },
+        {
+            "count": 1,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 4,
+            "name": "CLAMP, LOOP",
+            "nato_stock_num": "5340-99-052-0086",
+            "part_num": "CP106221"
+        },
+        {
+            "count": 1,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 5,
+            "name": "SCREW, CAP, HEXAGON HEAD",
+            "nato_stock_num": "5305-99-737-6170",
+            "part_num": "FS106206"
+        },
+        {
+            "count": 1,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 6,
+            "name": "NUT, PLAIN, EXTENDED WASHER, HEXAGON",
+            "nato_stock_num": "5310-99-601-8073",
+            "part_num": "FN106047L"
+        },
+        {
+            "count": 1,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 7,
+            "name": "CLAMP, HOSE",
+            "nato_stock_num": "4730-99-152-4901",
+            "part_num": "CN100208LK"
+        },
+        {
+            "count": 2,
+            "dmc_army": "6MT1",
+            "included": true,
+            "key": 8,
+            "name": "CLAMP, HOSE",
+            "nato_stock_num": "4730-99-533-2960",
+            "part_num": "CN100258L"
+        },
+        {
+            "count": 1,
+            "dmc_army": "6MT1",
+            "included": true,
+            "key": 9,
+            "name": "RING, SEALING, TOROIDAL",
+            "nato_stock_num": "5330-99-713-6165",
+            "part_num": "RTC4825"
+        },
+        {
+            "count": 2,
+            "dmc_army": "6MT1",
+            "included": true,
+            "key": 10,
+            "name": "RING, SEALING, TOROIDAL",
+            "nato_stock_num": "5330-99-713-6164",
+            "part_num": "RTC4826"
+        }
+    ],
+    "table_path": "chapter_2-5/sub_chapter_2-5-5/Power steering pipes_2/table.png"
+}

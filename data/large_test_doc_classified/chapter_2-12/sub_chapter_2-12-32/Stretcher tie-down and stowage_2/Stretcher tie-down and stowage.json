@@ -1,0 +1,55 @@
+{
+    "annotation_name": "Stretcher tie-down and stowage",
+    "diagram_path": "chapter_2-12/sub_chapter_2-12-32/Stretcher tie-down and stowage_2/diagram.png",
+    "table_data": [
+        {
+            "count": 1,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 1,
+            "name": "PARTS KIT, STRETCHER RESTRAINT",
+            "nato_stock_num": "2540-99-376~2147",
+            "part_num": "STC4437"
+        },
+        {
+            "annotation": "Fitted to front and rear upper, and rear lower position",
+            "count": 6,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 2,
+            "name": "STRAP, WEBBING",
+            "nato_stock_num": "5340-99-347-5025",
+            "part_num": "STC4438"
+        },
+        {
+            "annotation": "Fitted to front lower position only",
+            "count": 6,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 3,
+            "name": "BRACKET, MOUNTING",
+            "nato_stock_num": "5340-99-126-4205",
+            "part_num": "STC3529"
+        },
+        {
+            "count": 2,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 4,
+            "name": "STRAP, WEBBING",
+            "nato_stock_num": "5340-99-467-9242",
+            "part_num": "STC4439"
+        },
+        {
+            "annotation": "Includes STC3532 Stop-stretcher, FS106206 screw, STC4242 washer-shakeproof",
+            "count": 4,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 5,
+            "name": "END STOP, STRETCHER",
+            "nato_stock_num": "2540-99-197-6084",
+            "part_num": "STC3531"
+        }
+    ],
+    "table_path": "chapter_2-12/sub_chapter_2-12-32/Stretcher tie-down and stowage_2/table.png"
+}

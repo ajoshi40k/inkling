@@ -1,0 +1,72 @@
+{
+    "annotation_name": "Belt, vehicular safety",
+    "diagram_path": "chapter_2-14/sub_chapter_2-14-3/Belt, vehicular safety_3/diagram.png",
+    "table_data": [
+        {
+            "annotation": "Patient, Ambulance",
+            "count": 6,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 1,
+            "name": "BELT, VEHICULAR SAFETY",
+            "nato_stock_num": "2540-99-422-9899",
+            "part_num": "STC2538"
+        },
+        {
+            "count": 12,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 2,
+            "name": "BOLT, SHOULDER",
+            "nato_stock_num": "5306-99-979-1003",
+            "part_num": "STC2745"
+        },
+        {
+            "count": 12,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 3,
+            "name": "BOSS",
+            "nato_stock_num": "5340-99-911-1756",
+            "part_num": "STC2746"
+        },
+        {
+            "count": 6,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 4,
+            "name": "FASTENER TAPE, HOOK",
+            "nato_stock_num": "8315-99-549-2011",
+            "part_num": "STC2488"
+        },
+        {
+            "count": 6,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 5,
+            "name": "FASTENER TAPE, PILE",
+            "nato_stock_num": "8315-99-126-4261",
+            "part_num": "STC3571"
+        },
+        {
+            "annotation": "Attendant, Ambulance",
+            "count": 1,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 6,
+            "name": "BELT, VEHICULAR SAFETY",
+            "nato_stock_num": "2540-99-500-6087",
+            "part_num": "STC2537"
+        },
+        {
+            "count": 2,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 7,
+            "name": "BOLT, EYE",
+            "nato_stock_num": "5306-99-771-4676",
+            "part_num": "STC2536"
+        }
+    ],
+    "table_path": "chapter_2-14/sub_chapter_2-14-3/Belt, vehicular safety_3/table.png"
+}

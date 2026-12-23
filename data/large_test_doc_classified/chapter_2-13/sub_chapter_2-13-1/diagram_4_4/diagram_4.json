@@ -1,0 +1,25 @@
+{
+    "annotation_name": "diagram_4",
+    "diagram_path": "chapter_2-13/sub_chapter_2-13-1/diagram_4_4/diagram.png",
+    "table_data": [
+        {
+            "count": 1,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 1,
+            "name": "RECEPTACLE",
+            "nato_stock_num": "2540-99-846-0233",
+            "part_num": "DZA5097L"
+        },
+        {
+            "count": 1,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 2,
+            "name": "RETAINER, RECEPTACLE",
+            "nato_stock_num": "2540-99-788-8412",
+            "part_num": "MUC1582"
+        }
+    ],
+    "table_path": "chapter_2-13/sub_chapter_2-13-1/diagram_4_4/table.png"
+}

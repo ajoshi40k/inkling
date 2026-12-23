@@ -1,0 +1,181 @@
+{
+    "annotation_name": "Hinge, do",
+    "diagram_path": "chapter_2-12/sub_chapter_2-12-15/Hinge, do_2/diagram.png",
+    "table_data": [
+        {
+            "annotation": "LH, Upper",
+            "count": 1,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 1,
+            "name": "HINGE, DOOR, VEHICULAR",
+            "nato_stock_num": "2540-99-282-5980",
+            "part_num": "MXC8285"
+        },
+        {
+            "count": 16,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 2,
+            "name": "SCREW, CAP, SOCKET HEAD",
+            "nato_stock_num": "5305-99-663-4915",
+            "part_num": "ASR1458"
+        },
+        {
+            "count": 8,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 3,
+            "name": "NUT, CLIP-ON",
+            "nato_stock_num": "5310-99-968-1966",
+            "part_num": "BYH500100"
+        },
+        {
+            "count": 8,
+            "dmc_army": "G1",
+            "included": true,
+            "key": 4,
+            "name": "NUT, SELF-LOCKING, HEXAGON",
+            "nato_stock_num": "5310-99-122-5496",
+            "part_num": "NY108041L"
+        },
+        {
+            "count": 4,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 5,
+            "name": "GASKET",
+            "nato_stock_num": "5330-99-824-8467",
+            "part_num": "347369"
+        },
+        {
+            "count": 1,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 6,
+            "name": "SHIM, HINGE",
+            "nato_stock_num": "5365-99-902-6925",
+            "part_num": "MWC1898"
+        },
+        {
+            "annotation": "LH",
+            "count": 1,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 7,
+            "name": "RETAINER, SLIDE, CHECK STRAP",
+            "nato_stock_num": "2540-99-824-8619",
+            "part_num": "346928"
+        },
+        {
+            "count": 7,
+            "dmc_army": "G1",
+            "included": true,
+            "key": 8,
+            "name": "SCREW, TAPPING, THREAD FORMING",
+            "nato_stock_num": "5305-99-788-7255",
+            "part_num": "AB606031L"
+        },
+        {
+            "count": 2,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 9,
+            "name": "STRAP ASSEMBLY, DOOR CHECK",
+            "nato_stock_num": "2510-99-824-8455",
+            "part_num": "395538"
+        },
+        {
+            "count": 2,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 10,
+            "name": "BUFFER, CHECK STRAP",
+            "nato_stock_num": "2510-99-824-8456",
+            "part_num": "395481"
+        },
+        {
+            "annotation": "LH",
+            "count": 1,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 11,
+            "name": "BRACKET, VEHICULAR COMPONENTS",
+            "nato_stock_num": "2590-99-215-6328",
+            "part_num": "ALR9485"
+        },
+        {
+            "count": 2,
+            "dmc_army": "G1",
+            "included": true,
+            "key": 12,
+            "name": "SCREW, CAP, HEXAGON HEAD",
+            "nato_stock_num": "5305-99-122-5363",
+            "part_num": "SH106301L"
+        },
+        {
+            "count": 2,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 13,
+            "name": "WASHER, FLAT",
+            "nato_stock_num": "5310-99-215-9928",
+            "part_num": "WA106042"
+        },
+        {
+            "count": 1,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 14,
+            "name": "SCREW, CAP, HEXAGON HEAD",
+            "nato_stock_num": "5305-99-250-8192",
+            "part_num": "SH108401L"
+        },
+        {
+            "count": 1,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 15,
+            "name": "WASHER, FLAT",
+            "nato_stock_num": "5310-99-250-8186",
+            "part_num": "WA108056"
+        },
+        {
+            "count": 1,
+            "dmc_army": "G1",
+            "included": true,
+            "key": 16,
+            "name": "NUT, SELF-LOCKING, HEXAGON",
+            "nato_stock_num": "53~0-99-122-5496",
+            "part_num": "NY108041L"
+        },
+        {
+            "count": 1,
+            "dmc_army": "G1",
+            "included": true,
+            "key": 17,
+            "name": "PIN, S~RAIGHT, HEADED",
+            "nato_stock_num": "5315-99-723-2611",
+            "part_num": "PC108241L"
+        },
+        {
+            "count": 1,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 18,
+            "name": "WASHER, FLAT",
+            "nato_stock_num": "5310-99-250-8186",
+            "part_num": "WA108056"
+        },
+        {
+            "count": 1,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 19,
+            "name": "PIN, COTTER, SPLIT",
+            "nato_stock_num": "5315-99-282-2094",
+            "part_num": "PS103101"
+        }
+    ],
+    "table_path": "chapter_2-12/sub_chapter_2-12-15/Hinge, do_2/table.png"
+}

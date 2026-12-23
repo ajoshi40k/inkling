@@ -1,0 +1,178 @@
+{
+    "annotation_name": "Radiator and intercooler assembly",
+    "diagram_path": "chapter_2-10/sub_chapter_2-10-1/Radiator and intercooler assembly_1/diagram.png",
+    "table_data": [
+        {
+            "count": 1,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 1,
+            "name": "RADIATOR AND INTERCOOLER ASSEMBLY",
+            "nato_stock_num": "2930-99-425-4757",
+            "part_num": "PFI100041"
+        },
+        {
+            "count": 1,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 2,
+            "name": "RADIATOR, ENGINE OIL AND COOLANT",
+            "nato_stock_num": "2930-99-834-3761",
+            "part_num": "PCC500170"
+        },
+        {
+            "count": 11,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 3,
+            "name": "INTERCOOLER",
+            "nato_stock_num": "2930-99-724-5093",
+            "part_num": "FTP8030"
+        },
+        {
+            "count": 1,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 4,
+            "name": "FRAME, RADIATOR",
+            "nato_stock_num": "2930-99-983-5853",
+            "part_num": "BTP2525"
+        },
+        {
+            "count": 1,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 5,
+            "name": "FRAME, RADIATOR",
+            "nato_stock_num": "2930-99-573-5867",
+            "part_num": "BTP2284"
+        },
+        {
+            "count": 1,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 6,
+            "name": "FRAME, RADIATOR",
+            "nato_stock_num": "2930-99-477-1414",
+            "part_num": "BTP2526"
+        },
+        {
+            "count": 1,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 7,
+            "name": "FRAME, RADIATOR",
+            "nato_stock_num": "2930-99-308-1035",
+            "part_num": "BTP2528"
+        },
+        {
+            "count": 1,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 8,
+            "name": "FAN COWL",
+            "nato_stock_num": "2930-99-126-1509",
+            "part_num": "ESR2308"
+        },
+        {
+            "count": 1,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 9,
+            "name": "CLIP, SPRING TENSION",
+            "nato_stock_num": "5340-99-371-0624",
+            "part_num": "ESR1800"
+        },
+        {
+            "count": 2,
+            "dmc_army": "G1",
+            "included": true,
+            "key": 10,
+            "name": "NUT, PLAIN, HEXAGON",
+            "nato_stock_num": "5310-99-122-5294",
+            "part_num": "NH105041L"
+        },
+        {
+            "count": 2,
+            "dmc_army": "G1",
+            "included": true,
+            "key": 11,
+            "name": "WASHER, FLAT",
+            "nato_stock_num": "5310-99-122-3032",
+            "part_num": "WA105001L"
+        },
+        {
+            "count": 2,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 12,
+            "name": "GROMMET, RADIATOR",
+            "nato_stock_num": "2930-99-825-6069",
+            "part_num": "572312"
+        },
+        {
+            "count": 1,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 13,
+            "name": "BRACKET, MOUNTING",
+            "nato_stock_num": "5340-99-836-2646",
+            "part_num": "ESR3100"
+        },
+        {
+            "count": 1,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 14,
+            "name": "BRACKET, MOUNTING",
+            "nato_stock_num": "5340-99-821-2018",
+            "part_num": "ESR3101"
+        },
+        {
+            "count": 2,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 15,
+            "name": "BUSHING, NONMETALLIC",
+            "nato_stock_num": "5365-99-722-6282",
+            "part_num": "ESR3102"
+        },
+        {
+            "count": 8,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 16,
+            "name": "SCREW, CAP, HEXAGON HEAD",
+            "nato_stock_num": "5305-99-483-1908",
+            "part_num": "SH106205L"
+        },
+        {
+            "count": 8,
+            "dmc_army": "X3",
+            "included": true,
+            "key": 17,
+            "name": "WASHER, FLAT",
+            "nato_stock_num": "5310-99-208-6440",
+            "part_num": "WC106041L"
+        },
+        {
+            "count": 1,
+            "dmc_army": "7XD",
+            "included": false,
+            "key": 18,
+            "name": "PLUG",
+            "nato_stock_num": "4730-99-611-3334",
+            "part_num": "ERR4686"
+        },
+        {
+            "count": 1,
+            "dmc_army": "7XD",
+            "included": false,
+            "key": 19,
+            "name": "RING, SEALING, TOROIDAL",
+            "nato_stock_num": "5330-99-022-5021",
+            "part_num": "ERR4685"
+        }
+    ],
+    "table_path": "chapter_2-10/sub_chapter_2-10-1/Radiator and intercooler assembly_1/table.png"
+}

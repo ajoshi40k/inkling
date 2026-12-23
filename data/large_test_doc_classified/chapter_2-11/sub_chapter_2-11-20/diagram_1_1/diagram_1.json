@@ -1,0 +1,116 @@
+{
+    "annotation_name": "diagram_1",
+    "diagram_path": "chapter_2-11/sub_chapter_2-11-20/diagram_1_1/diagram.png",
+    "table_data": [
+        {
+            "annotation": "With socket",
+            "count": 1,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 1,
+            "name": "SOCKET- NATO 12 PIN TRAILER",
+            "nato_stock_num": "6150-99-096-4386",
+            "part_num": "RRC8736"
+        },
+        {
+            "count": 1,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 2,
+            "name": "PLATE, MOUNTING",
+            "nato_stock_num": "5340-99-460-9791",
+            "part_num": "NRC4967"
+        },
+        {
+            "count": 1,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 3,
+            "name": "COVER, ELECTRICAL CONNECTOR",
+            "nato_stock_num": "5935-99-781-4817",
+            "part_num": "PRC6239"
+        },
+        {
+            "count": 4,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 4,
+            "name": "SCREW, CAP, HEXAGON HEAD",
+            "nato_stock_num": "5305-99-737-6170",
+            "part_num": "FS106206"
+        },
+        {
+            "count": 4,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 5,
+            "name": "WASHER, FLAT",
+            "nato_stock_num": "5310-99-215-9928",
+            "part_num": "WA106042"
+        },
+        {
+            "count": 4,
+            "dmc_army": "G1",
+            "included": true,
+            "key": 6,
+            "name": "WASHER, LOCK",
+            "nato_stock_num": "5310-99-208-6458",
+            "part_num": "WL106002"
+        },
+        {
+            "count": 4,
+            "dmc_army": "G1",
+            "included": true,
+            "key": 7,
+            "name": "NUT, PLAIN, HEXAGON",
+            "nato_stock_num": "5310-99-122-5295",
+            "part_num": "NH106041L"
+        },
+        {
+            "count": 4,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 8,
+            "name": "SCREW, TAPPING, THREAD FORMING",
+            "nato_stock_num": "5305-99-415-3012",
+            "part_num": "SL105087"
+        },
+        {
+            "count": 2,
+            "dmc_army": "Z1",
+            "included": true,
+            "key": 9,
+            "name": "STRAP, LINE SUPPORTING",
+            "nato_stock_num": "5340-99-112-6909",
+            "part_num": "UKC6684L"
+        },
+        {
+            "count": 1,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 10,
+            "name": "BRACKET",
+            "nato_stock_num": "2590-99-335-5013",
+            "part_num": "DCP8706L"
+        },
+        {
+            "count": 4,
+            "dmc_army": "G1",
+            "included": true,
+            "key": 11,
+            "name": "WASHER, LOCK",
+            "nato_stock_num": "5310-99-208-6458",
+            "part_num": "WL106002"
+        },
+        {
+            "count": 4,
+            "dmc_army": "G1",
+            "included": true,
+            "key": 12,
+            "name": "NUT, PLAIN, HEXAGON",
+            "nato_stock_num": "5310-99-122-5295",
+            "part_num": "NH106041L"
+        }
+    ],
+    "table_path": "chapter_2-11/sub_chapter_2-11-20/diagram_1_1/table.png"
+}

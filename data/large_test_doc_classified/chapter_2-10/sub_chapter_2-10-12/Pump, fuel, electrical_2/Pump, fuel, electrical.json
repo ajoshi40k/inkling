@@ -1,0 +1,170 @@
+{
+    "annotation_name": "Pump, fuel, electrical",
+    "diagram_path": "chapter_2-10/sub_chapter_2-10-12/Pump, fuel, electrical_2/diagram.png",
+    "table_data": [
+        {
+            "count": 1,
+            "dmc_army": "7XDW",
+            "included": true,
+            "key": 1,
+            "name": "PUMP, FUEL, ELECTRICAL",
+            "nato_stock_num": "2910-99-641-7769",
+            "part_num": "STC4332"
+        },
+        {
+            "count": 1,
+            "dmc_army": "7XDW",
+            "included": true,
+            "key": 2,
+            "name": "SCREW, CAP, HEXAGON HEAD",
+            "nato_stock_num": "5305-99-397-9020",
+            "part_num": "FS108357"
+        },
+        {
+            "annotation": "5m length",
+            "count": 1,
+            "dmc_army": "7XDW",
+            "included": true,
+            "key": 3,
+            "name": "TUBING ASSEMBLY, NONMETALLIC",
+            "nato_stock_num": "4720-99-573-6454",
+            "part_num": "STC7423"
+        },
+        {
+            "count": 6,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 4,
+            "name": "STRAP, RETAINING",
+            "nato_stock_num": "5340-99-788-7395",
+            "part_num": "AFU1217"
+        },
+        {
+            "count": 1,
+            "dmc_army": "7XDW",
+            "included": false,
+            "key": 5,
+            "name": "CLIP, SPRING TENSION",
+            "nato_stock_num": "5340-99-904-2039",
+            "part_num": "DCP3969L"
+        },
+        {
+            "count": 2,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 6,
+            "name": "BRACKET, ANGLE",
+            "nato_stock_num": "5340-99-301-7342",
+            "part_num": "MTC4771"
+        },
+        {
+            "count": 3,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 7,
+            "name": "CLIP, SPRING TENSION",
+            "nato_stock_num": "5340-99-244-7878",
+            "part_num": "NTC1176"
+        },
+        {
+            "count": 1,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 8,
+            "name": "CLIP, CABLE",
+            "nato_stock_num": "5340-99-824-8426",
+            "part_num": "345662"
+        },
+        {
+            "count": 1,
+            "dmc_army": "7XDW",
+            "included": true,
+            "key": 9,
+            "name": "ELBOW",
+            "nato_stock_num": "4720-99-573-6545",
+            "part_num": "STC7413"
+        },
+        {
+            "count": 6,
+            "dmc_army": "7XDW",
+            "included": true,
+            "key": 10,
+            "name": "CLAMP, HOSE",
+            "nato_stock_num": "4730-99-573-6385",
+            "part_num": "IYC100020"
+        },
+        {
+            "count": 1,
+            "dmc_army": "7XDW",
+            "included": true,
+            "key": 11,
+            "name": "HOSE, PREFORMED",
+            "nato_stock_num": "4720-99-261-5174",
+            "part_num": "IRG100090"
+        },
+        {
+            "count": 1,
+            "dmc_army": "7XDW",
+            "included": true,
+            "key": 12,
+            "name": "ADAPTOR",
+            "nato_stock_num": "4720-99-573-6549",
+            "part_num": "RRC5668"
+        },
+        {
+            "count": 1,
+            "dmc_army": "6MT1",
+            "included": true,
+            "key": 13,
+            "name": "SPACER, RING",
+            "nato_stock_num": "5365-99-801-4380",
+            "part_num": "517706"
+        },
+        {
+            "count": 1,
+            "dmc_army": "7XDW",
+            "included": true,
+            "key": 14,
+            "name": "TUBING, NONMETALLIC",
+            "nato_stock_num": "4720-99-891-6157",
+            "part_num": "IPR100010"
+        },
+        {
+            "count": 1,
+            "dmc_army": "7XDW",
+            "included": true,
+            "key": 15,
+            "name": "UNION, PIPE",
+            "nato_stock_num": "4730-99-573-6379",
+            "part_num": "IRP100000"
+        },
+        {
+            "count": 1,
+            "dmc_army": "7XDW",
+            "included": true,
+            "key": 16,
+            "name": "WIRING HARNESS",
+            "nato_stock_num": "6150-99-573-6367",
+            "part_num": "IRF100000"
+        },
+        {
+            "count": 3,
+            "dmc_army": "7XDW",
+            "included": true,
+            "key": 117,
+            "name": "CLIP, SPRING TENSION",
+            "nato_stock_num": "5340-99-547-5103",
+            "part_num": "PRC5681"
+        },
+        {
+            "count": 3,
+            "dmc_army": "Z1",
+            "included": true,
+            "key": 18,
+            "name": "STRAP, LINE SUPPORTING",
+            "nato_stock_num": "5340-99-112-6909",
+            "part_num": "UKC6684L"
+        }
+    ],
+    "table_path": "chapter_2-10/sub_chapter_2-10-12/Pump, fuel, electrical_2/table.png"
+}

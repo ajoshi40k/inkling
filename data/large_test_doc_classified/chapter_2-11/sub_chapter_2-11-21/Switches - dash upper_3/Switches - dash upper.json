@@ -1,0 +1,117 @@
+{
+    "annotation_name": "Switches - dash upper",
+    "diagram_path": "chapter_2-11/sub_chapter_2-11-21/Switches - dash upper_3/diagram.png",
+    "table_data": [
+        {
+            "annotation": ")90 and 110 )Six way",
+            "count": 1,
+            "dmc_army": "?XD",
+            "included": true,
+            "key": 1,
+            "name": "CABLE ASSEMBLY, SPECIAL PURPOSE, ELECTRICAL, BRANCHED",
+            "nato_stock_num": "6150-99-500-5023",
+            "part_num": "AMR2569"
+        },
+        {
+            "annotation": ")lighting, Map",
+            "count": 3,
+            "dmc_army": "?XD",
+            "included": true,
+            "key": 2,
+            "name": "SCREW",
+            "nato_stock_num": "5305-99-513-2244",
+            "part_num": "70667"
+        },
+        {
+            "annotation": ")reading",
+            "count": 3,
+            "dmc_army": "G1",
+            "included": true,
+            "key": 3,
+            "name": "WASHER, FLAT",
+            "nato_stock_num": "5310-99-139-0309",
+            "part_num": "WC105001L"
+        },
+        {
+            "annotation": ")",
+            "count": 1,
+            "dmc_army": "?XD",
+            "included": true,
+            "key": 4,
+            "name": "NAMEPLATE, SWITCH",
+            "nato_stock_num": "9905-99-828-4748",
+            "part_num": "348797"
+        },
+        {
+            "annotation": "Map reading",
+            "count": 1,
+            "dmc_army": "?XD",
+            "included": true,
+            "key": 5,
+            "name": "SWITCH, TOGGLE",
+            "nato_stock_num": "5930-99-670-4581",
+            "part_num": "AMR4911"
+        },
+        {
+            "annotation": "Switch heated windscreen -winterised vehicles",
+            "count": 1,
+            "dmc_army": "?XDW",
+            "included": true,
+            "key": 6,
+            "name": "SWITCH, TOGGLE",
+            "nato_stock_num": "5930-99-142-9347",
+            "part_num": "YUF101600"
+        },
+        {
+            "annotation": "Switch heated rear screen-winterised vehicles",
+            "count": 1,
+            "dmc_army": "?XDW",
+            "included": true,
+            "key": 7,
+            "name": "SWITCH, TOGGLE",
+            "nato_stock_num": "5930-99-650-2446",
+            "part_num": "YUF101500"
+        },
+        {
+            "annotation": ")Switch rear )screen",
+            "count": 1,
+            "dmc_army": "6MT4",
+            "included": true,
+            "key": 8,
+            "name": "PLUG, SWITCH APERTURE",
+            "nato_stock_num": "2540-99-052-3876",
+            "part_num": "AAM222L"
+        },
+        {
+            "annotation": ")wash/wipe-",
+            "count": 1,
+            "dmc_army": "?XD",
+            "included": true,
+            "key": 9,
+            "name": "SWITCH, WASH-WIPE",
+            "nato_stock_num": "6110-99-766-0595",
+            "part_num": "PRC4449"
+        },
+        {
+            "annotation": ")winterised",
+            "count": 1,
+            "dmc_army": "?XD",
+            "included": true,
+            "key": 10,
+            "name": "KNOB",
+            "nato_stock_num": "5355-99-779-5997",
+            "part_num": "PRC4454"
+        },
+        {
+            "annotation": ")vehicles",
+            "count": 1,
+            "dmc_army": "?XD",
+            "included": true,
+            "key": 11,
+            "name": "GROMMET BLANK, NONMETALLIC",
+            "nato_stock_num": "5325-99-131-1561",
+            "part_num": "MXC8157"
+        }
+    ],
+    "table_path": "chapter_2-11/sub_chapter_2-11-21/Switches - dash upper_3/table.png"
+}

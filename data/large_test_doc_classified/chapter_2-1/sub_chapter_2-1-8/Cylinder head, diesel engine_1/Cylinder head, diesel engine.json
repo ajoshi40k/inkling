@@ -1,0 +1,210 @@
+{
+    "annotation_name": "Cylinder head, diesel engine",
+    "diagram_path": "chapter_2-1/sub_chapter_2-1-8/Cylinder head, diesel engine_1/diagram.png",
+    "table_data": [
+        {
+            "annotation": "Stamped- no holes (16mm)",
+            "count": 1,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 12,
+            "name": "GASKET",
+            "nato_stock_num": "5330-99-348-2153",
+            "part_num": "LVB500230"
+        },
+        {
+            "count": 1,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 13,
+            "name": "CABLE ASSEMBLY",
+            "nato_stock_num": "6150-99-739-0843",
+            "part_num": "AMR2425"
+        },
+        {
+            "count": 4,
+            "dmc_army": "G1",
+            "included": true,
+            "key": 14,
+            "name": "NUT, PLAIN, HEXAGON",
+            "nato_stock_num": "5310-99-122-6456",
+            "part_num": "NH104041L"
+        },
+        {
+            "count": 4,
+            "dmc_army": "G1",
+            "included": true,
+            "key": 15,
+            "name": "WASHER, FLAT",
+            "nato_stock_num": "5310-99-122-3031",
+            "part_num": "WA104002"
+        },
+        {
+            "count": 4,
+            "dmc_army": "G1",
+            "included": true,
+            "key": 16,
+            "name": "WASHER, LOCK",
+            "nato_stock_num": "5310-99-285-3860",
+            "part_num": "WE104001L"
+        },
+        {
+            "count": 4,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 17,
+            "name": "GLOW PLUG",
+            "nato_stock_num": "2920-99-301-6525",
+            "part_num": "ERR4084"
+        },
+        {
+            "count": 1,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 18,
+            "name": "BRACKET, ENGINE LIFTING",
+            "nato_stock_num": "2815-99-967-5699",
+            "part_num": "ETC8036"
+        },
+        {
+            "count": 2,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 19,
+            "name": "SCREW, CAP, HEXAGON HEAD",
+            "nato_stock_num": "5306-99-400-7301",
+            "part_num": "FS108256"
+        },
+        {
+            "count": 1,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 20,
+            "name": "CLAMP, LOOP",
+            "nato_stock_num": "5340-99-663-3705",
+            "part_num": "CP108251L"
+        },
+        {
+            "count": 1,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 21,
+            "name": "BRACKET, CABLE SUPPORT",
+            "nato_stock_num": "5340-99-254-7588",
+            "part_num": "PRC2979"
+        },
+        {
+            "count": 1,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 22,
+            "name": "ROLLER, LINEAR-ROTARY MOTION",
+            "nato_stock_num": "3120-99-702-1796",
+            "part_num": "390939"
+        },
+        {
+            "count": 1,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 23,
+            "name": "BRACKET, ENGINE LIFTING",
+            "nato_stock_num": "2815-99-596-9376",
+            "part_num": "ETC8031"
+        },
+        {
+            "count": 2,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 24,
+            "name": "BOLT, MACHINE",
+            "nato_stock_num": "5306-99-702-1830",
+            "part_num": "FS108207L"
+        },
+        {
+            "count": 1,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 25,
+            "name": "ADAPTOR, HEATER",
+            "nato_stock_num": "2540-99-825-0861",
+            "part_num": "624091"
+        },
+        {
+            "count": 4,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 26,
+            "name": "STUD, SHOULDERED",
+            "nato_stock_num": "5307-99-126-2905",
+            "part_num": "ERR1019"
+        },
+        {
+            "count": 1,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 27,
+            "name": "PLATE, CLIP RETAINER",
+            "nato_stock_num": "5340-99-788-7729",
+            "part_num": "ERC9404"
+        },
+        {
+            "count": 1,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 28,
+            "name": "SCREW, CAP, HEXAGON HEAD",
+            "nato_stock_num": "5305-99-500-5203",
+            "part_num": "FS108161L"
+        },
+        {
+            "annotation": ")Non EGR",
+            "count": 1,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 29,
+            "name": "PLUG, SCREWED",
+            "nato_stock_num": "5365-99-839-5444",
+            "part_num": "ETC5577"
+        },
+        {
+            "annotation": ")system",
+            "count": 1,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 30,
+            "name": "GASKET, MAGNETIC PLUG",
+            "nato_stock_num": "5330-99-792-0835",
+            "part_num": "FRC4808"
+        },
+        {
+            "count": 1,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 31,
+            "name": "CLIP, SPRING TENSION",
+            "nato_stock_num": "5340-99-360-4111",
+            "part_num": "NRC2383"
+        },
+        {
+            "annotation": "Water temperature",
+            "count": 1,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 32,
+            "name": "TRANSMITIER, TEMPERATURE, ELECTRICAL RESISTANCE",
+            "nato_stock_num": "6685-99-771-4469",
+            "part_num": "ERR2081"
+        },
+        {
+            "annotation": "EGR system",
+            "count": 1,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 33,
+            "name": "WASHER, FLAT",
+            "nato_stock_num": "5310-99-930-7388",
+            "part_num": "ERR894"
+        }
+    ],
+    "table_path": "chapter_2-1/sub_chapter_2-1-8/Cylinder head, diesel engine_1/table.png"
+}

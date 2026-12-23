@@ -1,0 +1,63 @@
+{
+    "annotation_name": "To",
+    "diagram_path": "chapter_2-12/sub_chapter_2-12-11/To_3/diagram.png",
+    "table_data": [
+        {
+            "count": 2,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 16,
+            "name": "BOLT, MACHINE",
+            "nato_stock_num": "5306-99-702-1830",
+            "part_num": "FS108207L"
+        },
+        {
+            "count": 2,
+            "dmc_army": "G1",
+            "included": true,
+            "key": 17,
+            "name": "WASHER, FLAT",
+            "nato_stock_num": "5310-99-138-7965",
+            "part_num": "WC108051L"
+        },
+        {
+            "count": 2,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 18,
+            "name": "NUT, PLAIN, EXTENDED WASHER, HEXAGON",
+            "nato_stock_num": "5310-99-499-8033",
+            "part_num": "FN108046"
+        },
+        {
+            "annotation": "Bonnet catch Comprises ABG710040",
+            "count": 1,
+            "included": true,
+            "key": 19,
+            "name": "PLATE, ADJUSTING",
+            "nato_stock_num": "NP",
+            "part_num": "LR016707"
+        },
+        {
+            "annotation": "Desertised ambulance, U1030",
+            "count": 1,
+            "dmc_army": "7XD",
+            "included": false,
+            "key": 20,
+            "name": "REINFORCEMENT, ANGLE BAR AND END BRACKETS",
+            "nato_stock_num": "NP",
+            "part_num": "OOA0271B"
+        },
+        {
+            "annotation": "Desertised ambulance, U1030",
+            "count": 1,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 121,
+            "name": "REINFORCEMENT BARS,BONNETCENTRE",
+            "nato_stock_num": "NP",
+            "part_num": "OOA0270B"
+        }
+    ],
+    "table_path": "chapter_2-12/sub_chapter_2-12-11/To_3/table.png"
+}

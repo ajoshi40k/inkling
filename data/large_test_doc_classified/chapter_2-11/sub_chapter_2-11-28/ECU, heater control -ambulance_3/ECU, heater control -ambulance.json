@@ -1,0 +1,70 @@
+{
+    "annotation_name": "ECU, heater control -ambulance",
+    "diagram_path": "chapter_2-11/sub_chapter_2-11-28/ECU, heater control -ambulance_3/diagram.png",
+    "table_data": [
+        {
+            "count": 1,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 1,
+            "name": "ECU, HEATER CONTROL, AMBULANCE",
+            "nato_stock_num": "5963-99-453-8075",
+            "part_num": "STC3705"
+        },
+        {
+            "count": 1,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 2,
+            "name": "RELAY, THERMAL",
+            "nato_stock_num": "5945-99-108-4968",
+            "part_num": "STC3706"
+        },
+        {
+            "count": 2,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 3,
+            "name": "CAPACITOR",
+            "nato_stock_num": "5910-99-517-3496",
+            "part_num": "STC3707"
+        },
+        {
+            "count": 1,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 4,
+            "name": "SUPPRESSOR ASSEMBLY",
+            "nato_stock_num": "5915-99-517-3497",
+            "part_num": "STC3708"
+        },
+        {
+            "count": 2,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 5,
+            "name": "MOUNT, RESILIENT",
+            "nato_stock_num": "5342-99-433-7051",
+            "part_num": "STC4142"
+        },
+        {
+            "count": 2,
+            "dmc_army": "G1",
+            "included": true,
+            "key": 6,
+            "name": "NUT, PLAIN, HEXAGON",
+            "nato_stock_num": "5310-99-122-5295",
+            "part_num": "NH106041L"
+        },
+        {
+            "count": 2,
+            "dmc_army": "G1",
+            "included": true,
+            "key": 7,
+            "name": "WASHER, LOCK",
+            "nato_stock_num": "5310-99-208-6458",
+            "part_num": "WL106002"
+        }
+    ],
+    "table_path": "chapter_2-11/sub_chapter_2-11-28/ECU, heater control -ambulance_3/table.png"
+}

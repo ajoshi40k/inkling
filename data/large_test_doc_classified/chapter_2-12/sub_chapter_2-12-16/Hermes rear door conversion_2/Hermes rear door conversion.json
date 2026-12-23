@@ -1,0 +1,186 @@
+{
+    "annotation_name": "Hermes rear door conversion",
+    "diagram_path": "chapter_2-12/sub_chapter_2-12-16/Hermes rear door conversion_2/diagram.png",
+    "table_data": [
+        {
+            "count": 1,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 1,
+            "name": "DOOR, VEHICI;JLAR",
+            "nato_stock_num": "2540-99-225-8893",
+            "part_num": "LR036310."
+        },
+        {
+            "count": 1,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 2,
+            "name": "REAR DOOR GLASS UNHEATED",
+            "nato_stock_num": "2510-99-593-3089",
+            "part_num": "CQB000140"
+        },
+        {
+            "count": 1,
+            "included": true,
+            "key": 3,
+            "name": "REAR DOOR GLASS HEATED",
+            "nato_stock_num": "2590-99-361-5135",
+            "part_num": "CQB0001501"
+        },
+        {
+            "count": 1,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 4,
+            "name": "SEAL, RUBBER SPECIAL SHAPED",
+            "nato_stock_num": "5330-99-375-3685",
+            "part_num": "CVW500010"
+        },
+        {
+            "count": 1,
+            "dmc_army": "7XD",
+            "included": false,
+            "key": 5,
+            "name": "TRIM PANEL, REAR DOOR",
+            "nato_stock_num": "2540-99-792-2082",
+            "part_num": "ESN000200LOY"
+        },
+        {
+            "count": 9,
+            "dmc_army": "7XD",
+            "included": false,
+            "key": 6,
+            "name": "STUD, PANEL RETAINING",
+            "nato_stock_num": "2920-99-230-0210",
+            "part_num": "EKM100100L"
+        },
+        {
+            "count": 1,
+            "dmc_army": "7XD",
+            "included": false,
+            "key": 7,
+            "name": "SEAL",
+            "nato_stock_num": "5330-99-742-2423",
+            "part_num": "FRN500020"
+        },
+        {
+            "count": 1,
+            "dmc_army": "7XD",
+            "included": false,
+            "key": 8,
+            "name": "TORSION BAR, ASSY BAR AND COLLAR",
+            "nato_stock_num": "2510-99-131-1131",
+            "part_num": "MXC1790"
+        },
+        {
+            "count": 1,
+            "dmc_army": "7XD",
+            "included": false,
+            "key": 9,
+            "name": "BRACKET, EYE ROTATING SHAFT",
+            "nato_stock_num": "2510-99-812-5089",
+            "part_num": "MWC6450"
+        },
+        {
+            "count": 1,
+            "dmc_army": "RU",
+            "included": false,
+            "key": 10,
+            "name": "BUFFER, RUBBER",
+            "nato_stock_num": "2590-99-777-5290",
+            "part_num": "MWC5759"
+        },
+        {
+            "count": 1,
+            "dmc_army": "7XD",
+            "included": false,
+            "key": 11,
+            "name": "ESCUTCHEON, PLATE DOOR RELEASE",
+            "nato_stock_num": "5340-99-891-0442",
+            "part_num": "FV500001OLOY"
+        },
+        {
+            "count": 1,
+            "dmc_army": "7XD",
+            "included": false,
+            "key": 12,
+            "name": "BOLT ASSEMBLY, PLATE",
+            "nato_stock_num": "5306-99-024-8863",
+            "part_num": "BFU710200"
+        },
+        {
+            "count": 1,
+            "dmc_army": "7XD",
+            "included": false,
+            "key": 13,
+            "name": "CHECKER ASSY, REAR DOOR",
+            "nato_stock_num": "2540-99-666-3118",
+            "part_num": "BHQ7100020"
+        },
+        {
+            "count": 1,
+            "dmc_army": "7XD",
+            "included": false,
+            "key": 14,
+            "name": "SEAL, DOOR LOCK, PLASTIC",
+            "nato_stock_num": "2540-99-825-4661",
+            "part_num": "EKC(XX)()3(Jllv1A"
+        },
+        {
+            "count": 1,
+            "dmc_army": "7XD",
+            "included": false,
+            "key": 15,
+            "name": "HINGE, REAR DOOR (UPPER)",
+            "nato_stock_num": "2910-99-850-1856",
+            "part_num": "BHB710070"
+        },
+        {
+            "count": 1,
+            "dmc_army": "7XD",
+            "included": false,
+            "key": 16,
+            "name": "HINGE, DOOR, VEHICULAR",
+            "nato_stock_num": "2540-99-812-5089",
+            "part_num": "BHB710100"
+        },
+        {
+            "count": 1,
+            "dmc_army": "7XD",
+            "included": false,
+            "key": 17,
+            "name": "GRAB HANDLE",
+            "nato_stock_num": "2540-99-245-8361",
+            "part_num": "ESIDXl010PMA"
+        },
+        {
+            "count": 1,
+            "dmc_army": "7XD",
+            "included": false,
+            "key": 18,
+            "name": "CABLE GROMMET",
+            "nato_stock_num": "5340-99-724-8192",
+            "part_num": "14A7090A"
+        },
+        {
+            "count": 1,
+            "dmc_army": "7XD",
+            "included": false,
+            "key": 19,
+            "name": "DOOR BLIND, OLD STYLE DOOR",
+            "nato_stock_num": "2540-99-424-0861",
+            "part_num": "TT0002"
+        },
+        {
+            "count": 1,
+            "dmc_army": "7XD",
+            "included": false,
+            "key": 20,
+            "name": "DOOR BLIND, NEW STYLE DOOR FOR LOCKS & LOCKSETS REFER TO CHAPTER 2-12-17, PAGE 3 I",
+            "nato_stock_num": "2540-99-440-7619",
+            "part_num": "TT0001"
+        }
+    ],
+    "table_path": "chapter_2-12/sub_chapter_2-12-16/Hermes rear door conversion_2/table.png"
+}

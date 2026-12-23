@@ -1,0 +1,144 @@
+{
+    "annotation_name": "Filter, fluid",
+    "diagram_path": "chapter_2-8/sub_chapter_2-8-4/Filter, fluid_1/diagram.png",
+    "table_data": [
+        {
+            "count": 1,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 1,
+            "name": "FILTER, FLUID",
+            "nato_stock_num": "2910-99-841-9724",
+            "part_num": "WJN500180"
+        },
+        {
+            "count": 1,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 2,
+            "name": "FILTER ELEMENT, FLUID",
+            "nato_stock_num": "2910-12-195-4782",
+            "part_num": "RTC5938"
+        },
+        {
+            "count": 1,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 3,
+            "name": "SCREW, MACHINE",
+            "nato_stock_num": "5305-99-052-0117",
+            "part_num": "AEU2148L"
+        },
+        {
+            "count": 1,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 4,
+            "name": "WASHER, FLAT",
+            "nato_stock_num": "5310-99-808-7653",
+            "part_num": "AEU2149L"
+        },
+        {
+            "annotation": ")Required )only if",
+            "count": 2,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 5,
+            "name": "BOLT, MACHINE",
+            "nato_stock_num": "5306-99-889-0488",
+            "part_num": "FS110306"
+        },
+        {
+            "annotation": ")mounting )bracket )ESR3458 is )not fitted",
+            "count": 2,
+            "dmc_army": "7FW",
+            "included": true,
+            "key": 6,
+            "name": "NUT, SELF-LOCKING, EXTENDED WASHER, HEXAGON",
+            "nato_stock_num": "5310-99-464-6842",
+            "part_num": "FY110047L"
+        },
+        {
+            "count": 1,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 7,
+            "name": "PIPE, FUEL, DIESEL, COMBINED ASSEMBLY",
+            "nato_stock_num": "4710-99-257-9975",
+            "part_num": "WJP000220"
+        },
+        {
+            "count": 1,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 8,
+            "name": "BOLT, FLUID PASSAGE",
+            "nato_stock_num": "4730-99-084-4733",
+            "part_num": "ERR1125"
+        },
+        {
+            "count": 4,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 9,
+            "name": "WASHER, FLAT",
+            "nato_stock_num": "5310-99-480-7492",
+            "part_num": "ESR354"
+        },
+        {
+            "count": 2,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 10,
+            "name": "BOLT, FLUID PASSAGE",
+            "nato_stock_num": "4730-99-398-6827",
+            "part_num": "NTC3346"
+        },
+        {
+            "count": 2,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 11,
+            "name": "WASHER, FLAT",
+            "nato_stock_num": "5310-99-930-7388",
+            "part_num": "ERR894"
+        },
+        {
+            "count": 1,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 12,
+            "name": "BRACKET, VEHICULAR COMPONENTS",
+            "nato_stock_num": "2590-99-870-6687",
+            "part_num": "ESR3458"
+        },
+        {
+            "count": 2,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 13,
+            "name": "SCREW, CAP, HEXAGON HEAD",
+            "nato_stock_num": "5305-99-096-4551",
+            "part_num": "FS106167L"
+        },
+        {
+            "count": 1,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 14,
+            "name": "BOLT, MACHINE",
+            "nato_stock_num": "5306-99-702-1830",
+            "part_num": "FS108207L"
+        },
+        {
+            "count": 1,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 15,
+            "name": "SCREW, CAP, HEXAGON HEAD",
+            "nato_stock_num": "5305-99-255-9131",
+            "part_num": "1372612"
+        }
+    ],
+    "table_path": "chapter_2-8/sub_chapter_2-8-4/Filter, fluid_1/table.png"
+}

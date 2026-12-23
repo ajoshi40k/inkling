@@ -1,0 +1,72 @@
+{
+    "annotation_name": "Po",
+    "diagram_path": "chapter_2-11/sub_chapter_2-11-24/Po_1/diagram.png",
+    "table_data": [
+        {
+            "count": 1,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 18,
+            "name": "TRANSFORMER, POWER",
+            "nato_stock_num": "5950-99-897-4610",
+            "part_num": "IPC100010"
+        },
+        {
+            "annotation": "Red",
+            "count": 1,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 19,
+            "name": "LIGHT EMITTING DIODE",
+            "nato_stock_num": "6032-99-052-07\"77",
+            "part_num": "STC3473"
+        },
+        {
+            "count": 1,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 20,
+            "name": "RESISTOR",
+            "nato_stock_num": "5905-99-126-5043",
+            "part_num": "YRE100280"
+        },
+        {
+            "count": 1,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 21,
+            "name": "BUSHING, ELECTRICAL CONDUCTOR",
+            "nato_stock_num": "5975-99-957-4765",
+            "part_num": "STC3476"
+        },
+        {
+            "count": 1,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 22,
+            "name": "NUT, PLAIN, HEXAGON",
+            "nato_stock_num": "5310-99-411-1443",
+            "part_num": "STC3477"
+        },
+        {
+            "annotation": "Labels not available separately, use kit STC4130",
+            "count": 1,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 23,
+            "name": "LABEL",
+            "nato_stock_num": "7690-99-976-0253",
+            "part_num": "STC4130"
+        },
+        {
+            "count": 1,
+            "dmc_army": "7XD",
+            "included": false,
+            "key": 24,
+            "name": " PLATE, INSTRUCTION",
+            "nato_stock_num": "9905-99-753-9133",
+            "part_num": "STC4130"
+        }
+    ],
+    "table_path": "chapter_2-11/sub_chapter_2-11-24/Po_1/table.png"
+}

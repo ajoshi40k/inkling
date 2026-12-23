@@ -1,0 +1,91 @@
+{
+    "annotation_name": "Locksets",
+    "diagram_path": "chapter_2-12/sub_chapter_2-12-17/Locksets_4/diagram.png",
+    "table_data": [
+        {
+            "annotation": "3 barrels",
+            "count": 1,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 1,
+            "name": "BARREL SET, DOOR LOCK",
+            "nato_stock_num": "2540-99-740-2711",
+            "part_num": "MTC6504"
+        },
+        {
+            "count": 3,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 2,
+            "name": "BARREL LOCK",
+            "nato_stock_num": "2540-99-793-4088",
+            "part_num": "RTC3022"
+        },
+        {
+            "annotation": "U1030",
+            "count": 1,
+            "included": true,
+            "key": 3,
+            "name": "KEY BLANK",
+            "nato_stock_num": "NP",
+            "part_num": "CZK3882"
+        },
+        {
+            "annotation": "4 barrels",
+            "count": 1,
+            "dmc_army": "Z1",
+            "included": true,
+            "key": 4,
+            "name": "STRAP, LINE SUPPORTING",
+            "nato_stock_num": "5340-99-112-6909",
+            "part_num": "UKC6684L"
+        },
+        {
+            "annotation": "4 barrels",
+            "count": 1,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 15,
+            "name": "BARREL SET, DOOR LOCK",
+            "nato_stock_num": "2540-99-756-5899",
+            "part_num": "MTC6505"
+        },
+        {
+            "count": 4,
+            "dmc_army": "7XD",
+            "included": false,
+            "key": 6,
+            "name": "BARREL LOCK",
+            "nato_stock_num": "2540-99-793-4088",
+            "part_num": "RTC3022"
+        },
+        {
+            "annotation": "U1030",
+            "count": 1,
+            "included": true,
+            "key": 17,
+            "name": "KEY BLANK",
+            "nato_stock_num": "NP",
+            "part_num": "CZK3882"
+        },
+        {
+            "count": 1,
+            "dmc_army": "Z1",
+            "included": false,
+            "key": 8,
+            "name": "STRAP, LINE SUPPORTING",
+            "nato_stock_num": "5340-99-112-6909",
+            "part_num": "UKC6684L"
+        },
+        {
+            "count": 1,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 9,
+            "name": "KEY",
+            "nato_stock_num": "2590-99-777-5300",
+            "part_num": "STC4798"
+        }
+    ],
+    "table_path": "chapter_2-12/sub_chapter_2-12-17/Locksets_4/table.png"
+}

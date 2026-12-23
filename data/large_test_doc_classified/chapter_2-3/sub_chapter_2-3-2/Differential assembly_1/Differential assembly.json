@@ -1,0 +1,62 @@
+{
+    "annotation_name": "Differential assembly",
+    "diagram_path": "chapter_2-3/sub_chapter_2-3-2/Differential assembly_1/diagram.png",
+    "table_data": [
+        {
+            "count": 1,
+            "dmc_army": "7XD",
+            "included": false,
+            "key": 16,
+            "name": "PIN, DIFFERENTIAL PINION",
+            "nato_stock_num": "2520-99-774-2325",
+            "part_num": "RTC3397"
+        },
+        {
+            "annotation": "U1030",
+            "count": 1,
+            "included": false,
+            "key": 17,
+            "name": "GEAR SET, BEVEL, MATCHED",
+            "nato_stock_num": "3020-99-724-5848",
+            "part_num": "STC2940"
+        },
+        {
+            "count": 4,
+            "dmc_army": "7XD",
+            "included": false,
+            "key": 18,
+            "name": "WASHER, THRUST",
+            "nato_stock_num": "3120-99-792-0856",
+            "part_num": "FRC6968"
+        },
+        {
+            "annotation": "105mm",
+            "count": 1,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 19,
+            "name": "WASHER, THRUST",
+            "nato_stock_num": "3120-99-087-1051",
+            "part_num": "FRC9845"
+        },
+        {
+            "count": 8,
+            "dmc_army": "G1",
+            "included": false,
+            "key": 20,
+            "name": "BOLT, MACHINE",
+            "nato_stock_num": "5306-99-122-2777",
+            "part_num": "BH110121L"
+        },
+        {
+            "count": 1,
+            "dmc_army": "7XD",
+            "included": false,
+            "key": 21,
+            "name": "RING, RETAINING, CROSS PIN",
+            "nato_stock_num": "2520-99-739-2768",
+            "part_num": "FRC7499"
+        }
+    ],
+    "table_path": "chapter_2-3/sub_chapter_2-3-2/Differential assembly_1/table.png"
+}

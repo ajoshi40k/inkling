@@ -1,0 +1,17 @@
+{
+    "annotation_name": "Harness, headlamp level resistor",
+    "diagram_path": "chapter_2-11/sub_chapter_2-11-18/Harness, headlamp level resistor_3/diagram.png",
+    "table_data": [
+        {
+            "annotation": "Ambulance",
+            "count": 1,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 1,
+            "name": "0 0 WIRING HARNESS, BRANCHED",
+            "nato_stock_num": "6150-99-888-9188",
+            "part_num": "RRC8724"
+        }
+    ],
+    "table_path": "chapter_2-11/sub_chapter_2-11-18/Harness, headlamp level resistor_3/table.png"
+}

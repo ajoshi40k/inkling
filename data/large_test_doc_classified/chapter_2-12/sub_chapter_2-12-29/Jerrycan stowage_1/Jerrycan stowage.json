@@ -1,0 +1,101 @@
+{
+    "annotation_name": "Jerrycan stowage",
+    "diagram_path": "chapter_2-12/sub_chapter_2-12-29/Jerrycan stowage_1/diagram.png",
+    "table_data": [
+        {
+            "annotation": "90 - Bulkhead RH",
+            "count": 1,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 1,
+            "name": "BRACKET, MOUNTING",
+            "nato_stock_num": "5340-99-501-1625",
+            "part_num": "RRC8234"
+        },
+        {
+            "count": 24,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 2,
+            "name": "STRAP, WEBBING",
+            "nato_stock_num": "5340-99-562-4305",
+            "part_num": "RRC8583"
+        },
+        {
+            "count": 4,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 3,
+            "name": "STAPLE, HOOD STRAP",
+            "nato_stock_num": "2540-99-730-8462",
+            "part_num": "RRC3966"
+        },
+        {
+            "count": 4,
+            "dmc_army": "G1",
+            "included": true,
+            "key": 4,
+            "name": "RIVET, BLIND",
+            "nato_stock_num": "5320-99-120-9002",
+            "part_num": "RU612373L"
+        },
+        {
+            "annotation": ")Rail to",
+            "count": 2,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 5,
+            "name": "SCREW, CAP, HEXAGON HEAD",
+            "nato_stock_num": "5305-99-255-9131",
+            "part_num": "1372612"
+        },
+        {
+            "annotation": ")bulkhead",
+            "count": 4,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 6,
+            "name": "WASHER, FLAT",
+            "nato_stock_num": "5310-99-856-4224",
+            "part_num": "WA108056"
+        },
+        {
+            "annotation": ")",
+            "count": 2,
+            "dmc_army": "G1",
+            "included": true,
+            "key": 7,
+            "name": "NUT, SELF-LOCKING, HEXAGON",
+            "nato_stock_num": "5310-99-122-5496",
+            "part_num": "NY108041L"
+        },
+        {
+            "count": 2,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 8,
+            "name": "CRADLE, MILITARY CAN",
+            "nato_stock_num": "7240-99-500-5022",
+            "part_num": "RRC8220"
+        },
+        {
+            "count": 2,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 9,
+            "name": "STRAP, WEBBING",
+            "nato_stock_num": "5340-99-244-8008",
+            "part_num": "RRC8581"
+        },
+        {
+            "count": 12,
+            "dmc_army": "G1",
+            "included": true,
+            "key": 10,
+            "name": "RIVET, BLIND",
+            "nato_stock_num": "5320-99-970-3518",
+            "part_num": "78248"
+        }
+    ],
+    "table_path": "chapter_2-12/sub_chapter_2-12-29/Jerrycan stowage_1/table.png"
+}

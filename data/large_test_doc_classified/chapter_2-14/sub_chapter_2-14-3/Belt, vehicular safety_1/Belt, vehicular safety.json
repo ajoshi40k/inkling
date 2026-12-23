@@ -1,0 +1,65 @@
+{
+    "annotation_name": "Belt, vehicular safety",
+    "diagram_path": "chapter_2-14/sub_chapter_2-14-3/Belt, vehicular safety_1/diagram.png",
+    "table_data": [
+        {
+            "annotation": "Front, RH",
+            "count": 1,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 1,
+            "name": "BELT, VEHICULAR SAFETY",
+            "nato_stock_num": "2540-99-320-4788",
+            "part_num": "BTR6562"
+        },
+        {
+            "annotation": "RH",
+            "count": 1,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 2,
+            "name": "BUCKLE, BELT, VEHICULAR SAFETY",
+            "nato_stock_num": "2540-99-807-5736",
+            "part_num": "BTR4372"
+        },
+        {
+            "count": 2,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 3,
+            "name": "COVER, VEHICULAR COMPONENTS",
+            "nato_stock_num": "2590-99-721-8612",
+            "part_num": "BTR1884PMA"
+        },
+        {
+            "annotation": "General spares assortment only, fixings supplied with seat belts",
+            "count": 1,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 4,
+            "name": "FITTING KIT, SEAT BELT",
+            "nato_stock_num": "2540-99-663-4945",
+            "part_num": "STC1180"
+        },
+        {
+            "annotation": "See Mod Instruction No 31",
+            "count": 2,
+            "dmc_army": "7XD",
+            "included": false,
+            "key": 5,
+            "name": "KIT, SEAT BELT PROTECTOR",
+            "nato_stock_num": "2540-99-244-0638",
+            "part_num": "8510403"
+        },
+        {
+            "annotation": "U1030",
+            "count": 1,
+            "dmc_army": "7XD",
+            "included": false,
+            "key": 6,
+            "name": "EXTENSION, SEAT BELT",
+            "nato_stock_num": "NP"
+        }
+    ],
+    "table_path": "chapter_2-14/sub_chapter_2-14-3/Belt, vehicular safety_1/table.png"
+}

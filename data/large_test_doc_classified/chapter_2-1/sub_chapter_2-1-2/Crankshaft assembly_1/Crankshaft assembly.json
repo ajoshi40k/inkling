@@ -1,0 +1,115 @@
+{
+    "annotation_name": "Crankshaft assembly",
+    "diagram_path": "chapter_2-1/sub_chapter_2-1-2/Crankshaft assembly_1/diagram.png",
+    "table_data": [
+        {
+            "annotation": "U1030",
+            "count": 1,
+            "included": true,
+            "key": 1,
+            "name": "CRANKSHAFT",
+            "nato_stock_num": "NP",
+            "part_num": "ERR2112"
+        },
+        {
+            "count": 1,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 2,
+            "name": "BEARING, SLEEVE",
+            "nato_stock_num": "3120-99-850-0035",
+            "part_num": "LFB500050"
+        },
+        {
+            "count": 2,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 3,
+            "name": "KEY, WOODRUFF",
+            "nato_stock_num": "5315-99-126-2893",
+            "part_num": "ERR5215"
+        },
+        {
+            "count": 1,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 4,
+            "name": "PIN, STRAIGHT, HEADED",
+            "nato_stock_num": "5315-99-136-3456",
+            "part_num": "ERR1630"
+        },
+        {
+            "count": 1,
+            "included": true,
+            "key": 5,
+            "name": "BEARING KIT-MAIN",
+            "nato_stock_num": "3120-99-660-3954",
+            "part_num": "STC3395"
+        },
+        {
+            "annotation": "Std",
+            "count": 1,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 6,
+            "name": "WASHER, THRUST",
+            "nato_stock_num": "2805-99-758-4313",
+            "part_num": "RTC2825"
+        },
+        {
+            "count": 1,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 7,
+            "name": "DAMPENER, VIBRATION, ENGINE",
+            "nato_stock_num": "2815-99-052-4866",
+            "part_num": "ERR2220"
+        },
+        {
+            "count": 1,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 8,
+            "name": "DEFLECTOR, DIRT AND LIQUID",
+            "nato_stock_num": "2815-99-020-7729",
+            "part_num": "ERR2100"
+        },
+        {
+            "count": 1,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 9,
+            "name": "PULLEY, TIMING BELT",
+            "nato_stock_num": "3020-99-573-7710",
+            "part_num": "LHH100660"
+        },
+        {
+            "count": 1,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 10,
+            "name": "RING, SEALING, TOROIDAL",
+            "nato_stock_num": "5330-99-983-0629",
+            "part_num": "ERR4710"
+        },
+        {
+            "count": 1,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 11,
+            "name": "SCREW, MACHINE",
+            "nato_stock_num": "5305-99-147-2780",
+            "part_num": "ERR5087"
+        },
+        {
+            "count": 1,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 12,
+            "name": "WASHER, FLAT",
+            "nato_stock_num": "5310-99-306-4190",
+            "part_num": "ERR1564"
+        }
+    ],
+    "table_path": "chapter_2-1/sub_chapter_2-1-2/Crankshaft assembly_1/table.png"
+}

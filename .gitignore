@@ -13,7 +13,7 @@ dist/
 *.egg-info/
 .vscode/
 examples/data.txt
-data/large_test_doc_classified
+data/large_test_doc_classified/**/*.png
 tools/colordoc/palette.hpp
 !pdf_classifier_lib/generated/
 compile_commands.json

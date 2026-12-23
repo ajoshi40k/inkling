@@ -1,0 +1,16 @@
+{
+    "annotation_name": "diagram_0",
+    "diagram_path": "chapter_2-1/chapter_data_block/diagram_0_0/diagram.png",
+    "table_data": [
+        {
+            "annotation": "U1030",
+            "count": 1,
+            "included": true,
+            "key": 1,
+            "name": "ENGINE, SHORT ASSY",
+            "nato_stock_num": "NP",
+            "part_num": "STC1675"
+        }
+    ],
+    "table_path": "chapter_2-1/chapter_data_block/diagram_0_0/table.png"
+}

@@ -1,0 +1,52 @@
+{
+    "annotation_name": "Battery fixings",
+    "diagram_path": "chapter_2-11/sub_chapter_2-11-8/Battery fixings_2/diagram.png",
+    "table_data": [
+        {
+            "annotation": "To be fitted when air portable batteries are used",
+            "count": 1,
+            "dmc_army": "6MT1",
+            "included": true,
+            "key": 1,
+            "name": "RETAINER, BATIERY",
+            "nato_stock_num": "6160-99-865-1185"
+        },
+        {
+            "count": 3,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 2,
+            "name": "SETSCREW",
+            "nato_stock_num": "5305-99-709-0767",
+            "part_num": "RRC8343"
+        },
+        {
+            "count": 1,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 3,
+            "name": "TRAY, BATIERY",
+            "nato_stock_num": "6160-99-258-0151",
+            "part_num": "RRC8341"
+        },
+        {
+            "count": 4,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 4,
+            "name": "NUT, SELF-LOCKING, HEXAGON",
+            "nato_stock_num": "5310-99-499-8033",
+            "part_num": "FY106046"
+        },
+        {
+            "count": 4,
+            "dmc_army": "G1",
+            "included": true,
+            "key": 5,
+            "name": "WASHER, FLAT",
+            "nato_stock_num": "5310-99-948-0345",
+            "part_num": "WJ600041L"
+        }
+    ],
+    "table_path": "chapter_2-11/sub_chapter_2-11-8/Battery fixings_2/table.png"
+}

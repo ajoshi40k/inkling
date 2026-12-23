@@ -1,0 +1,65 @@
+{
+    "annotation_name": "Ammunition",
+    "diagram_path": "chapter_2-15/sub_chapter_2-15-1/Ammunition_3/diagram.png",
+    "table_data": [
+        {
+            "count": 1,
+            "included": true,
+            "key": 1,
+            "name": "0 AMMUNITION TRAY-SINGLE H84",
+            "nato_stock_num": "NP",
+            "part_num": "5300-409"
+        },
+        {
+            "count": 1,
+            "included": true,
+            "key": 2,
+            "name": "0 STRAP - SINGLE, H84",
+            "nato_stock_num": "NP",
+            "part_num": "5300-413"
+        },
+        {
+            "count": 3,
+            "included": true,
+            "key": 3,
+            "name": "0 HEX HEAD SETSCREW, M6 x25",
+            "nato_stock_num": "NP"
+        },
+        {
+            "count": 3,
+            "included": true,
+            "key": 4,
+            "name": "0 FORM A, FLAT WASHER, M6",
+            "nato_stock_num": "NP"
+        },
+        {
+            "count": 4,
+            "included": true,
+            "key": 5,
+            "name": "0 SPRING WASHER, M6",
+            "nato_stock_num": "NP"
+        },
+        {
+            "count": 3,
+            "included": true,
+            "key": 6,
+            "name": "OVERSANUT,M6",
+            "nato_stock_num": "NP"
+        },
+        {
+            "count": 1,
+            "included": true,
+            "key": 7,
+            "name": "0 POZIDRIVE CSK SETSCREW, M6 X 16",
+            "nato_stock_num": "NP"
+        },
+        {
+            "count": 1,
+            "included": true,
+            "key": 8,
+            "name": "0 NYLOC NUT, M6",
+            "nato_stock_num": "NP"
+        }
+    ],
+    "table_path": "chapter_2-15/sub_chapter_2-15-1/Ammunition_3/table.png"
+}

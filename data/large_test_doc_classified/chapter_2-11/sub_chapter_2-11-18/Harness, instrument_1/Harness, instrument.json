@@ -1,0 +1,17 @@
+{
+    "annotation_name": "Harness, instrument",
+    "diagram_path": "chapter_2-11/sub_chapter_2-11-18/Harness, instrument_1/diagram.png",
+    "table_data": [
+        {
+            "annotation": "Supplied with 12V bulbs-REPLACE WITH24V BULBS BEFORE USE For standard (non-waterproof) vehicles only Waterproof vehicles use combined harness/ speedometer cable assembly",
+            "count": 1,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 1,
+            "name": "INSTRUMENT AND HEADLAMP LEVEL HARNESS",
+            "nato_stock_num": "6150-99-446-3880",
+            "part_num": "AMR3101"
+        }
+    ],
+    "table_path": "chapter_2-11/sub_chapter_2-11-18/Harness, instrument_1/table.png"
+}

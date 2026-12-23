@@ -1,0 +1,126 @@
+{
+    "annotation_name": "Rear bottom and top links",
+    "diagram_path": "chapter_2-4/sub_chapter_2-4-11/Rear bottom and top links_2/diagram.png",
+    "table_data": [
+        {
+            "annotation": "RH- Top",
+            "count": 1,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 1,
+            "name": "ROD, ALIGNING, VEHICULAR AXLE",
+            "nato_stock_num": "2510-99-016-1191",
+            "part_num": "ANR4488"
+        },
+        {
+            "annotation": "LH- Top",
+            "count": 1,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 2,
+            "name": "ROD, ALIGNING, VEHICULAR AXLE",
+            "nato_stock_num": "2510-99-219-3156",
+            "part_num": "ANR4487"
+        },
+        {
+            "count": 2,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 3,
+            "name": "MOUNT, RESILIENT",
+            "nato_stock_num": "5340-99-924-5416",
+            "part_num": "ANR4164"
+        },
+        {
+            "count": 2,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 4,
+            "name": "SCREW MACHINE",
+            "nato_stock_num": "5306-99-309-2252",
+            "part_num": "BX116201L"
+        },
+        {
+            "count": 2,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 5,
+            "name": "NUT, SELF-LOCKING, HEXAGON",
+            "nato_stock_num": "5310-99-300-8721",
+            "part_num": "NY116051L"
+        },
+        {
+            "count": 1,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 6,
+            "name": "BRACKET, VEHICULAR COMPONENTS",
+            "nato_stock_num": "2590-99-169-0088",
+            "part_num": "ANR4483"
+        },
+        {
+            "count": 1,
+            "dmc_army": "6MT9",
+            "included": true,
+            "key": 7,
+            "name": "BALL JOINT",
+            "nato_stock_num": "2530-99-732-6776",
+            "part_num": "RHF500110"
+        },
+        {
+            "count": 2,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 8,
+            "name": "BOLT, MACHINE",
+            "nato_stock_num": "5306-99-702-1830",
+            "part_num": "FS108207L"
+        },
+        {
+            "count": 1,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 9,
+            "name": "PIN, COTTER",
+            "nato_stock_num": "5315-99-663-5766",
+            "part_num": "UYT500030"
+        },
+        {
+            "count": 1,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 10,
+            "name": "NUT, PLAIN, CASTELLATED, HEXAGON",
+            "nato_stock_num": "5310-99-663-3798",
+            "part_num": "RYH501090"
+        },
+        {
+            "count": 1,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 11,
+            "name": "WASHER, FLAT",
+            "nato_stock_num": "5310-99-152-5238",
+            "part_num": "WB120006"
+        },
+        {
+            "count": 2,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 12,
+            "name": "SCREW, CAP, HEXAGON HEAD",
+            "nato_stock_num": "5305-99-939-1106",
+            "part_num": "BH116347"
+        },
+        {
+            "count": 2,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 13,
+            "name": "NUT, SELF-LOCKING, HEXAGON",
+            "nato_stock_num": "5310-99-702-1829",
+            "part_num": "NV116047"
+        }
+    ],
+    "table_path": "chapter_2-4/sub_chapter_2-4-11/Rear bottom and top links_2/table.png"
+}

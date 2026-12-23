@@ -1,0 +1,145 @@
+{
+    "annotation_name": "Differential, driving axle",
+    "diagram_path": "chapter_2-4/sub_chapter_2-4-4/Differential, driving axle_3/diagram.png",
+    "table_data": [
+        {
+            "count": 1,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 1,
+            "name": "DIFFERENTIAL ASSY",
+            "nato_stock_num": "2520-99-608-3714",
+            "part_num": "LR027943"
+        },
+        {
+            "annotation": "U1030",
+            "count": 1,
+            "included": true,
+            "key": 2,
+            "name": "HOUSING PINION",
+            "nato_stock_num": "NP",
+            "part_num": "FRC4112"
+        },
+        {
+            "annotation": "U1030",
+            "count": 42,
+            "dmc_army": "G1",
+            "included": true,
+            "key": 3,
+            "name": "BOLT, MACHINE",
+            "nato_stock_num": "5306-99-122-2788",
+            "part_num": "BH112101L"
+        },
+        {
+            "annotation": "U1030",
+            "count": 2,
+            "included": true,
+            "key": 4,
+            "name": "LOCK RING",
+            "nato_stock_num": "2520-99-792-6565",
+            "part_num": "FTC4210"
+        },
+        {
+            "count": 210,
+            "dmc_army": "G1",
+            "included": true,
+            "key": 5,
+            "name": "PIN, SPRING",
+            "nato_stock_num": "5315-99-277-6327",
+            "part_num": "576159"
+        },
+        {
+            "count": 10,
+            "dmc_army": "G1",
+            "included": true,
+            "key": 6,
+            "name": "NUT, SELF-LOCKING, HEXAGON",
+            "nato_stock_num": "5310-99-943-4299",
+            "part_num": "NY606041L"
+        },
+        {
+            "annotation": "U1030",
+            "count": 1,
+            "included": true,
+            "key": 7,
+            "name": "SHIM, 2155mm",
+            "nato_stock_num": "NP",
+            "part_num": "TYS101040"
+        },
+        {
+            "count": 1,
+            "dmc_army": "6MT7",
+            "included": true,
+            "key": 8,
+            "name": "BEARING, TAPERED, ROLLER",
+            "nato_stock_num": "3110-99-824-9348",
+            "part_num": "539707"
+        },
+        {
+            "count": 1,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 9,
+            "name": "SPACER, SLEEVE",
+            "nato_stock_num": "5365-99-874-0267",
+            "part_num": "539745"
+        },
+        {
+            "count": 1,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 10,
+            "name": "PARTS KIT, UNIVERSAL JOINT",
+            "nato_stock_num": "2520-99-842-1755",
+            "part_num": "STC4858"
+        },
+        {
+            "count": 1,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 11,
+            "name": "SEAL, PLAIN",
+            "nato_stock_num": "5330-99-663-6053",
+            "part_num": "FTC5258"
+        },
+        {
+            "count": 1,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 12,
+            "name": "DEFLECTOR, DIRT AND LIQUID",
+            "nato_stock_num": "2520-99-361-7618",
+            "part_num": "LR017552"
+        },
+        {
+            "annotation": "Up to axle 41S03272A",
+            "count": 1,
+            "dmc_army": "G1",
+            "included": true,
+            "key": 13,
+            "name": "NUT, SELF-LOCKING, HEXAGON",
+            "nato_stock_num": "5310-99-122-5503",
+            "part_num": "NY116041L"
+        },
+        {
+            "annotation": "From axle 41S03273A",
+            "count": 1,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 14,
+            "name": "BOLT, MACHINE",
+            "nato_stock_num": "5306-99-126-7302",
+            "part_num": "FS112301P"
+        },
+        {
+            "count": 1,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 15,
+            "name": "WASHER, FLAT",
+            "nato_stock_num": "5310-99-551-2985",
+            "part_num": "FTC-5413"
+        }
+    ],
+    "table_path": "chapter_2-4/sub_chapter_2-4-4/Differential, driving axle_3/table.png"
+}

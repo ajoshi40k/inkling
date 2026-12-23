@@ -1,0 +1,52 @@
+{
+    "annotation_name": "diagram_1",
+    "diagram_path": "chapter_2-10/sub_chapter_2-10-2/diagram_1_1/diagram.png",
+    "table_data": [
+        {
+            "count": 1,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 1,
+            "name": "HOSE, PREFORMED",
+            "nato_stock_num": "4120-99-196-9782",
+            "part_num": "ESR2298"
+        },
+        {
+            "count": 1,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 2,
+            "name": "HOSE, PREFORMED",
+            "nato_stock_num": "4720-99-196-9783",
+            "part_num": "PCH119060"
+        },
+        {
+            "count": 4,
+            "dmc_army": "6MT1",
+            "included": true,
+            "key": 3,
+            "name": "CLAMP, HOSE",
+            "nato_stock_num": "4730-99-420~3230",
+            "part_num": "CN100508L"
+        },
+        {
+            "count": 2,
+            "dmc_army": "46MT1",
+            "included": true,
+            "key": 4,
+            "name": "CLAMP, HOSE",
+            "nato_stock_num": "4730-99-798-0799~",
+            "part_num": "CN100308L"
+        },
+        {
+            "count": 1,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 5,
+            "name": "CLIP, SPRING TENSION",
+            "nato_stock_num": "5340-99-588-2014",
+            "part_num": "ESR2662"
+        }
+    ],
+    "table_path": "chapter_2-10/sub_chapter_2-10-2/diagram_1_1/table.png"
+}

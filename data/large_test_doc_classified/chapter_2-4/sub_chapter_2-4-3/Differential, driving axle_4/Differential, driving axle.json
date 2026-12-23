@@ -1,0 +1,97 @@
+{
+    "annotation_name": "Differential, driving axle",
+    "diagram_path": "chapter_2-4/sub_chapter_2-4-3/Differential, driving axle_4/diagram.png",
+    "table_data": [
+        {
+            "count": 1,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 1,
+            "name": "0 0 HOUSING, MECHANICAL DRIVE",
+            "nato_stock_num": "2520-99-595-4483",
+            "part_num": "LR027940"
+        },
+        {
+            "annotation": "U1030",
+            "count": 1,
+            "included": true,
+            "key": 2,
+            "name": "0 0 KIT ,GEAR DIFF, WHEEL AND PINION",
+            "nato_stock_num": "3040-99-219-6411",
+            "part_num": "STC1846"
+        },
+        {
+            "count": 1,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 3,
+            "name": "0 0 0 SHAFT, STRAIGHT",
+            "nato_stock_num": "2520-99-824-3931",
+            "part_num": "599945"
+        },
+        {
+            "annotation": "U1030",
+            "count": 2,
+            "included": true,
+            "key": 4,
+            "name": "0 0 0 CIRCLIP",
+            "nato_stock_num": "5365-99-788-7621",
+            "part_num": "CCN110L"
+        },
+        {
+            "annotation": "F U1030",
+            "count": 1,
+            "included": true,
+            "key": 5,
+            "name": "0 0 GEAR SET, WORM AND WORM WHEEL, MATCHED",
+            "nato_stock_num": "3020-99-417-1070",
+            "part_num": "LR027527"
+        },
+        {
+            "annotation": "U1030",
+            "count": 10,
+            "included": true,
+            "key": 6,
+            "name": "0 0 BOLT",
+            "nato_stock_num": "NP",
+            "part_num": "FTC3586"
+        },
+        {
+            "count": 10,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 7,
+            "name": "0 0 WASHER, FLAT",
+            "nato_stock_num": "5310-99-137-3594",
+            "part_num": "593693"
+        },
+        {
+            "annotation": "U1030",
+            "count": 2,
+            "included": true,
+            "key": 8,
+            "name": "0 0 BEARING DIFFERENTIAL",
+            "nato_stock_num": "NP",
+            "part_num": "RTC3095"
+        },
+        {
+            "count": 1,
+            "dmc_army": "6MT7",
+            "included": true,
+            "key": 9,
+            "name": "0 0 BEARING, TAPERED, ROLLER",
+            "nato_stock_num": "3110-99-836-6765",
+            "part_num": "539706"
+        },
+        {
+            "annotation": "U1030",
+            "count": 1,
+            "included": true,
+            "key": 10,
+            "name": "0 0 SHIM, 10548mm",
+            "nato_stock_num": "NP",
+            "part_num": "FTC3853"
+        }
+    ],
+    "table_path": "chapter_2-4/sub_chapter_2-4-3/Differential, driving axle_4/table.png"
+}

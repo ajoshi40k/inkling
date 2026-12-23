@@ -1,0 +1,107 @@
+{
+    "annotation_name": "Electrical",
+    "diagram_path": "chapter_2-11/sub_chapter_2-11-31/Electrical_9/diagram.png",
+    "table_data": [
+        {
+            "annotation": "Toe box to chassis Waterproof",
+            "count": 11,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 1,
+            "name": "LEAD, ELECTRICAL",
+            "nato_stock_num": "6150-99-591-3294",
+            "part_num": "RRC8681"
+        },
+        {
+            "annotation": "Bonnet to bulkhead",
+            "count": 1,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 2,
+            "name": "LEAD, ELECTRICAL",
+            "nato_stock_num": "6150-99-591-3294",
+            "part_num": "RRC8681"
+        },
+        {
+            "annotation": "Door to A post",
+            "count": 2,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 3,
+            "name": "LEAD, ELECTRICAL",
+            "nato_stock_num": "6150-99-591-3294",
+            "part_num": "RRC8681"
+        },
+        {
+            "annotation": "Rear body to chassis",
+            "count": 2,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 4,
+            "name": "LEAD, ELECTRICAL",
+            "nato_stock_num": "6150-99-591-3294",
+            "part_num": "RRC8681"
+        },
+        {
+            "annotation": "Tailgate/rear door to chassis",
+            "count": 1,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 5,
+            "name": "LEAD, ELECTRICAL",
+            "nato_stock_num": "6150-99-591-3294",
+            "part_num": "RRC8681"
+        },
+        {
+            "annotation": "Radio support rack to body-side",
+            "count": 2,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 6,
+            "name": "LEAD, ELECTRICAL",
+            "nato_stock_num": "6150-99-349-6839",
+            "part_num": "RRC8682"
+        },
+        {
+            "annotation": "Starter motor to chassis",
+            "count": 1,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 7,
+            "name": "LEAD, ELECTRICAL",
+            "nato_stock_num": "6150-99-234-4557",
+            "part_num": "RRC8806"
+        },
+        {
+            "annotation": "EGR ECU box to body",
+            "count": 1,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 8,
+            "name": "LEAD, ELECTRICAL",
+            "nato_stock_num": "6150-99-591-3294",
+            "part_num": "RRC8681"
+        },
+        {
+            "annotation": "Auxiliary heater bracket to dash-Winterised",
+            "count": 1,
+            "dmc_army": "7XDW",
+            "included": false,
+            "key": 9,
+            "name": "LEAD, ELECTRICAL",
+            "nato_stock_num": "6150-99-573-6349",
+            "part_num": "IPX100000"
+        },
+        {
+            "annotation": "Auxiliary heater bracket to heater ECU box-Winterised",
+            "count": 1,
+            "dmc_army": "7XDW",
+            "included": false,
+            "key": 10,
+            "name": "LEAD, ELECTRICAL",
+            "nato_stock_num": "6150-99-573-6350",
+            "part_num": "IPX100010"
+        }
+    ],
+    "table_path": "chapter_2-11/sub_chapter_2-11-31/Electrical_9/table.png"
+}

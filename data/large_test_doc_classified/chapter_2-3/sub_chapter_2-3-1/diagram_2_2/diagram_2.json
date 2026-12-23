@@ -1,0 +1,216 @@
+{
+    "annotation_name": "diagram_2",
+    "diagram_path": "chapter_2-3/sub_chapter_2-3-1/diagram_2_2/diagram.png",
+    "table_data": [
+        {
+            "annotation": "Suffix G-from 691926, U1030",
+            "count": 1,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 1,
+            "name": "CASING, GEARBOX",
+            "nato_stock_num": "2520-99-999-4864",
+            "part_num": "ICG100040"
+        },
+        {
+            "count": 1,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 2,
+            "name": "DOWEL",
+            "nato_stock_num": "5315-99-792-0834",
+            "part_num": "FRC5594"
+        },
+        {
+            "count": 1,
+            "dmc_army": "6MT1",
+            "included": true,
+            "key": 3,
+            "name": "RING, SEALING, TOROIDAL",
+            "nato_stock_num": "5330-99-537-6797",
+            "part_num": "FRC8292"
+        },
+        {
+            "count": 1,
+            "dmc_army": "6MT10",
+            "included": true,
+            "key": 4,
+            "name": "PLUG, PIPE",
+            "nato_stock_num": "4730-99-823-7480",
+            "part_num": "608246"
+        },
+        {
+            "count": 1,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 5,
+            "name": "BOLT, MACHINE",
+            "nato_stock_num": "5306-99-535-6660",
+            "part_num": "SH214141"
+        },
+        {
+            "count": 1,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 6,
+            "name": "GASKET",
+            "nato_stock_num": "5330-99-844-9826",
+            "part_num": "232042"
+        },
+        {
+            "count": 1,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 7,
+            "name": "PLUG, EXPANSION",
+            "nato_stock_num": "5340-99-792-0656",
+            "part_num": "UKC24L"
+        },
+        {
+            "annotation": "U1030",
+            "count": 1,
+            "included": true,
+            "key": 8,
+            "name": "HOUSING, SPEEDOMETER",
+            "nato_stock_num": "NP",
+            "part_num": "FTC4185"
+        },
+        {
+            "count": 1,
+            "dmc_army": "HI",
+            "included": true,
+            "key": 9,
+            "name": "LIQUID GASKET",
+            "nato_stock_num": "8040-99-773-4080",
+            "part_num": "FRC6103"
+        },
+        {
+            "annotation": "Prefix 22D, suffix F & G, U1030",
+            "count": 5,
+            "included": true,
+            "key": 10,
+            "name": "SCREW FLANGED M10X30",
+            "nato_stock_num": "NP",
+            "part_num": "FS110301ML"
+        },
+        {
+            "count": 1,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 11,
+            "name": "SCREW, CAP, HEXAGON HEAD",
+            "nato_stock_num": "5305-99-219-3197",
+            "part_num": "FB110091ML"
+        },
+        {
+            "count": 1,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 12,
+            "name": "STUD, PLAIN",
+            "nato_stock_num": "5307-99-137-4409",
+            "part_num": "571536"
+        },
+        {
+            "count": 1,
+            "dmc_army": "G1",
+            "included": true,
+            "key": 13,
+            "name": "NUT, SELF-LOCKING, HEXAGON",
+            "nato_stock_num": "5310-99-139-5313",
+            "part_num": "NY106041"
+        },
+        {
+            "count": 1,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 14,
+            "name": "WASHER, FLAT",
+            "nato_stock_num": "5310-99-215-9928",
+            "part_num": "WA106042"
+        },
+        {
+            "count": 1,
+            "dmc_army": "HI",
+            "included": true,
+            "key": 15,
+            "name": "LIQUID GASKET",
+            "nato_stock_num": "8040-99-773-4080",
+            "part_num": "FRC6103"
+        },
+        {
+            "annotation": "Suffix F",
+            "count": 1,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 16,
+            "name": "HOUSING, MECHANICAL DRIVE",
+            "nato_stock_num": "2530-99-788-8083",
+            "part_num": "FRC6943"
+        },
+        {
+            "annotation": "U1030",
+            "count": 1,
+            "included": true,
+            "key": 17,
+            "name": "SCREW CSK HD",
+            "nato_stock_num": "NP",
+            "part_num": "SF108251L"
+        },
+        {
+            "annotation": "U1030",
+            "count": 1,
+            "included": true,
+            "key": 18,
+            "name": "COVER, PTO OUTPUT",
+            "nato_stock_num": "NP",
+            "part_num": "FTC3178"
+        },
+        {
+            "annotation": "U1030",
+            "count": 5,
+            "included": true,
+            "key": 19,
+            "name": "BOLT FLANGED M10 X 40",
+            "nato_stock_num": "NP",
+            "part_num": "FB110096M"
+        },
+        {
+            "count": 1,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 20,
+            "name": "STUD, SHOULDERED",
+            "nato_stock_num": "5307-99-439-7211",
+            "part_num": "UYR500020"
+        },
+        {
+            "count": 1,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 21,
+            "name": "BRACKET, VEHICULAR COMPONENTS",
+            "nato_stock_num": "2590-99-096-4411",
+            "part_num": "ANR3227"
+        },
+        {
+            "count": 1,
+            "dmc_army": "G1",
+            "included": true,
+            "key": 22,
+            "name": "WASHER, FLAT",
+            "nato_stock_num": "5310-99-122-6476",
+            "part_num": "WA110001L"
+        },
+        {
+            "count": 1,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 23,
+            "name": "NUT, PLAIN, EXTENDED WASHER, HEXAGON",
+            "nato_stock_num": "5310-99-762-3074",
+            "part_num": "FN110046"
+        }
+    ],
+    "table_path": "chapter_2-3/sub_chapter_2-3-1/diagram_2_2/table.png"
+}

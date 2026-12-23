@@ -1,0 +1,72 @@
+{
+    "annotation_name": "diagram_9",
+    "diagram_path": "chapter_2-11/sub_chapter_2-11-31/diagram_9_9/diagram.png",
+    "table_data": [
+        {
+            "count": 2,
+            "dmc_army": "7XDW",
+            "included": false,
+            "key": 25,
+            "name": "BRACKET, ANGLE",
+            "nato_stock_num": "5340-99-418-0916",
+            "part_num": "IPU100160"
+        },
+        {
+            "count": 6,
+            "dmc_army": "G1",
+            "included": true,
+            "key": 26,
+            "name": "NUT, PLAIN, HEXAGON",
+            "nato_stock_num": "5310-99-122-5295",
+            "part_num": "NH106041L"
+        },
+        {
+            "count": 4,
+            "dmc_army": "G1",
+            "included": false,
+            "key": 27,
+            "name": "SCREW, MACHINE",
+            "nato_stock_num": "5305-99-122-6643",
+            "part_num": "SE106161L"
+        },
+        {
+            "count": 4,
+            "dmc_army": "7XD",
+            "included": false,
+            "key": 28,
+            "name": "NUT, SELF-LOCKING, HEXAGON",
+            "nato_stock_num": "5310-99-499-8033",
+            "part_num": "FY106046"
+        },
+        {
+            "count": 10,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 29,
+            "name": "WASHER, FLAT",
+            "nato_stock_num": "5310-99-215-9928",
+            "part_num": "WA106042"
+        },
+        {
+            "annotation": "Grounding connector is supplied with Stage B kit",
+            "count": 1,
+            "dmc_army": "7XDW",
+            "included": true,
+            "key": 30,
+            "name": "LEAD, ELECTRICAL",
+            "nato_stock_num": "6150-99-573-6510",
+            "part_num": "YMS100140"
+        },
+        {
+            "annotation": "100g tube",
+            "count": 1,
+            "dmc_army": "7XDW-",
+            "included": true,
+            "key": 131,
+            "name": "GREASE, SILICONE",
+            "nato_stock_num": "9150-99-355-4031",
+            "part_num": "STC4358"
+        }
+    ],
+    "table_path": "chapter_2-11/sub_chapter_2-11-31/diagram_9_9/table.png"
+}

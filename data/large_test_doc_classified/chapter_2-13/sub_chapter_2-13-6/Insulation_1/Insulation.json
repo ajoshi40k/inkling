@@ -1,0 +1,47 @@
+{
+    "annotation_name": "Insulation",
+    "diagram_path": "chapter_2-13/sub_chapter_2-13-6/Insulation_1/diagram.png",
+    "table_data": [
+        {
+            "annotation": "Dash centre",
+            "count": 1,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 1,
+            "name": "TRIM",
+            "nato_stock_num": "2540-99-052-0298",
+            "part_num": "ETD103270"
+        },
+        {
+            "annotation": "Tunnel cover",
+            "count": 1,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 2,
+            "name": "MAT, FLOOR",
+            "nato_stock_num": "2540-99-215-6468",
+            "part_num": "BTR9320"
+        },
+        {
+            "annotation": "RH - Optional",
+            "count": 1,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 3,
+            "name": "MAT, FLOOR",
+            "nato_stock_num": "2540-99-173-0400",
+            "part_num": "BTR7898"
+        },
+        {
+            "annotation": "LH",
+            "count": 1,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 4,
+            "name": "MAT, FLOOR",
+            "nato_stock_num": "2540-99-809-0949",
+            "part_num": "BTR7897"
+        }
+    ],
+    "table_path": "chapter_2-13/sub_chapter_2-13-6/Insulation_1/table.png"
+}

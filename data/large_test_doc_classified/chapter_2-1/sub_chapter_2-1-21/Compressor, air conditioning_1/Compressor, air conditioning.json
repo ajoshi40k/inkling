@@ -1,0 +1,61 @@
+{
+    "annotation_name": "Compressor, air conditioning",
+    "diagram_path": "chapter_2-1/sub_chapter_2-1-21/Compressor, air conditioning_1/diagram.png",
+    "table_data": [
+        {
+            "annotation": "Desertised Ambulance, U1030",
+            "count": 1,
+            "included": true,
+            "key": 1,
+            "name": "COMPRESSOR, AIR CONDITIONING",
+            "nato_stock_num": "NP",
+            "part_num": "BTR4717"
+        },
+        {
+            "count": 1,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 2,
+            "name": "BELT, FLAT",
+            "nato_stock_num": "3030-99-492-8529",
+            "part_num": "ERR2215"
+        },
+        {
+            "count": 6,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 4,
+            "name": "NUT, PLAIN, EXTENDED WASHER, HEXAGON",
+            "nato_stock_num": "5310-99-499-8033",
+            "part_num": "FN108046"
+        },
+        {
+            "annotation": "U1030",
+            "count": 1,
+            "included": true,
+            "key": 5,
+            "name": "BRACKET",
+            "nato_stock_num": "NP",
+            "part_num": "ERR4975"
+        },
+        {
+            "count": 4,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 6,
+            "name": "BOLT, MACHINE",
+            "nato_stock_num": "5306-99-889-0488",
+            "part_num": "FS110306"
+        },
+        {
+            "annotation": "U1030",
+            "count": 1,
+            "included": true,
+            "key": 7,
+            "name": "GUARD, BELT",
+            "nato_stock_num": "NP",
+            "part_num": "ERR4639"
+        }
+    ],
+    "table_path": "chapter_2-1/sub_chapter_2-1-21/Compressor, air conditioning_1/table.png"
+}

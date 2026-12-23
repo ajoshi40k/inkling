@@ -1,0 +1,44 @@
+{
+    "annotation_name": "Alternator links .waterproof",
+    "diagram_path": "chapter_2-11/sub_chapter_2-11-16/Alternator links .waterproof_2/diagram.png",
+    "table_data": [
+        {
+            "annotation": "Lower (GS)",
+            "count": 1,
+            "dmc_army": "7XDW",
+            "included": true,
+            "key": 1,
+            "name": "BRACKET, MOUNTING",
+            "nato_stock_num": "5340-99-641-7791",
+            "part_num": "AHU710110"
+        },
+        {
+            "count": 1,
+            "dmc_army": "7XDW",
+            "included": true,
+            "key": 2,
+            "name": "WIRING HARNESS",
+            "nato_stock_num": "6150-99-226-7274",
+            "part_num": "YMT100070"
+        },
+        {
+            "count": 1,
+            "dmc_army": "7XDW",
+            "included": true,
+            "key": 3,
+            "name": "DUMMY CONNECTOR, PLUG",
+            "nato_stock_num": "5935-99-499-7534",
+            "part_num": "IPS100030"
+        },
+        {
+            "count": 1,
+            "dmc_army": "7XDW",
+            "included": true,
+            "key": 4,
+            "name": "SCREW, CAP, HEXAGON HEAD",
+            "nato_stock_num": "5305-99-865-8193",
+            "part_num": "FS105107L"
+        }
+    ],
+    "table_path": "chapter_2-11/sub_chapter_2-11-16/Alternator links .waterproof_2/table.png"
+}

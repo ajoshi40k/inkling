@@ -1,0 +1,163 @@
+{
+    "annotation_name": "Inner panels",
+    "diagram_path": "chapter_2-12/sub_chapter_2-12-22/Inner panels_3/diagram.png",
+    "table_data": [
+        {
+            "annotation": "RH",
+            "count": 1,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 1,
+            "name": "PANEL, BODY, VEHICULAR",
+            "nato_stock_num": "2510-99-356-4607",
+            "part_num": "ASR2358"
+        },
+        {
+            "annotation": "RH",
+            "count": 1,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 2,
+            "name": "-BRACKET, DOUBLE ANGLE",
+            "nato_stock_num": "5340~99--004-1341",
+            "part_num": "ASR2362"
+        },
+        {
+            "annotation": ")Panel to",
+            "count": 10,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 3,
+            "name": "NUT, PLAIN, CAP",
+            "nato_stock_num": "5310-99-938-2437",
+            "part_num": "ASR1184"
+        },
+        {
+            "annotation": ")capping",
+            "count": 10,
+            "dmc_army": "G1",
+            "included": true,
+            "key": 4,
+            "name": "WASHER, FLAT",
+            "nato_stock_num": "5310-99-122-6476",
+            "part_num": "WA110061L"
+        },
+        {
+            "annotation": ")",
+            "count": 10,
+            "dmc_army": "G1",
+            "included": true,
+            "key": 5,
+            "name": "BOLT, MACHINE",
+            "nato_stock_num": "5306-99-122-4909",
+            "part_num": "SH110201L"
+        },
+        {
+            "annotation": ")Fixing",
+            "count": 10,
+            "dmc_army": "G1",
+            "included": true,
+            "key": 6,
+            "name": "BOLT, MACHINE",
+            "nato_stock_num": "5306-99-122-4909",
+            "part_num": "SH110201L"
+        },
+        {
+            "annotation": ")extension )plate",
+            "count": 10,
+            "dmc_army": "G1",
+            "included": true,
+            "key": 7,
+            "name": "WASHER, FLAT",
+            "nato_stock_num": "5310-99-122-6476",
+            "part_num": "WA110061L"
+        },
+        {
+            "count": 2,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 8,
+            "name": "COVER, ACCESS",
+            "nato_stock_num": "5340-99-709-0756",
+            "part_num": "ANR1859"
+        },
+        {
+            "annotation": ")Panel to",
+            "count": 8,
+            "dmc_army": "G1",
+            "included": true,
+            "key": 9,
+            "name": "SCREW, TAPPING, THREAD FORMING",
+            "nato_stock_num": "5305-99-788-7255",
+            "part_num": "AB606031L"
+        },
+        {
+            "annotation": ")body",
+            "count": 8,
+            "dmc_army": "G1",
+            "included": true,
+            "key": 10,
+            "name": "SHIELD, EXPANSION",
+            "nato_stock_num": "5310-99-137-6356",
+            "part_num": "RTC3745"
+        },
+        {
+            "count": 2,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 11,
+            "name": "BRACKET, ANGLE",
+            "nato_stock_num": "5340-99-363-2417",
+            "part_num": "ASR1797"
+        },
+        {
+            "count": 4,
+            "dmc_army": "G1",
+            "included": true,
+            "key": 12,
+            "name": "RIVET, BLIND",
+            "nato_stock_num": "5320-99-970-3518",
+            "part_num": "78248"
+        },
+        {
+            "count": 2,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 13,
+            "name": "PANEL, BODY, VEHICULAR",
+            "nato_stock_num": "2510-99-818-0111",
+            "part_num": "ALR6725"
+        },
+        {
+            "annotation": ")Not fitted to",
+            "count": 3,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 14,
+            "name": "TREADSTRIP",
+            "nato_stock_num": "2510-99-883-8766",
+            "part_num": "RRC3925"
+        },
+        {
+            "annotation": ")winterised",
+            "count": 5,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 15,
+            "name": "TREAD PLATE, FLOOR",
+            "nato_stock_num": "2510-99-808-3400",
+            "part_num": "335832"
+        },
+        {
+            "annotation": ")variants",
+            "count": 1,
+            "dmc_army": "G1",
+            "included": true,
+            "key": 16,
+            "name": "RIVET, BLIND",
+            "nato_stock_num": "5320-99-970-3518",
+            "part_num": "78248-"
+        }
+    ],
+    "table_path": "chapter_2-12/sub_chapter_2-12-22/Inner panels_3/table.png"
+}

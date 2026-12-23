@@ -1,0 +1,153 @@
+{
+    "annotation_name": "Fuse boxes",
+    "diagram_path": "chapter_2-11/sub_chapter_2-11-12/Fuse boxes_3/diagram.png",
+    "table_data": [
+        {
+            "annotation": "Waterproof, dash mounted . Supplied with lid seal and fuse/relay holder fixing screws",
+            "count": 1,
+            "dmc_army": "7XDW",
+            "included": true,
+            "key": 1,
+            "name": "FUSE BOX",
+            "nato_stock_num": "5920-99-573-6520",
+            "part_num": "YQX100060"
+        },
+        {
+            "count": 1,
+            "dmc_army": "7XDW",
+            "included": true,
+            "key": 2,
+            "name": "FUSE BOX",
+            "nato_stock_num": "5920-99-573-6516",
+            "part_num": "YPC117510"
+        },
+        {
+            "count": 1,
+            "dmc_army": "7XDW",
+            "included": true,
+            "key": 3,
+            "name": "BRACKET, MOUNTING",
+            "nato_stock_num": "5340-99-573-6227",
+            "part_num": "ABU710080"
+        },
+        {
+            "count": 1,
+            "dmc_army": "7XDW",
+            "included": true,
+            "key": 4,
+            "name": "BRACKET, MOUNTING",
+            "nato_stock_num": "5340-99-573-6234",
+            "part_num": "AHU710100"
+        },
+        {
+            "count": 1,
+            "dmc_army": "7XDW",
+            "included": true,
+            "key": 5,
+            "name": "PARTS KIT, TERMINAL STUD",
+            "nato_stock_num": "5940-99-573-6560",
+            "part_num": "YPF100820"
+        },
+        {
+            "count": 2,
+            "dmc_army": "G1",
+            "included": true,
+            "key": 6,
+            "name": "NUT, PLAIN, HEXAGON",
+            "nato_stock_num": "5310-99-139-0313",
+            "part_num": "NT108041L"
+        },
+        {
+            "count": 2,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 7,
+            "name": "WASHER, FLAT",
+            "nato_stock_num": "5310-99-856-4224",
+            "part_num": "WA108056"
+        },
+        {
+            "count": 2,
+            "dmc_army": "G1",
+            "included": true,
+            "key": 8,
+            "name": "WASHER, LOCK",
+            "nato_stock_num": "5310-99-137-9231",
+            "part_num": "WL108002"
+        },
+        {
+            "count": 1,
+            "dmc_army": "7XDW",
+            "included": true,
+            "key": 9,
+            "name": "COVER",
+            "nato_stock_num": "2540-99-361-7018",
+            "part_num": "YQB100370"
+        },
+        {
+            "annotation": "20A",
+            "count": 1,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 10,
+            "name": "FUSE, ENCLOSED LINK",
+            "nato_stock_num": "5920-99-549-1588",
+            "part_num": "YQG10007"
+        },
+        {
+            "count": 1,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 11,
+            "name": "GLOW PLUG TIMER UNIT",
+            "nato_stock_num": "2815-99-911-5804",
+            "part_num": "ERR4085"
+        },
+        {
+            "count": 1,
+            "dmc_army": "7XDW",
+            "included": true,
+            "key": 12,
+            "name": "PARTS KIT, FUSE BOX",
+            "nato_stock_num": "5920-99-573-6561",
+            "part_num": "STC4293"
+        },
+        {
+            "count": 4,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 13,
+            "name": "SCREW, MACHINE",
+            "nato_stock_num": "5305-99-192-1465",
+            "part_num": "SE105201L"
+        },
+        {
+            "count": 8,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 14,
+            "name": "NUT, PLAIN, EXTENDED WASHER, HEXAGON",
+            "nato_stock_num": "5310-99-414-6661",
+            "part_num": "FN105047L"
+        },
+        {
+            "count": 1,
+            "dmc_army": "7XDW",
+            "included": true,
+            "key": 15,
+            "name": "BRACKET, MOUNTING",
+            "nato_stock_num": "5340-99-573-6224",
+            "part_num": "AAU710010"
+        },
+        {
+            "count": 4,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 16,
+            "name": "SCREW, CAP, HEXAGON HEAD",
+            "nato_stock_num": "5305-99-437-8921",
+            "part_num": "FS106125L"
+        }
+    ],
+    "table_path": "chapter_2-11/sub_chapter_2-11-12/Fuse boxes_3/table.png"
+}

@@ -1,0 +1,150 @@
+{
+    "annotation_name": "Electrical bonding leads",
+    "diagram_path": "chapter_2-11/sub_chapter_2-11-31/Electrical bonding leads_10/diagram.png",
+    "table_data": [
+        {
+            "annotation": "Toe box to chassis",
+            "count": 1,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 1,
+            "name": "LEAD, ELECTRICAL",
+            "nato_stock_num": "6150-99-591-3294",
+            "part_num": "RRC8681"
+        },
+        {
+            "annotation": "Bonnet to bulkhead",
+            "count": 1,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 2,
+            "name": "LEAD, ELECTRICAL",
+            "nato_stock_num": "6150-99-591-3294",
+            "part_num": "RRC8681"
+        },
+        {
+            "annotation": "Door to A post",
+            "count": 2,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 3,
+            "name": "LEAD, ELECTRICAL",
+            "nato_stock_num": "6150-99-591-3294",
+            "part_num": "RRC8681"
+        },
+        {
+            "annotation": "Rear body to chassis",
+            "count": 1,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 4,
+            "name": "LEAD, ELECTRICAL",
+            "nato_stock_num": "6150-99-591-3294",
+            "part_num": "RRC8681"
+        },
+        {
+            "annotation": "Starter motor to chassis",
+            "count": 1,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 5,
+            "name": "LEAD, ELECTRICAL",
+            "nato_stock_num": "6150-99-234-4557",
+            "part_num": "RRC8806"
+        },
+        {
+            "annotation": "EGR ECU box to body",
+            "count": 1,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 6,
+            "name": "LEAD, ELECTRICAL",
+            "nato_stock_num": "6150-99-591-3294",
+            "part_num": "RRC8681"
+        },
+        {
+            "annotation": ")Air-con )condenser )fans to body )- desertised",
+            "count": 1,
+            "included": true,
+            "key": 7,
+            "name": "LEAD, ELECTRICAL",
+            "nato_stock_num": "NP",
+            "part_num": "IPX100050"
+        },
+        {
+            "annotation": ")vehicles, )U1 030",
+            "count": 1,
+            "included": false,
+            "key": 8,
+            "name": "LEAD, ELECTRICAL",
+            "nato_stock_num": "NP",
+            "part_num": "IPX100070"
+        },
+        {
+            "annotation": ")Grille panel -)Wire mesh-)to body-)desertised",
+            "count": 1,
+            "included": false,
+            "key": 9,
+            "name": "LEAD, ELECTRICAL",
+            "nato_stock_num": "NP",
+            "part_num": "IPX100060"
+        },
+        {
+            "annotation": ")vehicle, )U1030",
+            "count": 1,
+            "included": false,
+            "key": 10,
+            "name": "LEAD, ELECTRICAL",
+            "nato_stock_num": "NP",
+            "part_num": "IPX100050"
+        },
+        {
+            "annotation": "12mm lg",
+            "count": 1,
+            "dmc_army": "G1",
+            "included": true,
+            "key": 11,
+            "name": "SCREW, CAP, HEXAGON HEAD",
+            "nato_stock_num": "5305-99-122-5364",
+            "part_num": "SH108121L"
+        },
+        {
+            "count": 1,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 12,
+            "name": "WASHER, FLAT",
+            "nato_stock_num": "5310-99-856-4224",
+            "part_num": "WA108056"
+        },
+        {
+            "count": 1,
+            "dmc_army": "G1",
+            "included": true,
+            "key": 13,
+            "name": "NUT, PLAIN, HEXAGON",
+            "nato_stock_num": "5310-99-122-5296",
+            "part_num": "NH108041L"
+        },
+        {
+            "count": 1,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 114,
+            "name": "NUT, SELF-LOCKING, HEXAGON",
+            "nato_stock_num": "5310-99-850-3501",
+            "part_num": "NY108051L"
+        },
+        {
+            "annotation": "I",
+            "count": 1,
+            "dmc_army": "G1",
+            "included": true,
+            "key": 15,
+            "name": "NUT, PLAIN, BLIND RIVET",
+            "nato_stock_num": "5310-99-786-8369",
+            "part_num": "NN108021"
+        }
+    ],
+    "table_path": "chapter_2-11/sub_chapter_2-11-31/Electrical bonding leads_10/table.png"
+}

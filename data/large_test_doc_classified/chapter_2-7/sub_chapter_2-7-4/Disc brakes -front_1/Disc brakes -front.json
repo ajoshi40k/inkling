@@ -1,0 +1,197 @@
+{
+    "annotation_name": "Disc brakes -front",
+    "diagram_path": "chapter_2-7/sub_chapter_2-7-4/Disc brakes -front_1/diagram.png",
+    "table_data": [
+        {
+            "count": 2,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 1,
+            "name": "ROTOR, DISC BRAKE",
+            "nato_stock_num": "2530-99-702-1382",
+            "part_num": "LR017952"
+        },
+        {
+            "count": 10,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 2,
+            "name": "BOLT, MACHINE",
+            "nato_stock_num": "5306-99-241-7388",
+            "part_num": "UYG500030"
+        },
+        {
+            "annotation": "RH",
+            "count": 1,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 3,
+            "name": "DEFLECTOR, DIRT AND LIQUID",
+            "nato_stock_num": "2530-99-765-4748",
+            "part_num": "FTC4838"
+        },
+        {
+            "annotation": "RH",
+            "count": 1,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 4,
+            "name": "BRACKET, RETAINING",
+            "nato_stock_num": "2530-99-797-7043",
+            "part_num": "FRC7202"
+        },
+        {
+            "count": 2,
+            "dmc_army": "G1",
+            "included": true,
+            "key": 5,
+            "name": ". SCREW, CAP, HEXAGON HEAD",
+            "nato_stock_num": "5305-99-122-5359",
+            "part_num": "SH106121L"
+        },
+        {
+            "count": 2,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 6,
+            "name": "WASHER, FLAT",
+            "nato_stock_num": "5310-99-215-9928",
+            "part_num": "WA106042"
+        },
+        {
+            "count": 2,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 7,
+            "name": "NUT, PLAIN, HEXAGON",
+            "nato_stock_num": "5310-99-641-7475",
+            "part_num": "NH106045"
+        },
+        {
+            "annotation": ")Lockstep",
+            "count": 2,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 8,
+            "name": "SCREW, CAP, HEXAGON HEAD",
+            "nato_stock_num": "5305-99-319-8611",
+            "part_num": "SH112505"
+        },
+        {
+            "annotation": ")",
+            "count": 2,
+            "dmc_army": "G1",
+            "included": true,
+            "key": 9,
+            "name": "NUT, PLAIN, HEXAGON",
+            "nato_stock_num": "q310-99-122-5304",
+            "part_num": "NT112041L"
+        },
+        {
+            "annotation": ")RH Less )pads",
+            "count": 1,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 10,
+            "name": "CALIPER, DISC BRAKE",
+            "nato_stock_num": "2530-99-168-8521",
+            "part_num": "SEB500460"
+        },
+        {
+            "annotation": "Axle set Includes STC8575 Kit brake pad retaining",
+            "count": 1,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 11,
+            "name": "PARTS KIT, DISC BRAKE",
+            "nato_stock_num": "2530-99-316-3604",
+            "part_num": "SFP000260"
+        },
+        {
+            "annotation": "NSS- U1030",
+            "count": 4,
+            "included": true,
+            "key": 12,
+            "name": "PIN, SPLIT",
+            "nato_stock_num": "NP"
+        },
+        {
+            "annotation": "NSS- U1030",
+            "count": 4,
+            "included": true,
+            "key": 13,
+            "name": "SPRING, HELICAL",
+            "nato_stock_num": "NP"
+        },
+        {
+            "annotation": "NSS- U,1030",
+            "count": 4,
+            "included": true,
+            "key": 15,
+            "name": "PIN, SPLIT",
+            "nato_stock_num": "NP"
+        },
+        {
+            "annotation": "NSS- U1030",
+            "count": 4,
+            "included": true,
+            "key": 16,
+            "name": "SPRING, HELICAL",
+            "nato_stock_num": "NP"
+        },
+        {
+            "annotation": "NSS- U1030",
+            "count": 4,
+            "included": true,
+            "key": 17,
+            "name": "PIN, RETAINING",
+            "nato_stock_num": "NP"
+        },
+        {
+            "count": 4,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 18,
+            "name": "BOLT, MACHINE",
+            "nato_stock_num": "5306-99-567-0676",
+            "part_num": "SYP500090"
+        },
+        {
+            "count": 2,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 19,
+            "name": "PARTS KIT, CALIPER, DISC BRAKE",
+            "nato_stock_num": "2530-99-004-1320",
+            "part_num": "STC1280"
+        },
+        {
+            "count": 2,
+            "dmc_army": "6MT9",
+            "included": true,
+            "key": 20,
+            "name": "PARTS KIT, BRAKE CALIPER",
+            "nato_stock_num": "2530-99-797-7061",
+            "part_num": "AEU2539"
+        },
+        {
+            "count": 2,
+            "dmc_army": "7ML",
+            "included": true,
+            "key": 21,
+            "name": "BLEEDER VALVE, HYDRAULIC SYSTEM",
+            "nato_stock_num": "2530-99-830-2733",
+            "part_num": "RTC1526"
+        },
+        {
+            "count": 2,
+            "dmc_army": "6MT9",
+            "included": true,
+            "key": 22,
+            "name": "EXCLUDER, DUST",
+            "nato_stock_num": "2530-99-802-3999",
+            "part_num": "594091"
+        }
+    ],
+    "table_path": "chapter_2-7/sub_chapter_2-7-4/Disc brakes -front_1/table.png"
+}

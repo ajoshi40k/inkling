@@ -1,0 +1,45 @@
+{
+    "annotation_name": "Heater hoses",
+    "diagram_path": "chapter_2-10/sub_chapter_2-10-12/Heater hoses_5/diagram.png",
+    "table_data": [
+        {
+            "count": 3,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 26,
+            "name": " SCREW, CAP, HEXAGON HEAD",
+            "nato_stock_num": "5305-99-096-4551",
+            "part_num": "FS106167L"
+        },
+        {
+            "count": 5,
+            "dmc_army": "7XDW",
+            "included": true,
+            "key": 27,
+            "name": "NUT, SELF-LOCKING, EXTENDED WASHER, HEXAGON",
+            "nato_stock_num": "5310-99-852-9640",
+            "part_num": "FX106046"
+        },
+        {
+            "annotation": "Ambulance",
+            "count": 1,
+            "dmc_army": "7XDW",
+            "included": true,
+            "key": 28,
+            "name": "CAP END",
+            "nato_stock_num": "4730-99-591-1499",
+            "part_num": "101100010"
+        },
+        {
+            "annotation": "Ambulance",
+            "count": 1,
+            "dmc_army": "46MT1",
+            "included": true,
+            "key": 29,
+            "name": "CLAMP, HOSE",
+            "nato_stock_num": "4730-99-798-0799",
+            "part_num": "CN100308L"
+        }
+    ],
+    "table_path": "chapter_2-10/sub_chapter_2-10-12/Heater hoses_5/table.png"
+}

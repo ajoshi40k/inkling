@@ -1,0 +1,233 @@
+{
+    "annotation_name": "Tank, fuel, engine",
+    "diagram_path": "chapter_2-8/sub_chapter_2-8-1/Tank, fuel, engine_1/diagram.png",
+    "table_data": [
+        {
+            "annotation": "90",
+            "count": 1,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 1,
+            "name": "TANK, FUEL, ENGINE",
+            "nato_stock_num": "2910-99-147-2830",
+            "part_num": "ESR2242"
+        },
+        {
+            "count": 1,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 2,
+            "name": "PLUG, MACHINE THREAD",
+            "nato_stock_num": "5365-99-828-7803",
+            "part_num": "NRC62"
+        },
+        {
+            "count": 1,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 3,
+            "name": "GASKET",
+            "nato_stock_num": "5330-99-850-0344",
+            "part_num": "243958"
+        },
+        {
+            "count": 1,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 4,
+            "name": "TRANSMITTER, LIQUID QUANTITY",
+            "nato_stock_num": "6680-99-449-9733",
+            "part_num": "STC1139"
+        },
+        {
+            "count": 1,
+            "dmc_army": "6MT1",
+            "included": true,
+            "key": 5,
+            "name": "GASKET",
+            "nato_stock_num": "5330-99-625-1886",
+            "part_num": "ARA1502L"
+        },
+        {
+            "count": 1,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 6,
+            "name": "LOCKING RING",
+            "nato_stock_num": "2910-99-804-6574",
+            "part_num": "ARA1501L"
+        },
+        {
+            "count": 1,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 7,
+            "name": "FUEL PICK-UP PIPE ASSEMBLY",
+            "nato_stock_num": "2910-99-131-1509",
+            "part_num": "NTC2159"
+        },
+        {
+            "count": 1,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 8,
+            "name": "SPILL RETURN PIPE",
+            "nato_stock_num": "2910-99-215-6080",
+            "part_num": "NRC9679"
+        },
+        {
+            "count": 1,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 9,
+            "name": "BRACKET, MOUNTING",
+            "nato_stock_num": "5340-99-709-0706",
+            "part_num": "ESR2611"
+        },
+        {
+            "count": 6,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 10,
+            "name": "SCREW, CAP, HEXAGON HEAD",
+            "nato_stock_num": "5305-99-255-9131",
+            "part_num": "1372612"
+        },
+        {
+            "count": 6,
+            "dmc_army": "G1",
+            "included": true,
+            "key": 11,
+            "name": "NUT, PLAIN, HEXAGON",
+            "nato_stock_num": "5310-99-122-5296",
+            "part_num": "NH108041L"
+        },
+        {
+            "count": 5,
+            "dmc_army": "G1",
+            "included": true,
+            "key": 12,
+            "name": "WASHER, FLAT",
+            "nato_stock_num": "5310-99-138-7965",
+            "part_num": "WC108051L"
+        },
+        {
+            "count": 3,
+            "dmc_army": "G1",
+            "included": true,
+            "key": 13,
+            "name": "WASHER, LOCK",
+            "nato_stock_num": "5310-99-137-9231",
+            "part_num": "WL108002"
+        },
+        {
+            "count": 2,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 14,
+            "name": "STUD, BONDED",
+            "nato_stock_num": "5306-99-776-9621",
+            "part_num": "NRC9682"
+        },
+        {
+            "count": 2,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 15,
+            "name": "BUSHING, RUBBER",
+            "nato_stock_num": "5340-99-805-8623",
+            "part_num": "90508545"
+        },
+        {
+            "count": 1,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 16,
+            "name": "WASHER, FLAT",
+            "nato_stock_num": "5310-99-856-4224",
+            "part_num": "WA108056"
+        },
+        {
+            "count": 1,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 17,
+            "name": "WASHER, FLAT",
+            "nato_stock_num": "5310-99-137-8657",
+            "part_num": "2265L"
+        },
+        {
+            "count": 1,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 18,
+            "name": "WASHER, FLAT",
+            "nato_stock_num": "5310-99-136-5496",
+            "part_num": "WP185L"
+        },
+        {
+            "count": 1,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 19,
+            "name": "BOLT, SHOULDER",
+            "nato_stock_num": "5306-99-722-6370",
+            "part_num": "NRC4765"
+        },
+        {
+            "count": 1,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 20,
+            "name": "GASKET",
+            "nato_stock_num": "5330-99-301-6736",
+            "part_num": "ESR3277"
+        },
+        {
+            "count": 2,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 21,
+            "name": "SCREW, MACHINE",
+            "nato_stock_num": "5305-99-139-8111",
+            "part_num": "3100"
+        },
+        {
+            "count": 2,
+            "dmc_army": "G1",
+            "included": true,
+            "key": 22,
+            "name": "WASHER, LOCK",
+            "nato_stock_num": "5310-99-941-6652",
+            "part_num": "3101"
+        },
+        {
+            "count": 1,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 23,
+            "name": "NUT, UNION",
+            "nato_stock_num": "4730-99-793-3134",
+            "part_num": "NRC9770"
+        },
+        {
+            "count": 1,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 24,
+            "name": "SLEEVE, COMPRESSION, TUBE-HOSE FITTING",
+            "nato_stock_num": "4730-99-793-3133",
+            "part_num": "NRC9771"
+        },
+        {
+            "count": 1,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 25,
+            "name": "GASKET",
+            "nato_stock_num": "5330-99-832-3173",
+            "part_num": "WGQ000020"
+        }
+    ],
+    "table_path": "chapter_2-8/sub_chapter_2-8-1/Tank, fuel, engine_1/table.png"
+}

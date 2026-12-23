@@ -1,0 +1,238 @@
+{
+    "annotation_name": "diagram_1",
+    "diagram_path": "chapter_2-16/sub_chapter_2-16-4/diagram_1_1/diagram.png",
+    "table_data": [
+        {
+            "count": 1,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 1,
+            "name": "INSTALLATION KIT, EMERGENCY BEACON AND SIREN",
+            "nato_stock_num": "2540-99-830-1219",
+            "part_num": "STC50536"
+        },
+        {
+            "count": 2,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 2,
+            "name": "LIGHT, WARNING",
+            "nato_stock_num": "6220-99-732-0786",
+            "part_num": "STC3446"
+        },
+        {
+            "annotation": "Blue",
+            "count": 2,
+            "dmc_army": "7XD",
+            "included": false,
+            "key": 3,
+            "name": "LENS, LIGHT",
+            "nato_stock_num": "6220-99-225-6323",
+            "part_num": "STC3447"
+        },
+        {
+            "annotation": "Amber-Optional",
+            "count": 2,
+            "dmc_army": "7XDW",
+            "included": false,
+            "key": 4,
+            "name": "LENS, LIGHT",
+            "nato_stock_num": "6220-99-573-6452",
+            "part_num": "STC4244"
+        },
+        {
+            "annotation": "U1030",
+            "count": 2,
+            "included": false,
+            "key": 5,
+            "name": "LAMP, FILAMENT",
+            "nato_stock_num": "NP",
+            "part_num": "STC4450"
+        },
+        {
+            "count": 2,
+            "dmc_army": "7XDW",
+            "included": true,
+            "key": 6,
+            "name": "BRACKET, MOUNTING",
+            "nato_stock_num": "5340-99-573-6451",
+            "part_num": "STC4242"
+        },
+        {
+            "annotation": "Hard top",
+            "count": 2,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 7,
+            "name": "PLATE, MOUNTING",
+            "nato_stock_num": "5340-99-730-8021",
+            "part_num": "STC4428"
+        },
+        {
+            "count": 2,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 8,
+            "name": "PACKING, PREFORMED",
+            "nato_stock_num": "5330-99-108-5074",
+            "part_num": "STC4429"
+        },
+        {
+            "count": 12,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 9,
+            "name": "SCREW, CAP, HEXAGON HEAD",
+            "nato_stock_num": "5305-99-737-6170",
+            "part_num": "FS106206"
+        },
+        {
+            "count": 12,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 10,
+            "name": "WASHER, FLAT",
+            "nato_stock_num": "5310-99-215-9928",
+            "part_num": "WA106042"
+        },
+        {
+            "count": 12,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 11,
+            "name": "NUT, SELF-LOCKING, HEXAGON",
+            "nato_stock_num": "5310-99-499-8033",
+            "part_num": "FY106046"
+        },
+        {
+            "count": 2,
+            "dmc_army": "6MT1",
+            "included": true,
+            "key": 12,
+            "name": "CLAMP, LOOP",
+            "nato_stock_num": "5340-99-655-2993",
+            "part_num": "56666"
+        },
+        {
+            "count": 1,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 13,
+            "name": "AMPLIFIER, AUDIO FREQUENCY",
+            "nato_stock_num": "5963-99-663-6041",
+            "part_num": "STC3669"
+        },
+        {
+            "count": 1,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 14,
+            "name": "SIREN, ELECTRIC MOTOR OPERA TED",
+            "nato_stock_num": "6350-01-450-5252",
+            "part_num": "STC3670"
+        },
+        {
+            "count": 1,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 15,
+            "name": "BRACKET, ANGLE",
+            "nato_stock_num": "5340-99-841-4004",
+            "part_num": "STC4431"
+        },
+        {
+            "count": 1,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 16,
+            "name": "NUT PLATE",
+            "nato_stock_num": "5310-99-212-1593",
+            "part_num": "STC4432"
+        },
+        {
+            "count": 2,
+            "dmc_army": "G1",
+            "included": true,
+            "key": 17,
+            "name": "SCREW, CAP, HEXAGON HEAD",
+            "nato_stock_num": "5306-99-400-7301",
+            "part_num": "FS108256"
+        },
+        {
+            "count": 4,
+            "dmc_army": "7XDW",
+            "included": true,
+            "key": 18,
+            "name": "SCREW, MACHINE",
+            "nato_stock_num": "5305-99-864-4835",
+            "part_num": "SE105165L"
+        },
+        {
+            "count": 4,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 19,
+            "name": "NUT, PLAIN, EXTENDED WASHER, HEXAGON",
+            "nato_stock_num": "5310-99-601-8073",
+            "part_num": "FN106047L"
+        },
+        {
+            "annotation": "Beacon",
+            "count": 1,
+            "dmc_army": "6MT4",
+            "included": true,
+            "key": 20,
+            "name": "SWITCH, PUSH",
+            "nato_stock_num": "5930-99-125-8823",
+            "part_num": "STC2478"
+        },
+        {
+            "count": 1,
+            "dmc_army": "X5",
+            "included": false,
+            "key": 21,
+            "name": "LAMP, FILAMENT",
+            "nato_stock_num": "6240-99-737-7104",
+            "part_num": "STC3461"
+        },
+        {
+            "annotation": "Siren",
+            "count": 1,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 22,
+            "name": "SWITCH, PUSH",
+            "nato_stock_num": "5930-99-301-8338",
+            "part_num": "STC3668"
+        },
+        {
+            "count": 1,
+            "dmc_army": "X5",
+            "included": false,
+            "key": 23,
+            "name": "LAMP, FILAMENT",
+            "nato_stock_num": "6240-99-737-7104",
+            "part_num": "STC3461"
+        },
+        {
+            "annotation": "Isolation",
+            "count": 1,
+            "dmc_army": "6MT4",
+            "included": true,
+            "key": 24,
+            "name": "SWITCH, ROCKER",
+            "nato_stock_num": "5930-99-004-0383",
+            "part_num": "C38637L"
+        },
+        {
+            "count": 1,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 25,
+            "name": "HOUSING, PANEL, VEHICULAR OPERATION",
+            "nato_stock_num": "2510-99-705-6006",
+            "part_num": "STC4433"
+        }
+    ],
+    "table_path": "chapter_2-16/sub_chapter_2-16-4/diagram_1_1/table.png"
+}

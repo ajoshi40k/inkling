@@ -1,0 +1,224 @@
+{
+    "annotation_name": "Insulation",
+    "diagram_path": "chapter_2-13/sub_chapter_2-13-6/Insulation_2/diagram.png",
+    "table_data": [
+        {
+            "annotation": "Tunnel cover",
+            "count": 1,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 1,
+            "name": "MAT, FLOOR",
+            "nato_stock_num": "2540-99-215-6468",
+            "part_num": "BTR9320"
+        },
+        {
+            "annotation": "RH, front",
+            "count": 1,
+            "dmc_army": "7XDW",
+            "included": true,
+            "key": 2,
+            "name": "MAT, FLOOR",
+            "nato_stock_num": "2540-99-573-6269",
+            "part_num": "EAH104780"
+        },
+        {
+            "annotation": "LH, front",
+            "count": 1,
+            "dmc_army": "7XDW",
+            "included": true,
+            "key": 3,
+            "name": "MAT, FLOOR",
+            "nato_stock_num": "2540-99-573-6270",
+            "part_num": "EAH104790"
+        },
+        {
+            "annotation": "Dash centre",
+            "count": 1,
+            "dmc_army": "7XDW",
+            "included": true,
+            "key": 4,
+            "name": "INSULATION, THERMAL, VEHICULAR",
+            "nato_stock_num": "2540-99-681-5422",
+            "part_num": "ETD103270"
+        },
+        {
+            "annotation": "Dash side RH",
+            "count": 1,
+            "dmc_army": "7XDW",
+            "included": true,
+            "key": 5,
+            "name": "INSULATION, THERMAL, VEHICULAR",
+            "nato_stock_num": "2540-99-573-6324",
+            "part_num": "IPK100100"
+        },
+        {
+            "annotation": "Dash side LH",
+            "count": 1,
+            "dmc_army": "7XDW",
+            "included": true,
+            "key": 6,
+            "name": "INSULATION, THERMAL, VEHICULAR",
+            "nato_stock_num": "2540-99-573-6325",
+            "part_num": "IPK100110"
+        },
+        {
+            "annotation": "RH",
+            "count": 1,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 7,
+            "name": "TREADSTRIP",
+            "nato_stock_num": "2510-99-883-8766",
+            "part_num": "RRC3925"
+        },
+        {
+            "annotation": "LH",
+            "count": 1,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 8,
+            "name": "TREADSTRIP",
+            "nato_stock_num": "2510-99-883-8766",
+            "part_num": "RRC3925"
+        },
+        {
+            "count": 6,
+            "dmc_army": "G1",
+            "included": true,
+            "key": 9,
+            "name": "SCREW, TAPPING, THREAD FORMING",
+            "nato_stock_num": "5305-99-950-4416",
+            "part_num": "AB606041L"
+        },
+        {
+            "count": 2,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 10,
+            "name": "TREADSTRIP",
+            "nato_stock_num": "2510-99-883-8766",
+            "part_num": "RRC3925"
+        },
+        {
+            "count": 6,
+            "dmc_army": "G1",
+            "included": true,
+            "key": 11,
+            "name": "RIVET, BLIND",
+            "nato_stock_num": "5320-99-970-3518",
+            "part_num": "78248"
+        },
+        {
+            "annotation": "RH Seat base",
+            "count": 1,
+            "dmc_army": "7XDW",
+            "included": true,
+            "key": 12,
+            "name": "INSULATION, THERMAL, VEHICULAR",
+            "nato_stock_num": "2540-99-573-6290",
+            "part_num": "ET0100040"
+        },
+        {
+            "annotation": "LH Seat base",
+            "count": 1,
+            "dmc_army": "7XDW",
+            "included": true,
+            "key": 13,
+            "name": "INSULATION, THERMAL, VEHICULAR",
+            "nato_stock_num": "2540-99-573-6291",
+            "part_num": "ET0100050"
+        },
+        {
+            "annotation": ")Battery box )interior",
+            "count": 1,
+            "dmc_army": "7XDW",
+            "included": true,
+            "key": 14,
+            "name": "INSULATION, THERMAL, VEHICULAR",
+            "nato_stock_num": "2540-99-573-6286",
+            "part_num": "ET0100000"
+        },
+        {
+            "annotation": ")",
+            "count": 1,
+            "dmc_army": "7XDW",
+            "included": true,
+            "key": 15,
+            "name": "INSULATION, THERMAL, VEHICULAR",
+            "nato_stock_num": "2540-99-573-6287",
+            "part_num": "ET0100010"
+        },
+        {
+            "annotation": ")",
+            "count": 1,
+            "dmc_army": "7XDW",
+            "included": true,
+            "key": 16,
+            "name": "INSULATION, THERMAL, VEHICULAR",
+            "nato_stock_num": "2540-99-573-6288",
+            "part_num": "ET0100020"
+        },
+        {
+            "annotation": ")",
+            "count": 1,
+            "dmc_army": "7XDW",
+            "included": true,
+            "key": 17,
+            "name": "INSULATION, THERMAL, VEHICULAR",
+            "nato_stock_num": "2540-99-573-6289",
+            "part_num": "ET0100030"
+        },
+        {
+            "annotation": "90, RH rear wheel arch",
+            "count": 1,
+            "dmc_army": "7XDW",
+            "included": true,
+            "key": 18,
+            "name": "INSULATION, THERMAL, VEHICULA~",
+            "nato_stock_num": "2540-99-573-6283",
+            "part_num": "END100800"
+        },
+        {
+            "annotation": "90, LH rear wheelarch",
+            "count": 1,
+            "dmc_army": "7XDW",
+            "included": true,
+            "key": 19,
+            "name": "INSULATION, THERMAL, VEHICULAR",
+            "nato_stock_num": "2540-99-573-6284",
+            "part_num": "END100810"
+        },
+        {
+            "annotation": "90",
+            "count": 1,
+            "dmc_army": "7XDW",
+            "included": true,
+            "key": 20,
+            "name": "MAT, FLOOR",
+            "nato_stock_num": "2540-99-174-5496",
+            "part_num": "RRC7010"
+        },
+        {
+            "annotation": "RH rear quarter",
+            "count": 1,
+            "dmc_army": "7XDW",
+            "included": true,
+            "key": 21,
+            "name": "INSULATION, THERMAL, VEHICULAR",
+            "nato_stock_num": "2540-99-520-0429",
+            "part_num": "RRC7420PMA"
+        },
+        {
+            "annotation": "LH rear quarter",
+            "count": 1,
+            "dmc_army": "7XDW",
+            "included": true,
+            "key": 22,
+            "name": "INSULATION, THERMAL, VEHICULAR",
+            "nato_stock_num": "2540-99-641-7802",
+            "part_num": "RRC7419PMA"
+        }
+    ],
+    "table_path": "chapter_2-13/sub_chapter_2-13-6/Insulation_2/table.png"
+}

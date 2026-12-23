@@ -1,0 +1,151 @@
+{
+    "annotation_name": "Bar, stabilizer",
+    "diagram_path": "chapter_2-4/sub_chapter_2-4-13/Bar, stabilizer_1/diagram.png",
+    "table_data": [
+        {
+            "count": 2,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 2,
+            "name": "MOUNT, RESILIENT",
+            "nato_stock_num": "5340-99-730-3446",
+            "part_num": "NRC5674"
+        },
+        {
+            "count": 2,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 3,
+            "name": "SADDLE CLAMP",
+            "nato_stock_num": "5340-99-827-6558",
+            "part_num": "592773"
+        },
+        {
+            "count": 8,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 4,
+            "name": "SCREW, FLANGE",
+            "nato_stock_num": "2520-99-277-6018",
+            "part_num": "FS108251L"
+        },
+        {
+            "count": 8,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 5,
+            "name": "WASHER, FLAT",
+            "nato_stock_num": "5310-99-856-4224",
+            "part_num": "WA108056"
+        },
+        {
+            "count": 8,
+            "dmc_army": "G1",
+            "included": true,
+            "key": 6,
+            "name": "NUT, SELF-LOCKING, HEXAGON",
+            "nato_stock_num": "5310-99-122-5496",
+            "part_num": "NY108041L"
+        },
+        {
+            "count": 2,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 7,
+            "name": "BALL JOINT LINK ASSEMBLY",
+            "nato_stock_num": "2530-99-563-4954",
+            "part_num": "NTC1888"
+        },
+        {
+            "count": 2,
+            "dmc_army": "G1",
+            "included": true,
+            "key": 8,
+            "name": "WASHER, FLAT",
+            "nato_stock_num": "5310-99-799-9702",
+            "part_num": "WC112081L"
+        },
+        {
+            "count": 2,
+            "dmc_army": "G1",
+            "included": true,
+            "key": 9,
+            "name": "NUT, PLAIN, SLOTTED, HEXAGON",
+            "nato_stock_num": "5310-99-135-9042",
+            "part_num": "NC112046"
+        },
+        {
+            "count": 2,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 10,
+            "name": "PIN, COTTER",
+            "nato_stock_num": "5315-99-663-5766",
+            "part_num": "UYT500030"
+        },
+        {
+            "count": 2,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 11,
+            "name": "BOLT, SHOULDER",
+            "nato_stock_num": "5306-99-730-3447",
+            "part_num": "RYG501490"
+        },
+        {
+            "count": 2,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 12,
+            "name": "WASHER, FLAT",
+            "nato_stock_num": "5310-99-849-9919",
+            "part_num": "RYF500160"
+        },
+        {
+            "count": 4,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 13,
+            "name": "BUSHING, RUBBER",
+            "nato_stock_num": "5365-99-809-1703",
+            "part_num": "552819"
+        },
+        {
+            "count": 2,
+            "dmc_army": "G1",
+            "included": true,
+            "key": 14,
+            "name": "WASHER, FLAT",
+            "nato_stock_num": "5310-99~755-2674",
+            "part_num": "WC116101"
+        },
+        {
+            "count": 2,
+            "dmc_army": "G1",
+            "included": true,
+            "key": 15,
+            "name": "NUT, SELF-LOCKING, HEXAGON",
+            "nato_stock_num": "5310-99-122-5503",
+            "part_num": "NY116041L"
+        },
+        {
+            "annotation": "Shoehorn",
+            "count": 1,
+            "dmc_army": "7XD",
+            "included": false,
+            "key": 16,
+            "name": "WEIGHT PLATE",
+            "nato_stock_num": "9905-99-728-4806"
+        },
+        {
+            "count": 2,
+            "dmc_army": "7XD",
+            "included": false,
+            "key": 17,
+            "name": "CHASSIS BRACKET, ANTI-ROLL BAR",
+            "nato_stock_num": "5340-99-510-5916",
+            "part_num": "NRC5724"
+        }
+    ],
+    "table_path": "chapter_2-4/sub_chapter_2-4-13/Bar, stabilizer_1/table.png"
+}

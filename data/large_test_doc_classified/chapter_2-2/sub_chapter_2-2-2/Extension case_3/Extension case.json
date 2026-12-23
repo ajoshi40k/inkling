@@ -1,0 +1,216 @@
+{
+    "annotation_name": "Extension case",
+    "diagram_path": "chapter_2-2/sub_chapter_2-2-2/Extension case_3/diagram.png",
+    "table_data": [
+        {
+            "annotation": "U1030",
+            "count": 1,
+            "included": true,
+            "key": 1,
+            "name": "EXTENSION CASE ASSEMBLY",
+            "nato_stock_num": "NP",
+            "part_num": "FTC4522"
+        },
+        {
+            "annotation": "U1030",
+            "count": 1,
+            "included": false,
+            "key": 2,
+            "name": "PLUG BLANKING",
+            "nato_stock_num": "NP",
+            "part_num": "LYQ100050"
+        },
+        {
+            "count": 2,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 3,
+            "name": "PIN, SPRING",
+            "nato_stock_num": "2520-99-792-8059",
+            "part_num": "FRC2626"
+        },
+        {
+            "annotation": "U1030",
+            "count": 1,
+            "included": true,
+            "key": 4,
+            "name": "GATEPLATE GEAR SELECTOR",
+            "nato_stock_num": "NP",
+            "part_num": "FTC2392"
+        },
+        {
+            "count": 2,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 5,
+            "name": "SCREW, CAP, HEXAGON HEAD",
+            "nato_stock_num": "5306-99-400-7301",
+            "part_num": "FS108256"
+        },
+        {
+            "count": 1,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 6,
+            "name": "CABLE ASSEMBLY-SWITCH, ELECTRICAL",
+            "nato_stock_num": "6150-99-409-9734",
+            "part_num": "AMR3918"
+        },
+        {
+            "annotation": "Suffix J - ur:to gearbox 0538079",
+            "count": 1,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 7,
+            "name": "GASKET",
+            "nato_stock_num": "5330-99-844-9826",
+            "part_num": "232042"
+        },
+        {
+            "annotation": "U1030",
+            "count": 1,
+            "included": true,
+            "key": 8,
+            "name": "RING OIL FEED",
+            "nato_stock_num": "NP",
+            "part_num": "FTC4991"
+        },
+        {
+            "annotation": "U1030",
+            "count": 1,
+            "included": true,
+            "key": 9,
+            "name": "PUMP OIL",
+            "nato_stock_num": "NP",
+            "part_num": "FTC4206"
+        },
+        {
+            "annotation": "U1030",
+            "count": 1,
+            "included": true,
+            "key": 10,
+            "name": "0-RING",
+            "nato_stock_num": "5331-99-549-9022",
+            "part_num": "BZV1051"
+        },
+        {
+            "annotation": "U1030",
+            "count": 3,
+            "included": true,
+            "key": 11,
+            "name": "SCREW M5 X 30",
+            "nato_stock_num": "NP",
+            "part_num": "FTC4449"
+        },
+        {
+            "count": 1,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 12,
+            "name": "FILTER ELEMENT, FLUID",
+            "nato_stock_num": "2940-99-818-0394",
+            "part_num": "FRC7855"
+        },
+        {
+            "annotation": "U1030",
+            "count": 1,
+            "included": true,
+            "key": 13,
+            "name": "PIPE OIL INLET",
+            "nato_stock_num": "NP",
+            "part_num": "FTC3387"
+        },
+        {
+            "count": 1,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 14,
+            "name": "SEAL, PLAIN",
+            "nato_stock_num": "5330-99-709-4820",
+            "part_num": "FTC500010"
+        },
+        {
+            "annotation": "U1030",
+            "count": 16,
+            "included": true,
+            "key": 15,
+            "name": "COLLAR OIL SEAL",
+            "nato_stock_num": "NP",
+            "part_num": "FTC4021"
+        },
+        {
+            "count": 6,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 16,
+            "name": "BOLT, MACHINE",
+            "nato_stock_num": "5306-99-792-0780",
+            "part_num": "FRC4282"
+        },
+        {
+            "annotation": "U1030",
+            "count": 2,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 17,
+            "name": "BOLT FLANGE M8 X 85",
+            "nato_stock_num": "5306-99-970-2459",
+            "part_num": "FB108171L"
+        },
+        {
+            "annotation": "suffix J, U1030",
+            "count": 2,
+            "included": true,
+            "key": 18,
+            "name": "BOLT M8 X 70",
+            "nato_stock_num": "NP",
+            "part_num": "FB108141S"
+        },
+        {
+            "annotation": "U1030",
+            "count": 1,
+            "included": true,
+            "key": 19,
+            "name": "HOUSING THERMOSTAT",
+            "nato_stock_num": "NP",
+            "part_num": "FTC2687"
+        },
+        {
+            "count": 2,
+            "dmc_army": "6MT1",
+            "included": true,
+            "key": 20,
+            "name": "RING, SEALING, TOROIDAL",
+            "nato_stock_num": "5330-99-792-0896",
+            "part_num": "FTC1441"
+        },
+        {
+            "count": 2,
+            "dmc_army": "G1",
+            "included": true,
+            "key": 21,
+            "name": "SCREW, CAP, HEXAGON HEAD",
+            "nato_stock_num": "5305-99-122-5254",
+            "part_num": "FB108081L"
+        },
+        {
+            "count": 2,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 22,
+            "name": "SCREW, CAP, HEXAGON HEAD",
+            "nato_stock_num": "5305-99-255-9131",
+            "part_num": "1372612"
+        },
+        {
+            "annotation": "U1030",
+            "count": 1,
+            "included": true,
+            "key": 23,
+            "name": "SHAFT INHIBITION",
+            "nato_stock_num": "NP",
+            "part_num": "FTC3711"
+        }
+    ],
+    "table_path": "chapter_2-2/sub_chapter_2-2-2/Extension case_3/table.png"
+}

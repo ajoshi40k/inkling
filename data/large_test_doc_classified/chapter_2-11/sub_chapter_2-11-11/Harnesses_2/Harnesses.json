@@ -1,0 +1,87 @@
+{
+    "annotation_name": "Harnesses",
+    "diagram_path": "chapter_2-11/sub_chapter_2-11-11/Harnesses_2/diagram.png",
+    "table_data": [
+        {
+            "annotation": ")Radio )charging",
+            "count": 1,
+            "dmc_army": "7XDW",
+            "included": true,
+            "key": 20,
+            "name": "WIRING HARNESS, BRANCHED",
+            "nato_stock_num": "6150-99-573-6511",
+            "part_num": "YMW100610"
+        },
+        {
+            "annotation": ")",
+            "count": 3,
+            "dmc_army": "6MT1",
+            "included": true,
+            "key": 21,
+            "name": "STRAP, LINE SUPPORTING",
+            "nato_stock_num": "5340-99-195-5122",
+            "part_num": "568680"
+        },
+        {
+            "annotation": ")",
+            "count": 2,
+            "dmc_army": "7XDW",
+            "included": true,
+            "key": 22,
+            "name": "STRAP, LINE SUPPORTING",
+            "nato_stock_num": "5340-99-573-6114",
+            "part_num": "YQR10016L"
+        },
+        {
+            "annotation": ")",
+            "count": 5,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 23,
+            "name": "CLIP, SPRING TENSION",
+            "nato_stock_num": "5340-99-500-5166",
+            "part_num": "RRC8055"
+        },
+        {
+            "annotation": "Fuse box power supply",
+            "count": 1,
+            "dmc_army": "7XDW",
+            "included": true,
+            "key": 24,
+            "name": "LEAD, ELECTRICAL",
+            "nato_stock_num": "6150-99-573-6352",
+            "part_num": "IQE100010"
+        },
+        {
+            "annotation": "Waterproof 05-10 sqmm",
+            "count": 1,
+            "dmc_army": "7XDW",
+            "included": false,
+            "key": 25,
+            "name": "INSULATION SLEEVING, ELECTRICAL",
+            "nato_stock_num": "5970-99-372-2869",
+            "part_num": "YZV000010L"
+        },
+        {
+            "annotation": "Waterproof 10-25 sqmm",
+            "count": 1,
+            "dmc_army": "7XDW",
+            "included": false,
+            "key": 26,
+            "name": "INSULATION SLEEVING, ELECTRICAL",
+            "nato_stock_num": "5970-99-641-7828",
+            "part_num": "YZV100020L"
+        },
+        {
+            "annotation": "Waterproof 30-50 sqmm",
+            "count": 1,
+            "dmc_army": "7XDW",
+            "included": false,
+            "key": 27,
+            "name": "INSULATION SLEEVING, ELECTRICAL",
+            "nato_stock_num": "5970-99-201-8359",
+            "part_num": "YZV000030L"
+        }
+    ],
+    "table_path": "chapter_2-11/sub_chapter_2-11-11/Harnesses_2/table.png"
+}

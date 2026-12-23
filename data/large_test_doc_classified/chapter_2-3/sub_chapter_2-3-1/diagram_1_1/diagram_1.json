@@ -1,0 +1,172 @@
+{
+    "annotation_name": "diagram_1",
+    "diagram_path": "chapter_2-3/sub_chapter_2-3-1/diagram_1_1/diagram.png",
+    "table_data": [
+        {
+            "annotation": "Prefix 43D, suffix G, U1030",
+            "count": 1,
+            "included": true,
+            "key": 1,
+            "name": "HOUSING, FRONT . OUTPUT",
+            "nato_stock_num": "NP",
+            "part_num": "ICB500030"
+        },
+        {
+            "annotation": ")For",
+            "count": 1,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 2,
+            "name": "BOLT, MACHINE",
+            "nato_stock_num": "5306-99-535-6660",
+            "part_num": "SH214141"
+        },
+        {
+            "annotation": ")redundant )switch boss",
+            "count": 1,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 3,
+            "name": "WASHER, FLAT",
+            "nato_stock_num": "5310-99-061-2203",
+            "part_num": "ALU1403L"
+        },
+        {
+            "count": 1,
+            "dmc_army": "HI",
+            "included": true,
+            "key": 4,
+            "name": "LIQUID GASKET",
+            "nato_stock_num": "8040-99-773-4080",
+            "part_num": "FRC6103"
+        },
+        {
+            "count": 7,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 5,
+            "name": "SCREW, CAP, HEXAGON HEAD",
+            "nato_stock_num": "5305-99-230-0092",
+            "part_num": "FS108251ML"
+        },
+        {
+            "annotation": "U1030",
+            "count": 1,
+            "included": true,
+            "key": 6,
+            "name": "BOLT FLANGED M8X90",
+            "nato_stock_num": "5306-99-159-9261",
+            "part_num": "FB108181ML"
+        },
+        {
+            "count": 1,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 7,
+            "name": "COVER PLATE, ACCESS",
+            "nato_stock_num": "2510-99-788-7836",
+            "part_num": "FRC6104"
+        },
+        {
+            "count": 1,
+            "included": true,
+            "key": 8,
+            "name": "LIQUID GASKET",
+            "nato_stock_num": "NP",
+            "part_num": "FRC6103"
+        },
+        {
+            "count": 7,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 9,
+            "name": "SCREW, CAP, HEXAGON HEAD",
+            "nato_stock_num": "5305-99-230-0092",
+            "part_num": "FS108251ML"
+        },
+        {
+            "annotation": "Prefix 22D, suffix F & G",
+            "count": 1,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 10,
+            "name": "HOUSING,",
+            "nato_stock_num": "3040-99-821-3643",
+            "part_num": "IGE500020"
+        },
+        {
+            "count": 1,
+            "dmc_army": "HI",
+            "included": true,
+            "key": 11,
+            "name": "LIQUID GASKET",
+            "nato_stock_num": "8040-99-773-4080",
+            "part_num": "FRC6103"
+        },
+        {
+            "count": 6,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 12,
+            "name": "BOLT, MACHINE",
+            "nato_stock_num": "5306-99-777-0763",
+            "part_num": "FB108111L"
+        },
+        {
+            "annotation": "Prefix 22D, suffix F & G U1030",
+            "count": 1,
+            "included": true,
+            "key": 13,
+            "name": "PLUG CUP",
+            "nato_stock_num": "5340-99-769-1446",
+            "part_num": "FTC5427"
+        },
+        {
+            "count": 1,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 14,
+            "name": "PIPE, BREATHER",
+            "nato_stock_num": "2520-99-957-6058",
+            "part_num": "FRC9427"
+        },
+        {
+            "count": 1,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 15,
+            "name": "BOLT, FLUID PASSAGE",
+            "nato_stock_num": "4730-99-137-6379",
+            "part_num": "595478"
+        },
+        {
+            "count": 2,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 16,
+            "name": "GASKET",
+            "nato_stock_num": "5330-99-850-0226",
+            "part_num": "232039"
+        },
+        {
+            "count": 1,
+            "dmc_army": "6MT1",
+            "included": true,
+            "key": 17,
+            "name": "RING, SEALING, TOROIDAL",
+            "nato_stock_num": "5330-99-792-0870",
+            "part_num": "FRC5575"
+        },
+        {
+            "annotation": "300m I",
+            "count": 1,
+            "dmc_army": "7XDW",
+            "included": false,
+            "key": 18,
+            "name": "SEALING COMPOUND",
+            "nato_stock_num": "8030-99-720-4947",
+            "part_num": "STC4404"
+        }
+    ],
+    "table_path": "chapter_2-3/sub_chapter_2-3-1/diagram_1_1/table.png"
+}

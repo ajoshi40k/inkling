@@ -1,0 +1,145 @@
+{
+    "annotation_name": "diagram_2",
+    "diagram_path": "chapter_2-1/sub_chapter_2-1-16/diagram_2_2/diagram.png",
+    "table_data": [
+        {
+            "count": 1,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 1,
+            "name": "SPILL RETURN RAIL ASSEMBLY",
+            "nato_stock_num": "2815-99-902-6802",
+            "part_num": "MJN100910"
+        },
+        {
+            "count": 1,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 2,
+            "name": "TUBE ASSEMBLY, METAL No1",
+            "nato_stock_num": "4710-12-341-5767",
+            "part_num": "STC1694"
+        },
+        {
+            "count": 1,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 3,
+            "name": "TUBE ASSEMBLY, METAL No2",
+            "nato_stock_num": "4710-12-341-5768",
+            "part_num": "STC1695"
+        },
+        {
+            "count": 1,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 4,
+            "name": "TUBE ASSEMBLY, METAL No3",
+            "nato_stock_num": "4710-12-341-5769",
+            "part_num": "STC1696"
+        },
+        {
+            "count": 1,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 5,
+            "name": "TUBE ASSEMBLY, METAL No4",
+            "nato_stock_num": "4710-12-341-5770",
+            "part_num": "STC1697"
+        },
+        {
+            "count": 4,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 6,
+            "name": "INJECTOR ASSEMBLY",
+            "nato_stock_num": "2910-99-820-3241",
+            "part_num": "ERR3339"
+        },
+        {
+            "count": 4,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 7,
+            "name": "CLAMP, INJECTOR",
+            "nato_stock_num": "2910-99-738-4244",
+            "part_num": "ERR3780"
+        },
+        {
+            "annotation": "Contains 4 banjo bolts and 8 joint washers",
+            "count": 1,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 9,
+            "name": "KIT, BOLT, FLUID PASSAGE",
+            "nato_stock_num": "4730-99-517-3131",
+            "part_num": "STC3297"
+        },
+        {
+            "count": 8,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 10,
+            "name": "WASHER, FLAT",
+            "nato_stock_num": "5310-99-498-8538",
+            "part_num": "ERR1304"
+        },
+        {
+            "count": 4,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 11,
+            "name": "NUT, PLAIN, EXTENDED WASHER, HEXAGON",
+            "nato_stock_num": "5310-99-499-8033",
+            "part_num": "FN10804f?"
+        },
+        {
+            "annotation": "4 pipes",
+            "count": 2,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 12,
+            "name": "STRAP, RETAINING",
+            "nato_stock_num": "5340-99-832-3152",
+            "part_num": "STC1738"
+        },
+        {
+            "annotation": "2 pipes",
+            "count": 2,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 13,
+            "name": "STRAP, RETAINING",
+            "nato_stock_num": "5340-99-136-3460",
+            "part_num": "STC1739"
+        },
+        {
+            "count": 4,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 14,
+            "name": "PIN, STRAIGHT, HEADLESS",
+            "nato_stock_num": "5315-99-131-1498",
+            "part_num": "ERR3468"
+        },
+        {
+            "count": 4,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 15,
+            "name": "WASHER, SEAL, INJECTOR",
+            "nato_stock_num": "5310-99-197-3955",
+            "part_num": "ERR4621"
+        },
+        {
+            "count": 1,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 16,
+            "name": "CLIP, SPRING TENSION",
+            "nato_stock_num": "5340-99-439-2212",
+            "part_num": "DCP7384L"
+        }
+    ],
+    "table_path": "chapter_2-1/sub_chapter_2-1-16/diagram_2_2/table.png"
+}

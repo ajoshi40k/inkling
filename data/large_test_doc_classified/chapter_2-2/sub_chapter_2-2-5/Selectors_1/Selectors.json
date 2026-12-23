@@ -1,0 +1,243 @@
+{
+    "annotation_name": "Selectors",
+    "diagram_path": "chapter_2-2/sub_chapter_2-2-5/Selectors_1/diagram.png",
+    "table_data": [
+        {
+            "annotation": "U1030",
+            "count": 11,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 1,
+            "name": "SHAFT, STRAIGHT",
+            "nato_stock_num": "3040\"99-052-0490",
+            "part_num": "FTC4588"
+        },
+        {
+            "annotation": "U1030",
+            "count": 1,
+            "included": true,
+            "key": 2,
+            "name": "FORK SELECTOR 1ST 2ND",
+            "nato_stock_num": "NP",
+            "part_num": "FTC3581"
+        },
+        {
+            "annotation": "U1030",
+            "count": 2,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 3,
+            "name": "BALL, BEARING",
+            "nato_stock_num": "3110-99-316-3788",
+            "part_num": "FTC4596"
+        },
+        {
+            "annotation": "U1030",
+            "count": 1,
+            "included": true,
+            "key": 4,
+            "name": "QUADRANT",
+            "nato_stock_num": "NP",
+            "part_num": "FTC5120"
+        },
+        {
+            "annotation": "U1030",
+            "count": 1,
+            "included": true,
+            "key": 5,
+            "name": "PIN YOKE SELECTOR",
+            "nato_stock_num": "NP",
+            "part_num": "FTC1488"
+        },
+        {
+            "count": 1,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 6,
+            "name": "SHAFT, STRAIGHT",
+            "nato_stock_num": "2520-99-792-0790",
+            "part_num": "FRC7334"
+        },
+        {
+            "count": 1,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 7,
+            "name": "QUADRANT, SELECTOR SHAFT",
+            "nato_stock_num": "2520-99-792-0796",
+            "part_num": "FRC7333"
+        },
+        {
+            "count": 1,
+            "dmc_army": "6MT1",
+            "included": true,
+            "key": 8,
+            "name": "PIN, SPRING",
+            "nato_stock_num": "5315-99-792-0800",
+            "part_num": "FRC7335"
+        },
+        {
+            "count": 1,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 9,
+            "name": "ROLLER, QUADRANT",
+            "nato_stock_num": "2520-99-792-0798",
+            "part_num": "FRC4435"
+        },
+        {
+            "count": 1,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 10,
+            "name": "PIN, GROOVED, HEADED",
+            "nato_stock_num": "5315-99-792-0797",
+            "part_num": "FRC4434"
+        },
+        {
+            "count": 1,
+            "dmc_army": "46MT1",
+            "included": true,
+            "key": 11,
+            "name": "RING, RETAINING",
+            "nato_stock_num": "5365-99-942-5709",
+            "part_num": "CR120105L"
+        },
+        {
+            "count": 1,
+            "dmc_army": "6MT1",
+            "included": true,
+            "key": 12,
+            "name": "RING, SEALING, TOROIDAL",
+            "nato_stock_num": "5330-99-538-7773",
+            "part_num": "FRC4951"
+        },
+        {
+            "count": 1,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 13,
+            "name": "YOKE, SELECTOR SHAFT",
+            "nato_stock_num": "2520-99-792-0791",
+            "part_num": "FRC5864"
+        },
+        {
+            "count": 1,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 14,
+            "name": "SETSCREW",
+            "nato_stock_num": "5305-99-907-6568",
+            "part_num": "UYP500110"
+        },
+        {
+            "count": 1,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 15,
+            "name": "BUSHING, NONMETALLIC",
+            "nato_stock_num": "2520-99-792-0792",
+            "part_num": "FRC5859"
+        },
+        {
+            "count": 1,
+            "dmc_army": "6MT1",
+            "included": true,
+            "key": 16,
+            "name": "RING, RETAINING",
+            "nato_stock_num": "5365-99-792-0793",
+            "part_num": "CR120335L"
+        },
+        {
+            "annotation": "U1030",
+            "count": 1,
+            "included": true,
+            "key": 17,
+            "name": "FORK SELECTOR 3RD 4TH",
+            "nato_stock_num": "NP",
+            "part_num": "FTC3582"
+        },
+        {
+            "annotation": "U1030",
+            "count": 1,
+            "included": true,
+            "key": 18,
+            "name": "INTERLOCK",
+            "nato_stock_num": "NP",
+            "part_num": "FTC3370"
+        },
+        {
+            "count": 1,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 19,
+            "name": "RETAINER, INTERLOCK SPOOL",
+            "nato_stock_num": "2520-99-787-5429",
+            "part_num": "FRC8239"
+        },
+        {
+            "count": 1,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 20,
+            "name": "0-RING",
+            "nato_stock_num": "5331-99-736-4041",
+            "part_num": "FTC3975"
+        },
+        {
+            "annotation": "U1030",
+            "count": 1,
+            "included": true,
+            "key": 21,
+            "name": "FORK SELECTOR 5TH/ REV",
+            "nato_stock_num": "NP",
+            "part_num": "FTC3583"
+        },
+        {
+            "annotation": "U1030",
+            "count": 1,
+            "included": true,
+            "key": 22,
+            "name": "INTERLOCK",
+            "nato_stock_num": "NP",
+            "part_num": "FTC2885"
+        },
+        {
+            "count": 2,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 23,
+            "name": "SPRING, HELICAL, COMPRESSION",
+            "nato_stock_num": "5360-99-503-3219",
+            "part_num": "FTC3382"
+        },
+        {
+            "count": 1,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 24,
+            "name": "PLUG, MACHINE THREAD",
+            "nato_stock_num": "5365-99-872-8013",
+            "part_num": "FTC4108"
+        },
+        {
+            "annotation": "U1030",
+            "count": 2,
+            "included": true,
+            "key": 25,
+            "name": "SCREW",
+            "nato_stock_num": "NP",
+            "part_num": "SH106161M"
+        },
+        {
+            "annotation": "U1030",
+            "count": 2,
+            "included": true,
+            "key": 26,
+            "name": "PIN LOCKING",
+            "nato_stock_num": "NP",
+            "part_num": "FRC8127"
+        }
+    ],
+    "table_path": "chapter_2-2/sub_chapter_2-2-5/Selectors_1/table.png"
+}

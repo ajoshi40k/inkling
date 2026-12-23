@@ -1,0 +1,156 @@
+{
+    "annotation_name": "Master cylinder and servo",
+    "diagram_path": "chapter_2-7/sub_chapter_2-7-1/Master cylinder and servo_1/diagram.png",
+    "table_data": [
+        {
+            "count": 1,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 1,
+            "name": "CYLINDER ASSEMBLY, HYDRAULIC BRAKE, MASTER",
+            "nato_stock_num": "2530-99-533-9660",
+            "part_num": "LR013018"
+        },
+        {
+            "count": 1,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 2,
+            "name": "CAP, FILLER OPENING",
+            "nato_stock_num": "2530-99-617-3240",
+            "part_num": "SJL100200"
+        },
+        {
+            "count": 1,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 3,
+            "name": "PARTS KIT, HYDRAULIC RESERVOIR",
+            "nato_stock_num": "2530-99-851-0359",
+            "part_num": "SJJ100351"
+        },
+        {
+            "count": 1,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 4,
+            "name": "BRAKE BOOSTER ASSEMBLY, MASTER CYLINDER",
+            "nato_stock_num": "2530-99-304-7055",
+            "part_num": "LR013488"
+        },
+        {
+            "count": 4,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 5,
+            "name": "WASHER, FLAT",
+            "nato_stock_num": "5310-99-856-4224",
+            "part_num": "WA108056"
+        },
+        {
+            "count": 4,
+            "dmc_army": "G1",
+            "included": true,
+            "key": 6,
+            "name": "NUT, SELF-LOCKING, HEXAGON",
+            "nato_stock_num": "5310-99-122-5496",
+            "part_num": "NY108041L"
+        },
+        {
+            "count": 1,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 7,
+            "name": "VALVE, CHECK",
+            "nato_stock_num": "4820-99-127-4678",
+            "part_num": "STC493"
+        },
+        {
+            "annotation": "RH Stg- Non EGR -engine prefix 15L",
+            "count": 1,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 8,
+            "name": "TUBING ASSEMBLY, NONMETALLIC",
+            "nato_stock_num": "4720-99-926-3623",
+            "part_num": "ANR2783"
+        },
+        {
+            "count": 1,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 9,
+            "name": "CLIP, SPRING TENSION",
+            "nato_stock_num": "5340-99-702-1429",
+            "part_num": "ANR2781"
+        },
+        {
+            "count": 2,
+            "dmc_army": "G1",
+            "included": true,
+            "key": 10,
+            "name": "NUT, SELF-LOCKING, HEXAGON",
+            "nato_stock_num": "5310-99-122-5496",
+            "part_num": "NY108041L"
+        },
+        {
+            "count": 2,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 11,
+            "name": "WASHER, FLAT",
+            "nato_stock_num": "5310-99-856-4224",
+            "part_num": "WA108056"
+        },
+        {
+            "annotation": "Waterproof vehicles",
+            "count": 1,
+            "dmc_army": "7XDW",
+            "included": true,
+            "key": 12,
+            "name": "PARTS KIT, BRAKE BOOSTER",
+            "nato_stock_num": "2530-99-573-6559",
+            "part_num": "STC4292"
+        },
+        {
+            "annotation": "25 g tube",
+            "count": 1,
+            "dmc_army": "7XDW",
+            "included": false,
+            "key": 13,
+            "name": "GREASE",
+            "nato_stock_num": "9150-99-395-7911",
+            "part_num": "STC4420"
+        },
+        {
+            "count": 1,
+            "dmc_army": "7XD",
+            "included": false,
+            "key": 14,
+            "name": "OVERHAUL KIT, MASTER CYLINDER",
+            "nato_stock_num": "2530-99-398-0507",
+            "part_num": "STC491"
+        },
+        {
+            "annotation": "M/cyl to servo",
+            "count": 1,
+            "dmc_army": "7XD",
+            "included": false,
+            "key": 15,
+            "name": "0-RING",
+            "nato_stock_num": "5331-99-551-1077",
+            "part_num": "EJP1504L"
+        },
+        {
+            "annotation": "Servo to pedal box",
+            "count": 1,
+            "dmc_army": "7XD",
+            "included": false,
+            "key": 16,
+            "name": "GASKET",
+            "nato_stock_num": "5330-99-517-2899",
+            "part_num": "NTC5017"
+        }
+    ],
+    "table_path": "chapter_2-7/sub_chapter_2-7-1/Master cylinder and servo_1/table.png"
+}

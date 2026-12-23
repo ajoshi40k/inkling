@@ -1,0 +1,145 @@
+{
+    "annotation_name": "diagram_1",
+    "diagram_path": "chapter_2-1/sub_chapter_2-1-22/diagram_1_1/diagram.png",
+    "table_data": [
+        {
+            "annotation": "Main generator-Fitted to all non-EGR vehicles engine prefix 15L",
+            "count": 1,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 1,
+            "name": "GENERA TOR, ENGINE ACCESSORY",
+            "nato_stock_num": "2920-99-500-4584",
+            "part_num": "RRC8642"
+        },
+        {
+            "annotation": "Supplied with leads and plastic dust cover",
+            "count": 1,
+            "dmc_army": "7XDW",
+            "included": true,
+            "key": 2,
+            "name": "COVER, ELECTRICAL GENERATOR",
+            "nato_stock_num": "2920-99-573-6494",
+            "part_num": "YLR100170"
+        },
+        {
+            "count": 1,
+            "dmc_army": "7XDW",
+            "included": true,
+            "key": 3,
+            "name": "WIRING HARNESS",
+            "nato_stock_num": "6150-99-573-6497",
+            "part_num": "YLS100080"
+        },
+        {
+            "count": 3,
+            "dmc_army": "7XDW",
+            "included": true,
+            "key": 4,
+            "name": "BOLT, MACHINE",
+            "nato_stock_num": "5306-99-573-6491",
+            "part_num": "YLD100080"
+        },
+        {
+            "annotation": "Supplied with brushes and protective cap",
+            "count": 1,
+            "dmc_army": "7XDW",
+            "included": true,
+            "key": 5,
+            "name": "REGULATOR, ENGINE GENERATOR",
+            "nato_stock_num": "2920-99-573-6498",
+            "part_num": "YLS100090"
+        },
+        {
+            "count": 1,
+            "dmc_army": "7XDW",
+            "included": true,
+            "key": 6,
+            "name": "BRUSH, ELECTRICAL",
+            "nato_stock_num": "5977-99-573-6490",
+            "part_num": "YKR100050"
+        },
+        {
+            "annotation": "Supplied with nut and washer",
+            "count": 1,
+            "dmc_army": "7XDW",
+            "included": true,
+            "key": 7,
+            "name": "PULLEY, GROOVE",
+            "nato_stock_num": "3020-99-573-6435",
+            "part_num": "PQZ100020"
+        },
+        {
+            "annotation": "B terminal",
+            "count": 1,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 8,
+            "name": "NUT, PLAIN, EXTENDED WASHER, HEXAGON .",
+            "nato_stock_num": "5310-99-601-8073",
+            "part_num": "FN106047L"
+        },
+        {
+            "annotation": "D terminal",
+            "count": 1,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 9,
+            "name": "NUT, PLAIN, EXTENDED WASHER, HEXAGON",
+            "nato_stock_num": "5310-99-414-6661",
+            "part_num": "FN105047L"
+        },
+        {
+            "count": 1,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 10,
+            "name": "SCREW, CAP, HEXAGON HEAD",
+            "nato_stock_num": "5305-99-255-9131",
+            "part_num": "1372612"
+        },
+        {
+            "count": 1,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 11,
+            "name": "BOLT, MACHINE",
+            "nato_stock_num": "5306-99-599-0642",
+            "part_num": "FB108251"
+        },
+        {
+            "count": 1,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 12,
+            "name": "NUT, SELF-LOCKING, EXTENDED WASHER, HEXAGON",
+            "nato_stock_num": "5310-99-940-6401",
+            "part_num": "FX108046"
+        },
+        {
+            "count": 1,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 13,
+            "name": "DUCT ASSEMBLY, AIR",
+            "nato_stock_num": "2920-99-614-7604",
+            "part_num": "AMR5127"
+        },
+        {
+            "count": 1,
+            "dmc_army": "6MT1",
+            "included": true,
+            "key": 14,
+            "name": "CLAMP, HOSE",
+            "nato_stock_num": "4730-99-420-3230",
+            "part_num": "CN100508L"
+        },
+        {
+            "count": 1,
+            "included": false,
+            "key": 0,
+            "name": ""
+        }
+    ],
+    "table_path": "chapter_2-1/sub_chapter_2-1-22/diagram_1_1/table.png"
+}

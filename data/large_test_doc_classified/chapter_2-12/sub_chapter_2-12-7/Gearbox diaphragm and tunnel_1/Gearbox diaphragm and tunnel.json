@@ -1,0 +1,115 @@
+{
+    "annotation_name": "Gearbox diaphragm and tunnel",
+    "diagram_path": "chapter_2-12/sub_chapter_2-12-7/Gearbox diaphragm and tunnel_1/diagram.png",
+    "table_data": [
+        {
+            "count": 1,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 1,
+            "name": "PANEL, DIAPHRAGM",
+            "nato_stock_num": "2510-99-766-5156",
+            "part_num": "RTC6826"
+        },
+        {
+            "count": 1,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 2,
+            "name": "PLASTICS STRIP, PRESSURE SENSITIVE ADHESIVE COATED",
+            "nato_stock_num": "9330-99-721-4452",
+            "part_num": "MRC8626"
+        },
+        {
+            "count": 9,
+            "dmc_army": "G1",
+            "included": true,
+            "key": 3,
+            "name": "SCREW, TAPPING, THREAD FORMING",
+            "nato_stock_num": "5305-99-137-2811",
+            "part_num": "AB614061L"
+        },
+        {
+            "count": 9,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 4,
+            "name": "WASHER, FLAT",
+            "nato_stock_num": "5310-99-977-1694",
+            "part_num": "MRC5527"
+        },
+        {
+            "count": 9,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 5,
+            "name": "LOKUT NUT",
+            "nato_stock_num": "2590-99-321-5616",
+            "part_num": "CZA4705L"
+        },
+        {
+            "count": 1,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 6,
+            "name": "PANEL, BODY, VEHICULAR",
+            "nato_stock_num": "2510-99-460-0029",
+            "part_num": "ADF710070"
+        },
+        {
+            "count": 1,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 7,
+            "name": "SEAL, NONMETALLIC STRIP",
+            "nato_stock_num": "5330-99-427-7905",
+            "part_num": "MUC1237"
+        },
+        {
+            "count": 15,
+            "dmc_army": "G1",
+            "included": true,
+            "key": 8,
+            "name": "SCREW, TAPPING, THREAD FORMING",
+            "nato_stock_num": "5305-99-977-3272",
+            "part_num": "AB614082"
+        },
+        {
+            "count": 15,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 910,
+            "name": "WASHER, FLAT",
+            "nato_stock_num": "5310-99-977-1694",
+            "part_num": "MRC5527"
+        },
+        {
+            "count": 15,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 10,
+            "name": "LOKUT NUT",
+            "nato_stock_num": "2590-99-321-5616",
+            "part_num": "CZA4705L"
+        },
+        {
+            "count": 1,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 11,
+            "name": "BOOT, DUST AND MOISTURE SEAL",
+            "nato_stock_num": "2530-99-720-8137",
+            "part_num": "BTR1698"
+        },
+        {
+            "count": 1,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 12,
+            "name": "PAD, INSULATION",
+            "nato_stock_num": "2540-99-721-7184",
+            "part_num": "ETX500050"
+        }
+    ],
+    "table_path": "chapter_2-12/sub_chapter_2-12-7/Gearbox diaphragm and tunnel_1/table.png"
+}

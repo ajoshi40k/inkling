@@ -1,0 +1,107 @@
+{
+    "annotation_name": "Support racking",
+    "diagram_path": "chapter_2-11/sub_chapter_2-11-31/Support racking_2/diagram.png",
+    "table_data": [
+        {
+            "count": 1,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 1,
+            "name": "RACK, RADIO",
+            "nato_stock_num": "2540-99-769-8834",
+            "part_num": "RRC8225"
+        },
+        {
+            "count": 1,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 2,
+            "name": "RACK, RADIO",
+            "nato_stock_num": "2540-99-371-0325",
+            "part_num": "RRC8226"
+        },
+        {
+            "count": 1,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 3,
+            "name": "CHANNEL, EQUIPMENT RACK",
+            "nato_stock_num": "2540-99-827-5425",
+            "part_num": "396112"
+        },
+        {
+            "count": 86,
+            "dmc_army": "G1",
+            "included": true,
+            "key": 4,
+            "name": "SCREW, CAP, HEXAGON HEAD",
+            "nato_stock_num": "5306-99-400-7301",
+            "part_num": "FS108256"
+        },
+        {
+            "count": 6,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 5,
+            "name": "SCREW, CAP, HEXAGON HEAD",
+            "nato_stock_num": "5305-99-737-6170",
+            "part_num": "FS106206"
+        },
+        {
+            "count": 12,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 6,
+            "name": "PLAIN WASHER",
+            "nato_stock_num": "5310-99-754-3600",
+            "part_num": "MRC5525"
+        },
+        {
+            "count": 6,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 7,
+            "name": "NUT, SELF-LOCKING, HEXAGON",
+            "nato_stock_num": "5310-99-499-8033",
+            "part_num": "FY106046"
+        },
+        {
+            "count": 2,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 8,
+            "name": "BOLT, U",
+            "nato_stock_num": "5306-99-702-1798",
+            "part_num": "RRC8421"
+        },
+        {
+            "count": 20,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 9,
+            "name": "WASHER, FLAT",
+            "nato_stock_num": "5310-99-856-4224",
+            "part_num": "WA108056"
+        },
+        {
+            "count": 12,
+            "dmc_army": "G1",
+            "included": true,
+            "key": 10,
+            "name": "NUT, SELF-LOCKING, HEXAGON",
+            "nato_stock_num": "5310-99-122-5496",
+            "part_num": "NY108041L"
+        },
+        {
+            "annotation": "Edge protection",
+            "count": 1,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 11,
+            "name": "SEAL, DRAIN CHANNEL",
+            "nato_stock_num": "2540-99-951-3900",
+            "part_num": "MWC2567"
+        }
+    ],
+    "table_path": "chapter_2-11/sub_chapter_2-11-31/Support racking_2/table.png"
+}

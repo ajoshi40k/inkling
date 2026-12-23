@@ -1,0 +1,124 @@
+{
+    "annotation_name": "Batte",
+    "diagram_path": "chapter_2-11/sub_chapter_2-11-31/Batte_5/diagram.png",
+    "table_data": [
+        {
+            "count": 1,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 1,
+            "name": "TUBING, NONMETALLIC",
+            "nato_stock_num": "4720-99-192-4672",
+            "part_num": "RRC4960"
+        },
+        {
+            "count": 4,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 2,
+            "name": "TEE, HOSE",
+            "nato_stock_num": "4730-99-957-1765",
+            "part_num": "RRC8266"
+        },
+        {
+            "count": 2,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 3,
+            "name": "CLAMP, LOOP",
+            "nato_stock_num": "5340-99-591-3292",
+            "part_num": "CP105081L"
+        },
+        {
+            "count": 2,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 4,
+            "name": "SCREW, MACHINE",
+            "nato_stock_num": "5305-99-192-1465",
+            "part_num": "SE105201L"
+        },
+        {
+            "count": 2,
+            "dmc_army": "G1",
+            "included": true,
+            "key": 5,
+            "name": "WASHER, FLAT",
+            "nato_stock_num": "5310-99-122-3032",
+            "part_num": "WA105001L"
+        },
+        {
+            "count": 1,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 6,
+            "name": "NUT, PLAIN, BLIND RIVET",
+            "nato_stock_num": "5310-99-702-1797",
+            "part_num": "NN105011"
+        },
+        {
+            "count": 1,
+            "dmc_army": "G1",
+            "included": true,
+            "key": 7,
+            "name": "NUT, SELF-LOCKING, HEXAGON",
+            "nato_stock_num": "5310-99-122-5494",
+            "part_num": "NY105041L"
+        },
+        {
+            "count": 1,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 8,
+            "name": "GROMMET, PLASTICS",
+            "nato_stock_num": "5325-99-096-3285",
+            "part_num": "RRC4965"
+        },
+        {
+            "count": 2,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 9,
+            "name": "GROMMET, NONMETALLIC",
+            "nato_stock_num": "5325-99-730-5039",
+            "part_num": "RRC5074"
+        },
+        {
+            "count": 1,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 10,
+            "name": "COVER",
+            "nato_stock_num": "2590-99-500-9639",
+            "part_num": "RRC8459"
+        },
+        {
+            "count": 3,
+            "dmc_army": "G1",
+            "included": true,
+            "key": 11,
+            "name": "RIVET, BLIND",
+            "nato_stock_num": "5320-99-970-3518",
+            "part_num": "78248"
+        },
+        {
+            "count": 1,
+            "dmc_army": "7XDW",
+            "included": true,
+            "key": 12,
+            "name": "CAP, PROTECTIVE, DUST AND MOISTURE SEAL",
+            "nato_stock_num": "5340-99-573-6445",
+            "part_num": "RRC5110"
+        },
+        {
+            "count": 1,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 13,
+            "name": "PLATE, INSTRUCTION",
+            "nato_stock_num": "9905-99-660-6531",
+            "part_num": "RRC4966"
+        }
+    ],
+    "table_path": "chapter_2-11/sub_chapter_2-11-31/Batte_5/table.png"
+}

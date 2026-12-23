@@ -1,0 +1,64 @@
+{
+    "annotation_name": "Reservoir, remote, power steering pump assembly",
+    "diagram_path": "chapter_2-5/sub_chapter_2-5-4/Reservoir, remote, power steering pump assembly_1/diagram.png",
+    "table_data": [
+        {
+            "annotation": "U1030",
+            "count": 1,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 1,
+            "name": "RESERVOIR, REMOTE, POWER STEERING PUMP ASSEMBLY",
+            "nato_stock_num": "2530-99647-9937",
+            "part_num": "QFX000040"
+        },
+        {
+            "annotation": "U1030.",
+            "count": 1,
+            "included": true,
+            "key": 2,
+            "name": "CAP, FILLER OPENING",
+            "nato_stock_num": "NP",
+            "part_num": "NTC2723"
+        },
+        {
+            "annotation": "U1030",
+            "count": 1,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 3,
+            "name": "BRACKET, MOUNTING",
+            "nato_stock_num": "5340-99-512-1250",
+            "part_num": "QEU500100"
+        },
+        {
+            "annotation": "U1030",
+            "count": 1,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 4,
+            "name": "SCREW, CAP, HEXAGON HEAD",
+            "nato_stock_num": "5305-99-737-6170",
+            "part_num": "FS106206"
+        },
+        {
+            "count": 3,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 5,
+            "name": "NUT, PLAIN, EXTENDED WASHER, HEXAGON",
+            "nato_stock_num": "5310-99-601-8073",
+            "part_num": "FN106047L"
+        },
+        {
+            "count": 1,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 6,
+            "name": "HOSE, PREFORMED",
+            "nato_stock_num": "4720-99-417-6189",
+            "part_num": "ANR2129"
+        }
+    ],
+    "table_path": "chapter_2-5/sub_chapter_2-5-4/Reservoir, remote, power steering pump assembly_1/table.png"
+}

@@ -1,0 +1,43 @@
+{
+    "annotation_name": "Glow plug timer unit",
+    "diagram_path": "chapter_2-11/sub_chapter_2-11-25/Glow plug timer unit_1/diagram.png",
+    "table_data": [
+        {
+            "count": 1,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 1,
+            "name": "GLOW PLUG TIMER UNIT",
+            "nato_stock_num": "2815-99-911-5804",
+            "part_num": "ERR4085"
+        },
+        {
+            "count": 1,
+            "dmc_army": "G1",
+            "included": true,
+            "key": 2,
+            "name": "SCREW, TAPPING, THREAD FORMING",
+            "nato_stock_num": "5305-99-666-3074",
+            "part_num": "AB612051L"
+        },
+        {
+            "count": 1,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 3,
+            "name": "WASHER, LOCK",
+            "nato_stock_num": "5310-99-796-7544",
+            "part_num": "WE600041L"
+        },
+        {
+            "annotation": "Connects glow plug timer to main harness, U1030",
+            "count": 1,
+            "dmc_army": "7XD",
+            "included": false,
+            "key": 4,
+            "name": "SUPPRESSOR INTERFACE HARNESS",
+            "nato_stock_num": "NP"
+        }
+    ],
+    "table_path": "chapter_2-11/sub_chapter_2-11-25/Glow plug timer unit_1/table.png"
+}

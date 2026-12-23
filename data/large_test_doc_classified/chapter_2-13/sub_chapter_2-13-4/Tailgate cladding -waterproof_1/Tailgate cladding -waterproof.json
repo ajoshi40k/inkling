@@ -1,0 +1,34 @@
+{
+    "annotation_name": "Tailgate cladding -waterproof",
+    "diagram_path": "chapter_2-13/sub_chapter_2-13-4/Tailgate cladding -waterproof_1/diagram.png",
+    "table_data": [
+        {
+            "count": 1,
+            "dmc_army": "7XDW",
+            "included": true,
+            "key": 1,
+            "name": "PANEL, INTERIOR, VEHICULAR DOOR",
+            "nato_stock_num": "2510-99-573-6255",
+            "part_num": "DGP101060"
+        },
+        {
+            "count": 1,
+            "dmc_army": "7XDW",
+            "included": true,
+            "key": 2,
+            "name": "ANGLE, STRUCTURAL",
+            "nato_stock_num": "9540-99-446-4445",
+            "part_num": "EAN101540"
+        },
+        {
+            "count": 18,
+            "dmc_army": "G1\"",
+            "included": true,
+            "key": 3,
+            "name": "RIVET, BLIND",
+            "nato_stock_num": "5320-99-120-9002",
+            "part_num": "RU612373L"
+        }
+    ],
+    "table_path": "chapter_2-13/sub_chapter_2-13-4/Tailgate cladding -waterproof_1/table.png"
+}

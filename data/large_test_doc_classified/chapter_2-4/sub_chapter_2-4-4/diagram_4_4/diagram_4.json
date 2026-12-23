@@ -1,0 +1,118 @@
+{
+    "annotation_name": "diagram_4",
+    "diagram_path": "chapter_2-4/sub_chapter_2-4-4/diagram_4_4/diagram.png",
+    "table_data": [
+        {
+            "count": 1,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 1,
+            "name": "HOUSING, MECHANICAL DRIVE",
+            "nato_stock_num": "2520-99-595-4483",
+            "part_num": "LR027940"
+        },
+        {
+            "annotation": "U1030 NLA use kit",
+            "count": 1,
+            "included": true,
+            "key": 2,
+            "name": "KIT, DIFF WHEEL AND PINION",
+            "nato_stock_num": "3040-99-219-6411",
+            "part_num": "STC1846"
+        },
+        {
+            "annotation": "NLA use kit STC1846 NLA use kit",
+            "count": 2,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 3,
+            "name": "GEAR, BEVEL",
+            "nato_stock_num": "3040-99-219-6411",
+            "part_num": "STC1846"
+        },
+        {
+            "annotation": "NLA use kit STC1846",
+            "count": 2,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 4,
+            "name": "GEAR, BEVEL",
+            "nato_stock_num": "3020-99-864-6669",
+            "part_num": "FTC3268"
+        },
+        {
+            "annotation": "NLA use kit STC1846",
+            "count": 1,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 5,
+            "name": "SHAFT, STRAIGHT",
+            "nato_stock_num": "2520-99-824-3931",
+            "part_num": "599945"
+        },
+        {
+            "annotation": "U1030",
+            "count": 2,
+            "included": true,
+            "key": 6,
+            "name": "CIRCLIP",
+            "nato_stock_num": "5365-99-788-7621",
+            "part_num": "CCN110L"
+        },
+        {
+            "annotation": "U1030",
+            "count": 1,
+            "included": true,
+            "key": 7,
+            "name": "GEAR SET, WORM AND WORM WHEEL, MATCHED",
+            "nato_stock_num": "3020-99-417-1070",
+            "part_num": "LR027527"
+        },
+        {
+            "annotation": "U1030",
+            "count": 10,
+            "included": true,
+            "key": 8,
+            "name": "BOLT 3/8 UNF",
+            "nato_stock_num": "NP",
+            "part_num": "FTC3586"
+        },
+        {
+            "count": 10,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 9,
+            "name": "WASHER, FLAT",
+            "nato_stock_num": "5310-99-137-3594",
+            "part_num": "593693"
+        },
+        {
+            "count": 2,
+            "dmc_army": "6MT7",
+            "included": true,
+            "key": 10,
+            "name": "BEARING, TAPERED, ROLLER",
+            "nato_stock_num": "3110-99-203-7861",
+            "part_num": "RTC2726"
+        },
+        {
+            "count": 1,
+            "dmc_army": "6MT7",
+            "included": true,
+            "key": 11,
+            "name": "BEARING, TAPERED, ROLLER",
+            "nato_stock_num": "3110-99-836-6765",
+            "part_num": "539706"
+        },
+        {
+            "annotation": "U1030",
+            "count": 1,
+            "included": true,
+            "key": 12,
+            "name": "SHIM, 1548mm",
+            "nato_stock_num": "NP",
+            "part_num": "FTC3853"
+        }
+    ],
+    "table_path": "chapter_2-4/sub_chapter_2-4-4/diagram_4_4/table.png"
+}

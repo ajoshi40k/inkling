@@ -1,0 +1,162 @@
+{
+    "annotation_name": "Headlamps",
+    "diagram_path": "chapter_2-11/sub_chapter_2-11-1/Headlamps_2/diagram.png",
+    "table_data": [
+        {
+            "annotation": "LH Stg 90 & -110",
+            "count": 2,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 127,
+            "name": "HEADLIGHT",
+            "nato_stock_num": "6220-99-894-1196",
+            "part_num": "RRC8287"
+        },
+        {
+            "count": 2,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 128,
+            "name": "HEADLIGHT",
+            "nato_stock_num": "6220-99-362-7964",
+            "part_num": "STC3015"
+        },
+        {
+            "count": 2,
+            "dmc_army": "7XD",
+            "included": false,
+            "key": 29,
+            "name": "LAMP, INCANDESCENT",
+            "nato_stock_num": "6240-99-432-6924",
+            "part_num": "STC3016"
+        },
+        {
+            "count": 2,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 130,
+            "name": "CLIP, SPRING TENSION",
+            "nato_stock_num": "5340-99-087-1556",
+            "part_num": "STC1851"
+        },
+        {
+            "count": 2,
+            "dmc_army": "7XD",
+            "included": false,
+            "key": 31,
+            "name": "MOLDING, METAL",
+            "nato_stock_num": "2590-99-818-0431",
+            "part_num": "STC3018"
+        },
+        {
+            "count": 6,
+            "dmc_army": "7XD",
+            "included": false,
+            "key": 32,
+            "name": "SCREW, BEZEL",
+            "nato_stock_num": "5305-99-851-8388",
+            "part_num": "STC1486"
+        },
+        {
+            "count": 6,
+            "dmc_army": "7XD",
+            "included": false,
+            "key": 33,
+            "name": "CLAMP, RIM CLENCHING",
+            "nato_stock_num": "5340-99-160-4328",
+            "part_num": "STC3020"
+        },
+        {
+            "count": 4,
+            "dmc_army": "7XD",
+            "included": false,
+            "key": 34,
+            "name": "SETSCREW",
+            "nato_stock_num": "5305-99-396-1150",
+            "part_num": "STC3021"
+        },
+        {
+            "count": 2,
+            "dmc_army": "7XD",
+            "included": false,
+            "key": 35,
+            "name": "BODY AND CABLE ASSEMBLY",
+            "nato_stock_num": "6220-99-234-4414",
+            "part_num": "STC3025"
+        },
+        {
+            "count": 2,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 136,
+            "name": "GASKET",
+            "nato_stock_num": "5330-99-562-4301",
+            "part_num": "STC3022"
+        },
+        {
+            "count": 2,
+            "dmc_army": "7XD",
+            "included": false,
+            "key": 37,
+            "name": "ACTUATOR, HEADLAMP",
+            "nato_stock_num": "6220-99-702-1732",
+            "part_num": "STC3023"
+        },
+        {
+            "count": 2,
+            "dmc_army": "7XD",
+            "included": false,
+            "key": 38,
+            "name": "SEAL, PLAIN",
+            "nato_stock_num": "5330-99-809-0906",
+            "part_num": "STC8646"
+        },
+        {
+            "count": 2,
+            "dmc_army": "7XD",
+            "included": false,
+            "key": 39,
+            "name": "GASKET",
+            "nato_stock_num": "5330-99-568-5799",
+            "part_num": "STC3037"
+        },
+        {
+            "count": 2,
+            "dmc_army": "7XD",
+            "included": false,
+            "key": 40,
+            "name": "WIRING HAR~ESS",
+            "nato_stock_num": "6150-99-500-5147",
+            "part_num": "STC3059"
+        },
+        {
+            "count": 8,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 41,
+            "name": "SCREW",
+            "nato_stock_num": "5305-99-258-0145",
+            "part_num": "DYP10038L"
+        },
+        {
+            "count": 8,
+            "dmc_army": "G1",
+            "included": true,
+            "key": 42,
+            "name": "SHIELD, EXPANSION",
+            "nato_stock_num": "5340-99-138-0422",
+            "part_num": "79051"
+        },
+        {
+            "annotation": "100g tube Waterproof",
+            "count": 1,
+            "dmc_army": "6WPG",
+            "included": false,
+            "key": 43,
+            "name": "INSULATION AND ALLING COMPOUND \"",
+            "nato_stock_num": "5970-99-225-1703",
+            "part_num": "BAU5812L"
+        }
+    ],
+    "table_path": "chapter_2-11/sub_chapter_2-11-1/Headlamps_2/table.png"
+}

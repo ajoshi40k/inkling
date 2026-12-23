@@ -1,0 +1,99 @@
+{
+    "annotation_name": "diagram_6",
+    "diagram_path": "chapter_2-13/sub_chapter_2-13-1/diagram_6_6/diagram.png",
+    "table_data": [
+        {
+            "annotation": "RH Stg",
+            "count": 1,
+            "dmc_army": "-7XD",
+            "included": true,
+            "key": 21,
+            "name": "PANEL ASSEMBLY",
+            "nato_stock_num": "2540-99-788-8125",
+            "part_num": "FBS000420"
+        },
+        {
+            "count": 22,
+            "dmc_army": "G1",
+            "included": true,
+            "key": 22,
+            "name": "SCREW, TAPPING, THREAD FORMING",
+            "nato_stock_num": "5305-99-950-4416",
+            "part_num": "AB606041L"
+        },
+        {
+            "count": 1,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 23,
+            "name": "SEAL",
+            "nato_stock_num": "5330-99-788-8258",
+            "part_num": "MTC6871"
+        },
+        {
+            "count": 1,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 24,
+            "name": "SEALING BEZEL, HEATER DUCT",
+            "nato_stock_num": "2590-99-254-7460",
+            "part_num": "MUC4801"
+        },
+        {
+            "count": 1,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 25,
+            "name": "PANEL, VEHICULAR OPERATION",
+            "nato_stock_num": "2510-99-867-8042",
+            "part_num": "AMR5449"
+        },
+        {
+            "count": 2,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 26,
+            "name": "SCREW, MACHINE",
+            "nato_stock_num": "5305-99-192-1465",
+            "part_num": "SE105201L"
+        },
+        {
+            "count": 2,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 27,
+            "name": "WASHER, FLAT",
+            "nato_stock_num": "5310-99-788-7397",
+            "part_num": "AFU1248"
+        },
+        {
+            "count": 2,
+            "dmc_army": "G1",
+            "included": true,
+            "key": 28,
+            "name": "WASHER, FLAT",
+            "nato_stock_num": "5310-99-139-0309",
+            "part_num": "WC105001L"
+        },
+        {
+            "count": 2,
+            "dmc_army": "G1",
+            "included": true,
+            "key": 29,
+            "name": "NUT, PLAIN, HEXAGON",
+            "nato_stock_num": "5310-99-122-5294",
+            "part_num": "NH105041L"
+        },
+        {
+            "annotation": "Waterproof vehicles",
+            "count": 3,
+            "dmc_army": "6MT4",
+            "included": true,
+            "key": 30,
+            "name": "PLUG, SWITCH APERTURE",
+            "nato_stock_num": "2540-99-052-3876",
+            "part_num": "AAM222L"
+        }
+    ],
+    "table_path": "chapter_2-13/sub_chapter_2-13-1/diagram_6_6/table.png"
+}

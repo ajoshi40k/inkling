@@ -1,0 +1,45 @@
+{
+    "annotation_name": "Pump, fuel, cam actuated",
+    "diagram_path": "chapter_2-1/sub_chapter_2-1-15/Pump, fuel, cam actuated_1/diagram.png",
+    "table_data": [
+        {
+            "count": 1,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 1,
+            "name": "PUMP, FUEL, CAM ACTUATED",
+            "nato_stock_num": "2910-99-008-0827",
+            "part_num": "ERR5057."
+        },
+        {
+            "annotation": "Waterproof vehicles",
+            "count": 1,
+            "dmc_army": "7XDW",
+            "included": true,
+            "key": 2,
+            "name": "TUBING ASSEMBLY, NONMETALLIC",
+            "nato_stock_num": "4720-99-573-6460",
+            "part_num": "WNP100000"
+        },
+        {
+            "annotation": "Up to engine 15L01861A + .25L01188A",
+            "count": 1,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 3,
+            "name": "GASKET",
+            "nato_stock_num": "5330-99-740-6512",
+            "part_num": "ERR2028"
+        },
+        {
+            "count": 2,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 4,
+            "name": "SCREW, CAP, HEXAGON HEAD",
+            "nato_stock_num": "5305-99-255-9131",
+            "part_num": "FS10830"
+        }
+    ],
+    "table_path": "chapter_2-1/sub_chapter_2-1-15/Pump, fuel, cam actuated_1/table.png"
+}

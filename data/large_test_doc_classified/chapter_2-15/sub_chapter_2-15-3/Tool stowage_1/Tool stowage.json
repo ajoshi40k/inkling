@@ -1,0 +1,265 @@
+{
+    "annotation_name": "Tool stowage",
+    "diagram_path": "chapter_2-15/sub_chapter_2-15-3/Tool stowage_1/diagram.png",
+    "table_data": [
+        {
+            "annotation": "Pickaxe  Pickaxe bracket is bumper mounted on waterproof vehicles",
+            "count": 1,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 1,
+            "name": "BRACKET, MOUNTING",
+            "nato_stock_num": "5340-99-663-4897",
+            "part_num": "RRC8413"
+        },
+        {
+            "count": 1,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 2,
+            "name": "BRACKET, MOUNTING",
+            "nato_stock_num": "5340-99-320-1104",
+            "part_num": "RRC8740"
+        },
+        {
+            "count": 1,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 3,
+            "name": "THUMBSCREW",
+            "nato_stock_num": "5305-99-152-5218",
+            "part_num": "RRC8742"
+        },
+        {
+            "count": 1,
+            "dmc_army": "G1",
+            "included": true,
+            "key": 4,
+            "name": "WASHER, LOCK",
+            "nato_stock_num": "5310-99-138-4896",
+            "part_num": "WL600081L"
+        },
+        {
+            "count": 1,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 5,
+            "name": "WASHER, FLAT",
+            "nato_stock_num": "5310-99-850-1387",
+            "part_num": "336351"
+        },
+        {
+            "annotation": ")Fixings-",
+            "count": 2,
+            "dmc_army": "7XD",
+            "included": false,
+            "key": 6,
+            "name": "SCREW, CAP, HEXAGON HEAD",
+            "nato_stock_num": "5305-99-994-8386",
+            "part_num": "SH108205"
+        },
+        {
+            "annotation": ")bracket to wing",
+            "count": 2,
+            "dmc_army": "7XD",
+            "included": false,
+            "key": 7,
+            "name": "WASHER, FLAT",
+            "nato_stock_num": "5310-99-365-4170",
+            "part_num": "WA108055"
+        },
+        {
+            "annotation": "Tool support",
+            "count": 7,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 8,
+            "name": "BRACKET, ANGLE",
+            "nato_stock_num": "5340-99-301-7294",
+            "part_num": "IPU100200"
+        },
+        {
+            "count": 14,
+            "dmc_army": "7XD",
+            "included": false,
+            "key": 9,
+            "name": "RIVET, BLIND",
+            "nato_stock_num": "5320-99-135-4157",
+            "part_num": "RRC8610"
+        },
+        {
+            "count": 4,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 10,
+            "name": "STRAP, WEBBING",
+            "nato_stock_num": "5340-99-769-7800",
+            "part_num": "RRC7945"
+        },
+        {
+            "count": 1,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 11,
+            "name": "PAD, CUSHIONING",
+            "nato_stock_num": "5340-99-663-4946",
+            "part_num": "RRC8385"
+        },
+        {
+            "annotation": ")Fixings-",
+            "count": 2,
+            "dmc_army": "G1",
+            "included": false,
+            "key": 12,
+            "name": "WASHER, FLAT",
+            "nato_stock_num": "5310-99-139-0309",
+            "part_num": "WC105001L"
+        },
+        {
+            "annotation": ")pad to bonnet",
+            "count": 2,
+            "dmc_army": "7XD",
+            "included": false,
+            "key": 13,
+            "name": "RIVET, BLIND",
+            "nato_stock_num": "5320-99-760-0029",
+            "part_num": "RRC4583"
+        },
+        {
+            "count": 2,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 14,
+            "name": "STRAP, WEBBING",
+            "nato_stock_num": "5340-99-083-7025",
+            "part_num": "RRC8392"
+        },
+        {
+            "count": 2,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 15,
+            "name": "PLATE, REINFORCING",
+            "nato_stock_num": "2540-99-875-8021",
+            "part_num": "IPH100110"
+        },
+        {
+            "count": 4,
+            "dmc_army": "7XD",
+            "included": false,
+            "key": 16,
+            "name": "RIVET, BLIND",
+            "nato_stock_num": "5320-99-760-0029",
+            "part_num": "RRC4583"
+        },
+        {
+            "annotation": "Windscreen",
+            "count": 2,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 17,
+            "name": "BUFFER ASSEMBLY",
+            "nato_stock_num": "2510-99-796-6141",
+            "part_num": "MRC4619"
+        },
+        {
+            "annotation": ")Fixings-",
+            "count": 2,
+            "dmc_army": "G1",
+            "included": false,
+            "key": 18,
+            "name": "WASHER, FLAT",
+            "nato_stock_num": "5310-99-122-3034",
+            "part_num": "WB108051L"
+        },
+        {
+            "annotation": ") buffer to )bonnet",
+            "count": 2,
+            "dmc_army": "G1",
+            "included": false,
+            "key": 19,
+            "name": "NUT, SELF-LOCKING, HEXAGON",
+            "nato_stock_num": "5310-99-122-5496",
+            "part_num": "NY108041L"
+        },
+        {
+            "annotation": "Shovel",
+            "count": 1,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 20,
+            "name": "BRACKET, MOUNTING,",
+            "nato_stock_num": "5340-99-623-9064",
+            "part_num": "JPU100190"
+        },
+        {
+            "annotation": ")Fixings-",
+            "count": 2,
+            "dmc_army": "G1",
+            "included": true,
+            "key": 121,
+            "name": "WASHER, FLAT",
+            "nato_stock_num": "5310-99-941-8543",
+            "part_num": "WC702101L"
+        },
+        {
+            "annotation": ") bracket to )bonnet",
+            "count": 2,
+            "dmc_army": "G1",
+            "included": true,
+            "key": 122,
+            "name": "RIVET, BLIND",
+            "nato_stock_num": "5320-99-970-3518",
+            "part_num": "78248"
+        },
+        {
+            "annotation": "Tool support",
+            "count": 7,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 23,
+            "name": "BRACKET, MOUNTING",
+            "nato_stock_num": "5340-99-745-4602",
+            "part_num": "RRC8662"
+        },
+        {
+            "annotation": ")Fixings-",
+            "count": 14,
+            "dmc_army": "G1",
+            "included": false,
+            "key": 24,
+            "name": "WASHER, FLAT",
+            "nato_stock_num": "5310-99-941-8543",
+            "part_num": "WC702101L"
+        },
+        {
+            "annotation": ")bracket to )bonnet",
+            "count": 14,
+            "dmc_army": "G1",
+            "included": true,
+            "key": 125,
+            "name": "RIVET, BLIND",
+            "nato_stock_num": "5320-99-970-3518",
+            "part_num": "78248"
+        },
+        {
+            "count": 2,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 26,
+            "name": "STAPLE, HOOD STRAP",
+            "nato_stock_num": "2540-99-730-8462",
+            "part_num": "RRC3966"
+        },
+        {
+            "count": 4,
+            "dmc_army": "G1",
+            "included": false,
+            "key": 27,
+            "name": "RIVET, BLIND",
+            "nato_stock_num": "5320-99-120-9002",
+            "part_num": "RU612373L"
+        }
+    ],
+    "table_path": "chapter_2-15/sub_chapter_2-15-3/Tool stowage_1/table.png"
+}

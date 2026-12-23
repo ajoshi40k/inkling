@@ -1,0 +1,82 @@
+{
+    "annotation_name": "Heater, vehicular, compartment",
+    "diagram_path": "chapter_2-10/sub_chapter_2-10-6/Heater, vehicular, compartment_1/diagram.png",
+    "table_data": [
+        {
+            "annotation": "RH Stg",
+            "count": 1,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 20,
+            "name": "GRILLE, FINISHER",
+            "nato_stock_num": "2540-99-950-3100",
+            "part_num": "AWR2215"
+        },
+        {
+            "annotation": "RH Stg",
+            "count": 1,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 21,
+            "name": "GRILLE, BLANKING, FINISHER",
+            "nato_stock_num": "2540-99-720-8157",
+            "part_num": "AWR2216"
+        },
+        {
+            "annotation": "Up to VA128164",
+            "count": 14,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 22,
+            "name": "SCREW, TAPPING, THREAD FORMING",
+            "nato_stock_num": "5305-99-722-6780",
+            "part_num": "AB608065L"
+        },
+        {
+            "count": 4,
+            "dmc_army": "G1",
+            "included": true,
+            "key": 23,
+            "name": "SCREW, TAPPING, THREAD FORMING",
+            "nato_stock_num": "5305-99-977-3255",
+            "part_num": "AC608041L"
+        },
+        {
+            "count": 9,
+            "dmc_army": "G1",
+            "included": true,
+            "key": 24,
+            "name": "NUT, SHEET SPRING",
+            "nato_stock_num": "5310-99-137-6549",
+            "part_num": "AJ608041"
+        },
+        {
+            "count": 9,
+            "dmc_army": "G1",
+            "included": true,
+            "key": 25,
+            "name": "SHIELD, EXPANSION",
+            "nato_stock_num": "5310-99-137-6356",
+            "part_num": "RTC3745"
+        },
+        {
+            "count": 1,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 26,
+            "name": "STRAP, LINE SUPPORTING",
+            "nato_stock_num": "5340-99-380-6455",
+            "part_num": "YYD10003"
+        },
+        {
+            "count": 2,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 27,
+            "name": "STRAP, TIE DOWN",
+            "nato_stock_num": "5975-99-787-7254",
+            "part_num": "AAU3686"
+        }
+    ],
+    "table_path": "chapter_2-10/sub_chapter_2-10-6/Heater, vehicular, compartment_1/table.png"
+}

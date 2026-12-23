@@ -1,0 +1,190 @@
+{
+    "annotation_name": "Kit, snow covers",
+    "diagram_path": "chapter_2-12/sub_chapter_2-12-35/Kit, snow covers_3/diagram.png",
+    "table_data": [
+        {
+            "annotation": "Soft top-Winterised",
+            "count": 1,
+            "dmc_army": "7XDW",
+            "included": true,
+            "key": 1,
+            "name": "KIT, SNOW COVERS",
+            "nato_stock_num": "2540-99-573-6348",
+            "part_num": "IPV100030"
+        },
+        {
+            "count": 1,
+            "dmc_army": "7XDW",
+            "included": true,
+            "key": 2,
+            "name": "BLIND, WINDSCREEN, VEHICULAR",
+            "nato_stock_num": "2540-99-573-6321",
+            "part_num": "IPK100060"
+        },
+        {
+            "count": 1,
+            "dmc_army": "7XDW",
+            "included": true,
+            "key": 3,
+            "name": "BLIND, GRILLE, RADIATOR",
+            "nato_stock_num": "2540-99-573-6320",
+            "part_num": "IPK100050"
+        },
+        {
+            "count": 2,
+            "dmc_army": "7XDW",
+            "included": true,
+            "key": 4,
+            "name": "BLIND, WINDOW, VEHICULAR",
+            "nato_stock_num": "2540-99-573-6322",
+            "part_num": "IPK100070"
+        },
+        {
+            "annotation": "Hard top-",
+            "count": 1,
+            "dmc_army": "7XDW",
+            "included": true,
+            "key": 5,
+            "name": "BAG, STOWAGE, WATERPROOF",
+            "nato_stock_num": "2540-99-573-6338",
+            "part_num": "IPT100070"
+        },
+        {
+            "annotation": "Hard top-Winterised",
+            "count": 1,
+            "dmc_army": "7XDW",
+            "included": false,
+            "key": 6,
+            "name": "KIT, SNOW COVERS",
+            "nato_stock_num": "2540-99-573-6347",
+            "part_num": "IPV100020"
+        },
+        {
+            "count": 1,
+            "dmc_army": "7XDW",
+            "included": false,
+            "key": 7,
+            "name": "BLIND, WINDSCREEN, VEHICULAR",
+            "nato_stock_num": "2540-99-573-6321",
+            "part_num": "IPK100060"
+        },
+        {
+            "count": 1,
+            "dmc_army": "7XDW",
+            "included": false,
+            "key": 0,
+            "name": "BLIND, GRILLE, RADIATOR",
+            "nato_stock_num": "2540-99-573-6320",
+            "part_num": "IPK100050"
+        },
+        {
+            "count": 2,
+            "dmc_army": "7XDW",
+            "included": false,
+            "key": 9,
+            "name": "BLIND, WINDOW, VEHICULAR",
+            "nato_stock_num": "2540-99-573-6322",
+            "part_num": "IPK100070"
+        },
+        {
+            "count": 1,
+            "dmc_army": "7XDW",
+            "included": true,
+            "key": 10,
+            "name": "BLIND, WINDOW, VEHICULAR",
+            "nato_stock_num": "2540-99-573-6319",
+            "part_num": "IPK100040"
+        },
+        {
+            "count": 1,
+            "dmc_army": "7XDW",
+            "included": false,
+            "key": 11,
+            "name": "BAG, STOWAGE, WATERPROOF",
+            "nato_stock_num": "2540-99-573-6338",
+            "part_num": "IPT100070"
+        },
+        {
+            "count": 1,
+            "dmc_army": "7XDW",
+            "included": true,
+            "key": 12,
+            "name": "DOOR, ACCESS",
+            "nato_stock_num": "5340-99-573-6248",
+            "part_num": "BPA710010"
+        },
+        {
+            "count": 1,
+            "dmc_army": "7XDW",
+            "included": true,
+            "key": 13,
+            "name": "SEAL",
+            "nato_stock_num": "5330-99-385-8117",
+            "part_num": "WLB100040"
+        },
+        {
+            "count": 1,
+            "dmc_army": "7XDW",
+            "included": true,
+            "key": 14,
+            "name": "STUD, TURNLOCK FASTENER",
+            "nato_stock_num": "5325-99-879-5105",
+            "part_num": "WLF100060"
+        },
+        {
+            "count": 1,
+            "dmc_army": "7XDW",
+            "included": true,
+            "key": 15,
+            "name": "SEAL",
+            "nato_stock_num": "5330-99-610-3872",
+            "part_num": "BYF100080"
+        },
+        {
+            "count": 3,
+            "dmc_army": "7XDW",
+            "included": true,
+            "key": 16,
+            "name": "RIVET, BLIND",
+            "nato_stock_num": "5320-99-924-8074",
+            "part_num": "RU613253L"
+        },
+        {
+            "count": 1,
+            "dmc_army": "7XDW",
+            "included": true,
+            "key": 17,
+            "name": "RECEPTACLE, TURNLOCKFASTENER",
+            "nato_stock_num": "5325-99-554-6848",
+            "part_num": "IPN100040"
+        },
+        {
+            "count": 2,
+            "dmc_army": "G1",
+            "included": true,
+            "key": 18,
+            "name": "RIVET, BLIND",
+            "nato_stock_num": "5320-99-376-2529",
+            "part_num": "RU608183L"
+        },
+        {
+            "count": 5,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 19,
+            "name": "STAPLE, HOOD STRAP",
+            "nato_stock_num": "2540-99-730-8462",
+            "part_num": "RRC3966"
+        },
+        {
+            "count": 10,
+            "dmc_army": "7XDW",
+            "included": true,
+            "key": 20,
+            "name": "RIVET, BLIND",
+            "nato_stock_num": "5320-99-156-2364",
+            "part_num": "RU613373L"
+        }
+    ],
+    "table_path": "chapter_2-12/sub_chapter_2-12-35/Kit, snow covers_3/table.png"
+}

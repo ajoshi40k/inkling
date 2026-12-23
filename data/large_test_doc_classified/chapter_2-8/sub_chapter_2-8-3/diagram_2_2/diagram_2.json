@@ -1,0 +1,91 @@
+{
+    "annotation_name": "diagram_2",
+    "diagram_path": "chapter_2-8/sub_chapter_2-8-3/diagram_2_2/diagram.png",
+    "table_data": [
+        {
+            "annotation": "110- tank to sedimentor",
+            "count": 1,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 1,
+            "name": "TUBE ASSEMBLY, METAL",
+            "nato_stock_num": "4710-99-957-4406",
+            "part_num": "ESR4431"
+        },
+        {
+            "annotation": "sedimentdr to lift pump",
+            "count": 1,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 2,
+            "name": "TUBING ASSEMBLY, NONMETALLIC",
+            "nato_stock_num": "4710-99-052-0356",
+            "part_num": "ESR3235"
+        },
+        {
+            "annotation": "spill rail to tank",
+            "count": 1,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 3,
+            "name": "TUBE ASSEMBLY, METAL",
+            "nato_stock_num": "4710-99-439-7312",
+            "part_num": "ESR4432"
+        },
+        {
+            "count": 3,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 4,
+            "name": "NUT, UNION",
+            "nato_stock_num": "4730-99-793-3134",
+            "part_num": "NRC9770"
+        },
+        {
+            "count": 3,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 5,
+            "name": "SLEEVE, COMPRESSION, TUBE-HOSE FITTING",
+            "nato_stock_num": "4730-99-793-3133",
+            "part_num": "NRC9771"
+        },
+        {
+            "count": 1,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 6,
+            "name": "CLIP, SPRING TENSION",
+            "nato_stock_num": "5340-99-788-7393",
+            "part_num": "AFU1090L"
+        },
+        {
+            "count": 7,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 7,
+            "name": "CLIP, SPRING TENSION",
+            "nato_stock_num": "5340-99-241-5580",
+            "part_num": "79158"
+        },
+        {
+            "count": 1,
+            "dmc_army": "6MT1",
+            "included": true,
+            "key": 8,
+            "name": "STRAP, RETAINING",
+            "nato_stock_num": "5340-99-836-0079",
+            "part_num": "79122"
+        },
+        {
+            "count": 1,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 9,
+            "name": "STRAP, RETAINING",
+            "nato_stock_num": "5340-12-190-9382",
+            "part_num": "ESR1469"
+        }
+    ],
+    "table_path": "chapter_2-8/sub_chapter_2-8-3/diagram_2_2/table.png"
+}

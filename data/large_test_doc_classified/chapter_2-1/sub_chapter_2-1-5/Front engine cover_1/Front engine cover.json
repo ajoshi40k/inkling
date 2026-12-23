@@ -1,0 +1,107 @@
+{
+    "annotation_name": "Front engine cover",
+    "diagram_path": "chapter_2-1/sub_chapter_2-1-5/Front engine cover_1/diagram.png",
+    "table_data": [
+        {
+            "count": 1,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 21,
+            "name": " SCREW, CAP, HEXAGON HEAD",
+            "nato_stock_num": "5306-99-400-7301",
+            "part_num": "FS108256"
+        },
+        {
+            "count": 1,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 22,
+            "name": "COVER, ACCESS",
+            "nato_stock_num": "5340-99-279-8118",
+            "part_num": "ERR7249"
+        },
+        {
+            "count": 1,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 23,
+            "name": "GASKET",
+            "nato_stock_num": "5330-99-551-1866",
+            "part_num": "ERR7250"
+        },
+        {
+            "count": 3,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 24,
+            "name": "BOLT, MACHINE",
+            "nato_stock_num": "5306-99-663-3020",
+            "part_num": "FS108127"
+        },
+        {
+            "annotation": "Up to engine 15L01620A",
+            "count": 1,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 25,
+            "name": "GASKET",
+            "nato_stock_num": "5330-99-428-5072",
+            "part_num": "ERR7293"
+        },
+        {
+            "count": 3,
+            "dmc_army": "G1",
+            "included": true,
+            "key": 26,
+            "name": "STUD, PLAIN",
+            "nato_stock_num": "5307-99-977-3490",
+            "part_num": "TE108061L"
+        },
+        {
+            "count": 1,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 27,
+            "name": "STUD, PLAIN",
+            "nato_stock_num": "5307-99-594-5595",
+            "part_num": "TE110051L"
+        },
+        {
+            "count": 2,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 28,
+            "name": "PIN, HOLLOW",
+            "nato_stock_num": "5315-99-013-2214",
+            "part_num": "ER~3286"
+        },
+        {
+            "count": 1,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 29,
+            "name": "GASKET",
+            "nato_stock_num": "5330-99-257-9890",
+            "part_num": "ERR2344"
+        },
+        {
+            "count": 2,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 30,
+            "name": "STRAP, RETAINING",
+            "nato_stock_num": "5340-99-930-7403",
+            "part_num": "ERR4824"
+        },
+        {
+            "count": 1,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 31,
+            "name": "PLUG, MACHINE THREAD",
+            "nato_stock_num": "5365-99-126-5041",
+            "part_num": "ERR7327"
+        }
+    ],
+    "table_path": "chapter_2-1/sub_chapter_2-1-5/Front engine cover_1/table.png"
+}

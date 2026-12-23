@@ -1,0 +1,80 @@
+{
+    "annotation_name": "Rear propeller shaft",
+    "diagram_path": "chapter_2-4/sub_chapter_2-4-2/Rear propeller shaft_2/diagram.png",
+    "table_data": [
+        {
+            "annotation": "110",
+            "count": 1,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 1,
+            "name": "PROPELLER SHAFT WITH UNIVERSAL JOINT",
+            "nato_stock_num": "2520-99-126-3435",
+            "part_num": "FTC4198"
+        },
+        {
+            "count": 2,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 2,
+            "name": "PARTS KIT, UNIVERSAL JOINT",
+            "nato_stock_num": "2520-99-577-1467",
+            "part_num": "TVC100010"
+        },
+        {
+            "count": 8,
+            "dmc_army": "6MT10",
+            "included": true,
+            "key": 3,
+            "name": "CIRCLIP",
+            "nato_stock_num": "5340-99-836-8540",
+            "part_num": "242522"
+        },
+        {
+            "count": 2,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 4,
+            "name": "LUBRICATOR",
+            "nato_stock_num": "4930-99-208-9923",
+            "part_num": "TYL100030"
+        },
+        {
+            "count": 1,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 5,
+            "name": "BOOT, DUST AND MOISTURE SEAL",
+            "nato_stock_num": "2520-99-834-0531",
+            "part_num": "TVE100000"
+        },
+        {
+            "count": 1,
+            "dmc_army": "6MT1",
+            "included": true,
+            "key": 6,
+            "name": "LUBRICATING NIPPLE",
+            "nato_stock_num": "4730-99-943-9374",
+            "part_num": "234532"
+        },
+        {
+            "count": 8,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 7,
+            "name": "Nl:JT, SELF-LOCKING, HEXAGON",
+            "nato_stock_num": "5310-99-122-4812",
+            "part_num": "TVC100010"
+        },
+        {
+            "count": 4,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 8,
+            "name": "BOLT, MACHINE",
+            "nato_stock_num": "5306-99-755-7762",
+            "part_num": "509045P"
+        }
+    ],
+    "table_path": "chapter_2-4/sub_chapter_2-4-2/Rear propeller shaft_2/table.png"
+}

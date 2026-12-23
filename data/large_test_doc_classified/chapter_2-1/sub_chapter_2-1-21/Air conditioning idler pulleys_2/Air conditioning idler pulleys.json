@@ -1,0 +1,61 @@
+{
+    "annotation_name": "Air conditioning idler pulleys",
+    "diagram_path": "chapter_2-1/sub_chapter_2-1-21/Air conditioning idler pulleys_2/diagram.png",
+    "table_data": [
+        {
+            "count": 1,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 1,
+            "name": "ARM, ADJUSTING, BELT TENSION",
+            "nato_stock_num": "2920-99-462-8092",
+            "part_num": "ERR7386"
+        },
+        {
+            "count": 1,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 2,
+            "name": "PULLEY, FLAT",
+            "nato_stock_num": "3020-99-664-0916",
+            "part_num": "ERR7296"
+        },
+        {
+            "count": 1,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 3,
+            "name": "PULLEY, GROOVE",
+            "nato_stock_num": "3020-99-810-4527",
+            "part_num": "ERR7295"
+        },
+        {
+            "count": 2,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 4,
+            "name": "DEFLECTOR, DIRT AND LIQUID",
+            "nato_stock_num": "2815-99-219-6210",
+            "part_num": "ERR3807"
+        },
+        {
+            "count": 2,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 5,
+            "name": "BOLT, MACHINE",
+            "nato_stock_num": "5306-99-889-0488",
+            "part_num": "FS110306"
+        },
+        {
+            "count": 3,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 6,
+            "name": "SCREW, CAP, HEXAGON HEAD",
+            "nato_stock_num": "5306-99-400-7301",
+            "part_num": "FS108256"
+        }
+    ],
+    "table_path": "chapter_2-1/sub_chapter_2-1-21/Air conditioning idler pulleys_2/table.png"
+}

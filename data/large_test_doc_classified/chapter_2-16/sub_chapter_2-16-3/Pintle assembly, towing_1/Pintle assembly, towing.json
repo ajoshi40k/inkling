@@ -1,0 +1,80 @@
+{
+    "annotation_name": "Pintle assembly, towing",
+    "diagram_path": "chapter_2-16/sub_chapter_2-16-3/Pintle assembly, towing_1/diagram.png",
+    "table_data": [
+        {
+            "annotation": "With wire and",
+            "count": 11,
+            "dmc_army": "6MT13",
+            "included": true,
+            "key": 1,
+            "name": "PINTLE ASSEMBLY, TOWING",
+            "nato_stock_num": "2540-99-825-6119",
+            "part_num": "NRC2051"
+        },
+        {
+            "annotation": "With wire and tag",
+            "count": 1,
+            "dmc_army": "46MT13",
+            "included": true,
+            "key": 2,
+            "name": "CLIP, WIRE AND TAG ASSY",
+            "nato_stock_num": "4010-99-314-3093",
+            "part_num": "FV2239942"
+        },
+        {
+            "count": 1,
+            "dmc_army": "6MT13",
+            "included": true,
+            "key": 3,
+            "name": "PIN ASSEMBLY, TOWING PINTLE",
+            "nato_stock_num": "2540-99-808-8315",
+            "part_num": "STC3430"
+        },
+        {
+            "count": 1,
+            "dmc_army": "6MT13",
+            "included": true,
+            "key": 4,
+            "name": "PIN, LOCK",
+            "nato_stock_num": "5315-99-808-8310",
+            "part_num": "STC3431"
+        },
+        {
+            "count": 4,
+            "dmc_army": "G1",
+            "included": true,
+            "key": 5,
+            "name": "BOLT, MACHINE",
+            "nato_stock_num": "5306-99-137-7648",
+            "part_num": "BH112281L"
+        },
+        {
+            "count": 4,
+            "dmc_army": "7FW",
+            "included": true,
+            "key": 6,
+            "name": "NUT, SELF-LOCKING, EXTENDED WASHER, HEXAGON",
+            "nato_stock_num": "5310-99-125-9042",
+            "part_num": "FX112041L"
+        },
+        {
+            "annotation": "Refer to Mod Instruction 24",
+            "count": 1,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 7,
+            "name": "BREAKAWAY ATTACHMENT PLATE",
+            "nato_stock_num": "2590-99-453-0975"
+        },
+        {
+            "count": 4,
+            "dmc_army": "G1",
+            "included": true,
+            "key": 8,
+            "name": "BOLT, M12x 155",
+            "nato_stock_num": "5306-99-137-8818"
+        }
+    ],
+    "table_path": "chapter_2-16/sub_chapter_2-16-3/Pintle assembly, towing_1/table.png"
+}

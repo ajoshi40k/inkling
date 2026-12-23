@@ -1,0 +1,200 @@
+{
+    "annotation_name": "Door trim - rear end",
+    "diagram_path": "chapter_2-13/sub_chapter_2-13-3/Door trim - rear end_1/diagram.png",
+    "table_data": [
+        {
+            "annotation": "Without wash/wipe",
+            "count": 1,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 1,
+            "name": "PANEL, INTERIOR, VEHICULAR DOOR",
+            "nato_stock_num": "2510-99-215-7427",
+            "part_num": "AWR1609LOY"
+        },
+        {
+            "annotation": ")With wash/ )wipe",
+            "count": 1,
+            "dmc_army": "7XDW",
+            "included": true,
+            "key": 2,
+            "name": "PANEL, INTERIOR, VEHICULAR DOOR",
+            "nato_stock_num": "2510-99-891-0090",
+            "part_num": "BTR9712LOY"
+        },
+        {
+            "count": 1,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 3,
+            "name": "COVER, ACCESS",
+            "nato_stock_num": "5340-99-301-8368",
+            "part_num": "BTR9714LOY"
+        },
+        {
+            "count": 1,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 4,
+            "name": "COVER",
+            "nato_stock_num": "2540-99-126-4179",
+            "part_num": "BTR9715LOY"
+        },
+        {
+            "annotation": "Waterproof",
+            "count": 1,
+            "dmc_army": "7XDW",
+            "included": true,
+            "key": 5,
+            "name": "COVER, ACCESS",
+            "nato_stock_num": "5340-99-583-0757",
+            "part_num": "BTR9723LOY"
+        },
+        {
+            "count": 3,
+            "dmc_army": "G1",
+            "included": true,
+            "key": 6,
+            "name": "SHIELD, EXPANSION",
+            "nato_stock_num": "5340-99-977-2493",
+            "part_num": "AFU1926L"
+        },
+        {
+            "annotation": "Up to VA111538",
+            "count": 7,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 7,
+            "name": "SCREW, ASSEMBLED WASHER",
+            "nato_stock_num": "5305-99-788-7548",
+            "part_num": "AB608051L"
+        },
+        {
+            "count": 1,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 8,
+            "name": "HANDLE, BOW",
+            "nato_stock_num": "5340-99-788-8397",
+            "part_num": "MUC1402"
+        },
+        {
+            "count": 2,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 9,
+            "name": "SCREW, CAP, HEXAGON HEAD",
+            "nato_stock_num": "5305-99-930-4760",
+            "part_num": "SH106204"
+        },
+        {
+            "count": 2,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 10,
+            "name": "WASHER, LOCK",
+            "nato_stock_num": "5310-99-742-4958",
+            "part_num": "WL106004L"
+        },
+        {
+            "annotation": ")Winterised",
+            "count": 1,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 11,
+            "name": "HANDLE",
+            "nato_stock_num": "5340-99-337-1087",
+            "part_num": "Y00451PMA"
+        },
+        {
+            "annotation": ")",
+            "count": 2,
+            "dmc_army": "G1",
+            "included": true,
+            "key": 12,
+            "name": "SCREW, TAPPING, THREAD FORMING",
+            "nato_stock_num": "5305-99-977-3257",
+            "part_num": "AB608061L"
+        },
+        {
+            "annotation": ")",
+            "count": 2,
+            "dmc_army": "G1",
+            "included": true,
+            "key": 13,
+            "name": "SHIELD, EXPANSION",
+            "nato_stock_num": "5340-99-977-2493",
+            "part_num": "AFU1926L"
+        },
+        {
+            "count": 8,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 14,
+            "name": "CLIP, RETAINING",
+            "nato_stock_num": "5340-99-562-2725",
+            "part_num": "73037"
+        },
+        {
+            "annotation": "Winterised",
+            "count": 2,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 15,
+            "name": "FASTENER, TRIM, RIBBED",
+            "nato_stock_num": "5325-99-916-9937",
+            "part_num": "BNP4107PMAL"
+        },
+        {
+            "annotation": ")",
+            "count": 13,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 16,
+            "name": "SCREW, TAPPING, THREAD FORMING",
+            "nato_stock_num": "5305-99-660-9044",
+            "part_num": "DA608044L"
+        },
+        {
+            "annotation": ")Grommet",
+            "count": 2,
+            "dmc_army": "G1",
+            "included": true,
+            "key": 17,
+            "name": "NUT, SHEET SPRING",
+            "nato_stock_num": "5305-99-977-1029",
+            "part_num": "AA606044L"
+        },
+        {
+            "annotation": ")cover",
+            "count": 2,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 18,
+            "name": "NUT, SHEET SPRING",
+            "nato_stock_num": "5310-99-788-7558",
+            "part_num": "AK606011L"
+        },
+        {
+            "annotation": ")Wiper motor",
+            "count": 2,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 19,
+            "name": "SCREW, TAPPING, THREAD FORMING",
+            "nato_stock_num": "5305-99-660-9044",
+            "part_num": "DA608044L"
+        },
+        {
+            "annotation": ")cover",
+            "count": 2,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 20,
+            "name": "NUT, SHEET SPRING",
+            "nato_stock_num": "5310-99-720-4939",
+            "part_num": "AK608141L"
+        }
+    ],
+    "table_path": "chapter_2-13/sub_chapter_2-13-3/Door trim - rear end_1/table.png"
+}

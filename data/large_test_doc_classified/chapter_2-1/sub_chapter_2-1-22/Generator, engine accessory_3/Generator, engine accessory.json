@@ -1,0 +1,219 @@
+{
+    "annotation_name": "Generator, engine accessory",
+    "diagram_path": "chapter_2-1/sub_chapter_2-1-22/Generator, engine accessory_3/diagram.png",
+    "table_data": [
+        {
+            "annotation": "Ancillary generator-Twin, FFR",
+            "count": 1,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 1,
+            "name": "ALTERNATOR, SUPPRESS",
+            "nato_stock_num": "2920-15-144-9793",
+            "part_num": "RRC8560"
+        },
+        {
+            "annotation": "Leads, plastic cover supplied",
+            "count": 1,
+            "dmc_army": "7XDW",
+            "included": true,
+            "key": 2,
+            "name": "COVER, ELECTRICAL GENERATOR \\",
+            "nato_stock_num": "2920-99-573-6496",
+            "part_num": "YLR100190"
+        },
+        {
+            "count": 1,
+            "dmc_army": "7XDW",
+            "included": true,
+            "key": 3,
+            "name": "WIRING HARNESS",
+            "nato_stock_num": "6150-99-573-6497",
+            "part_num": "YLS100080"
+        },
+        {
+            "annotation": "Brushes",
+            "count": 31,
+            "dmc_army": "7XDW",
+            "included": true,
+            "key": 4,
+            "name": "BOLT, MACHINE",
+            "nato_stock_num": "5306-99-573-6491",
+            "part_num": "YLD100080"
+        },
+        {
+            "annotation": "Brushes & protective ccp supplied",
+            "count": 1,
+            "dmc_army": "7XDW",
+            "included": true,
+            "key": 5,
+            "name": "REGULATOR, ENGINE GENERATOR",
+            "nato_stock_num": "2920-99-573-6498",
+            "part_num": "YLS100090"
+        },
+        {
+            "count": 1,
+            "dmc_army": "7XDW",
+            "included": true,
+            "key": 6,
+            "name": "BRUSH, ELECTRICAL",
+            "nato_stock_num": "5977-99-573-6490",
+            "part_num": "YKR100050"
+        },
+        {
+            "annotation": "Supplied with nut and washer",
+            "count": 1,
+            "dmc_army": "7XDW",
+            "included": true,
+            "key": 7,
+            "name": "PULLEY, GROOVE",
+            "nato_stock_num": "3020-99-573-6436",
+            "part_num": "PQZ100030"
+        },
+        {
+            "annotation": "B terminal",
+            "count": 1,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 8,
+            "name": "NUT, PLAIN, EXTENDED WASHER, HEXAGON",
+            "nato_stock_num": "5310-99-601-8073",
+            "part_num": "FN106047L"
+        },
+        {
+            "annotation": "D terminal",
+            "count": 1,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 9,
+            "name": "NUT, PLAIN, EXTENDED WASHER, HEXAGON",
+            "nato_stock_num": "5310-99-414-6661",
+            "part_num": "FN105047L"
+        },
+        {
+            "annotation": "Ancillary-Waterproof",
+            "count": 1,
+            "dmc_army": "7XDW",
+            "included": false,
+            "key": 10,
+            "name": "GENERA TOR, ENGINE ACCESSORY",
+            "nato_stock_num": "2920-99-573-6493",
+            "part_num": "YLE102250"
+        },
+        {
+            "annotation": "Leads and plastic cover supplied",
+            "count": 1,
+            "dmc_army": "7XDW",
+            "included": false,
+            "key": 11,
+            "name": "COVER, ELECTRICAL GENERATOR",
+            "nato_stock_num": "2920-99-573-6496",
+            "part_num": "YLR100190"
+        },
+        {
+            "count": 1,
+            "dmc_army": "7XDW",
+            "included": false,
+            "key": 12,
+            "name": "WIRING HARNESS",
+            "nato_stock_num": "6150-99-573-6497",
+            "part_num": "YLS100080"
+        },
+        {
+            "count": 3,
+            "dmc_army": "7XDW",
+            "included": false,
+            "key": 13,
+            "name": "BOLT, MACHINE",
+            "nato_stock_num": "5306-99-573-6491",
+            "part_num": "YLD100080"
+        },
+        {
+            "annotation": "With brushes, protective cap",
+            "count": 1,
+            "dmc_army": "7XDW",
+            "included": false,
+            "key": 14,
+            "name": "REGULATOR, ENGINE GENERATOR",
+            "nato_stock_num": "2920-99-573-6498",
+            "part_num": "YLS100090"
+        },
+        {
+            "count": 1,
+            "dmc_army": "7XDW",
+            "included": false,
+            "key": 15,
+            "name": "BRUSH, ELECTRICAL",
+            "nato_stock_num": "5977-99-573-6490",
+            "part_num": "YKR100050"
+        },
+        {
+            "annotation": "With nut and washer",
+            "count": 1,
+            "dmc_army": "7XDW",
+            "included": false,
+            "key": 16,
+            "name": "PULLEY, GROOVE",
+            "nato_stock_num": "3020~99-573-6436",
+            "part_num": "PQZ100030"
+        },
+        {
+            "annotation": "B terminal",
+            "count": 1,
+            "dmc_army": "7XD",
+            "included": false,
+            "key": 17,
+            "name": "NUT, PLAIN, EXTENDED WASHER, HEXAGON",
+            "nato_stock_num": "5310-99-601-8073",
+            "part_num": "FN106047L"
+        },
+        {
+            "annotation": "D terminal",
+            "count": 1,
+            "dmc_army": "7XD",
+            "included": false,
+            "key": 18,
+            "name": "NUT, PLAIN, EXTENDED WASHER, HEXAGON",
+            "nato_stock_num": "5310-99-414-6661",
+            "part_num": "FN105047L"
+        },
+        {
+            "count": 1,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 19,
+            "name": "BOLT, MACHINE",
+            "nato_stock_num": "5306-99-126-6545",
+            "part_num": "FB108121L"
+        },
+        {
+            "count": 1,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 20,
+            "name": "BOLT, MACHINE",
+            "nato_stock_num": "5306-99-599-0642",
+            "part_num": "FB108251"
+        },
+        {
+            "count": 1,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 21,
+            "name": "NUT, SELF-LOCKING, EXTENDED WASHER, HEXAGON",
+            "nato_stock_num": "5310-99-940-6401",
+            "part_num": "FX108046"
+        },
+        {
+            "annotation": "400ml Waterproof vehicles",
+            "count": 1,
+            "dmc_army": "7XD",
+            "included": false,
+            "key": 22,
+            "name": "SEALING COMPOUND",
+            "nato_stock_num": "8030-99-969-2059",
+            "part_num": "STC4356"
+        }
+    ],
+    "table_path": "chapter_2-1/sub_chapter_2-1-22/Generator, engine accessory_3/table.png"
+}

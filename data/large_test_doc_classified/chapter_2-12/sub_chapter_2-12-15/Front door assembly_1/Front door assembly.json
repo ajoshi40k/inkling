@@ -1,0 +1,36 @@
+{
+    "annotation_name": "Front door assembly",
+    "diagram_path": "chapter_2-12/sub_chapter_2-12-15/Front door assembly_1/diagram.png",
+    "table_data": [
+        {
+            "annotation": "RH",
+            "count": 1,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 1,
+            "name": "DOOR, VEHICULAR",
+            "nato_stock_num": "2510-99-215-6078",
+            "part_num": "ALR6262"
+        },
+        {
+            "annotation": "RH",
+            "count": 1,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 2,
+            "name": "CAPPING, DOOR, FRONT, TOP",
+            "nato_stock_num": "2510-99-204-4740",
+            "part_num": "RRC5034"
+        },
+        {
+            "count": 7,
+            "dmc_army": "G1",
+            "included": true,
+            "key": 3,
+            "name": "RIVET, BLIND",
+            "nato_stock_num": "5320-99-970-3518",
+            "part_num": "78248"
+        }
+    ],
+    "table_path": "chapter_2-12/sub_chapter_2-12-15/Front door assembly_1/table.png"
+}

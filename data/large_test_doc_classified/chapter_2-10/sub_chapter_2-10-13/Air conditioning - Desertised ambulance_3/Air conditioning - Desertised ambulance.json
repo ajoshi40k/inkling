@@ -1,0 +1,26 @@
+{
+    "annotation_name": "Air conditioning - Desertised ambulance",
+    "diagram_path": "chapter_2-10/sub_chapter_2-10-13/Air conditioning - Desertised ambulance_3/diagram.png",
+    "table_data": [
+        {
+            "annotation": "Includes non-replaceable seal",
+            "count": 1,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 1,
+            "name": "SWITCH, PRESSURE",
+            "nato_stock_num": "5930-99-454-8026",
+            "part_num": "JTB100350"
+        },
+        {
+            "annotation": "U1030",
+            "count": 1,
+            "included": true,
+            "key": 2,
+            "name": "HARNESS, PRESSURE SWITCH",
+            "nato_stock_num": "NP",
+            "part_num": "YMQ104840"
+        }
+    ],
+    "table_path": "chapter_2-10/sub_chapter_2-10-13/Air conditioning - Desertised ambulance_3/table.png"
+}

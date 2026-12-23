@@ -1,0 +1,238 @@
+{
+    "annotation_name": "diagram_2",
+    "diagram_path": "chapter_2-11/sub_chapter_2-11-23/diagram_2_2/diagram.png",
+    "table_data": [
+        {
+            "annotation": "Headlamp level",
+            "count": 1,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 25,
+            "name": "SWITCH, TOGGLE",
+            "nato_stock_num": "5930-99-870-5297",
+            "part_num": "YUF101630"
+        },
+        {
+            "annotation": "Heated rear window",
+            "count": 1,
+            "dmc_army": "7XDW",
+            "included": true,
+            "key": 26,
+            "name": "SWITCH, TOGGLE",
+            "nato_stock_num": "5930-99-650-2446",
+            "part_num": "YUF101500"
+        },
+        {
+            "annotation": "Heated windscreen",
+            "count": 1,
+            "dmc_army": "7XDW",
+            "included": true,
+            "key": 27,
+            "name": "SWITCH, TOGGLE",
+            "nato_stock_num": "5930-99-142-9347",
+            "part_num": "YUF101600"
+        },
+        {
+            "annotation": "Rear fog lamp",
+            "count": 1,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 28,
+            "name": "SWITCH, TOGGLE",
+            "nato_stock_num": "5930-99-364-2448",
+            "part_num": "YUF101640"
+        },
+        {
+            "annotation": "Hazard warning",
+            "count": 1,
+            "dmc_army": "7XDW",
+            "included": true,
+            "key": 29,
+            "name": "SWITCH, TOGGLE",
+            "nato_stock_num": "5930-99-573-6527",
+            "part_num": "YUF101830"
+        },
+        {
+            "count": 1,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 30,
+            "name": "LAMP, INCANDESCENT",
+            "nato_stock_num": "6240-99-670-3586",
+            "part_num": "PRC4326"
+        },
+        {
+            "count": 1,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 31,
+            "name": "SWITCH, WASH-WIPE",
+            "nato_stock_num": "6110-99-766-0595",
+            "part_num": "PRC4449"
+        },
+        {
+            "count": 1,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 32,
+            "name": "KNOB",
+            "nato_stock_num": "5355-99-779-5997",
+            "part_num": "PRC4454"
+        },
+        {
+            "annotation": "Ignition",
+            "count": 1,
+            "dmc_army": "6MT4",
+            "included": true,
+            "key": 33,
+            "name": "SWITCH, ROTARY",
+            "nato_stock_num": "5930-99-809-3098",
+            "part_num": "551508"
+        },
+        {
+            "count": 1,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 34,
+            "name": "BARREL LOCK",
+            "nato_stock_num": "2540-99-793-4088",
+            "part_num": "RTC3022"
+        },
+        {
+            "annotation": "Heater",
+            "count": 1,
+            "dmc_army": "7XDW",
+            "included": true,
+            "key": 35,
+            "name": "SWITCH, ROTARY",
+            "nato_stock_num": "5930-99-573-6528",
+            "part_num": "YUK100250"
+        },
+        {
+            "annotation": "Heater switch",
+            "count": 1,
+            "dmc_army": "7XDW",
+            "included": true,
+            "key": 36,
+            "name": "LABEL",
+            "nato_stock_num": "7690-99-573-6441",
+            "part_num": "QRD100010"
+        },
+        {
+            "annotation": "Inspection lamp sockets",
+            "count": 1,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 37,
+            "name": "INSULATOR, BUSHING",
+            "nato_stock_num": "5970-99-797-3845",
+            "part_num": "PRC2079"
+        },
+        {
+            "annotation": ")Inspection )lamp sockets",
+            "count": 1,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 38,
+            "name": "INSULATOR, BUSHING",
+            "nato_stock_num": "5970-99-797-3846",
+            "part_num": "PRC2080"
+        },
+        {
+            "annotation": ")",
+            "count": 2,
+            "dmc_army": "6MT4",
+            "included": true,
+            "key": 39,
+            "name": "SOCKET, ELECTRICAL",
+            "nato_stock_num": "5935-99-797-3844",
+            "part_num": "PRC2078"
+        },
+        {
+            "annotation": ")",
+            "count": 2,
+            "dmc_army": "G1",
+            "included": true,
+            "key": 40,
+            "name": "NUT, PLAIN, HEXAGON",
+            "nato_stock_num": "5310-99-795-8306",
+            "part_num": "PRC2087"
+        },
+        {
+            "annotation": ")",
+            "count": 2,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 41,
+            "name": "WASHER, FLAT",
+            "nato_stock_num": "5310-99-771-4543",
+            "part_num": "WF507L"
+        },
+        {
+            "annotation": "Inspection lamp& electrical accessories",
+            "count": 1,
+            "dmc_army": "6MT4",
+            "included": true,
+            "key": 42,
+            "name": "PLUG",
+            "nato_stock_num": "5935-99-803-1823",
+            "part_num": "STC3334"
+        },
+        {
+            "annotation": "3A",
+            "count": 1,
+            "dmc_army": "6MT4",
+            "included": true,
+            "key": 43,
+            "name": "FUSE, ENCLOSED LINK",
+            "nato_stock_num": "5920-99-766-9038",
+            "part_num": "RTC4481"
+        },
+        {
+            "count": 1,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 44,
+            "name": "FUSEHOLDER",
+            "nato_stock_num": "5920-99-227-8661",
+            "part_num": "HAM4301L"
+        },
+        {
+            "count": 1,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 45,
+            "name": "PULLER, FUSE",
+            "nato_stock_num": "5120-99-709-0754",
+            "part_num": "PRC4412"
+        },
+        {
+            "count": 1,
+            "dmc_army": "7XDW",
+            "included": true,
+            "key": 46,
+            "name": "PLATE, INSTRUCTION",
+            "nato_stock_num": "9905-99-463-0221",
+            "part_num": "FCX100150"
+        },
+        {
+            "count": 2,
+            "dmc_army": "7XDW",
+            "included": true,
+            "key": 47,
+            "name": "BRACKET, MOUNTING",
+            "nato_stock_num": "5340-99-910-4450",
+            "part_num": "YQU104550"
+        },
+        {
+            "count": 1,
+            "dmc_army": "7XDW",
+            "included": true,
+            "key": 48,
+            "name": "SEAL",
+            "nato_stock_num": "5330-99-547-5184",
+            "part_num": "IPD000030"
+        }
+    ],
+    "table_path": "chapter_2-11/sub_chapter_2-11-23/diagram_2_2/table.png"
+}

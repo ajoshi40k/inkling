@@ -1,0 +1,220 @@
+{
+    "annotation_name": "Terminal box",
+    "diagram_path": "chapter_2-11/sub_chapter_2-11-31/Terminal box_7/diagram.png",
+    "table_data": [
+        {
+            "annotation": "Standard (non waterproof) vehicles only",
+            "count": 1,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 1,
+            "name": "TERMINAL BOX",
+            "nato_stock_num": "5940-99-562-4273",
+            "part_num": "PRC5477"
+        },
+        {
+            "annotation": "Red",
+            "count": 2,
+            "dmc_army": "6MT4",
+            "included": true,
+            "key": 2,
+            "name": "POST, BINDING, ELECTRICAL",
+            "nato_stock_num": "5940-99-108-5445",
+            "part_num": "YPF500010"
+        },
+        {
+            "annotation": "Black",
+            "count": 2,
+            "dmc_army": "6MT4",
+            "included": true,
+            "key": 3,
+            "name": "POST, BINDING, ELECTRICAL",
+            "nato_stock_num": "5940-99-970-2894",
+            "part_num": "YPF500020"
+        },
+        {
+            "count": 2,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 4,
+            "name": "BRACKET, ANGLE",
+            "nato_stock_num": "5340-99-739-8539",
+            "part_num": "MTC2103"
+        },
+        {
+            "count": 2,
+            "dmc_army": "G1",
+            "included": true,
+            "key": 5,
+            "name": "NUT, PLAIN, WING",
+            "nato_stock_num": "5310-99-780-7319",
+            "part_num": "NA105011L"
+        },
+        {
+            "count": 2,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 6,
+            "name": "WASHER, FLAT",
+            "nato_stock_num": "5310-99-215-9928",
+            "part_num": "WA106042"
+        },
+        {
+            "annotation": "Terminal to shunt",
+            "count": 1,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 7,
+            "name": "LEAD, ELECTRICAL",
+            "nato_stock_num": "2590-99-737-3392",
+            "part_num": "PRC5491"
+        },
+        {
+            "annotation": "Terminal to terminal",
+            "count": 2,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 8,
+            "name": "LEAD, ELECTRICAL",
+            "nato_stock_num": "2590-99-741-1769",
+            "part_num": "PRC3284"
+        },
+        {
+            "annotation": "Earth",
+            "count": 1,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 9,
+            "name": "LEAD, ELECTRICAL",
+            "nato_stock_num": "6150-99-126-1523",
+            "part_num": "PRC4373"
+        },
+        {
+            "count": 2,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 10,
+            "name": "TERMINAL, POST",
+            "nato_stock_num": "5940-99-737-3395",
+            "part_num": "PRC5592"
+        },
+        {
+            "count": 1,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 11,
+            "name": "CONNECTOR, FIXED, ELECTRICAL",
+            "nato_stock_num": "5935-99-737-3391",
+            "part_num": "PRC5478"
+        },
+        {
+            "count": 1,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 12,
+            "name": "COVER, ELECTRICAL CONNECTOR",
+            "nato_stock_num": "5935-99-605-6444",
+            "part_num": "IYP100010"
+        },
+        {
+            "count": 4,
+            "dmc_army": "G1",
+            "included": true,
+            "key": 13,
+            "name": "SCREW, MACHINE",
+            "nato_stock_num": "5305-99-122-5272",
+            "part_num": "SP103101"
+        },
+        {
+            "count": 4,
+            "dmc_army": "G1",
+            "included": true,
+            "key": 14,
+            "name": "WASHER, FLAT",
+            "nato_stock_num": "5310-99-122-3031",
+            "part_num": "WA104002"
+        },
+        {
+            "count": 4,
+            "dmc_army": "G1",
+            "included": true,
+            "key": 15,
+            "name": "WASHER, LOCK",
+            "nato_stock_num": "5310-99-138-9224",
+            "part_num": "WL103001L"
+        },
+        {
+            "count": 4,
+            "dmc_army": "G1",
+            "included": true,
+            "key": 16,
+            "name": "NUT, PLAIN, HEXAGON",
+            "nato_stock_num": "5310-99-122-6455",
+            "part_num": "NH103041L"
+        },
+        {
+            "count": 1,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 17,
+            "name": "SHUN~ INSTRUMENT",
+            "nato_stock_num": "6625-99-737-3394",
+            "part_num": "AEU1986"
+        },
+        {
+            "count": 4,
+            "dmc_army": "G1",
+            "included": true,
+            "key": 18,
+            "name": "SCREW, MACHINE",
+            "nato_stock_num": "5305-99-083-0779",
+            "part_num": "SE105161L"
+        },
+        {
+            "count": 4,
+            "dmc_army": "G1",
+            "included": true,
+            "key": 19,
+            "name": "WASHER, FLAT",
+            "nato_stock_num": "5310-99-122-3032",
+            "part_num": "WA105001L"
+        },
+        {
+            "count": 4,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 20,
+            "name": "NUT, PLAIN, BLIND RIVET",
+            "nato_stock_num": "5310-99-702-1797",
+            "part_num": "NN105011"
+        },
+        {
+            "count": 1,
+            "dmc_army": "G1",
+            "included": true,
+            "key": 21,
+            "name": "SCREW, CAP, HEXAGON HEAD",
+            "nato_stock_num": "5305-99-122-5360",
+            "part_num": "FS106167L"
+        },
+        {
+            "count": 1,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 22,
+            "name": "WASHER, LOCK",
+            "nato_stock_num": "5310-99-495-6411",
+            "part_num": "WF106001L"
+        },
+        {
+            "count": 1,
+            "dmc_army": "G1",
+            "included": true,
+            "key": 23,
+            "name": "NUT, PLAIN, HEXAGON",
+            "nato_stock_num": "5310-99-122-5295",
+            "part_num": "NH106041L"
+        }
+    ],
+    "table_path": "chapter_2-11/sub_chapter_2-11-31/Terminal box_7/table.png"
+}

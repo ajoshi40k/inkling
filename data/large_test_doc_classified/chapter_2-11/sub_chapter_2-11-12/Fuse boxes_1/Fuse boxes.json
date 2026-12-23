@@ -1,0 +1,103 @@
+{
+    "annotation_name": "Fuse boxes",
+    "diagram_path": "chapter_2-11/sub_chapter_2-11-12/Fuse boxes_1/diagram.png",
+    "table_data": [
+        {
+            "annotation": "Interior Fuse box is part of main harness Without connectors",
+            "count": 1,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 1,
+            "name": "FUSE BOX",
+            "nato_stock_num": "5920-99-572-6333",
+            "part_num": "PRC4826"
+        },
+        {
+            "annotation": "05-10 sqmm",
+            "count": 1,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 2,
+            "name": "CONNECTOR",
+            "nato_stock_num": "5940-99-535-7861",
+            "part_num": "STC4034"
+        },
+        {
+            "annotation": "3A",
+            "count": 1,
+            "dmc_army": "6MT4",
+            "included": true,
+            "key": 3,
+            "name": "FUSE, ENCLOSED LINK",
+            "nato_stock_num": "5920-99-766-9038",
+            "part_num": "RTC4481"
+        },
+        {
+            "count": 1,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 4,
+            "name": "PANEL, MOUNTING",
+            "nato_stock_num": "2590-99-795-1082",
+            "part_num": "AMR3138"
+        },
+        {
+            "count": 2,
+            "dmc_army": "G1",
+            "included": true,
+            "key": 5,
+            "name": "SCREW, CAP, HEXAGON HEAD",
+            "nato_stock_num": "5305-99-122-5356",
+            "part_num": "SH105161L"
+        },
+        {
+            "count": 2,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 6,
+            "name": "SCREW, CAP, HEXAGON HEAD",
+            "nato_stock_num": "5305-99-737-6170",
+            "part_num": "FS106206"
+        },
+        {
+            "count": 2,
+            "dmc_army": "G1",
+            "included": true,
+            "key": 7,
+            "name": "WASHER, LOCK",
+            "nato_stock_num": "5310-99-100-6945",
+            "part_num": "WF600041L"
+        },
+        {
+            "annotation": "Non EGR-engine prefix 15L",
+            "count": 1,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 8,
+            "name": "LABEL",
+            "nato_stock_num": "2590-99-932-7190",
+            "part_num": "RRC8422"
+        },
+        {
+            "annotation": ")Attached to )underside of",
+            "count": 1,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 9,
+            "name": "FUSEHOLDER",
+            "nato_stock_num": "5920-99-227-8661",
+            "part_num": "HAM4301L"
+        },
+        {
+            "annotation": ")fuse box )cover",
+            "count": 1,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 10,
+            "name": "PULLER, FUSE",
+            "nato_stock_num": "5120-99-709-0754",
+            "part_num": "PRC4412"
+        }
+    ],
+    "table_path": "chapter_2-11/sub_chapter_2-11-12/Fuse boxes_1/table.png"
+}

@@ -1,0 +1,107 @@
+{
+    "annotation_name": "Control system",
+    "diagram_path": "chapter_2-10/sub_chapter_2-10-13/Control system_8/diagram.png",
+    "table_data": [
+        {
+            "count": 1,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 1,
+            "name": "TRANSFORMER, POWER",
+            "nato_stock_num": "5950-99-897-4610",
+            "part_num": "IPC100010"
+        },
+        {
+            "annotation": "U1030",
+            "count": 1,
+            "included": true,
+            "key": 2,
+            "name": "HARNESS CONVERTER LINK",
+            "nato_stock_num": "NP",
+            "part_num": "YMQ105020"
+        },
+        {
+            "annotation": "U1030",
+            "count": 1,
+            "included": true,
+            "key": 3,
+            "name": "\"BRAID EARTH 200MM",
+            "nato_stock_num": "NP",
+            "part_num": "IPX100040"
+        },
+        {
+            "annotation": "U1030",
+            "count": 1,
+            "included": true,
+            "key": 4,
+            "name": "HARNESS ENGINE BAY AIC",
+            "nato_stock_num": "NP",
+            "part_num": "YMG101340"
+        },
+        {
+            "annotation": "U1030",
+            "count": 1,
+            "included": true,
+            "key": 5,
+            "name": "HARNESS EVAPORATOR UNIT",
+            "nato_stock_num": "NP",
+            "part_num": "JOA100080"
+        },
+        {
+            "annotation": "Control relay",
+            "count": 1,
+            "dmc_army": "6MT4",
+            "included": true,
+            "key": 6,
+            "name": "RELAY, ELECTROMAGNETIC",
+            "nato_stock_num": "5945-99-794-1527",
+            "part_num": "PRC9671"
+        },
+        {
+            "count": 1,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 7,
+            "name": "SWITCH, THERMOSTATIC",
+            "nato_stock_num": "5930-99-690-6669",
+            "part_num": "JQL100100"
+        },
+        {
+            "count": 1,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 8,
+            "name": "KNOB",
+            "nato_stock_num": "5355-99-602-0880",
+            "part_num": "JQL100110"
+        },
+        {
+            "count": 1,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 9,
+            "name": "PLATE, INSTRUCTION",
+            "nato_stock_num": "9905-99-276-1569",
+            "part_num": "QRD100020"
+        },
+        {
+            "count": 1,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 10,
+            "name": "SWITCH, ROTARY",
+            "nato_stock_num": "5930-99-397-9021",
+            "part_num": "YUG103060"
+        },
+        {
+            "count": 1,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 11,
+            "name": "KNOB",
+            "nato_stock_num": "5355-99-891-6165",
+            "part_num": "YUM100160"
+        }
+    ],
+    "table_path": "chapter_2-10/sub_chapter_2-10-13/Control system_8/table.png"
+}

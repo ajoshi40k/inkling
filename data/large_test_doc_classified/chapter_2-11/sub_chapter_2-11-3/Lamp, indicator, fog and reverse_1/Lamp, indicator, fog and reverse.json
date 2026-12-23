@@ -1,0 +1,207 @@
+{
+    "annotation_name": "Lamp, indicator, fog and reverse",
+    "diagram_path": "chapter_2-11/sub_chapter_2-11-3/Lamp, indicator, fog and reverse_1/diagram.png",
+    "table_data": [
+        {
+            "annotation": "Standard vehicles",
+            "count": 2,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 1,
+            "name": "DIRECTIONAL LIGHT, VEHICULAR",
+            "nato_stock_num": "6220-99-083-3752",
+            "part_num": "RRC8818"
+        },
+        {
+            "count": 22,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 2,
+            "name": "LAMPHOLDER, VEHICULAR",
+            "nato_stock_num": "6250-99-225-6181",
+            "part_num": "XBP100180"
+        },
+        {
+            "annotation": "Waterproof",
+            "count": 2,
+            "dmc_army": "X5",
+            "included": true,
+            "key": 3,
+            "name": "LAMP, FILAMENT",
+            "nato_stock_num": "6240-99-721-4768",
+            "part_num": "STC3066"
+        },
+        {
+            "annotation": "Waterproof",
+            "count": 2,
+            "dmc_army": "7XDW",
+            "included": false,
+            "key": 4,
+            "name": "DIRECTIONAL LIGHT, VEHICULAR",
+            "nato_stock_num": "6220-99-573-6471",
+            "part_num": "XFD100080"
+        },
+        {
+            "annotation": "Standard",
+            "count": 2,
+            "dmc_army": "7XD",
+            "included": false,
+            "key": 5,
+            "name": "LAMPHOLDER",
+            "nato_stock_num": "6250-99-225-6181",
+            "part_num": "XBP100180"
+        },
+        {
+            "annotation": "Standard vehicles",
+            "count": 22,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 10,
+            "name": "LIGHT, FOG",
+            "nato_stock_num": "6220-99-989-0986",
+            "part_num": "AMR6524"
+        },
+        {
+            "count": 2,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 11,
+            "name": "LAMPHOLDER",
+            "nato_stock_num": "6250-99-225-6181",
+            "part_num": "XBP100180"
+        },
+        {
+            "count": 2,
+            "dmc_army": "X5",
+            "included": true,
+            "key": 12,
+            "name": "LAMP, FILAMENT",
+            "nato_stock_num": "6240-99-721-4768",
+            "part_num": "STC3066"
+        },
+        {
+            "annotation": "Waterproof Waterproof",
+            "count": 2,
+            "dmc_army": "7XDW",
+            "included": false,
+            "key": 16,
+            "name": "LIGHT, FOG",
+            "nato_stock_num": "6220-99-573-6473",
+            "part_num": "XFE100200"
+        },
+        {
+            "annotation": "Waterproof",
+            "count": 2,
+            "dmc_army": "7XD",
+            "included": false,
+            "key": 17,
+            "name": "LAMPHOLDER",
+            "nato_stock_num": "6250-99-225-6181",
+            "part_num": "X~P100180"
+        },
+        {
+            "annotation": "Standard vehicles",
+            "count": 1,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 19,
+            "name": "LIGHT, BACKUP",
+            "nato_stock_num": "6220-99-215-6365",
+            "part_num": "AMR6523"
+        },
+        {
+            "count": 1,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 20,
+            "name": "LAMPHOLDER",
+            "nato_stock_num": "6250-99-225-6181",
+            "part_num": "XBP100180"
+        },
+        {
+            "count": 1,
+            "dmc_army": "X5",
+            "included": true,
+            "key": 21,
+            "name": "LAMP, FILAMENT",
+            "nato_stock_num": "6240-99-721-4768",
+            "part_num": "STC3066"
+        },
+        {
+            "annotation": "Waterproof",
+            "count": 1,
+            "dmc_army": "7XDW",
+            "included": false,
+            "key": 22,
+            "name": "LIGHT, BACKUP",
+            "nato_stock_num": "6220-99-573-6470",
+            "part_num": "XFD100070"
+        },
+        {
+            "count": 1,
+            "dmc_army": "7XD",
+            "included": false,
+            "key": 23,
+            "name": "LAMPHOLDER",
+            "nato_stock_num": "6250-99-225-6181",
+            "part_num": "XBP100180"
+        },
+        {
+            "count": 5,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 28,
+            "name": "BASE, MOUNTING, ELECTRICAL FITTING",
+            "nato_stock_num": "5975-99-147-2974",
+            "part_num": "AMR3850"
+        },
+        {
+            "count": 10,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 29,
+            "name": "SCREW",
+            "nato_stock_num": "5305-99-730-5036",
+            "part_num": "DA606059L"
+        },
+        {
+            "count": 10,
+            "dmc_army": "G1",
+            "included": true,
+            "key": 30,
+            "name": "SCREW, MACHINE",
+            "nato_stock_num": "5305-99-083-0779",
+            "part_num": "SE105161L"
+        },
+        {
+            "count": 10,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 31,
+            "name": "NUT, PLAIN, BLIND RIVET",
+            "nato_stock_num": "5310-99-702-1808",
+            "part_num": "ASR1185"
+        },
+        {
+            "annotation": "100g tube  Waterproof",
+            "count": 1,
+            "dmc_army": "7XDW",
+            "included": false,
+            "key": 32,
+            "name": "GREASE, SILICONE",
+            "nato_stock_num": "9150-99-355-4031",
+            "part_num": "STC4358"
+        },
+        {
+            "annotation": "Replacement loom connection to bulb holder; connector complete Vllith two fitted pigtails, and two cable splices",
+            "count": 1,
+            "dmc_army": "7XD",
+            "included": false,
+            "key": 33,
+            "name": "REAR LAMP REPAIR KIT",
+            "nato_stock_num": "6150-99-613-2856",
+            "part_num": "C1911"
+        }
+    ],
+    "table_path": "chapter_2-11/sub_chapter_2-11-3/Lamp, indicator, fog and reverse_1/table.png"
+}

@@ -1,0 +1,80 @@
+{
+    "annotation_name": "Harness, rear end door - winterised",
+    "diagram_path": "chapter_2-11/sub_chapter_2-11-19/Harness, rear end door - winterised_1/diagram.png",
+    "table_data": [
+        {
+            "annotation": "Also supplied as part of rear wiper motor assembly for waterproof variants",
+            "count": 1,
+            "dmc_army": "7XDW",
+            "included": true,
+            "key": 1,
+            "name": "HARNESS, REAR END DOOR- WINTERISED",
+            "nato_stock_num": "6150-99-573-6505",
+            "part_num": "YMM109870"
+        },
+        {
+            "count": 1,
+            "dmc_army": "7XDW",
+            "included": true,
+            "key": 2,
+            "name": "GROMMET, NONMETALLIC",
+            "nato_stock_num": "5325-99-551-9105",
+            "part_num": "BMK1714"
+        },
+        {
+            "count": 1,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 3,
+            "name": "CONDUIT ASSEMBLY, NONMETALLIC, ELECTRICAL",
+            "nato_stock_num": "5975-99-810-4405",
+            "part_num": "AMR3963"
+        },
+        {
+            "count": 1,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 4,
+            "name": "BRACKET, MOUNTING, GROMMET",
+            "nato_stock_num": "2590-99-500-0498",
+            "part_num": "MTC9914"
+        },
+        {
+            "count": 1,
+            "dmc_army": "G1",
+            "included": true,
+            "key": 5,
+            "name": "SCREW, TAPPING, THREAD FORMING",
+            "nato_stock_num": "5305-~9-941-8363",
+            "part_num": "AB610041L"
+        },
+        {
+            "count": 1,
+            "dmc_army": "G1",
+            "included": true,
+            "key": 6,
+            "name": "WASHER, FLAT",
+            "nato_stock_num": "5310-99-122-3032",
+            "part_num": "WA105001L"
+        },
+        {
+            "count": 1,
+            "dmc_army": "7XDW",
+            "included": true,
+            "key": 7,
+            "name": "GROMMET, RUBBER",
+            "nato_stock_num": "5325-99-804-8119",
+            "part_num": "235113"
+        },
+        {
+            "count": 1,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 8,
+            "name": "GROMMET, RUBBER",
+            "nato_stock_num": "5325-99-895-1817",
+            "part_num": "233243"
+        }
+    ],
+    "table_path": "chapter_2-11/sub_chapter_2-11-19/Harness, rear end door - winterised_1/table.png"
+}

@@ -1,0 +1,35 @@
+{
+    "annotation_name": "Relay, sirens",
+    "diagram_path": "chapter_2-11/sub_chapter_2-11-26/Relay, sirens_3/diagram.png",
+    "table_data": [
+        {
+            "count": 2,
+            "dmc_army": "6MT4",
+            "included": true,
+            "key": 1,
+            "name": "RELAY, ELECTROMAGNETIC",
+            "nato_stock_num": "5945-99-794-1527",
+            "part_num": "PRC9671"
+        },
+        {
+            "count": 1,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 2,
+            "name": "BRACKET, DOUBLE ANGLE",
+            "nato_stock_num": "5340-99-401-2293",
+            "part_num": "PRC4795"
+        },
+        {
+            "annotation": "-",
+            "count": 2,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 3,
+            "name": "RIVET, BLIND",
+            "nato_stock_num": "5320-99-609-8624",
+            "part_num": "RA610183"
+        }
+    ],
+    "table_path": "chapter_2-11/sub_chapter_2-11-26/Relay, sirens_3/table.png"
+}

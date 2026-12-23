@@ -1,0 +1,46 @@
+{
+    "annotation_name": "Steering whee.l",
+    "diagram_path": "chapter_2-5/sub_chapter_2-5-1/Steering whee.l_1/diagram.png",
+    "table_data": [
+        {
+            "annotation": "To WA159337",
+            "count": 4,
+            "dmc_army": "G1",
+            "included": true,
+            "key": 21,
+            "name": "SCREW, CAP, HEXAGON HEAD",
+            "nato_stock_num": "5305-99-122-5255",
+            "part_num": "BH108091L"
+        },
+        {
+            "annotation": "To WA159337",
+            "count": 4,
+            "dmc_army": "G1",
+            "included": true,
+            "key": 22,
+            "name": "NUT, SELF-LOCKING, HEXAGON",
+            "nato_stock_num": "5310-99-122-5496",
+            "part_num": "NY108041L"
+        },
+        {
+            "count": 1,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 23,
+            "name": "SHAFT ASSEMBLY, STEERING COLUMN",
+            "nato_stock_num": "2530-99-721-3511",
+            "part_num": "RTC4738"
+        },
+        {
+            "annotation": "15g sachet Waterproof vehicles",
+            "count": 1,
+            "dmc_army": "7XDW",
+            "included": false,
+            "key": 24,
+            "name": "SEALING COMPOUND",
+            "nato_stock_num": "8030-99-573-6444",
+            "part_num": "QZB100060"
+        }
+    ],
+    "table_path": "chapter_2-5/sub_chapter_2-5-1/Steering whee.l_1/table.png"
+}

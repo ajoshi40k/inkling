@@ -1,0 +1,162 @@
+{
+    "annotation_name": "diagram_1",
+    "diagram_path": "chapter_2-3/sub_chapter_2-3-5/diagram_1_1/diagram.png",
+    "table_data": [
+        {
+            "annotation": "Prefix 22D, suffix F & G",
+            "count": 1,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 1,
+            "name": "PARTS KIT, FLANGE, COMPANION, UNIVERSAL JOINT",
+            "nato_stock_num": "2520-99-723-2841",
+            "part_num": "STC3432"
+        },
+        {
+            "count": 1,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 2,
+            "name": "FLANGE, COMPANION, UNIVERSAL JOINT",
+            "nato_stock_num": "2520-99-792-0901",
+            "part_num": "FRG5442"
+        },
+        {
+            "count": 1,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 3,
+            "name": "FELT, MECHANICAL, PREFORMED",
+            "nato_stock_num": "5330-99-792-0902",
+            "part_num": "FRC2464"
+        },
+        {
+            "count": 1,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 4,
+            "name": "DEFLECTOR, DIRT AND LIQUID",
+            "nato_stock_num": "2520-99-663-3140",
+            "part_num": "FTC4940"
+        },
+        {
+            "count": 1,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 5,
+            "name": "SEAL, PLAIN ENCASED",
+            "nato_stock_num": "5330-99-096-4312",
+            "part_num": "FTC4939"
+        },
+        {
+            "count": 1,
+            "dmc_army": "G1",
+            "included": true,
+            "key": 6,
+            "name": "NUT, SELF-LOCKING, HEXAGON",
+            "nato_stock_num": "5310-99-122-5504",
+            "part_num": "NY120046"
+        },
+        {
+            "count": 1,
+            "dmc_army": "6MT1",
+            "included": false,
+            "key": 7,
+            "name": "RING, RETAINING",
+            "nato_stock_num": "5365-99-910-8251",
+            "part_num": "571682"
+        },
+        {
+            "annotation": "Prefix 43D, suffix G",
+            "count": 1,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 18,
+            "name": "PARTS KIT, FLANGE, COMPANION, UNIVERSAL JOINT",
+            "nato_stock_num": "2520-99-641-7826",
+            "part_num": "STC4370"
+        },
+        {
+            "count": 1,
+            "dmc_army": "7XD",
+            "included": false,
+            "key": 9,
+            "name": "FLANGE, COMPANION, UNIVERSAL JOINT",
+            "nato_stock_num": "2520-99-146-2845",
+            "part_num": "IEC100020"
+        },
+        {
+            "count": 1,
+            "dmc_army": "7XD",
+            "included": false,
+            "key": 10,
+            "name": "DEFLECTOR, DIRT AND LIQUID",
+            "nato_stock_num": "2520-99-179-4856",
+            "part_num": "ICN100000"
+        },
+        {
+            "count": 1,
+            "dmc_army": "7XD",
+            "included": false,
+            "key": 11,
+            "name": "SEAL, PLAIN ENCASED",
+            "nato_stock_num": "5330-99-096-4312",
+            "part_num": "FTC4939"
+        },
+        {
+            "count": 1,
+            "dmc_army": "G1",
+            "included": false,
+            "key": 12,
+            "name": "NUT, SELF-LOCKING, HEXAGON",
+            "nato_stock_num": "5310-99-122-5504",
+            "part_num": "NY120046"
+        },
+        {
+            "count": 1,
+            "dmc_army": "6MT1",
+            "included": false,
+            "key": 13,
+            "name": "RING, RETAINING",
+            "nato_stock_num": "5365-99-910-8251",
+            "part_num": "571682"
+        },
+        {
+            "count": 1,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 14,
+            "name": "WASHER, RECESSED",
+            "nato_stock_num": "5310-99-138-4883",
+            "part_num": "PYF500010"
+        },
+        {
+            "count": 4,
+            "dmc_army": "7SL",
+            "included": true,
+            "key": 15,
+            "name": "BOLT, MACHINE",
+            "nato_stock_num": "5306-99-137-8106",
+            "part_num": "BT606106"
+        },
+        {
+            "count": 1,
+            "dmc_army": "6MT1",
+            "included": true,
+            "key": 16,
+            "name": "RING, RETAINING",
+            "nato_stock_num": "5365-99-910-8333",
+            "part_num": "216962"
+        },
+        {
+            "annotation": "U1030",
+            "count": 1,
+            "included": true,
+            "key": 17,
+            "name": "BEARING",
+            "nato_stock_num": "NP",
+            "part_num": "STC1130"
+        }
+    ],
+    "table_path": "chapter_2-3/sub_chapter_2-3-5/diagram_1_1/table.png"
+}

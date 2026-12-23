@@ -1,0 +1,106 @@
+{
+    "annotation_name": "diagram_4",
+    "diagram_path": "chapter_2-4/sub_chapter_2-4-5/diagram_4_4/diagram.png",
+    "table_data": [
+        {
+            "annotation": "U1030",
+            "count": 1,
+            "included": true,
+            "key": 1,
+            "name": "CASE DIFFERENTIAL",
+            "nato_stock_num": "NP",
+            "part_num": "FTC3485"
+        },
+        {
+            "annotation": "U1030",
+            "count": 8,
+            "included": true,
+            "key": 2,
+            "name": "BOLT M8 X 65",
+            "nato_stock_num": "NP",
+            "part_num": "BX108130"
+        },
+        {
+            "annotation": "Up to axle 48S01898A-nut fixing flange U1030",
+            "count": 1,
+            "included": true,
+            "key": 3,
+            "name": "CROWN WHEEL AND PINION",
+            "nato_stock_num": "NP",
+            "part_num": "FTC54B"
+        },
+        {
+            "annotation": "U1030",
+            "count": 10,
+            "included": true,
+            "key": 4,
+            "name": "BOLT FlANGED PATCH",
+            "nato_stock_num": "NP",
+            "part_num": "FTC3586"
+        },
+        {
+            "count": 10,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 5,
+            "name": "WASHER, FLAT",
+            "nato_stock_num": "5310-99-137-3594",
+            "part_num": "593693"
+        },
+        {
+            "annotation": "U1030",
+            "count": 1,
+            "included": true,
+            "key": 6,
+            "name": "KIT GEAR DIFFERENTIAL",
+            "nato_stock_num": "NP",
+            "part_num": "STC1845"
+        },
+        {
+            "annotation": "U1030",
+            "count": 2,
+            "included": true,
+            "key": 7,
+            "name": "CROSS PIN DIFF",
+            "nato_stock_num": "NP",
+            "part_num": "FTC3429"
+        },
+        {
+            "annotation": "U1030",
+            "count": 4,
+            "included": true,
+            "key": 8,
+            "name": "THRUST WASHER",
+            "nato_stock_num": "NP",
+            "part_num": "FRC9979"
+        },
+        {
+            "annotation": "U1030",
+            "count": 2,
+            "included": true,
+            "key": 9,
+            "name": "BEARING DIFFERENTIAL",
+            "nato_stock_num": "NP",
+            "part_num": "RTC3095"
+        },
+        {
+            "annotation": "U1030",
+            "count": 1,
+            "included": true,
+            "key": 10,
+            "name": "BEARING PINION",
+            "nato_stock_num": "NP",
+            "part_num": "STC1156"
+        },
+        {
+            "annotation": "U1030",
+            "count": 1,
+            "included": true,
+            "key": 11,
+            "name": "SHIM, 22525mm",
+            "nato_stock_num": "NP",
+            "part_num": "TYS100870"
+        }
+    ],
+    "table_path": "chapter_2-4/sub_chapter_2-4-5/diagram_4_4/table.png"
+}

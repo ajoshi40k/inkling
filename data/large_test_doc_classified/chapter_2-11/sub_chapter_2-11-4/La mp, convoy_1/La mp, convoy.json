@@ -1,0 +1,161 @@
+{
+    "annotation_name": "La mp, convoy",
+    "diagram_path": "chapter_2-11/sub_chapter_2-11-4/La mp, convoy_1/diagram.png",
+    "table_data": [
+        {
+            "annotation": "FV426611",
+            "count": 1,
+            "dmc_army": "6MT3",
+            "included": true,
+            "key": 1,
+            "name": "LIGHT, UTILITY, VEHICULAR",
+            "nato_stock_num": "6220-99-803-4119",
+            "part_num": "RTC4771"
+        },
+        {
+            "count": 1,
+            "dmc_army": "46MT3",
+            "included": true,
+            "key": 2,
+            "name": "LENS, LIGHT",
+            "nato_stock_num": "6220-99-803-3384",
+            "part_num": "~U7897"
+        },
+        {
+            "count": 1,
+            "dmc_army": "X5",
+            "included": true,
+            "key": 3,
+            "name": "LAMP, FILAMENT",
+            "nato_stock_num": "6240-99-721-4769",
+            "part_num": "STC3065"
+        },
+        {
+            "count": 1,
+            "dmc_army": "6MT4",
+            "included": true,
+            "key": 4,
+            "name": "INSERT, ELECTRICAL SOCKET",
+            "nato_stock_num": "5935-99-805-2694",
+            "part_num": "536126"
+        },
+        {
+            "count": 3,
+            "dmc_army": "G1",
+            "included": true,
+            "key": 5,
+            "name": "SCREW, MACHINE",
+            "nato_stock_num": "5305-99-941-9195",
+            "part_num": "77701"
+        },
+        {
+            "count": 3,
+            "dmc_army": "G1",
+            "included": true,
+            "key": 6,
+            "name": "WASHER, LOCK",
+            "nato_stock_num": "5310-99-977-1102",
+            "part_num": "WL104001L"
+        },
+        {
+            "count": 1,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 7,
+            "name": "BRACKET, LIGHT, TRUCK",
+            "nato_stock_num": "5340-99-601-7894",
+            "part_num": "ANR6390"
+        },
+        {
+            "annotation": ")Fixings for",
+            "count": 1,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 8,
+            "name": "SCREW, FLANGE",
+            "nato_stock_num": "2520-99-277-6018",
+            "part_num": "FS108251L"
+        },
+        {
+            "annotation": ")90",
+            "count": 1,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 9,
+            "name": "WASHER, FLAT",
+            "nato_stock_num": "5310-99-856-4224",
+            "part_num": "WA108056"
+        },
+        {
+            "annotation": ")",
+            "count": 1,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 10,
+            "name": "WASHER",
+            "nato_stock_num": "5310-99-087-4442",
+            "part_num": "WE108001L"
+        },
+        {
+            "annotation": ")",
+            "count": 1,
+            "dmc_army": "G1",
+            "included": true,
+            "key": 11,
+            "name": "NUT, PLAIN, BLIND RIVET",
+            "nato_stock_num": "5310-99-786-8369",
+            "part_num": "NN108021"
+        },
+        {
+            "annotation": ")Fixings for",
+            "count": 1,
+            "dmc_army": "G1",
+            "included": true,
+            "key": 12,
+            "name": "BOLT, MACHINE",
+            "nato_stock_num": "5306-99-122-2783",
+            "part_num": "BH110201L"
+        },
+        {
+            "annotation": ") 110",
+            "count": 2,
+            "dmc_army": "G1",
+            "included": true,
+            "key": 13,
+            "name": "WASHER, FLAT",
+            "nato_stock_num": "5310-99-122-6476",
+            "part_num": "WA110061L"
+        },
+        {
+            "annotation": ")",
+            "count": 1,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 14,
+            "name": "WASHER, LOCK",
+            "nato_stock_num": "5310-99-851-1507",
+            "part_num": "WE110001L"
+        },
+        {
+            "annotation": ")",
+            "count": 1,
+            "dmc_army": "G1",
+            "included": true,
+            "key": 15,
+            "name": "NUT, SELF-LOCKING, HEXAGON",
+            "nato_stock_num": "5310-99-122-5497",
+            "part_num": "NY110047L"
+        },
+        {
+            "annotation": "100g tube Waterproof",
+            "count": 1,
+            "dmc_army": "7XDW",
+            "included": true,
+            "key": 116,
+            "name": "GREASE, SILICONE",
+            "nato_stock_num": "9~50-99-355-4031",
+            "part_num": "STC4358"
+        }
+    ],
+    "table_path": "chapter_2-11/sub_chapter_2-11-4/La mp, convoy_1/table.png"
+}

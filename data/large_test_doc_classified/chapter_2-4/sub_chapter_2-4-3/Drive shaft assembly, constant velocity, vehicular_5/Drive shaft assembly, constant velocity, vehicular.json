@@ -1,0 +1,143 @@
+{
+    "annotation_name": "Drive shaft assembly, constant velocity, vehicular",
+    "diagram_path": "chapter_2-4/sub_chapter_2-4-3/Drive shaft assembly, constant velocity, vehicular_5/diagram.png",
+    "table_data": [
+        {
+            "annotation": "RH",
+            "count": 1,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 1,
+            "name": "DRIVE SHAFT ASSEMBLY, CONSTANT VELOCITY, VEHICULAR",
+            "nato_stock_num": "2520-99-450-4322",
+            "part_num": "TDB500280"
+        },
+        {
+            "annotation": "Only serviced as higher Assembly",
+            "count": 1,
+            "included": true,
+            "key": 2,
+            "name": "CONSTANT VELOCITY JOINT",
+            "nato_stock_num": "NSS",
+            "part_num": "NSS"
+        },
+        {
+            "annotation": "RH",
+            "count": 1,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 3,
+            "name": "SHAFT, AXLE, AUTOMOTIVE",
+            "nato_stock_num": "2520-99-131-1508",
+            "part_num": "TDC000020"
+        },
+        {
+            "count": 2,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 4,
+            "name": "SPACER, SLEEVE",
+            "nato_stock_num": "2520-99-931-3082",
+            "part_num": "TYF000010"
+        },
+        {
+            "count": 1,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 5,
+            "name": "RING, RETAINING",
+            "nato_stock_num": "5325-99-949-0416",
+            "part_num": "TDL100240"
+        },
+        {
+            "count": 2,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 6,
+            "name": "HOUSING, SWIVEL BEARING",
+            "nato_stock_num": "3130-99-729-4157",
+            "part_num": "FTC5366"
+        },
+        {
+            "count": 2,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 7,
+            "name": "SEAL, PLAIN ENCASED",
+            "nato_stock_num": "5330-99-517-2891",
+            "part_num": "FTC3276"
+        },
+        {
+            "count": 2,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 8,
+            "name": "GASKET",
+            "nato_stock_num": "5330-99-203-7793",
+            "part_num": "FTC3646"
+        },
+        {
+            "count": 12,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 9,
+            "name": "BOLT, MACHINE",
+            "nato_stock_num": "5306-99-822-8526",
+            "part_num": "UYG500050"
+        },
+        {
+            "count": 2,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 10,
+            "name": "BOLT, SHOULDER",
+            "nato_stock_num": "5306-99-037-0315",
+            "part_num": "UYG500040"
+        },
+        {
+            "count": 2,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 11,
+            "name": "SEAL, PLAIN",
+            "nato_stock_num": "5430-99-797-7028",
+            "part_num": "FTC3401"
+        },
+        {
+            "count": 2,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 12,
+            "name": "PLATE, RETAINING, SEAL",
+            "nato_stock_num": "5340-99-807-1832",
+            "part_num": "RRY500180"
+        },
+        {
+            "count": 12,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 13,
+            "name": "SCREW, CAP, HEXAGON HEAD",
+            "nato_stock_num": "5305-99-437-8921",
+            "part_num": "FS106125L"
+        },
+        {
+            "count": 14,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 14,
+            "name": "WASHER, FLAT",
+            "nato_stock_num": "5310-99-785-8997",
+            "part_num": "FRC8530"
+        },
+        {
+            "count": 1,
+            "included": true,
+            "key": 15,
+            "name": "BRACKET - LOCK STOP ABUTMENT",
+            "nato_stock_num": "2530-99-480-7826",
+            "part_num": "TAU100170"
+        }
+    ],
+    "table_path": "chapter_2-4/sub_chapter_2-4-3/Drive shaft assembly, constant velocity, vehicular_5/table.png"
+}

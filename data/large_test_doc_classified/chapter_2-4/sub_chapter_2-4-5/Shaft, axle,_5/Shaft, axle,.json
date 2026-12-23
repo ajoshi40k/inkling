@@ -1,0 +1,171 @@
+{
+    "annotation_name": "Shaft, axle,",
+    "diagram_path": "chapter_2-4/sub_chapter_2-4-5/Shaft, axle,_5/diagram.png",
+    "table_data": [
+        {
+            "annotation": "RH",
+            "count": 1,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 1,
+            "name": "SHAFT, AXLE, AUTOMOTIVE",
+            "nato_stock_num": "2520-99-453-6658",
+            "part_num": "FTC4996"
+        },
+        {
+            "count": 2,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 2,
+            "name": "GASKET, HUB DRIVING SHAFT",
+            "nato_stock_num": "5330-99-825-2742",
+            "part_num": "571752"
+        },
+        {
+            "count": 10,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 3,
+            "name": "BOLT, MACHINE",
+            "nato_stock_num": "5306-99-808-7428",
+            "part_num": "BX110095M"
+        },
+        {
+            "count": 2,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 4,
+            "name": "GASKET",
+            "nato_stock_num": "5330-99-301-6681",
+            "part_num": "FTC3648"
+        },
+        {
+            "count": 2,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 5,
+            "name": "AXLE, SHOULDERED",
+            "nato_stock_num": "3040-99-301-7344",
+            "part_num": "FTC4998"
+        },
+        {
+            "count": 2,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 6,
+            "name": "SEAL, PLAIN",
+            "nato_stock_num": "5330-99-732-0468",
+            "part_num": "FTC5268"
+        },
+        {
+            "count": 4,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 7,
+            "name": "BOLT, MACHINE",
+            "nato_stock_num": "5306-99-301-9612",
+            "part_num": "SX110256M"
+        },
+        {
+            "count": 2,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 8,
+            "name": "DEFLECTOR, DIRT AND LIQUID",
+            "nato_stock_num": "2530-99-797-7052",
+            "part_num": "FRC2310"
+        },
+        {
+            "count": 2,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 9,
+            "name": "SEAL, PLAIN ENCASED",
+            "nato_stock_num": "5330-99-522-0987",
+            "part_num": "FTC4785"
+        },
+        {
+            "count": 4,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 10,
+            "name": "BEARING, ROLLER, TAPERED",
+            "nato_stock_num": "3110-99-212-1591",
+            "part_num": "STC4382"
+        },
+        {
+            "count": 2,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 11,
+            "name": "HUB, WHEEL, VEHICULAR",
+            "nato_stock_num": "2530-99-320-0945",
+            "part_num": "FTC942"
+        },
+        {
+            "count": 10,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 12,
+            "name": "BOLT, RIBBED NECK",
+            "nato_stock_num": "5306-99-792-4045",
+            "part_num": "RUF500010"
+        },
+        {
+            "count": 2,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 13,
+            "name": "WASHER, KEY",
+            "nato_stock_num": "5310-99-836-3546",
+            "part_num": "FTC5241"
+        },
+        {
+            "count": 2,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 14,
+            "name": "NUT, HUB",
+            "nato_stock_num": "5310-99-483-1907",
+            "part_num": "RFD100000"
+        },
+        {
+            "annotation": "White",
+            "count": 2,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 15,
+            "name": "SPACER, RING, 149mm T",
+            "nato_stock_num": "5365-99-795-5475",
+            "part_num": ")F100060"
+        },
+        {
+            "count": 2,
+            "dmc_army": "6MT1",
+            "included": true,
+            "key": 16,
+            "name": "RING, RETAINING",
+            "nato_stock_num": "5365-99-809-6586",
+            "part_num": "549473"
+        },
+        {
+            "count": 2,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 17,
+            "name": "CAP, GREASE",
+            "nato_stock_num": "2530-99-300-8711",
+            "part_num": "FTC5414"
+        },
+        {
+            "count": 2,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 18,
+            "name": "MEMBER, DRIVING HUB ASSEMBLY",
+            "nato_stock_num": "2530-99-314-5832",
+            "part_num": "RUC105200"
+        }
+    ],
+    "table_path": "chapter_2-4/sub_chapter_2-4-5/Shaft, axle,_5/table.png"
+}

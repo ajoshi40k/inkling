@@ -1,0 +1,100 @@
+{
+    "annotation_name": "JADTEU Lash down components",
+    "diagram_path": "chapter_2-16/sub_chapter_2-16-2/JADTEU Lash down components_3/diagram.png",
+    "table_data": [
+        {
+            "count": 4,
+            "included": true,
+            "key": 1,
+            "name": "BOLT",
+            "nato_stock_num": "5306-99-122-2772"
+        },
+        {
+            "count": 4,
+            "included": true,
+            "key": 2,
+            "name": "WASHER, PLAIN",
+            "nato_stock_num": "5310-99-470-6553"
+        },
+        {
+            "count": 1,
+            "included": true,
+            "key": 3,
+            "name": "LASHING EYE",
+            "nato_stock_num": "NP",
+            "part_num": "RRC5374"
+        },
+        {
+            "count": 4,
+            "included": true,
+            "key": 4,
+            "name": "WASHER, PLAIN",
+            "nato_stock_num": "5310-99-122-6476"
+        },
+        {
+            "count": 4,
+            "included": true,
+            "key": 5,
+            "name": "NYLOC NUT",
+            "nato_stock_num": "5310-99-122-5497"
+        },
+        {
+            "count": 4,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 6,
+            "name": "SETSCREW NTC540",
+            "nato_stock_num": "5305-99-902-3281",
+            "part_num": "1"
+        },
+        {
+            "count": 4,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 7,
+            "name": "WASHER, FLAT",
+            "nato_stock_num": "5310-99-569-7642",
+            "part_num": "WA110068L"
+        },
+        {
+            "count": 4,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 8,
+            "name": "SETSCREW",
+            "nato_stock_num": "5305-99-902-3281",
+            "part_num": "NTC5401"
+        },
+        {
+            "count": 2,
+            "included": true,
+            "key": 9,
+            "name": "SHACKLE",
+            "nato_stock_num": "4030-99-780-8675"
+        },
+        {
+            "count": 1,
+            "included": false,
+            "key": 10,
+            "name": "KIT, VEHICLE COMPONENTS COMPRISING",
+            "nato_stock_num": "2510-99-990-0538",
+            "part_num": "PWE-1001-A"
+        },
+        {
+            "count": 4,
+            "included": true,
+            "key": 11,
+            "name": "REINFORCEMENT PLATE",
+            "nato_stock_num": "NP"
+        },
+        {
+            "annotation": "--",
+            "count": 2,
+            "included": true,
+            "key": 12,
+            "name": "TUBE",
+            "nato_stock_num": "NP"
+        }
+    ],
+    "table_path": "chapter_2-16/sub_chapter_2-16-2/JADTEU Lash down components_3/table.png"
+}

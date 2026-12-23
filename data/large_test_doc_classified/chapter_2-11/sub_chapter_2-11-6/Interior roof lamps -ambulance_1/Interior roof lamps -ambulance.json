@@ -1,0 +1,210 @@
+{
+    "annotation_name": "Interior roof lamps -ambulance",
+    "diagram_path": "chapter_2-11/sub_chapter_2-11-6/Interior roof lamps -ambulance_1/diagram.png",
+    "table_data": [
+        {
+            "annotation": "Cab",
+            "count": 1,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 1,
+            "name": "LIGHT, DOME",
+            "nato_stock_num": "6220-99-126-4157",
+            "part_num": "PRC8241"
+        },
+        {
+            "count": 1,
+            "dmc_army": "X5",
+            "included": true,
+            "key": 2,
+            "name": "LAMP, FILAMENT",
+            "nato_stock_num": "6240-99-721-4768",
+            "part_num": "STC3066"
+        },
+        {
+            "annotation": "Double entry",
+            "count": 3,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 3,
+            "name": "LIGHT, DOME",
+            "nato_stock_num": "6220-99-500-6023",
+            "part_num": "STC2598"
+        },
+        {
+            "count": 8,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 4,
+            "name": "LAMP, FLUORESCENT",
+            "nato_stock_num": "6240-99-810-5708",
+            "part_num": "STC2630"
+        },
+        {
+            "annotation": "Moonlight",
+            "count": 1,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 5,
+            "name": "LIGHT, DOME",
+            "nato_stock_num": "6220-99-310-0850",
+            "part_num": "STC2665"
+        },
+        {
+            "count": 1,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 6,
+            "name": "LIGHT, DOME",
+            "nato_stock_num": "6220-99-663-6016",
+            "part_num": "STC2489"
+        },
+        {
+            "count": 1,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 7,
+            "name": "LAMP, INCANDESCENT",
+            "nato_stock_num": "6240-99-725-9027",
+            "part_num": "STC2490"
+        },
+        {
+            "count": 4,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 8,
+            "name": "SCREW, MACHINE",
+            "nato_stock_num": "5305-99-192-0243",
+            "part_num": "STC2725"
+        },
+        {
+            "count": 4,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 9,
+            "name": "WASHER, FLAT",
+            "nato_stock_num": "5310-99-425-7059",
+            "part_num": "STC2694"
+        },
+        {
+            "annotation": "Bulkhead door",
+            "count": 1,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 10,
+            "name": "SWITCH, SENSITIVE",
+            "nato_stock_num": "5930-99-147-3273",
+            "part_num": "STC2454"
+        },
+        {
+            "annotation": "Rear door",
+            "count": 1,
+            "dmc_army": "6MT4",
+            "included": true,
+            "key": 11,
+            "name": "SWITCH, SENSITIVE",
+            "nato_stock_num": "5930-99-824-1783",
+            "part_num": "STC2456"
+        },
+        {
+            "annotation": "3m length 38mm",
+            "count": 3,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 12,
+            "name": "RACEWAY ASSEMBLY, NONMETALLIC",
+            "nato_stock_num": "5975-99-770-1831",
+            "part_num": "STC2457"
+        },
+        {
+            "annotation": "90 deg, 38mm",
+            "count": 4,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 13,
+            "name": "ELBOW, RACEWAY",
+            "nato_stock_num": "5975-99-127-4712",
+            "part_num": "STC2458"
+        },
+        {
+            "annotation": "90 deg, 38mm",
+            "count": 3,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 14,
+            "name": "INTERNAL BEND, Ml-TRUNKING FITTING",
+            "nato_stock_num": "5975-99-991-2202",
+            "part_num": "STC2461"
+        },
+        {
+            "annotation": "38mm",
+            "count": 2,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 15,
+            "name": "TEE, TRUNKING",
+            "nato_stock_num": "5975-99-731-5820",
+            "part_num": "STC2459"
+        },
+        {
+            "annotation": "38mm",
+            "count": 2,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 16,
+            "name": "CAP, PROTECTIVE, DUST AND MOISTURE SEAL",
+            "nato_stock_num": "5340-99-215-7394",
+            "part_num": "STC3454"
+        },
+        {
+            "annotation": "38mm",
+            "count": 6,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 17,
+            "name": "ADAPTOR, TRUNKING",
+            "nato_stock_num": "5975-99-147-3275",
+            "part_num": "STC3456"
+        },
+        {
+            "annotation": "25mm",
+            "count": 2,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 117,
+            "name": "ADAPTOR, TRUNKING",
+            "nato_stock_num": "5975-99-500-6033",
+            "part_num": "STC3457"
+        },
+        {
+            "annotation": "Rear",
+            "count": 1,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 18,
+            "name": "JUNCTION BOX",
+            "nato_stock_num": "5975-99-404-2557",
+            "part_num": "STC3458"
+        },
+        {
+            "annotation": "Front",
+            "count": 1,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 19,
+            "name": "CONDUIT OUTLET",
+            "nato_stock_num": "5975-99-553-2592",
+            "part_num": "STC3902"
+        },
+        {
+            "count": 2,
+            "dmc_army": "7XD",
+            "included": false,
+            "key": 20,
+            "name": "COVER, JUNCTION BOX",
+            "nato_stock_num": "5975-99-301-8336",
+            "part_num": "STC2516"
+        }
+    ],
+    "table_path": "chapter_2-11/sub_chapter_2-11-6/Interior roof lamps -ambulance_1/table.png"
+}

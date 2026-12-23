@@ -1,0 +1,89 @@
+{
+    "annotation_name": "Generator, engine accessory",
+    "diagram_path": "chapter_2-1/sub_chapter_2-1-22/Generator, engine accessory_2/diagram.png",
+    "table_data": [
+        {
+            "count": 1,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 21,
+            "name": ".NUT, SELF-LOCKING, EXTENDED WASHER, HEXAGON",
+            "nato_stock_num": "5310-99-940-6401",
+            "part_num": "FX108046"
+        },
+        {
+            "count": 1,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 22,
+            "name": "DUCT ASSEMBLY, AIR",
+            "nato_stock_num": "2920-99-614-7604",
+            "part_num": "AMR5127"
+        },
+        {
+            "count": 3,
+            "dmc_army": "6MT1",
+            "included": true,
+            "key": 23,
+            "name": "CLAMP, HOSE",
+            "nato_stock_num": "4730-99-420-3230",
+            "part_num": "CN100508L"
+        },
+        {
+            "count": 1,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 24,
+            "name": "HOSE, AIR DUCT",
+            "nato_stock_num": "4720-99-852-5619",
+            "part_num": "RRC8808"
+        },
+        {
+            "count": 1,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 25,
+            "name": "BRACKET, MOUNTING",
+            "nato_stock_num": "5340-99-391-0890",
+            "part_num": "RRC8809"
+        },
+        {
+            "count": 1,
+            "dmc_army": "6MT12",
+            "included": true,
+            "key": 26,
+            "name": "VALVE, DUMP",
+            "nato_stock_num": "2940-99-729-2980",
+            "part_num": "MUC2417"
+        },
+        {
+            "count": 1,
+            "dmc_army": "6MT1",
+            "included": true,
+            "key": 27,
+            "name": "STRAP, LINE SUPPORTING",
+            "nato_stock_num": "5340-99-195-5122",
+            "part_num": "568680"
+        },
+        {
+            "count": 1,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 28,
+            "name": "STRAP, LINE SUPPORTING",
+            "nato_stock_num": "5340-99-599-0136",
+            "part_num": "ESR3301"
+        },
+        {
+            "annotation": "400ml Waterproof vehicles",
+            "count": 1,
+            "dmc_army": "7XD0",
+            "included": false,
+            "key": 29,
+            "name": "SEALING COMPOUND",
+            "nato_stock_num": "8030-99-969-2059",
+            "part_num": "STC4356"
+        }
+    ],
+    "table_path": "chapter_2-1/sub_chapter_2-1-22/Generator, engine accessory_2/table.png"
+}

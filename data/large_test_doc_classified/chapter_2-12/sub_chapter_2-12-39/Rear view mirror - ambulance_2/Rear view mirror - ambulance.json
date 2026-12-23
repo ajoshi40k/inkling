@@ -1,0 +1,71 @@
+{
+    "annotation_name": "Rear view mirror - ambulance",
+    "diagram_path": "chapter_2-12/sub_chapter_2-12-39/Rear view mirror - ambulance_2/diagram.png",
+    "table_data": [
+        {
+            "annotation": "Refer to General Instruction No18",
+            "count": 2,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 1,
+            "name": "MIRROR HEAD, SPAFAX",
+            "nato_stock_num": "2540-99-666-4847",
+            "part_num": "VM2"
+        },
+        {
+            "count": 2,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 2,
+            "name": "ARM, REARVIEW MIRROR",
+            "nato_stock_num": "2540-99-219-7989",
+            "part_num": "RRRC8726"
+        },
+        {
+            "count": 2,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 3,
+            "name": "PLATE, BOLT",
+            "nato_stock_num": "2510-99-052-0799",
+            "part_num": "RRC8429"
+        },
+        {
+            "count": 4,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 4,
+            "name": "WASHER, FLAT",
+            "nato_stock_num": "5310-99-856-4224",
+            "part_num": "WA108056"
+        },
+        {
+            "count": 2,
+            "dmc_army": "G1",
+            "included": true,
+            "key": 5,
+            "name": "WASHER, FLAT",
+            "nato_stock_num": "5310-99-138-7965",
+            "part_num": "WC108051L"
+        },
+        {
+            "count": 2,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 6,
+            "name": "BOLT, MACHINE",
+            "nato_stock_num": "5306-99-483-7280",
+            "part_num": "MWC2139"
+        },
+        {
+            "count": 4,
+            "dmc_army": "G1",
+            "included": true,
+            "key": 7,
+            "name": "NUT, SELF-LOCKING, HEXAGON",
+            "nato_stock_num": "5310-99-122-5496",
+            "part_num": "NY108041L"
+        }
+    ],
+    "table_path": "chapter_2-12/sub_chapter_2-12-39/Rear view mirror - ambulance_2/table.png"
+}

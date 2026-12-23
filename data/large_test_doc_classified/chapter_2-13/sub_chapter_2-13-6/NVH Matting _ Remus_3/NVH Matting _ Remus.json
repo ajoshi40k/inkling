@@ -1,0 +1,33 @@
+{
+    "annotation_name": "NVH Matting _ Remus",
+    "diagram_path": "chapter_2-13/sub_chapter_2-13-6/NVH Matting _ Remus_3/diagram.png",
+    "table_data": [
+        {
+            "count": 1,
+            "included": true,
+            "key": 1,
+            "name": "DASH DIAPHRAGM COVER"
+        },
+        {
+            "count": 1,
+            "included": true,
+            "key": 2,
+            "name": "SEAT BOX COVER"
+        },
+        {
+            "count": 1,
+            "included": true,
+            "key": 3,
+            "name": "FLOOR COVER"
+        },
+        {
+            "annotation": "110",
+            "count": 1,
+            "included": true,
+            "key": 4,
+            "name": "REAR LOAD AREA ACCOUSTIC MATTING",
+            "nato_stock_num": "2540-99-667-0110"
+        }
+    ],
+    "table_path": "chapter_2-13/sub_chapter_2-13-6/NVH Matting _ Remus_3/table.png"
+}

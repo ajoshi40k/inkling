@@ -1,0 +1,79 @@
+{
+    "annotation_name": "Horn, signal",
+    "diagram_path": "chapter_2-11/sub_chapter_2-11-29/Horn, signal_1/diagram.png",
+    "table_data": [
+        {
+            "count": 1,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 1,
+            "name": "HORN, SIGNAL",
+            "nato_stock_num": "6350-99-702-4057",
+            "part_num": "RRC8800"
+        },
+        {
+            "count": 1,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 2,
+            "name": "WASHER",
+            "nato_stock_num": "5310-99-087-4442",
+            "part_num": "WE108001L"
+        },
+        {
+            "count": 1,
+            "dmc_army": "G1",
+            "included": true,
+            "key": 3,
+            "name": "NUT, PLAIN, HEXAGON",
+            "nato_stock_num": "5310-99-139-0313",
+            "part_num": "NT108041L"
+        },
+        {
+            "count": 1,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 4,
+            "name": "BRACKET, ANGLE",
+            "nato_stock_num": "5340-99-196-5460",
+            "part_num": "ASU710090"
+        },
+        {
+            "count": 2,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 5,
+            "name": "SCREW, CAP, HEXAGON HEAD",
+            "nato_stock_num": "5305-99-690-6664",
+            "part_num": "DBP8146"
+        },
+        {
+            "count": 2,
+            "dmc_army": "G1",
+            "included": true,
+            "key": 6,
+            "name": "WASHER, LOCK",
+            "nato_stock_num": "5310-99-208-6458",
+            "part_num": "WL106002"
+        },
+        {
+            "count": 2,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 7,
+            "name": "WASHER, FLAT",
+            "nato_stock_num": "5310-99-215-9928",
+            "part_num": "WA106042"
+        },
+        {
+            "count": 1,
+            "dmc_army": "6MT1",
+            "included": true,
+            "key": 8,
+            "name": "GROMMET, RUBBER",
+            "nato_stock_num": "5325-99-804-8119",
+            "part_num": "235113"
+        }
+    ],
+    "table_path": "chapter_2-11/sub_chapter_2-11-29/Horn, signal_1/table.png"
+}

@@ -1,0 +1,180 @@
+{
+    "annotation_name": "Auxiliary dash panel",
+    "diagram_path": "chapter_2-11/sub_chapter_2-11-22/Auxiliary dash panel_1/diagram.png",
+    "table_data": [
+        {
+            "annotation": ")Inspection",
+            "count": 1,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 1,
+            "name": "INSULATOR, BUSHING",
+            "nato_stock_num": "5970-99-797-3845",
+            "part_num": "PRC2079"
+        },
+        {
+            "annotation": ")lamp ~ockets",
+            "count": 1,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 2,
+            "name": "INSULATOR, BUSHING",
+            "nato_stock_num": "5970-99-797-3846",
+            "part_num": "PRC2080"
+        },
+        {
+            "annotation": ")",
+            "count": 2,
+            "dmc_army": "6MT4",
+            "included": true,
+            "key": 3,
+            "name": "SOCKET, ELECTRICAL",
+            "nato_stock_num": "5935-99-797-3844",
+            "part_num": "PRC2078"
+        },
+        {
+            "annotation": ")",
+            "count": 2,
+            "dmc_army": "G1",
+            "included": true,
+            "key": 4,
+            "name": "NUT, PLAIN, HEXAGON",
+            "nato_stock_num": "5310-99-795-8306",
+            "part_num": "PRC2087"
+        },
+        {
+            "annotation": ")",
+            "count": 2,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 5,
+            "name": "WASHER, FLAT",
+            "nato_stock_num": "5310-99-771-4543",
+            "part_num": "WF507L"
+        },
+        {
+            "annotation": ")Auxiliary )switchpanels )-standard )vehicles",
+            "count": 1,
+            "dmc_army": "7XD\"",
+            "included": true,
+            "key": 6,
+            "name": "PANEL, VEHICULAR OPERATION",
+            "nato_stock_num": "2510-99-810-8295",
+            "part_num": "RRC3582"
+        },
+        {
+            "count": 1,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 7,
+            "name": "PANEL, VEHICULAR OPERATION",
+            "nato_stock_num": "2510-99-319-8655",
+            "part_num": "AMR4912"
+        },
+        {
+            "count": 1,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 8,
+            "name": "PANEL, VEHICULAR OPERATION",
+            "nato_stock_num": "2510-99-810-8294",
+            "part_num": "AMR4913"
+        },
+        {
+            "annotation": ")Auxiliary )switch panels )- winterised )vehicles",
+            "count": 1,
+            "dmc_army": "7XDW",
+            "included": false,
+            "key": 9,
+            "name": "PANEL, VEHICULAR OPERATION",
+            "nato_stock_num": "2510-99-690-6663",
+            "part_num": "RRC8599"
+        },
+        {
+            "annotation": ")Ambulance",
+            "count": 1,
+            "dmc_army": "7XDW",
+            "included": false,
+            "key": 10,
+            "name": "HOUSING, PANEL, VEHICULAR OPERATION",
+            "nato_stock_num": "2510-99-573-6478",
+            "part_num": "YAF100120"
+        },
+        {
+            "annotation": ")RH",
+            "count": 1,
+            "dmc_army": "7XDW",
+            "included": false,
+            "key": 11,
+            "name": "PANEL, VEHICULAR OPERATION",
+            "nato_stock_num": "2510-99-195-3388",
+            "part_num": "RRC8285"
+        },
+        {
+            "annotation": ")LH",
+            "count": 1,
+            "dmc_army": "7XD",
+            "included": false,
+            "key": 12,
+            "name": "PANEL, VEHICULAR OPERATION",
+            "nato_stock_num": "2510-99-228-3639",
+            "part_num": "AMR4913"
+        },
+        {
+            "count": 8,
+            "dmc_army": "G1",
+            "included": true,
+            "key": 13,
+            "name": "SCREW, TAPPING, THREAD FORMING",
+            "nato_stock_num": "5305-99-788-7255",
+            "part_num": "AB606031L"
+        },
+        {
+            "count": 8,
+            "dmc_army": "G1",
+            "included": true,
+            "key": 14,
+            "name": "WASHER, FLAT",
+            "nato_stock_num": "5310-99-759-2084",
+            "part_num": "WC104001L"
+        },
+        {
+            "count": 2,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 15,
+            "name": "MOLDING, PLASTIC",
+            "nato_stock_num": "9330-99-341-3876",
+            "part_num": "MTC6115"
+        },
+        {
+            "count": 4,
+            "dmc_army": "G1",
+            "included": true,
+            "key": 16,
+            "name": "SCREW, TAPPING, THREAD FORMING",
+            "nato_stock_num": "5305-99-579-7986",
+            "part_num": "AB606051L"
+        },
+        {
+            "count": 4,
+            "dmc_army": "G1",
+            "included": true,
+            "key": 17,
+            "name": "SHIELD, EXPANSION",
+            "nato_stock_num": "5310-99-137-6356",
+            "part_num": "RTC3745"
+        },
+        {
+            "annotation": "Inspection lamp& electrical accessories",
+            "count": 1,
+            "dmc_army": "6MT4",
+            "included": true,
+            "key": 18,
+            "name": "PLUG",
+            "nato_stock_num": "5935-99-803-1823",
+            "part_num": "STC3334"
+        }
+    ],
+    "table_path": "chapter_2-11/sub_chapter_2-11-22/Auxiliary dash panel_1/table.png"
+}

@@ -1,0 +1,17 @@
+{
+    "annotation_name": "Plate, instruction",
+    "diagram_path": "chapter_2-10/sub_chapter_2-10-10/Plate, instruction_3/diagram.png",
+    "table_data": [
+        {
+            "annotation": "Includes 4 labels - fuel filling, warning, isolate battery, caution fresh air grille, caution start attempts",
+            "count": 1,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 1,
+            "name": "PLATE, INSTRUCTION",
+            "nato_stock_num": "9905-99-753-9133I",
+            "part_num": "STC4130"
+        }
+    ],
+    "table_path": "chapter_2-10/sub_chapter_2-10-10/Plate, instruction_3/table.png"
+}

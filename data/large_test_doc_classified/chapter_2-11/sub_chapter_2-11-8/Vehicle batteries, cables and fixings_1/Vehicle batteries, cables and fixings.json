@@ -1,0 +1,120 @@
+{
+    "annotation_name": "Vehicle batteries, cables and fixings",
+    "diagram_path": "chapter_2-11/sub_chapter_2-11-8/Vehicle batteries, cables and fixings_1/diagram.png",
+    "table_data": [
+        {
+            "annotation": "Batteries m\"ust be . replaced as matched pairs",
+            "count": 2,
+            "dmc_army": "6MT4",
+            "included": true,
+            "key": 1,
+            "name": "BATTERY, STORAGE-AIR PORTABLE",
+            "nato_stock_num": "6140-99-665-3648"
+        },
+        {
+            "annotation": "+",
+            "count": 1,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 2,
+            "name": "LEAD, STORAGE BATTERY",
+            "nato_stock_num": "6140-99-021-5903",
+            "part_num": "RRC8801"
+        },
+        {
+            "annotation": "-",
+            "count": 1,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 3,
+            "name": "LEAD, STORAGE BATTERY",
+            "nato_stock_num": "6140-99-709-4870",
+            "part_num": "RRC8802"
+        },
+        {
+            "count": 4,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 4,
+            "name": "BOLT, MACHINE",
+            "nato_stock_num": "5306-99-258-0500",
+            "part_num": "RRC8804"
+        },
+        {
+            "count": 4,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 5,
+            "name": "NUT, PLAIN, HEXAGON",
+            "nato_stock_num": "5310-99-663-6051",
+            "part_num": "RRC8803"
+        },
+        {
+            "count": 2,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 6,
+            "name": "GROMMET, RUBBER",
+            "nato_stock_num": "5325-99-709-4837",
+            "part_num": "STC3067"
+        },
+        {
+            "count": 1,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 7,
+            "name": "LEAD, STORAGE BATTERY",
+            "nato_stock_num": "6140-99-535-6858",
+            "part_num": "RRC8403"
+        },
+        {
+            "annotation": "To be used with air portable batteries",
+            "count": 1,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 8,
+            "name": "COVER",
+            "nato_stock_num": "5940-99-481-9629",
+            "part_num": "5300-288"
+        },
+        {
+            "count": 1,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 9,
+            "name": "NUT, PLAIN, EXTENDED WASHER, HEXAGON",
+            "nato_stock_num": "5310-99-762-3074",
+            "part_num": "FN110046"
+        },
+        {
+            "count": 1,
+            "dmc_army": "G1",
+            "included": true,
+            "key": 10,
+            "name": "WASHER, FLAT",
+            "nato_stock_num": "5310-99-122-6476",
+            "part_num": "WA110061L"
+        },
+        {
+            "annotation": "Waterproof",
+            "count": 2,
+            "dmc_army": "7XDW",
+            "included": true,
+            "key": 11,
+            "name": "VENT TUBE, BATTERY",
+            "nato_stock_num": "6140-99-573-6485",
+            "part_num": "YGF100040"
+        },
+        {
+            "annotation": "Waterproof",
+            "count": 2,
+            "dmc_army": "7XDW",
+            "included": true,
+            "key": 12,
+            "name": "PLUG, VENT REFER TO MOD INSTRUCTION 17 ON INITIAL FITMENT OF AIR PORTABLE BATTERIES",
+            "nato_stock_num": "5340-99-573-6486",
+            "part_num": "YGH100000"
+        }
+    ],
+    "table_path": "chapter_2-11/sub_chapter_2-11-8/Vehicle batteries, cables and fixings_1/table.png"
+}

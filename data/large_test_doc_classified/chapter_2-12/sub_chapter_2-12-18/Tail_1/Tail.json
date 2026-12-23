@@ -1,0 +1,190 @@
+{
+    "annotation_name": "Tail",
+    "diagram_path": "chapter_2-12/sub_chapter_2-12-18/Tail_1/diagram.png",
+    "table_data": [
+        {
+            "annotation": "Less hinges",
+            "count": 1,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 1,
+            "name": "TAILGATE, VEHICLE BODY",
+            "nato_stock_num": "2510-99-417-6255",
+            "part_num": "ALR7232"
+        },
+        {
+            "count": 1,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 2,
+            "name": "PANEL, REINFORCING, TAILBOARD",
+            "nato_stock_num": "2510-99-605-6790",
+            "part_num": "LR016765"
+        },
+        {
+            "count": 17,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 3,
+            "name": "RIVET, BLIND",
+            "nato_stock_num": "5320-99-581-6699",
+            "part_num": "RA612237"
+        },
+        {
+            "annotation": "RH",
+            "count": 1,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 4,
+            "name": "BRACKET, ANGLE",
+            "nato_stock_num": "5340-99-737-3367",
+            "part_num": "LR016686"
+        },
+        {
+            "count": 2,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 5,
+            "name": "LEAF, STRAP HINGE",
+            "nato_stock_num": "5340-99-215-6340",
+            "part_num": "ALR7036"
+        },
+        {
+            "count": 2,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 6,
+            "name": "BOLT, MACHINE",
+            "nato_stock_num": "5306-99-825-4551",
+            "part_num": "FB106116"
+        },
+        {
+            "count": 5,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 7,
+            "name": "WASHER, FLAT",
+            "nato_stock_num": "5310-99-839-0485",
+            "part_num": "VYF500100"
+        },
+        {
+            "count": 2,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 8,
+            "name": "NUT, SELF-LOCKING, HEXAGON",
+            "nato_stock_num": "5310-99-499-8033",
+            "part_num": "FY106046"
+        },
+        {
+            "annotation": "RH",
+            "count": 1,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 9,
+            "name": "HINGE PIN",
+            "nato_stock_num": "2510-99-517-3070",
+            "part_num": "ALR7042"
+        },
+        {
+            "count": 2,
+            "dmc_army": "G1",
+            "included": true,
+            "key": 10,
+            "name": "SCREW, CAP, HEXAGON HEAD",
+            "nato_stock_num": "5305-99-122-5263",
+            "part_num": "XYG500140"
+        },
+        {
+            "count": 1,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 11,
+            "name": "NUT PLATE ASSEMBLY",
+            "nato_stock_num": "2540-99-722-6778",
+            "part_num": "MRC5757"
+        },
+        {
+            "count": 1,
+            "dmc_army": "G1",
+            "included": true,
+            "key": 12,
+            "name": "WASHER, FLAT",
+            "nato_stock_num": "5310-99-941-8638",
+            "part_num": "WA600091L"
+        },
+        {
+            "count": 1,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 13,
+            "name": "CHAIN ASSEMBLY, SINGLE LEG",
+            "nato_stock_num": "4010-99-859-1829",
+            "part_num": "ASR1788"
+        },
+        {
+            "count": 2,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 14,
+            "name": "WIRE ROPE ASSEMBLY, SINGLE LEG",
+            "nato_stock_num": "4010-99-301-7157",
+            "part_num": "ALR9050"
+        },
+        {
+            "count": 1,
+            "dmc_army": "G1",
+            "included": true,
+            "key": 15,
+            "name": "SCREW, CAP, HEXAGON HEAD",
+            "nato_stock_num": "5305-99-122-5366",
+            "part_num": "FS108207L"
+        },
+        {
+            "count": 1,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 16,
+            "name": "WASHER, FLAT",
+            "nato_stock_num": "5310-99-856-4224",
+            "part_num": "WA108056"
+        },
+        {
+            "count": 2,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 17,
+            "name": "LOCKING PLATE, TAILBOARD",
+            "nato_stock_num": "2510-99-737-3373",
+            "part_num": "LR016431"
+        },
+        {
+            "count": 2,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 18,
+            "name": "BOLT, MACHINE",
+            "nato_stock_num": "5306-99-825-4551",
+            "part_num": "FB106116"
+        },
+        {
+            "count": 4,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 19,
+            "name": "WASHER, FLAT",
+            "nato_stock_num": "5310-99-839-0485",
+            "part_num": "VYF500100"
+        },
+        {
+            "count": 2,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 20,
+            "name": "NUT, SELF-LOCKING, HEXAGON",
+            "nato_stock_num": "5310-99-499-8033",
+            "part_num": "FY106046"
+        }
+    ],
+    "table_path": "chapter_2-12/sub_chapter_2-12-18/Tail_1/table.png"
+}

@@ -1,0 +1,116 @@
+{
+    "annotation_name": "Chassis ha rness",
+    "diagram_path": "chapter_2-11/sub_chapter_2-11-13/Chassis ha rness_2/diagram.png",
+    "table_data": [
+        {
+            "annotation": "Ambulance",
+            "count": 1,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 1,
+            "name": "WIRING HARNESS, BRANCHED",
+            "nato_stock_num": "6150-99-870-5945",
+            "part_num": "RRC8702"
+        },
+        {
+            "count": 2,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 2,
+            "name": "CLIP, SWIVEL ASSEMBLY",
+            "nato_stock_num": "5340-99-215-6422",
+            "part_num": "ESR301"
+        },
+        {
+            "count": 1,
+            "dmc_army": "7XDW",
+            "included": true,
+            "key": 3,
+            "name": "STRAP, LINE SUPPORTING",
+            "nato_stock_num": "5340-99~573-6114",
+            "part_num": "YQR10016L"
+        },
+        {
+            "count": 1,
+            "dmc_army": "Z1",
+            "included": true,
+            "key": 4,
+            "name": "STRAP, LINE SUPPORTING",
+            "nato_stock_num": "5340-99-112-6909",
+            "part_num": "UKC6684L"
+        },
+        {
+            "count": 2,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 5,
+            "name": "CLAMP, LOOP",
+            "nato_stock_num": "5340-99-840-3122",
+            "part_num": "C39377L"
+        },
+        {
+            "count": 2,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 6,
+            "name": "SCREW, MACHINE",
+            "nato_stock_num": "5305-99-350-5964",
+            "part_num": "SE105121L"
+        },
+        {
+            "count": 2,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 7,
+            "name": "WASHER, FLAT",
+            "nato_stock_num": "5310-99-256-7025",
+            "part_num": "WJ105001L"
+        },
+        {
+            "count": 2,
+            "dmc_army": "G1",
+            "included": true,
+            "key": 8,
+            "name": "WASHER, LOCK",
+            "nato_stock_num": "5310-99-977-1102",
+            "part_num": "WL105001L"
+        },
+        {
+            "count": 2,
+            "dmc_army": "G1",
+            "included": true,
+            "key": 9,
+            "name": "NUT, PLAIN, HEXAGON",
+            "nato_stock_num": "5310-99-122-5294",
+            "part_num": "NH105041L"
+        },
+        {
+            "count": 2,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 10,
+            "name": "NUT, PLAIN, EXTENDED WASHER, HEXAGON",
+            "nato_stock_num": "5310-99-499-8033",
+            "part_num": "FN108046"
+        },
+        {
+            "count": 2,
+            "dmc_army": "G1",
+            "included": true,
+            "key": 11,
+            "name": "WASHER, FLAT",
+            "nato_stock_num": "5310-99-956-1786",
+            "part_num": "RTC613"
+        },
+        {
+            "count": 2,
+            "dmc_army": "7XD",
+            "included": true,
+            "key": 12,
+            "name": "SCREW, CAP, HEXAGON HEAD",
+            "nato_stock_num": "5305-99-695-2746",
+            "part_num": "SH108167L"
+        }
+    ],
+    "table_path": "chapter_2-11/sub_chapter_2-11-13/Chassis ha rness_2/table.png"
+}
