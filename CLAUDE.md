@@ -81,7 +81,7 @@ cmake --build examples/build --config Release --target classifier_tests
 ctest --test-dir examples/build -C Release
 cmake --build tools/colordoc/build --config Release --target colordoc_tests
 ctest --test-dir tools/colordoc/build -C Release
-cd pdf_classifier_lib; ./test.ps1; ctest --test-dir build -C Release   # standalone lib
+cd pdf_classifier_lib; cmake -S . -B build -DCMAKE_INSTALL_PREFIX="$PWD/../examples/build" -DCMAKE_PREFIX_PATH="$PWD/../examples/build"; cmake --build build --config Release; ctest --test-dir build -C Release   # standalone lib
 
 # Python front-end
 cd pdf_classifier_build; pip install -e .[dev]; pytest
