@@ -16,6 +16,21 @@ Newest entries first. Format:
 
 ---
 
+## 2026-12-27: Visualizer GIF, and the replay fixes it needed
+- Files: `tools/visualizer/static/{model.js,app.js}`, `tools/visualizer/sample/sample_run.log`,
+  `tools/visualizer/README.md`, `docs/visualizer.gif` (new), `README.md` (GIF and caption)
+- What: the replay now reads `decide_as_no_increment`, so deferral anchors and pages backfilled as unknown show
+  their real type, and anchors and stream-exit pages are marked confirmed. The end page is included. Failed
+  classify steps get a ✗ icon. The sample was re-captured on pages 44–64 with the current engine; the GIF replays it.
+- Why: tooling / documentation
+
+## 2026-12-23: README engine graphs cleaned up
+- Files: `README.md` (the Committed, Override stream, Deferral and Constraints Mermaid graphs only)
+- What: redrawn left-to-right with shorter labels and no wrapper boxes, and matched to the engine code: the UNKNOWN
+  path, Skip vs InferAs, a rejected page in a stream leading to Deferral, the scan starting at the earliest
+  rejected page, and Deferral ending the run when no anchor is found.
+- Why: documentation
+
 ## 2026-12-21: Ground truth fixes for OCR-garbled tables and a displaced record-of-mods page
 - Files: `tools/visualizer/build_groundtruth.py`, `tools/visualizer/static/groundtruth.js` (regenerated)
 - What: a datatable is recognised by "stock" alone, since OCR garbles "DMC" (pages 135, 457, 1277 were marked
