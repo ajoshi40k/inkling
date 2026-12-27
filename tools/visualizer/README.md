@@ -34,9 +34,9 @@ Then either:
 
   The trace goes to **stderr**; the final `page -> class` structure goes to
   stdout and may be appended to the same file (the parser picks both up).
-- **sample** — a bundled real run over pages 44–60 of the test document,
-  featuring a committed stretch, an override stream, two classification
-  mismatches, a deferral with anchor search, and a pair backfill.
+- **sample** — a bundled real run over pages 44–64 of the test document,
+  featuring an override stream, a committed stretch, and two deferrals with
+  anchor searches. It is the run shown in the main README's GIF.
 
 `server.py` is stdlib-only Python; the UI is self-contained HTML/JS/CSS (no
 CDN), so `index.html` also works opened straight from disk for file/paste mode.

@@ -283,17 +283,26 @@
             break;
           }
           case "try_decide_as":
+          case "decide_as_no_increment": // deferral: the anchor and backfilled pages
           case "decide_as": {
             const page = pageNum(f.page);
             const cls = className(f.class);
+            const effects = { assign: { page, class: cls } };
+            // decide_as only records an override stream's exit page, whose classify()
+            // already succeeded; that result is consumed there and never logged
+            if (ch.name === "decide_as") {
+              effects.verify = { page, class: cls };
+              effects.jobEnd = { page, jobtype: "classify" };
+            }
             emit({
               ...base, type: "decide", page, class: cls,
               label: `decide page ${page} = ${cls}`,
-              effects: { assign: { page, class: cls } },
+              effects,
             });
             walk(ch);
             break;
           }
+          case "decide_and_classify_no_increment":
           case "decide_and_classify_as":
             walk(ch); // children: decide_as + push_classification_job
             break;
@@ -419,7 +428,11 @@
             emit({
               ...base, type: "anchor_found", page, class: cls, fromPage: pageNum(f.from_page),
               label: `⚓ anchor found: page ${page} = ${cls}`,
-              effects: { anchor: { page, class: cls, from: pageNum(f.from_page) } },
+              effects: {
+                anchor: { page, class: cls, from: pageNum(f.from_page) },
+                verify: { page, class: cls }, // the winning probe confirmed it
+                jobEnd: { page, jobtype: "classify" },
+              },
             });
             walk(ch);
             break;

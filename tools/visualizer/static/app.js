@@ -50,6 +50,11 @@
     step_begin: "·", span: "·",
   };
 
+  const iconOf = (a) =>
+    a.type === "classify_result" && !a.ok ? "✗" : TYPE_ICONS[a.type] || "·";
+  // labels carry their own ✓/✗/⚓ for the errors list; drop it where an icon is shown
+  const labelOf = (a) => (a.label || a.type).replace(/^[✓✗⚓]\s*/u, "");
+
   // ---------- loading ----------
 
   function loadText(text, opts = {}) {
@@ -134,7 +139,7 @@
     const w = +$("zoom").value;
     const tickEvery = w >= 22 ? 5 : w >= 12 ? 10 : w >= 8 ? 20 : 50;
 
-    for (let p = fromPage; p < toPage; p++) {
+    for (let p = fromPage; p <= toPage; p++) {
       const c = el("div", "cell");
       c.style.width = w + "px";
       c.dataset.page = p;
@@ -146,7 +151,7 @@
       t.style.width = w + 2 + "px";
       ticks.appendChild(t);
     }
-    $("strip-range").textContent = `pages ${fromPage}–${toPage - 1}`;
+    $("strip-range").textContent = `pages ${fromPage}–${toPage}`;
   }
 
   function updateStrip(st, act) {
@@ -308,8 +313,8 @@
     if (a.type === "error" || (a.type === "classify_result" && !a.ok)) row.classList.add("err");
     if (a.type === "warn" || (a.type === "extract_result" && !a.ok)) row.classList.add("warnrow");
     row.dataset.seq = a.seq;
-    row.appendChild(el("span", "ic", TYPE_ICONS[a.type] || "·"));
-    row.appendChild(el("span", "lbl", a.label || a.type));
+    row.appendChild(el("span", "ic", iconOf(a)));
+    row.appendChild(el("span", "lbl", labelOf(a)));
     row.onclick = () => seek(a.seq);
     return row;
   }
@@ -382,9 +387,9 @@
 
     const head = card(null);
     const h = el("div", "verdict");
-    h.appendChild(el("span", "big", TYPE_ICONS[a.type] || "·"));
+    h.appendChild(el("span", "big", iconOf(a)));
     const hh = el("div");
-    hh.appendChild(el("div", null, a.label || a.type));
+    hh.appendChild(el("div", null, labelOf(a)));
     hh.appendChild(el("div", "dim", `step ${visPos(S.cur) + 1}/${S.visible.length} · log line ${a.line + 1}`));
     h.appendChild(hh);
     head.appendChild(h);
@@ -488,7 +493,7 @@
         c.appendChild(kvList([
           ["anchor page", String(a.page)],
           ["anchor class", chipEl(a.class, { win: true })],
-          ["deferred region", `${a.fromPage} … ${a.page - 1}`],
+          ["deferred region", a.page > a.fromPage ? `${a.fromPage} … ${a.page - 1}` : "none (the rejected page is the anchor)"],
         ]));
         c.appendChild(el("p", "dim", "the region behind the anchor is now backfilled structurally (see next steps)"));
         body.appendChild(c);
@@ -809,7 +814,7 @@
 
     const containerFor = () => (subNode || rootNode || { ul: rootUl });
 
-    for (let p = fromPage; p < toPage; p++) {
+    for (let p = fromPage; p <= toPage; p++) {
       const cls = st.pages[p];
       if (cls != null && inds.has(cls)) {
         const node = treeContainer(p, cls, st, defByAnchor[p]);
@@ -1065,7 +1070,7 @@
 
     const pages = [];
     if (fromPage != null && toPage != null) {
-      for (let p = fromPage; p < toPage; p++) pages.push(p);
+      for (let p = fromPage; p <= toPage; p++) pages.push(p);
     } else {
       pages.push(...new Set([...Object.keys(final.pages).map(Number), ...m.results.map((r) => r.page)]));
       pages.sort((a, b) => a - b);
@@ -1122,7 +1127,7 @@
       mismatches: [],          // {page, truth, decided, anchor, inferred}
       perClass: {},            // TRUTH -> {total, wrong, undecided, conf: {DECIDED: n}}
     };
-    for (let p = fromPage; p < toPage; p++) {
+    for (let p = fromPage; p <= toPage; p++) {
       const truth = gt.pages[String(p)];
       if (!truth) { acc.uncovered++; continue; }
       const t = truth.c.toUpperCase();
