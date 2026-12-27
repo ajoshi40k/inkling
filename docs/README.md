@@ -1,0 +1,2 @@
+The notes in this directory are pretty old design notes I made to explain my raw thoughts verbaitm. 
+This is why they are informal, and likely semi-outdated, with exception to [architecture](architecture.md) 
